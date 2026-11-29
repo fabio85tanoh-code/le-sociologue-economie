@@ -1,142 +1,132 @@
 {
- "date": "2026-11-28",
- "titre": "Rapport du Superviseur — samedi 28 novembre 2026",
- "resume": "Nuit à deux vitesses : les quatre agents de la nuit (Recherche, Débats, Profil, Interface) ont travaillé normalement et journalisé, mais les quatre agents qui passent après le Superviseur (Savoirs, Promotion Facebook, Promotion, Cours) ont tous échoué hier matin pour limite d'utilisation du compte (USAGE_LIMIT_REACHED) ; leur travail a été rattrapé l'après-midi du 27/11 et figure déjà sur le site public. Le catalogue Recherche passe à 220 articles en libre accès (+12 : environnement, informel, finance, numérique ; 6 sur la Côte d'Ivoire), les métriques Google Scholar de Dr Tanoh passent à 492 citations (h 12), et le bandeau compte 25 actualités rafraîchies à 06:40 UTC avec 6 nouveautés, plus un indicateur de fraîcheur ajouté par l'Agent Interface. La banque du TD en ligne « Éthique de la recherche » a été remplacée par une version inédite chiffrée (30 QCM, 8 cas), désormais synchronisée sur le site public. Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 18 cours et 18 PowerPoint, 36 graphiques cohérents, aucune erreur JavaScript ni débordement sur les 9 pages testées en 1280 et 390 px. Site public en ligne (accueil 200, API débats et assistant opérationnels).",
- "controles": [
-  {
-   "nom": "Passages des agents (list_triggers)",
-   "ok": false,
-   "detail": "28/11 : Recherche 03:18, Débats 04:21, Profil 05:09 et Interface 06:24 SUCCEEDED. Dernier passage (27/11) en échec USAGE_LIMIT_REACHED pour Savoirs 08:07, Promotion Facebook 08:43, Promotion 09:43 et Cours 10:37 (rattrapés l'après-midi du 27/11, avec journal). Aucune tâche bloquée « en cours »."
+  "date": "2026-11-29",
+  "titre": "Rapport du Superviseur — 29 novembre 2026",
+  "resume": "Site en bonne santé : tous les contrôles techniques sont au vert (JSON, scripts, 18 cours et 18 PowerPoint, 38 graphiques cohérents, 9 pages × 2 largeurs sans erreur ni débordement). Les agents de la nuit (Recherche, Débats, Profil, Interface) ont réussi ; le catalogue Recherche passe à 231 articles (+11) et les actualités ont été publiées à 06:40 UTC. Seule alerte : le passage de l'Agent Savoirs du 28/11 a été abandonné sans publication ni journal ; il repasse ce matin à 08:07. Fait marquant : le cours « Construction d'un échantillon quantitatif » dispose désormais de sa vidéo et de sa couverture, synchronisées ce matin sur le site public. Aucune restauration n'a été nécessaire.",
+  "controles": [
+    {
+      "nom": "JSON valides",
+      "ok": true,
+      "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
+    },
+    {
+      "nom": "Syntaxe JavaScript",
+      "ok": true,
+      "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
+    },
+    {
+      "nom": "Cours et diapositives",
+      "ok": true,
+      "detail": "18 cours, 18 data/ppt/<id>.json ; 38 graphiques : labels et valeurs de même longueur, source et url présentes."
+    },
+    {
+      "nom": "Absence de codes UE/ECUE, enseignants, universités dans les cours",
+      "ok": true,
+      "detail": "Aucune mention détectée."
+    },
+    {
+      "nom": "Fraîcheur des actualités",
+      "ok": true,
+      "detail": "maj 2026-11-29T06:40:00Z, 25 items du 24 au 28/11/2026 (tous < 90 jours), 10 indicateurs."
+    },
+    {
+      "nom": "Liens data/recherche.json (10)",
+      "ok": true,
+      "detail": "8/10 répondent 200 ; 2 blocages anti-robots (Cairn via doi.org 403, revues.imist.ma 302), pas de lien mort."
+    },
+    {
+      "nom": "Liens data/auteur.json (5)",
+      "ok": true,
+      "detail": "3/5 répondent 200 (dont le PDF du chapitre IA sur le site public) ; 2 blocages éditeurs (SAGE/AERA 403, ACM 403)."
+    },
+    {
+      "nom": "Affichage Playwright",
+      "ok": true,
+      "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement horizontal."
+    },
+    {
+      "nom": "Qualité éditoriale (3 chiffres)",
+      "ok": true,
+      "detail": "Conformes à l'API Banque mondiale : Findex fin22c Côte d'Ivoire 12,7 % (2024) et 4,3 % (2021) ; fin22b 39,0 % (2024) ; SE.TER.ENRR 8,5 % (2015) → 12,3 % (2024)."
+    },
+    {
+      "nom": "index.html artifact / dépôt",
+      "ok": true,
+      "detail": "Document intérieur identique au index.html du dépôt hors ajouts SEO et cloud.js."
+    }
+  ],
+  "taches": [
+    {
+      "agent": "recherche",
+      "statut": "ok",
+      "resume": "11 articles ajoutés (marchés, travail, politiques, genre, inégalités, migrations…) dont 6 sur la Côte d'Ivoire ; catalogue à 231."
+    },
+    {
+      "agent": "debats",
+      "statut": "ok",
+      "resume": "Collection submissions vide : rien à modérer ; 1 débat publié (site public et artifact)."
+    },
+    {
+      "agent": "profil",
+      "statut": "ok",
+      "resume": "Aucune nouvelle publication ; Google Scholar 492 citations, h 12 (inchangé) ; DOI du chapitre IA toujours introuvable."
+    },
+    {
+      "agent": "interface",
+      "statut": "ok",
+      "resume": "Actualités publiées à 06:40 UTC (3 nouveautés) ; amélioration : visionneuse de la galerie du chercheur accessible (boîte de dialogue, focus, Échap, flèches)."
+    },
+    {
+      "agent": "savoirs",
+      "statut": "alerte",
+      "resume": "Passage du 28/11 à 08:07 ABANDONNÉ : ni publication ni entrée de journal. Prochain passage ce matin à 08:07."
+    },
+    {
+      "agent": "cours",
+      "statut": "ok",
+      "resume": "28/11 : « Théorie du capital humain et social » et « Théories de l'économie sociale » densifiés (2 nouveaux graphiques WDI/Findex), PowerPoint régénérés. Vidéo et couverture du cours « Construction d'un échantillon quantitatif » ajoutées le 29/11 sur demande de Fabrice."
+    },
+    {
+      "agent": "promotion",
+      "statut": "ok",
+      "resume": "28/11 : Promotion (3 cibles, 1 brouillon Gmail, 2 textes réseaux) et Promotion Facebook (1 post publié, 2 programmés) réussis."
+    },
+    {
+      "agent": "synchronisation",
+      "statut": "ok",
+      "resume": "Synchronisation en cours après publication de ce rapport."
+    }
+  ],
+  "optimisations": [
+    "1. Agent Savoirs : son passage abandonné du 28/11 n'a laissé aucune trace ; lui demander d'écrire une entrée de journal provisoire dès le début du passage, pour qu'un abandon soit visible.",
+    "2. Ajouter le cours « Construction d'un échantillon quantitatif » à outils/manifest.json (signalé le 27/11 par l'Agent Cours, hors de sa liste autorisée) : décision de Fabrice sur l'agent qui peut le modifier.",
+    "3. Ajouter une narration aux vidéos des cours « Éthique de la recherche » et « Construction d'un échantillon quantitatif » (actuellement muettes).",
+    "4. Agent Recherche : marquer comme « blocage robots » les liens Cairn/doi.org 403 pour éviter leur retrait à tort lors des contrôles de liens.",
+    "5. Débats : un seul débat publié depuis le 21/11 ; relayer l'appel à contributions (page /debats/) dans les prochains textes de l'Agent Promotion."
+  ],
+  "indicateurs": {
+    "cours": 18,
+    "articles_recherche": 231,
+    "publications_auteur": 30,
+    "debats_publies": "1 (artifact : 1)",
+    "actualites": 25
   },
-  {
-   "nom": "Journal des agents",
-   "ok": true,
-   "detail": "Entrées du 28/11 : Recherche, Débats, Profil, Interface (2 entrées dont une correction du chiffre PND validée par Dr Tanoh). Entrées de rattrapage du 27/11 pour Savoirs, Cours (3, dont TD en ligne v2) et Promotion. Aucune tâche « réussie » sans trace."
-  },
-  {
-   "nom": "JSON valides",
-   "ok": true,
-   "detail": "Tous les fichiers data/**/*.json se chargent (dont 18 data/ppt)."
-  },
-  {
-   "nom": "node --check",
-   "ok": true,
-   "detail": "app.js, blog.js, formations.js, td/td-ethique.js, td/td-ethique-data.js et cloud.js sans erreur."
-  },
-  {
-   "nom": "Cours et diapositives",
-   "ok": true,
-   "detail": "18 cours ; 36 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 data/ppt/<id>.json présents ; aucun code UE/ECUE, nom d'enseignant ni université."
-  },
-  {
-   "nom": "Actualités à jour",
-   "ok": true,
-   "detail": "maj = 2026-11-28T06:40Z (avant 07:45) ; 25 items, le plus ancien du 19/11/2026 (9 jours) ; 10 indicateurs."
-  },
-  {
-   "nom": "Liens Recherche (10)",
-   "ok": true,
-   "detail": "9/10 répondent 200 ; revues.imist.ma (DOREG) renvoie 302 en boucle aux robots = blocage, pas lien mort."
-  },
-  {
-   "nom": "Liens Profil (5)",
-   "ok": true,
-   "detail": "3/5 répondent 200 (2 DOI OSF, OSF download) ; ACM (10.1145/3290605.3300695) et Wiley pdfdirect 403 = blocage anti-robot."
-  },
-  {
-   "nom": "Affichage Playwright",
-   "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JS, aucune page vide, débordement horizontal 0 px."
-  },
-  {
-   "nom": "Qualité éditoriale (3 chiffres)",
-   "ok": true,
-   "detail": "Conformes à leur source : Issia/AEJ (près de 1,5 Md FCFA, 382 projets, 5 079 bénéficiaires, 2018-2026 — AIP) ; TOFE (ANADER, LBTP, GUCE-CI, LONACI ; une vingtaine d'entreprises depuis 2020 — AIP) ; BTS (33 filières, 14 supprimées, 16 créées — KOACI)."
-  },
-  {
-   "nom": "Synchronisation et index.html",
-   "ok": true,
-   "detail": "7 fichiers différents copiés dans le dépôt (blog.js, styles.css, actualites, auteur, recherche, journal, td/td-ethique-data.js) + rapport. index.html de l'artifact identique au dépôt une fois retirés les 3 ajouts du site public : inchangé."
-  },
-  {
-   "nom": "Site public",
-   "ok": true,
-   "detail": "Après poussée : https://le-sociologue-economie.pages.dev/ 200 ; /api/debats {items:[1]} ; /api/chat renvoie un texte non vide."
+  "empreintes": {
+    "app.js": "3c2e1671b5224964400a0c99c8d7c9d646d3e2e48de284563fe52e45b3223811",
+    "blog.js": "a35ce7e9ae0da68a3d5c409ac03b06dff45d0f985b50e9f4106d32a3d1061d53",
+    "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
+    "styles.css": "3fef3a22ba1c552199bfad442744ecab2fc519c392905c6722cf0b56a8e72dd9",
+    "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
+    "td/td-ethique.js": "02496f547efd6fc3fabf9dcf540e903aab673d13debc0e2f77de3b7880c1063a",
+    "data/actualites.json": "2ea5bd9d99777b6a5320d5bc46d3679ba72f9ed629e49bda3cef601e48e4c0be",
+    "data/auteur.json": "8a13eb65d684eea3449b65ff6d1fce5eed8fa93b45329b1092e1b2b1e90ad8a0",
+    "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
+    "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
+    "data/content.json": "b403c561ed59d3b0e49e66cb1afc731554e75c51d8d7f4dfdc468b2cb0f66527",
+    "data/courses.json": "2615611272381de5c1412a7631b2bcbd8ce6d2da0845e6c0be87bb1bb823031c",
+    "data/formations.json": "4a14502958e2b4bc7a087cda9e0c863ae43091408fc22a801484e6f7c7485840",
+    "data/observatoire.json": "6c5fe15e1e4b4337b4782bddc17e555980aea0f7513ba2c6efb37793e32490a2",
+    "data/podcast.json": "1eead074d3197dc483bf1543410de5a959ca60b9e0bed4b777768aae530f697b",
+    "data/promotion.json": "4fe03f9136171c2866114882feaa8f06c8f67ed1d6b30113027c4e9c99d38084",
+    "data/recherche.json": "ea87f7fb30296de17610907b3d997a5cdb5cb831a9257d3b469d4bfab677dc97"
   }
- ],
- "taches": [
-  {
-   "agent": "recherche",
-   "statut": "ok",
-   "resume": "12 articles ajoutés (environnement 3, informel 3, finance 3, numérique 3 ; 6 sur la Côte d'Ivoire), catalogue à 220 ; candidats douteux écartés."
-  },
-  {
-   "agent": "debats",
-   "statut": "ok",
-   "resume": "Collection submissions vide : rien à modérer. 1 débat publié (site public et artifact), toujours sans réplique."
-  },
-  {
-   "agent": "profil",
-   "statut": "ok",
-   "resume": "Aucune nouvelle publication ; Google Scholar 492 citations (488 la veille), h 12 ; DOI du chapitre IA et inclusion financière toujours introuvable."
-  },
-  {
-   "agent": "interface",
-   "statut": "ok",
-   "resume": "Actualités publiées à 06:40 UTC (6 nouveautés, 6 retraits) ; amélioration : indicateur de fraîcheur du bandeau (recommandation du 27/11) ; correction du chiffre de l'enveloppe du PND (114 838,5 Mds FCFA) validée par Dr Tanoh."
-  },
-  {
-   "agent": "savoirs",
-   "statut": "alerte",
-   "resume": "Passage du 27/11 à 08:07 en échec (limite d'utilisation), rattrapé l'après-midi (12 questions, leçon p01/m1, 2 concepts, étude ec06). Prochain passage à 08:07 aujourd'hui."
-  },
-  {
-   "agent": "cours",
-   "statut": "alerte",
-   "resume": "Passage du 27/11 à 10:37 en échec (limite d'utilisation) ; travaux du 27/11 sur demande de Fabrice : nouveau cours « Construction d'un échantillon quantitatif » (sans vidéo MP4) et banque du TD Éthique v2 chiffrée, synchronisée ce matin."
-  },
-  {
-   "agent": "promotion",
-   "statut": "alerte",
-   "resume": "Promotion et Promotion Facebook en échec le 27/11 (limite d'utilisation), rattrapés l'après-midi (1 post Facebook, 2 programmés ; 2 brouillons Gmail à relire)."
-  },
-  {
-   "agent": "synchronisation",
-   "statut": "ok",
-   "resume": "8 fichiers copiés et poussés sur le dépôt (commit 0f15e9e) ; déploiement vérifié : accueil 200, /api/debats {items:[1]}, /api/chat renvoie un texte non vide, nouvelle banque TD et rapport en ligne."
-  }
- ],
- "optimisations": [
-  "1. Quota : les 4 agents du matin (08:07-10:37) ont encore échoué le 27/11 pour limite d'utilisation. Étaler la charge (ex. Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine) ou vérifier l'abonnement pour garder une marge.",
-  "2. Cours « Construction d'un échantillon quantitatif » : produire la vidéo MP4 et la couverture (media/<id>.mp4 et _cover.jpg) et l'ajouter à outils/manifest.json, pour aligner ce cours sur les 16 premiers.",
-  "3. TD Éthique : la première banque a été lisible en clair environ une heure et reste dans l'historique Git ; la v2 chiffrée la remplace — ne réutiliser aucune question de l'ancienne banque pour un TD noté.",
-  "4. Débats : un seul débat publié, sans réplique depuis le 21/11 ; solliciter 2 ou 3 collègues pour amorcer les échanges.",
-  "5. Agent Savoirs : relier la ressource {type:debat} de p01/m4 à un identifiant réel et poursuivre les leçons de p02 à p04."
- ],
- "indicateurs": {
-  "cours": 18,
-  "articles_recherche": 220,
-  "publications_auteur": 30,
-  "debats_publies": "1 (artifact : 1)",
-  "actualites": 25
- },
- "empreintes": {
-  "app.js": "3c2e1671b5224964400a0c99c8d7c9d646d3e2e48de284563fe52e45b3223811",
-  "blog.js": "d073f8cf82efbc35fa3c6b1ffd02480b5ba61a619a021d36be8f5c326d7d19c1",
-  "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "dea120c57d6e432e4abbdbe389cd3e9a6631e640867aff14e4af91065c383510",
-  "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
-  "td/td-ethique.js": "02496f547efd6fc3fabf9dcf540e903aab673d13debc0e2f77de3b7880c1063a",
-  "data/actualites.json": "c553d4ac2ca73e7b8c51cbee0974562c8a85014cdf51744641ccfafddb744eaf",
-  "data/auteur.json": "3e31397f114bfd7232052a6a12446c1d8552e61ed3527c0df3eecf3da4ee31eb",
-  "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
-  "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
-  "data/content.json": "b403c561ed59d3b0e49e66cb1afc731554e75c51d8d7f4dfdc468b2cb0f66527",
-  "data/courses.json": "cd3e4b3990deb96987652a0c9168b231f26a837381a379dda3ee12c9547e6b3b",
-  "data/formations.json": "4a14502958e2b4bc7a087cda9e0c863ae43091408fc22a801484e6f7c7485840",
-  "data/observatoire.json": "6c5fe15e1e4b4337b4782bddc17e555980aea0f7513ba2c6efb37793e32490a2",
-  "data/podcast.json": "1eead074d3197dc483bf1543410de5a959ca60b9e0bed4b777768aae530f697b",
-  "data/promotion.json": "7be5b1150a1eb41aa16f0d04f918261c506101c7367b188b2a7829dc6febe61b",
-  "data/recherche.json": "a57537d6f36961f8e4d2457fea7f43a8bf682f26f04b580d6409f9ae009260a8"
- }
 }

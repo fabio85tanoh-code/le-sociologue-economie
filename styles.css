@@ -513,3 +513,12 @@ main input[type=checkbox],main input[type=radio]{accent-color:var(--orange-d,#C2
 @keyframes tkPulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 6px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
 @media (prefers-reduced-motion:reduce){.tk-ok .tk-dot{animation:none}}
 @media (max-width:700px){.tk-maj{display:inline-flex;padding:0 8px;font-size:.68rem}.tk-rl{display:none}}
+
+/* Agent Interface 29/11/2026 : visionneuse de la galerie (clavier, focus, navigation) */
+body.lb-open{overflow:hidden}
+.lightbox .lb-nav{display:flex;align-items:center;gap:18px;margin-top:6px}
+.lightbox .lb-nav .ib{position:static;width:46px;height:46px;font-size:1.6rem;line-height:1;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35)}
+.lightbox .lb-nav .ib:hover{background:rgba(247,127,0,.25);border-color:#F77F00}
+.lightbox .lb-n{color:#DCE6F0;font:600 .9rem/1 var(--sans,Inter,sans-serif);min-width:56px;text-align:center}
+.lightbox .ib:focus-visible{outline:3px solid #F7A64A;outline-offset:3px}
+@media (max-width:640px){.lightbox{padding:12px}.lightbox img{max-height:68vh}.lightbox p{font-size:.9rem}}

@@ -520,3 +520,34 @@ AFTER.podcast = (arg) => {
     cards.forEach(c => io.observe(c));
   };
 })();
+
+/* ---------- Agent Interface 29/11/2026 : visionneuse de la galerie accessible au clavier ---------- */
+(function () {
+  const old = AFTER.auteur;
+  AFTER.auteur = (a) => { old(a);
+    const lb = $("#lb"), im = $("#lbImg"), cap = $("#lbCap"), x = $("#lbX"); if (!lb || !im || typeof PHOTOS === "undefined" || !PHOTOS.length) return;
+    lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "Visionneuse de photos");
+    if (cap) { cap.id = "lbCap"; lb.setAttribute("aria-describedby", "lbCap"); }
+    let cur = 0, back = null;
+    const nav = document.createElement("div"); nav.className = "lb-nav";
+    nav.innerHTML = `<button class="ib lb-p" type="button" aria-label="Photo précédente">‹</button><span class="lb-n" aria-live="polite"></span><button class="ib lb-s" type="button" aria-label="Photo suivante">›</button>`;
+    lb.appendChild(nav);
+    const show = i => { cur = (i + PHOTOS.length) % PHOTOS.length; const p = PHOTOS[cur], th = p.f.replace("img/", "img/thumbs/");
+      im.classList.add("lb-ld"); im.src = th; im.dataset.want = p.f; const hd = new Image(); hd.onload = () => { if (im.dataset.want === p.f) { im.src = p.f; im.classList.remove("lb-ld"); } }; hd.onerror = () => { if (im.dataset.want === p.f) im.classList.remove("lb-ld"); }; hd.src = p.f;
+      im.alt = p.c; if (cap) cap.textContent = p.c; nav.querySelector(".lb-n").textContent = `${cur + 1} / ${PHOTOS.length}`; };
+    const close = () => { lb.hidden = true; document.body.classList.remove("lb-open"); if (back && back.focus) back.focus(); };
+    $$("[data-g]").forEach(b => b.onclick = () => { back = b; show(+b.dataset.g); lb.hidden = false; document.body.classList.add("lb-open"); setTimeout(() => x && x.focus(), 0); });
+    nav.querySelector(".lb-p").onclick = e => { e.stopPropagation(); show(cur - 1); };
+    nav.querySelector(".lb-s").onclick = e => { e.stopPropagation(); show(cur + 1); };
+    lb.onclick = e => { if (e.target === lb || e.target === x) close(); };
+    lb.addEventListener("keydown", e => {
+      if (e.key === "Escape") { e.preventDefault(); close(); }
+      else if (e.key === "ArrowLeft") show(cur - 1);
+      else if (e.key === "ArrowRight") show(cur + 1);
+      else if (e.key === "Tab") { const f = [x, ...nav.querySelectorAll("button")].filter(Boolean); const i = f.indexOf(document.activeElement);
+        if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); } }
+    });
+    let sx = null; lb.addEventListener("touchstart", e => { sx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
+  };
+})();

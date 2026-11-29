@@ -1,6 +1,22 @@
 {
-  "maj": "2026-11-28T06:40:00Z",
+  "maj": "2026-11-29T06:40:00Z",
   "items": [
+    {
+      "date": "2026-11-28",
+      "theme": "agriculture",
+      "titre": "Cajou : cap sur 80 % de transformation locale à la clôture du SIETTA 2026",
+      "texte": "Clôture du 28 nov. 2026 : plus de 50 % de la noix de cajou transformée localement en 2026 par une quarantaine d'usines ; objectif de 80 % et d'une centaine d'unités.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/11/28/cote-divoire/societe/cote-divoire-sietta-2026-le-cajou-ivoirien-prend-le-virage-industriel-cap-sur-80-de-transformation-locale-bruno-kone-salue-les-progres-accomplis_203143.html"
+    },
+    {
+      "date": "2026-11-27",
+      "theme": "politiques",
+      "titre": "Eau potable : plus de 36 milliards FCFA investis dans le Sud-Comoé",
+      "texte": "Point du 25 nov. 2026 à Aboisso : plus de 31,5 Mds FCFA pour l'hydraulique urbaine et 5,17 Mds pour le rural ; le projet d'Aboisso (7,556 Mds) est réalisé à 57 %.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-plus-de-36-milliards-fcfa-mobilises-pour-ameliorer-lapprovisionnement-en-eau-potable-dans-le-sud-comoe/"
+    },
     {
       "date": "2026-11-27",
       "theme": "finance",
@@ -40,6 +56,14 @@
       "texte": "Cérémonie du 26 nov. 2026 à Abidjan (CONANUT et GAIN) : 10 lauréats retenus sur 112 candidatures ivoiriennes, pour des solutions contre les pertes post-récolte.",
       "source": "AIP",
       "url": "https://www.aip.ci/cote-divoire-aip-dix-jeunes-entrepreneurs-distingues-pour-leurs-innovations-en-faveur-dune-alimentation-saine/"
+    },
+    {
+      "date": "2026-11-26",
+      "theme": "programmes sociaux",
+      "titre": "Cohésion sociale : 16,8 milliards FCFA de plus pour les régions frontalières du Nord",
+      "texte": "Conseil des ministres du 25 nov. 2026 : financement additionnel de l'AID (Banque mondiale), 16,8 Mds FCFA (25,7 M€), pour le projet COSO-NORD.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-168-milliards-fcfa-pour-renforcer-la-resilience-et-la-cohesion-sociale-dans-les-regions-frontalieres-du-nord/"
     },
     {
       "date": "2026-11-26",
@@ -176,30 +200,6 @@
       "texte": "Face aux investisseurs allemands (24 nov. 2026), le gouvernement chiffre la part privée à 80 614,7 Mds FCFA sur une enveloppe de 114 838,5 Mds FCFA.",
       "source": "Pi Business Info",
       "url": "https://www.pibusinessinfo.com/cote-divoire-pnd-2026-2030-investissement-secteur-prive-allemand/"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "finance",
-      "titre": "PME : la BAD et la BERD s'allient à Abidjan pour faciliter l'accès au crédit",
-      "texte": "Africa SME Business Day (24 nov. 2026) : les PME forment 95,4 % du tissu d'entreprises ivoirien et 26 % du PIB ; la BERD y a déjà mobilisé plus de 250 M€.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/11/24/cote-divoire/economie/cote-divoire-financement-des-pme-en-afrique-a-abidjan-la-bad-et-la-berd-unissent-leurs-forces-pour-liberer-le-potentiel-des-entreprises_202994.html"
-    },
-    {
-      "date": "2026-11-23",
-      "theme": "agriculture",
-      "titre": "Cacao : 96 235 t du stock de 100 000 t enlevées, pour 269,4 Mds FCFA",
-      "texte": "Bilan du Conseil du Café-Cacao arrêté au 20 nov. 2026 sur le stock de la campagne 2025-2026 : 269,4 Mds FCFA dépensés sur une enveloppe de 280 Mds.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/11/23/cote-divoire/economie/cote-divoire-enlevement-du-stock-de-100000-tonnes-de-cacao-le-conseil-fait-le-bilan-96-235-dechargees-269-4-milliards-de-depenses_202948.html"
-    },
-    {
-      "date": "2026-11-19",
-      "theme": "education",
-      "titre": "Réforme du BTS : 14 filières supprimées, 16 nouvelles créées",
-      "texte": "Annonce du 17 nov. 2026 : sur 33 filières proposées, 14 jugées moins porteuses sont supprimées et 16 créées, pour mieux coller aux besoins de l'emploi.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/11/19/cote-divoire/societe/cote-divoire-reforme-du-bts-14-filieres-jugees-moins-porteuses-supprimees-16-nouvelles-filieres-crees_202785.html"
     }
   ],
   "indicateurs": [

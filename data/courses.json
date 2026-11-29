@@ -1401,11 +1401,65 @@
      }
     ],
     "unite": "% (taux brut de scolarisation)",
-    "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR (scolarisation dans le secondaire, % brut), mise à jour du 11/11/2026",
+    "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR (scolarisation dans le secondaire, % brut), mise à jour du 11/11/2026 ; valeurs revérifiées le 28/11/2026 (inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SE.SEC.ENRR?format=json&per_page=100",
     "maj": "2026-11",
     "lecture": "Le taux brut de scolarisation secondaire ivoirien passe de 40,5 % en 2014 à 65,3 % en 2024 et dépasse nettement la moyenne subsaharienne. L'accès progresse ; la qualité et les débouchés restent à interroger.",
     "notes": "Ce graphique illustre l'investissement en capital humain au sens de Becker : la scolarisation secondaire. En dix ans, la Côte d'Ivoire passe de 40,5 % à 65,3 %, alors que la moyenne subsaharienne stagne autour de 45 %. La politique de scolarisation obligatoire, adoptée en 2015, éclaire une partie de cette progression. Mais attention : un taux brut compte aussi les redoublants et les élèves plus âgés, et il ne dit rien des apprentissages réels. Posez la question du cours : que vaut ce capital humain sur un marché du travail où l'emploi salarié reste rare et où l'accès à un poste passe souvent par les relations ?"
+   },
+   {
+    "type": "graphique",
+    "titre": "Enseignement supérieur : un accès encore étroit",
+    "kind": "line",
+    "labels": [
+     "2015",
+     "2017",
+     "2019",
+     "2021",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       8.5,
+       9.5,
+       10.3,
+       10.8,
+       11.6,
+       12.3
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       15.6,
+       16.2,
+       17.4,
+       19.2,
+       22.1,
+       21.3
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       10.8,
+       11.3,
+       12.6,
+       14.7,
+       16.1,
+       15.3
+      ]
+     }
+    ],
+    "unite": "% (taux brut de scolarisation dans le supérieur)",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR, mise à jour du 11/11/2026, consultée le 28/11/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SE.TER.ENRR?format=json&per_page=200",
+    "maj": "2026-11",
+    "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 8,5 % en 2015 à 12,3 % en 2024, mais reste inférieur à ceux du Ghana (21,3 %) et du Sénégal (15,3 %). Le diplôme supérieur demeure un bien rare et socialement sélectif.",
+    "notes": "Ce graphique complète celui du secondaire. Dans le supérieur, la Côte d'Ivoire progresse aussi, de 8,5 % en 2015 à 12,3 % en 2024, mais elle reste derrière le Ghana, à 21,3 %, et le Sénégal, à 15,3 %. Le taux brut rapporte les inscrits à la population en âge d'étudier, sans tenir compte de la réussite. Pour la théorie du capital humain, c'est un stock d'investissement encore limité. Pour Bourdieu, la rareté rend le diplôme distinctif : qui accède au supérieur ? Les enfants d'Abidjan, de familles diplômées ? Rapprochez ce graphique du chômage des diplômés : rareté du titre et rareté des emplois qualifiés coexistent."
    },
    {
     "type": "graphique",
@@ -1447,7 +1501,7 @@
      }
     ],
     "unite": "% de la population active de chaque niveau d'instruction",
-    "source": "Banque mondiale, WDI (données OIT, ILOSTAT), indicateurs SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS, mise à jour du 11/11/2026",
+    "source": "Banque mondiale, WDI (données OIT, ILOSTAT), indicateurs SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS, mise à jour du 11/11/2026 ; valeurs revérifiées le 28/11/2026 (inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.UEM.ADVN.ZS?format=json&per_page=100",
     "maj": "2026-11",
     "lecture": "En Côte d'Ivoire, le chômage au sens strict touche davantage les diplômés du supérieur (10,5 % en 2022) que les actifs peu instruits (2,2 %). Le diplôme ne se convertit pas automatiquement en emploi.",
@@ -1681,7 +1735,7 @@
    ]
   },
   "id": "theorie-du-capital-humain-et-social",
-  "maj_densification": "2026-11-21"
+  "maj_densification": "2026-11-28"
  },
  {
   "titre": "Théories de l'économie sociale",
@@ -1873,7 +1927,7 @@
      }
     ],
     "unite": "% de la population cible couverte",
-    "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A : population couverte par au moins une prestation de protection sociale, par risque), données 2022, consultées le 21/11/2026 (pas de mise à jour plus récente)",
+    "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A : population couverte par au moins une prestation de protection sociale, par risque), données 2022, consultées le 21/11/2026 (pas de mise à jour plus récente) ; valeurs revérifiées le 28/11/2026 (inchangées)",
     "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0131_SEX_SOC_RT_A&ref_area=CIV&format=.csv",
     "maj": "2026-11",
     "lecture": "En 2022, seuls 12,1 % des Ivoiriens bénéficient d'au moins une prestation de protection sociale ; environ un pauvre sur quinze reçoit une assistance. Ce vide explique la place des mutuelles et solidarités.",
@@ -1919,11 +1973,48 @@
      }
     ],
     "unite": "% des 15 ans et plus",
-    "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille), mise à jour du 06/10/2025",
+    "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille), mise à jour du 06/10/2025 ; valeurs revérifiées le 28/11/2026 (inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/fin17c?source=28&format=json&per_page=100",
     "maj": "2026-11",
     "lecture": "En 2024, 26,7 % des Ivoiriens adultes épargnent via une tontine ou une personne hors de la famille, contre 17,3 % en 2021. Le Mobile Money n'a pas fait disparaître l'épargne solidaire.",
     "notes": "Le Global Findex mesure ici l'épargne confiée à un groupe d'épargne, comme une tontine, ou à une personne extérieure à la famille. En Côte d'Ivoire, la part passe de 17,3 % en 2021 à 26,7 % en 2024 ; elle atteint 31,5 % chez les femmes contre 22,0 % chez les hommes. Le Sénégal monte à 43,5 %. Prudence : l'enquête 2021 a été menée pendant la pandémie, ce qui peut expliquer le creux. Lecture sociologique : les tontines ne reculent pas devant la monnaie électronique ; elles s'y combinent. Elles relèvent de l'économie solidaire : réciprocité, confiance, contrôle mutuel et sociabilité, surtout féminine."
+   },
+   {
+    "type": "graphique",
+    "titre": "Emprunter entre proches et en tontine",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Sénégal",
+     "Ghana",
+     "Burkina Faso"
+    ],
+    "series": [
+     {
+      "nom": "A emprunté à la famille ou à des amis",
+      "valeurs": [
+       39.0,
+       55.0,
+       50.2,
+       41.6
+      ]
+     },
+     {
+      "nom": "A emprunté à un groupe d'épargne (tontine)",
+      "valeurs": [
+       12.7,
+       20.3,
+       9.5,
+       4.2
+      ]
+     }
+    ],
+    "unite": "% des 15 ans et plus, 2024",
+    "source": "Banque mondiale, Global Findex 2025, indicateurs fin22b (a emprunté à la famille ou à des amis) et fin22c (a emprunté à un groupe d'épargne), mise à jour du 06/10/2025, consultée le 28/11/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA;BFA/indicator/fin22c?source=28&format=json&per_page=100",
+    "maj": "2026-11",
+    "lecture": "En 2024, 39,0 % des adultes ivoiriens ont emprunté à des proches et 12,7 % à un groupe d'épargne, contre 4,3 % en 2021. Le crédit solidaire reste un pilier de la finance populaire, au côté des banques.",
+    "notes": "Le Global Findex 2025 permet de mesurer le crédit de solidarité. En 2024, 39,0 % des adultes ivoiriens déclarent avoir emprunté à la famille ou à des amis au cours de l'année, et 12,7 % à un groupe d'épargne de type tontine, contre 4,3 % en 2021. Le Sénégal atteint 55,0 % et 20,3 %. Prudence : l'enquête 2021 a eu lieu pendant la pandémie, et un emprunt peut être très modeste. Lecture sociologique : ces prêts reposent sur la réciprocité, la confiance et le contrôle social, chers à Mauss et Polanyi. Ils protègent, mais créent aussi des obligations et des dettes morales, parfois lourdes."
    },
    {
     "type": "schema",
@@ -2156,7 +2247,7 @@
    ]
   },
   "id": "theories-de-l-economie-sociale",
-  "maj_densification": "2026-11-21"
+  "maj_densification": "2026-11-28"
  },
  {
   "titre": "Culture entrepreneuriale et développement personnel",
