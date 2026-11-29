@@ -93,7 +93,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Synchronisation en cours après publication de ce rapport."
+      "resume": "Commit 7199228 poussé (blog.js, styles.css, actualites, auteur, courses, promotion, recherche, journal, rapport, 2 PowerPoint) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats = 1 débat, /api/chat répond, actualités du 29/11 en ligne ; pages indexables régénérées (b1be5ea)."
     }
   ],
   "optimisations": [
