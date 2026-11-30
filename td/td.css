@@ -28,3 +28,4 @@
 .tdx .td-t{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:12px}.tdx .td-t th,.tdx .td-t td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 .tdx .td-mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 12px}.tdx .td-mem label{font-weight:400;display:flex;gap:6px;align-items:center;margin:4px 0}.tdx .td-mem input{width:auto;margin:0}
 .tdx details summary{cursor:pointer;font-weight:600;margin-top:8px}
+.tdx .td-t{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}

@@ -163,6 +163,8 @@
     const el = $("#tdDepot"); if (!el) return;
     const show = (html, ok) => { el.innerHTML = html; el.style.borderLeftColor = ok ? "var(--green)" : "var(--orange)"; };
     if (st.depot && st.depot.txt === txt) return show(`<b>Copie enregistrée sur le site</b> le ${esc(st.depot.quand)} ✓ L'enseignant la retrouve dans son espace protégé.`, true);
+    if (deposer.busy === txt) return; /* évite un double envoi quand la page est redessinée */
+    deposer.busy = txt;
     show("Enregistrement de la copie sur le site…");
     try {
       const r = await fetch("/api/td-copies", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ td: "ethique", code: st.v.code, g: st.v.g, rapporteur: st.rapporteur, membres: st.membres, copie: txt, verif: (txt.match(/TDETH1\|[^\n]+/) || [""])[0] }) });
@@ -174,7 +176,7 @@
     } catch (e) {
       show(`<b>La copie n'a pas pu être enregistrée sur le site</b> (${esc(e.message || "connexion")}). Vérifiez la connexion puis <a href="#" id="tdRetry">réessayez</a> ; envoyez-la en tout cas par e-mail ci-dessous.`, false);
       const a = $("#tdRetry"); if (a) a.onclick = ev => { ev.preventDefault(); deposer(txt); };
-    }
+    } finally { deposer.busy = null; }
   }
 
   async function saveFile(name, text, type) {
