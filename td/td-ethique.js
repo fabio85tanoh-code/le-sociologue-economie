@@ -181,7 +181,8 @@
     if (!m) return null;
     const mem = [], lines = String(txt).split(/\r?\n/);
     const k = lines.findIndex(l => /^MEMBRES PRÉSENTS/.test(l));
-    if (k >= 0) for (let i = k + 1; i < lines.length; i++) { const mm = lines[i].match(/^\s*\d{2}\.\s+(.+)$/); if (!mm) break; mem.push(mm[1].trim()); }
+    /* Tolérant aux messageries qui reformatent la liste (« 1. » au lieu de « 01. », espaces ajoutés). */
+    if (k >= 0) for (let i = k + 1; i < lines.length; i++) { const l = lines[i].trim(); if (!l) { if (mem.length) break; continue; } const mm = l.match(/^\d{1,2}[.)]\s*(.+)$/); if (!mm) break; mem.push(mm[1].trim().replace(/\s+/g, " ")); }
     const verif = `TDETH1|${m[1]}|${m[2]}|${m[3]}`;
     const intact = fnv(verif + "|" + mem.join(";")).toString(36).toUpperCase() === m[4];
     return { code: m[1], g: +m[2], ans: m[3].split("").map(c => L.indexOf(c)), mem, intact };
@@ -213,17 +214,19 @@
           <p>Partie A : <b>${String(a).replace(".", ",")} / ${T.bareme.A}</b> (${v.qs.filter((q, i) => p.ans[i] === q.b).length} bonnes réponses sur ${v.qs.length} · clé : <code>${v.qs.map(q => L[q.b]).join(" ")}</code>)</p>
           <details open><summary>Pistes de correction — ${esc(v.cas.titre)}</summary><p>${esc(KEY.pistes[v.cas.id])}</p></details>
           <details open><summary>Grille de la production — ${esc(v.prod.titre)}</summary><p>${esc(KEY.grilles[v.prod.id])}</p></details>
-          <div class="td-row"><label>Partie B (sur ${T.bareme.B})<input id="tB" type="number" min="0" max="${T.bareme.B}" step="0.5"></label><label>Partie C (sur ${T.bareme.C})<input id="tC" type="number" min="0" max="${T.bareme.C}" step="0.5"></label></div>
+          <div class="td-row"><label>Partie B (sur ${T.bareme.B})<input id="tB" inputmode="decimal" placeholder="ex. 5,5" required></label><label>Partie C (sur ${T.bareme.C})<input id="tC" inputmode="decimal" placeholder="ex. 3" required></label></div>
           <div class="td-k" style="margin-top:12px">Membres — décochez un étudiant inscrit à tort (absent)</div>
-          <div class="td-mem">${p.mem.map((m, i) => `<label><input type="checkbox" data-m="${i}" checked> ${esc(m)}</label>`).join("")}</div>
+          ${p.mem.length ? "" : `<div class="td-err">Liste des membres illisible dans ce message : vérifiez que la copie est complète.</div>`}<div class="td-mem">${p.mem.map((m, i) => `<label><input type="checkbox" data-m="${i}" checked> ${esc(m)}</label>`).join("")}</div>
           <button class="td-btn" id="tAdd">Calculer la note et l'ajouter au relevé</button><div id="tNote"></div>
         </div>`;
       $("#tAdd").onclick = () => {
-        const b = Math.min(T.bareme.B, Math.max(0, parseFloat($("#tB").value) || 0)), c = Math.min(T.bareme.C, Math.max(0, parseFloat($("#tC").value) || 0));
+        const rb = String($("#tB").value).replace(",", ".").trim(), rc = String($("#tC").value).replace(",", ".").trim();
+        if (rb === "" || rc === "" || isNaN(+rb) || isNaN(+rc)) { $("#tNote").innerHTML = `<div class="td-err">Saisissez d'abord la note de la partie B (sur ${T.bareme.B}) et celle de la partie C (sur ${T.bareme.C}) : sans elles, la note ne compterait que la partie A.</div>`; return; }
+        const b = Math.min(T.bareme.B, Math.max(0, +rb)), c = Math.min(T.bareme.C, Math.max(0, +rc));
         const note = Math.round((a + b + c) * 4) / 4;
         for (let i = releve.length - 1; i >= 0; i--) if (releve[i].code === p.code && releve[i].g === p.g) releve.splice(i, 1);
         p.mem.forEach((m, i) => releve.push({ code: p.code, g: p.g, nom: m, a, b, c, note: $(`[data-m="${i}"]`).checked ? note : "ABS" }));
-        $("#tNote").innerHTML = `<p class="td-good">Note du groupe ${pad(p.g)} : <b>${String(note).replace(".", ",")} / 20</b>, attribuée à ${p.mem.filter((_, i) => $(`[data-m="${i}"]`).checked).length} étudiants.</p>`;
+        $("#tNote").innerHTML = `<p class="td-good">Note du groupe ${pad(p.g)} : A ${String(a).replace(".", ",")} + B ${String(b).replace(".", ",")} + C ${String(c).replace(".", ",")} = <b>${String(note).replace(".", ",")} / 20</b>, attribuée à ${p.mem.filter((_, i) => $(`[data-m="${i}"]`).checked).length} étudiants.</p>`;
         renderReleve();
       };
     };

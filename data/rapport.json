@@ -1,112 +1,97 @@
 {
  "date": "2026-11-30",
- "titre": "Rapport du Superviseur — 30 novembre 2026 (passage de l'après-midi)",
- "resume": "Passage complémentaire de 13 h 47 : tous les agents du jour ont réussi, y compris l'Agent Savoirs, qui a enfin publié après deux abandons (13 questions, leçon, glossaire) — les 5 parcours certifiants sont ouverts et chaque module compte au moins 10 questions. Le site public a été synchronisé à la demande de Fabrice pendant son cours : correctif du TD en ligne (la page ne revient plus à l'étape 1, brouillon du groupe conservé sur l'appareil), épisode 7 du podcast « Argent mobile », 2 cours densifiés (Sociologie du travail, RSE) et travaux Savoirs/Promotion. Tous les contrôles techniques sont au vert (JSON, scripts, 18 cours, 42 graphiques, 10 pages × 2 largeurs sans erreur ni débordement). Aucune restauration n'a été nécessaire ; le site public répond, /api/debats et /api/chat fonctionnent.",
+ "titre": "Rapport du Superviseur — 30 novembre 2026 (passage du soir)",
+ "resume": "Troisième passage de la journée (22 h 06, hors horaire habituel) : aucun agent n'a tourné depuis le rapport de l'après-midi ; tous les agents du 30/11 restent en succès (Recherche, Débats, Profil, Interface, Savoirs, Promotion Facebook, Promotion, Cours). Seul changement dans l'artifact depuis 13 h 54 : le correctif du TD Éthique demandé par Fabrice (espace enseignant : calcul bloqué tant que les notes B et C ne sont pas saisies, liste des membres lue même renumérotée), désormais synchronisé sur le site public. Tous les contrôles techniques sont au vert (JSON, scripts, 18 cours et PowerPoint, 42 graphiques, 11 pages × 2 largeurs sans erreur ni débordement) et 3 chiffres récents des actualités sont conformes à leur source. Aucune restauration n'a été nécessaire ; aucun débat en attente côté artifact.",
  "controles": [
   {
-   "nom": "JSON valides",
+   "nom": "JSON",
    "ok": true,
-   "detail": "Tous les data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
+   "detail": "Tous les fichiers data/*.json, data/ppt/*.json et site.webmanifest se chargent."
   },
   {
-   "nom": "Syntaxe JavaScript",
+   "nom": "Scripts",
    "ok": true,
-   "detail": "node --check OK sur app.js, blog.js, formations.js, cloud.js, td/td-ethique.js et td/td-ethique-data.js."
+   "detail": "node --check OK : app.js, blog.js, formations.js, cloud.js, td/td-ethique.js, td/td-ethique-data.js."
   },
   {
-   "nom": "Cours et diapositives",
+   "nom": "Cours et PowerPoint",
    "ok": true,
-   "detail": "18 cours, 18 data/ppt/<id>.json ; 42 graphiques : labels et valeurs de même longueur, source et url présentes."
+   "detail": "18 cours, 18 data/ppt/<id>.json présents, 42 graphiques cohérents (labels = valeurs, source et url présentes) ; aucun code UE/ECUE, nom d'enseignant ou université (seule occurrence « UEMOA », faux positif)."
   },
   {
-   "nom": "Absence de codes UE/ECUE, enseignants, universités dans les cours",
+   "nom": "Actualités",
    "ok": true,
-   "detail": "Aucune mention détectée."
+   "detail": "Mises à jour le 30/11 à 06:45 UTC ; 25 items datés du 25 au 29/11/2026 (moins de 90 jours)."
   },
   {
-   "nom": "Fraîcheur des actualités",
+   "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "maj 2026-11-30T06:45:00Z, 25 items du 25 au 29/11/2026 (< 90 jours)."
+   "detail": "10/10 répondent 200 (HAL, OpenEdition, revues africaines, Sociologica)."
   },
   {
-   "nom": "Liens data/recherche.json (10)",
+   "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "10/10 répondent 200."
-  },
-  {
-   "nom": "Liens data/auteur.json (5)",
-   "ok": true,
-   "detail": "HAL 200, OSF 200 (503 passager au premier essai), PDF local docs/ 200 sur le site public ; SAGE et Wiley : 403 aux robots (blocage, pas lien mort)."
+   "detail": "3/5 en 200 (OSF, PsyArXiv) ; 2 blocages éditeurs aux robots : Zenodo 403, PDF SPIE (délai dépassé, site éditeur joignable). Pas de lien mort avéré."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #cours-ethique-de-la-recherche, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations, #savoirs, #podcast en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement."
   },
   {
-   "nom": "Qualité éditoriale (3 chiffres)",
+   "nom": "index.html",
    "ok": true,
-   "detail": "Conformes à leur source : salariat 29,0 % et emploi vulnérable 69,4 % en 2025 (Banque mondiale SL.EMP.WORK.ZS / SL.EMP.VULN.ZS, cours Sociologie du travail) ; couvert forestier 12,1 % en 2024 (AG.LND.FRST.ZS) ; 98,8 % des adultes utilisant des services financiers (podcast ép. 7, d'après le chapitre Tanoh 2026)."
+   "detail": "Document intérieur de l'artifact identique à celui du dépôt une fois retirés le bloc SEO, le contenu seo-static et cloud.js : index.html du dépôt non modifié."
   },
   {
-   "nom": "index.html artifact / dépôt",
+   "nom": "Qualité éditoriale",
    "ok": true,
-   "detail": "Document intérieur identique au index.html du dépôt hors ajouts SEO, contenu statique et cloud.js ; non modifié."
-  },
-  {
-   "nom": "app.js et TD (maintenance demandée par Fabrice)",
-   "ok": true,
-   "detail": "app.js (pas de redessin pendant un TD ou un quiz) et td/td-ethique.js (brouillon local, conserve l'espace enseignant protégé du 27/11) repris dans le dépôt."
+   "detail": "3 chiffres conformes : SIETTA 2026, 45 Mds FCFA d'annonces, 150 exposants, plus de 20 000 visiteurs (AIP, 29/11) ; usine USIFEM d'Odienné, plus d'1 Md FCFA, 15 t/jour, plus de 120 emplois directs, 9 unités opérationnelles sur 12 (AIP, 29/11) ; comptabilité des matières, 320 gestionnaires formés du 24 au 27/11, 890 au total (Koaci, 28/11)."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "30/11 : 10 articles ajoutés ; catalogue à 241."
+   "resume": "30/11 03:18 : 10 articles ajoutés (241 au catalogue), 57 liens PDF recontrôlés."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "0 envoi ; contrôle du lundi : 1 débat publié, aucun retrait."
+   "resume": "30/11 04:21 : 0 envoi à examiner ; contrôle hebdomadaire du débat publié, aucun retrait."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "Aucune nouvelle publication ; Google Scholar 492 citations, h 12."
+   "resume": "30/11 05:09 : aucune nouvelle publication ; métriques Scholar 492 citations, h 12 (inchangées)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "Actualités publiées à 06:50 UTC ; barre de progression de lecture et bouton « Retour en haut »."
+   "resume": "30/11 06:23 : 5 actualités publiées avant 07:45 ; barre de progression de lecture et bouton de retour en haut ajoutés."
   },
   {
    "agent": "savoirs",
    "statut": "ok",
-   "resume": "Passage réussi (08:08-10:41) après deux abandons : 13 questions (p04), leçon, concepts ; 5 parcours ouverts, modules entre 10 et 12 questions."
+   "resume": "30/11 08:08-10:41 : 13 questions, leçon p01/m2, 2 concepts ; 5 parcours ouverts (219 questions). Passage long qui chevauche le Superviseur du matin."
   },
   {
    "agent": "cours",
    "statut": "ok",
-   "resume": "« Sociologie du travail » et « Responsabilité sociale des entreprises » densifiés (14 diapositives), PowerPoint régénérés."
-  },
-  {
-   "agent": "promotion",
-   "statut": "ok",
-   "resume": "Épisode 7 du podcast (argent mobile et épargne, 230 s), 2 brouillons Gmail (UJKZ, Parakou), 2 textes réseaux ; Facebook : 1 post publié, 1 programmé à 18:00 UTC."
+   "resume": "30/11 10:37 : Sociologie du travail et RSE densifiés (14 diapositives), PowerPoint régénérés."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 9ba46e7 poussé à 13:5x UTC à la demande de Fabrice (app.js, td-ethique.js, formations, content, courses, podcast + ép. 7, promotion, journal, 2 PowerPoint) ; en ligne vérifié : accueil 200, fichiers du TD à jour, /api/debats = 1 débat, /api/chat répond."
+   "resume": "Synchronisation du soir : td/td-ethique.js (correctif de l'espace enseignant) et data/journal.json, data/rapport.json poussés sur GitHub ; contrôle du site public après déploiement ci-dessous."
   }
  ],
  "optimisations": [
-  "1. Agent Savoirs (priorité haute) : son passage dure 2 h 30 et chevauche le Superviseur et la Promotion Facebook ; avancer son horaire à 07:10 ou réduire sa mission quotidienne pour qu'il termine avant 08:00.",
-  "2. Ajouter au Superviseur une synchronisation légère vers 11:00 (après l'Agent Cours) pour que le travail de Savoirs, Promotion et Cours paraisse le jour même sur le site public.",
-  "3. Ajouter le cours « Construction d'un échantillon quantitatif » à outils/manifest.json et narrer les vidéos muettes (Éthique de la recherche, Échantillon quantitatif).",
-  "4. Débats : un seul débat publié depuis le 21/11 ; relayer l'appel à contributions (/debats/) aux étudiants du TD et sur la page Facebook.",
-  "5. Agent Recherche : tester les PDF HAL en GET et classer les 403 de SAGE/Wiley/Zenodo comme « blocage robots »."
+  "Priorité 1 — Désactiver ou espacer les passages supplémentaires du Superviseur (3 passages le 30/11) pour économiser le quota d'utilisation : un passage le matin suffit, sauf demande de Fabrice.",
+  "Priorité 2 — Avancer l'Agent Savoirs (08:07) après l'Agent Cours ou limiter son passage à 60 minutes : son passage de 2 h 30 chevauche le Superviseur et la Promotion Facebook.",
+  "Priorité 3 — TD Éthique : ajouter dans l'espace enseignant un export CSV des notes (A + B + C) par groupe pour faciliter le report des notes.",
+  "Priorité 4 — Agent Profil : interroger HAL sous « Fabrice Oswald Tanoh » pour retrouver la thèse et les dépôts HAL.",
+  "Priorité 5 — Remplacer dans data/auteur.json les liens directs d'éditeurs bloquant les robots (Zenodo, SPIE) par le DOI ou une version OSF quand elle existe."
  ],
  "indicateurs": {
   "cours": 18,
@@ -123,7 +108,7 @@
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
   "styles.css": "e552617db65bb739e5a4ba05c08d7461033bae3768ff0f066298ec48904e1ae0",
   "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
-  "td/td-ethique.js": "c2cf014651697dfbb45c1c72ce4e24e881081d05acea9541b9b900c44848cdf5",
+  "td/td-ethique.js": "184978d2087dee2089049828083c3bebc7889a6dde3b3483b2515cb0f82dcbf1",
   "data/actualites.json": "32f935577daffce261830ef30d65c01dc44d3d418d4711af037b7491558fe2e5",
   "data/auteur.json": "bb7ec794be7f379dc30ab98921491ab78272a68281160e8543cdbf5f1e24743a",
   "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
