@@ -218,7 +218,8 @@
       <div class="td-card"><div class="td-k">Copies reçues sur le site</div>
         <p class="td-muted">Les copies validées par les groupes s'enregistrent ici automatiquement (le dernier envoi d'un groupe remplace le précédent). Cliquez sur « Corriger » : la copie s'ouvre dans le correcteur ci-dessous et la note est enregistrée sur le site.</p>
         <div class="td-row"><label>Code de séance (facultatif)<input id="tOnCode" placeholder="Toutes les séances" maxlength="20"></label><button class="td-btn" id="tOnLoad" style="align-self:end">Afficher les copies reçues</button></div>
-        <div id="tOnTok" hidden><label>Jeton administrateur du site (le même que pour la console de modération)<input id="tOnTokIn" type="password" autocomplete="off"></label><button class="td-btn td-ghost" id="tOnTokOk">Enregistrer le jeton sur cet appareil</button></div>
+        <form id="tOnTok"><label>Jeton administrateur du site (ADMIN_TOKEN, le même que pour la console de modération)<input id="tOnTokIn" type="password" autocomplete="off" placeholder="Collez votre jeton puis appuyez sur Entrée"></label><button class="td-btn td-ghost" id="tOnTokOk" type="submit">Valider le jeton et afficher les copies</button></form>
+        <p class="td-muted" id="tOnTokState" hidden>Jeton enregistré sur cet appareil. <a href="#" id="tOnTokChange">Changer de jeton</a></p>
         <div id="tOnList"></div></div>
       <div class="td-card"><div class="td-k">Préparer la séance</div>
         <p class="td-muted">Choisissez un code de séance nouveau pour chaque séance (par exemple ETH-0312) et écrivez-le au tableau. Les 14 sujets en découlent automatiquement.</p>
@@ -229,16 +230,19 @@
         <textarea id="tPaste" rows="6" placeholder="Collez le texte complet de la copie…"></textarea>
         <button class="td-btn" id="tParse">Analyser la copie</button><div id="tRes"></div></div>
       <div class="td-card"><div class="td-k">Relevé de notes de la séance</div><div id="tReleve" class="td-muted">Aucune copie notée pour l'instant.</div></div>`;
-    const tokGet = () => { try { return localStorage.getItem("lse_admin_token") || ""; } catch (e) { return ""; } };
-    const tokSet = v => { try { localStorage.setItem("lse_admin_token", v); } catch (e) {} };
+    /* Même jeton que la console de modération (cloud.js : sessionStorage ou localStorage « lse_admin_token »). */
+    const tokGet = () => { try { return (localStorage.getItem("lse_admin_token") || sessionStorage.getItem("lse_admin_token") || "").trim(); } catch (e) { return ""; } };
+    const tokSet = v => { try { if (v) { localStorage.setItem("lse_admin_token", v); sessionStorage.setItem("lse_admin_token", v); } else { localStorage.removeItem("lse_admin_token"); sessionStorage.removeItem("lse_admin_token"); } } catch (e) {} };
+    const tokUi = () => { const has = !!tokGet(); $("#tOnTok").hidden = has; $("#tOnTokState").hidden = !has; };
     async function loadOnline() {
       const out = $("#tOnList"), tok = tokGet();
-      if (!tok) { $("#tOnTok").hidden = false; out.innerHTML = `<div class="td-err">Saisissez votre jeton administrateur pour afficher les copies.</div>`; return; }
+      tokUi();
+      if (!tok) { out.innerHTML = `<div class="td-err">Saisissez votre jeton administrateur pour afficher les copies.</div>`; return; }
       out.innerHTML = `<p class="td-muted">Chargement…</p>`;
       try {
         const code = normCode($("#tOnCode").value);
         const r = await fetch(`/api/td-copies?td=ethique${code ? "&code=" + encodeURIComponent(code) : ""}`, { headers: { authorization: "Bearer " + tok } });
-        if (r.status === 401) { $("#tOnTok").hidden = false; out.innerHTML = `<div class="td-err">Jeton refusé : saisissez à nouveau le jeton administrateur du site.</div>`; return; }
+        if (r.status === 401) { tokSet(""); tokUi(); out.innerHTML = `<div class="td-err">Jeton refusé par le site : vérifiez qu'il s'agit exactement du jeton ADMIN_TOKEN défini dans Cloudflare (sans espace avant ou après), puis collez-le à nouveau.</div>`; return; }
         const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "Erreur " + r.status);
         ONLINE = d.items || [];
         if (!ONLINE.length) { out.innerHTML = `<p class="td-muted">Aucune copie reçue${code ? " pour la séance " + esc(code) : ""}.</p>`; return; }
@@ -249,7 +253,15 @@
       } catch (e) { out.innerHTML = `<div class="td-err">Impossible de charger les copies (${esc(e.message || "connexion")}). Sur claude.ai, cette liste n'est disponible que sur le site public.</div>`; }
     }
     $("#tOnLoad").onclick = loadOnline;
-    $("#tOnTokOk").onclick = () => { const v = $("#tOnTokIn").value.trim(); if (v.length < 20) return; tokSet(v); $("#tOnTok").hidden = true; loadOnline(); };
+    $("#tOnTok").onsubmit = e => {
+      e.preventDefault();
+      const v = $("#tOnTokIn").value.trim(), out = $("#tOnList");
+      if (!v) { out.innerHTML = `<div class="td-err">Collez d'abord votre jeton administrateur dans le champ.</div>`; return; }
+      if (v.length <= 20) { out.innerHTML = `<div class="td-err">Ce jeton ne compte que ${v.length} caractères : le site n'accepte que des jetons de plus de 20 caractères. Vérifiez que vous avez collé le jeton complet (ADMIN_TOKEN défini dans Cloudflare).</div>`; return; }
+      tokSet(v); $("#tOnTokIn").value = ""; loadOnline();
+    };
+    $("#tOnTokChange").onclick = e => { e.preventDefault(); tokSet(""); tokUi(); $("#tOnList").innerHTML = ""; $("#tOnTokIn").focus(); };
+    tokUi();
     $("#tPaste").addEventListener("input", () => { CUR = null; });
     if (tokGet()) loadOnline();
     $("#tShow").onclick = () => {
