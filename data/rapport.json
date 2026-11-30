@@ -93,7 +93,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "En cours au moment de la rédaction (voir l'entrée de journal du Superviseur)."
+      "resume": "Commit 4f89029 poussé (blog.js, styles.css, actualites, auteur, courses, promotion, recherche, journal, rapport, 2 PowerPoint) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats = 1 débat, /api/chat répond, actualités et rapport du 30/11 en ligne."
     }
   ],
   "optimisations": [
