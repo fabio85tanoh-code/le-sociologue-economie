@@ -242,7 +242,7 @@
       try {
         const code = normCode($("#tOnCode").value);
         const r = await fetch(`/api/td-copies?td=ethique${code ? "&code=" + encodeURIComponent(code) : ""}`, { headers: { authorization: "Bearer " + tok } });
-        if (r.status === 401) { tokSet(""); tokUi(); out.innerHTML = `<div class="td-err">Jeton refusé par le site : vérifiez qu'il s'agit exactement du jeton ADMIN_TOKEN défini dans Cloudflare (sans espace avant ou après), puis collez-le à nouveau.</div>`; return; }
+        if (r.status === 401) { const d401 = await r.json().catch(() => ({})); tokSet(""); tokUi(); out.innerHTML = `<div class="td-err"><b>Jeton refusé par le site.</b> ${esc(d401.error && d401.error !== "Accès refusé" ? d401.error : "Vérifiez qu'il s'agit exactement du jeton ADMIN_TOKEN défini dans Cloudflare (sans espace avant ou après), puis collez-le à nouveau.")}</div>`; return; }
         const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "Erreur " + r.status);
         ONLINE = d.items || [];
         if (!ONLINE.length) { out.innerHTML = `<p class="td-muted">Aucune copie reçue${code ? " pour la séance " + esc(code) : ""}.</p>`; return; }

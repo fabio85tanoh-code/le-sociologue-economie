@@ -50,8 +50,17 @@ export async function onRequestPost({ request, env }) {
   } catch (e) { return json({ error: "Enregistrement impossible pour le moment" }, 500); }
 }
 
+// Raison du refus, sans jamais révéler le jeton attendu : aide à diagnostiquer la configuration Cloudflare.
+function refus(request, env) {
+  const t = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+  if (!env.ADMIN_TOKEN) return json({ error: "Le secret ADMIN_TOKEN n'est pas défini dans ce déploiement du site (Cloudflare → projet → Settings → Variables and Secrets, environnement Production, puis nouveau déploiement).", raison: "non_configure" }, 401);
+  if (env.ADMIN_TOKEN.length <= 20) return json({ error: `Le secret ADMIN_TOKEN défini dans Cloudflare ne compte que ${env.ADMIN_TOKEN.length} caractères : il en faut plus de 20. Définissez-en un plus long puis redéployez.`, raison: "trop_court" }, 401);
+  if (env.ADMIN_TOKEN.trim() !== env.ADMIN_TOKEN) return json({ error: "Le secret ADMIN_TOKEN enregistré dans Cloudflare contient un espace ou un retour à la ligne au début ou à la fin : enregistrez-le à nouveau sans espace, puis redéployez.", raison: "espaces" }, 401);
+  return json({ error: `Jeton incorrect : le jeton collé (${t.length} caractères) ne correspond pas au secret ADMIN_TOKEN du site (${env.ADMIN_TOKEN.length} caractères).`, raison: "different" }, 401);
+}
+
 export async function onRequestGet({ request, env }) {
-  if (!isAdmin(request, env)) return json({ error: "Accès refusé" }, 401);
+  if (!isAdmin(request, env)) return refus(request, env);
   const u = new URL(request.url); const td = TDS[u.searchParams.get("td")] ? u.searchParams.get("td") : "ethique"; const code = norm(u.searchParams.get("code"));
   const D = await table(env);
   const q = code ? D.prepare(`SELECT * FROM td_copies WHERE td = ? AND code = ? ORDER BY g`).bind(td, code)
