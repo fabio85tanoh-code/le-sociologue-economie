@@ -1,132 +1,157 @@
 {
-  "date": "2026-11-30",
-  "titre": "Rapport du Superviseur — 30 novembre 2026",
-  "resume": "Site en bonne santé : tous les contrôles techniques sont au vert (JSON, scripts, 18 cours et 18 PowerPoint, 40 graphiques cohérents, 9 pages × 2 largeurs sans erreur ni débordement). Les agents de la nuit (Recherche, Débats, Profil, Interface) ont réussi ; le catalogue Recherche passe à 241 articles (+10) et les actualités ont été publiées à 06:50 UTC (5 nouveautés, 3 chiffres vérifiés à la source). Alerte : l'Agent Savoirs a de nouveau abandonné son passage (29/11, après celui du 28/11), sans publication ni journal ; data/formations.json n'a pas évolué depuis le 27/11. Fait marquant : l'Agent Interface a ajouté une barre de progression de lecture et un bouton « Retour en haut » accessibles. Aucune restauration n'a été nécessaire.",
-  "controles": [
-    {
-      "nom": "JSON valides",
-      "ok": true,
-      "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
-    },
-    {
-      "nom": "Syntaxe JavaScript",
-      "ok": true,
-      "detail": "node --check OK sur app.js, blog.js, formations.js, cloud.js et td/*.js."
-    },
-    {
-      "nom": "Cours et diapositives",
-      "ok": true,
-      "detail": "18 cours, 18 data/ppt/<id>.json ; 40 graphiques : labels et valeurs de même longueur, source et url présentes."
-    },
-    {
-      "nom": "Absence de codes UE/ECUE, enseignants, universités dans les cours",
-      "ok": true,
-      "detail": "Aucune mention nominative ; seules occurrences génériques (« universités publiques », « diplômés de l'université ») et l'éditeur « De Boeck Université »."
-    },
-    {
-      "nom": "Fraîcheur des actualités",
-      "ok": true,
-      "detail": "maj 2026-11-30T06:45:00Z, 25 items du 25 au 29/11/2026 (tous < 90 jours), 10 indicateurs."
-    },
-    {
-      "nom": "Liens data/recherche.json (10)",
-      "ok": true,
-      "detail": "10/10 répondent 200 (dont 3 parmi les ajouts du jour) ; le PDF HAL hal-05719061 renvoie 500 à une requête HEAD mais 200 en GET."
-    },
-    {
-      "nom": "Liens data/auteur.json (5)",
-      "ok": true,
-      "detail": "4/5 répondent 200 (OSF) ; 1 blocage anti-robots (Zenodo 403), pas de lien mort."
-    },
-    {
-      "nom": "Affichage Playwright",
-      "ok": true,
-      "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement horizontal."
-    },
-    {
-      "nom": "Qualité éditoriale (3 chiffres)",
-      "ok": true,
-      "detail": "Conformes à leur source AIP : économie bleue 4 055 Mds FCFA, 8 % du PIB, ~450 000 emplois ; anacarde 54 % transformé localement en 2026, 1,345 Mt (1,5 Mt en 2025) ; VBG 10 747 cas en 2025 dont 47,4 % économiques. Source APA du PNRI non vérifiable (403 aux robots)."
-    },
-    {
-      "nom": "index.html artifact / dépôt",
-      "ok": true,
-      "detail": "Document intérieur identique au index.html du dépôt hors ajouts SEO et cloud.js."
-    }
-  ],
-  "taches": [
-    {
-      "agent": "recherche",
-      "statut": "ok",
-      "resume": "10 articles ajoutés (savoir ×3, inégalités, migrations, agriculture, genre, organisations, entrepreneuriat, marchés) dont 8 sur la Côte d'Ivoire ; catalogue à 241."
-    },
-    {
-      "agent": "debats",
-      "statut": "ok",
-      "resume": "0 envoi à modérer ; contrôle hebdomadaire du lundi : 1 débat publié, aucune réplique, aucun retrait. 1 débat publié (site public et artifact)."
-    },
-    {
-      "agent": "profil",
-      "statut": "ok",
-      "resume": "Aucune nouvelle publication ; Google Scholar 492 citations, h 12, i10 15 (inchangé) ; prépublication OSF 2023 non ajoutée (version antérieure de l'article JEP:LMC 2026)."
-    },
-    {
-      "agent": "interface",
-      "statut": "ok",
-      "resume": "Actualités publiées à 06:50 UTC (5 nouveautés) ; amélioration : barre de progression de lecture et bouton « Retour en haut » (accessibles, mode sombre)."
-    },
-    {
-      "agent": "savoirs",
-      "statut": "echec",
-      "resume": "Deuxième abandon consécutif (28/11 et 29/11 à 08:07) : ni publication ni entrée de journal ; formations.json et content.json inchangés depuis le 27/11. Nouveau passage ce matin à 08:07."
-    },
-    {
-      "agent": "cours",
-      "statut": "ok",
-      "resume": "29/11 : « Culture entrepreneuriale et développement personnel » et « Organisation coopérative et OPA » densifiés (14 diapositives chacun), PowerPoint régénérés."
-    },
-    {
-      "agent": "promotion",
-      "statut": "ok",
-      "resume": "29/11 : Promotion (3 cibles, 3 brouillons Gmail, textes réseaux) et Promotion Facebook (1 post publié, 1 programmé le 30/11 à 12:00 UTC) réussis."
-    },
-    {
-      "agent": "synchronisation",
-      "statut": "ok",
-      "resume": "Commit 4f89029 poussé (blog.js, styles.css, actualites, auteur, courses, promotion, recherche, journal, rapport, 2 PowerPoint) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats = 1 débat, /api/chat répond, actualités et rapport du 30/11 en ligne."
-    }
-  ],
-  "optimisations": [
-    "1. Agent Savoirs (priorité haute) : deux passages abandonnés de suite sans trace. Lui faire écrire une entrée de journal provisoire dès le début, et limiter sa mission quotidienne (ex. 8 questions + 1 concept au lieu de 10-16 questions, leçon, 2 concepts) pour qu'il termine dans le temps imparti ; ou décaler son horaire à 07:15 pour qu'il ne chevauche plus le Superviseur.",
-    "2. Ajouter le cours « Construction d'un échantillon quantitatif » à outils/manifest.json : décision de Fabrice sur l'agent qui peut le modifier.",
-    "3. Ajouter une narration aux vidéos des cours « Éthique de la recherche » et « Construction d'un échantillon quantitatif » (actuellement muettes).",
-    "4. Agent Recherche : marquer comme « blocage robots » les liens doi.org/Zenodo/Cairn en 403 et tester en GET (et non HEAD) les PDF HAL, pour éviter des retraits à tort.",
-    "5. Débats : toujours un seul débat publié depuis le 21/11 ; relayer l'appel à contributions (/debats/) dans les textes de l'Agent Promotion et sur la page Facebook."
-  ],
-  "indicateurs": {
-    "cours": 18,
-    "articles_recherche": 241,
-    "publications_auteur": 30,
-    "debats_publies": "1 (artifact : 1)",
-    "actualites": 25
+ "date": "2026-11-30",
+ "titre": "Rapport du Superviseur — 30 novembre 2026 (passage de l'après-midi)",
+ "resume": "Passage complémentaire de 13 h 47 : tous les agents du jour ont réussi, y compris l'Agent Savoirs, qui a enfin publié après deux abandons (13 questions, leçon, glossaire) — les 5 parcours certifiants sont ouverts et chaque module compte au moins 10 questions. Le site public a été synchronisé à la demande de Fabrice pendant son cours : correctif du TD en ligne (la page ne revient plus à l'étape 1, brouillon du groupe conservé sur l'appareil), épisode 7 du podcast « Argent mobile », 2 cours densifiés (Sociologie du travail, RSE) et travaux Savoirs/Promotion. Tous les contrôles techniques sont au vert (JSON, scripts, 18 cours, 42 graphiques, 10 pages × 2 largeurs sans erreur ni débordement). Aucune restauration n'a été nécessaire ; le site public répond, /api/debats et /api/chat fonctionnent.",
+ "controles": [
+  {
+   "nom": "JSON valides",
+   "ok": true,
+   "detail": "Tous les data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
   },
-  "empreintes": {
-    "app.js": "3c2e1671b5224964400a0c99c8d7c9d646d3e2e48de284563fe52e45b3223811",
-    "blog.js": "fe71eb00935b5a8039228e0c38287f56db20ec0935c37102d5387463611e8438",
-    "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-    "styles.css": "e552617db65bb739e5a4ba05c08d7461033bae3768ff0f066298ec48904e1ae0",
-    "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
-    "td/td-ethique.js": "02496f547efd6fc3fabf9dcf540e903aab673d13debc0e2f77de3b7880c1063a",
-    "data/actualites.json": "32f935577daffce261830ef30d65c01dc44d3d418d4711af037b7491558fe2e5",
-    "data/auteur.json": "bb7ec794be7f379dc30ab98921491ab78272a68281160e8543cdbf5f1e24743a",
-    "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
-    "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
-    "data/content.json": "b403c561ed59d3b0e49e66cb1afc731554e75c51d8d7f4dfdc468b2cb0f66527",
-    "data/courses.json": "9f0b9ce8c471b62ea0e00f709831f4c18a02982d1f2cdf14e941a32b7cd6f4e5",
-    "data/formations.json": "4a14502958e2b4bc7a087cda9e0c863ae43091408fc22a801484e6f7c7485840",
-    "data/observatoire.json": "6c5fe15e1e4b4337b4782bddc17e555980aea0f7513ba2c6efb37793e32490a2",
-    "data/podcast.json": "1eead074d3197dc483bf1543410de5a959ca60b9e0bed4b777768aae530f697b",
-    "data/promotion.json": "e54182d442cabff966d69742fde3c0832d7c29ab3f77c3007964de78a69f3648",
-    "data/recherche.json": "d4a3ffbb2c4c04a94b70fc84fcf1278003adb25ee41e205ee41353f7a79e6045"
+  {
+   "nom": "Syntaxe JavaScript",
+   "ok": true,
+   "detail": "node --check OK sur app.js, blog.js, formations.js, cloud.js, td/td-ethique.js et td/td-ethique-data.js."
+  },
+  {
+   "nom": "Cours et diapositives",
+   "ok": true,
+   "detail": "18 cours, 18 data/ppt/<id>.json ; 42 graphiques : labels et valeurs de même longueur, source et url présentes."
+  },
+  {
+   "nom": "Absence de codes UE/ECUE, enseignants, universités dans les cours",
+   "ok": true,
+   "detail": "Aucune mention détectée."
+  },
+  {
+   "nom": "Fraîcheur des actualités",
+   "ok": true,
+   "detail": "maj 2026-11-30T06:45:00Z, 25 items du 25 au 29/11/2026 (< 90 jours)."
+  },
+  {
+   "nom": "Liens data/recherche.json (10)",
+   "ok": true,
+   "detail": "10/10 répondent 200."
+  },
+  {
+   "nom": "Liens data/auteur.json (5)",
+   "ok": true,
+   "detail": "HAL 200, OSF 200 (503 passager au premier essai), PDF local docs/ 200 sur le site public ; SAGE et Wiley : 403 aux robots (blocage, pas lien mort)."
+  },
+  {
+   "nom": "Affichage Playwright",
+   "ok": true,
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #cours-ethique-de-la-recherche, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement."
+  },
+  {
+   "nom": "Qualité éditoriale (3 chiffres)",
+   "ok": true,
+   "detail": "Conformes à leur source : salariat 29,0 % et emploi vulnérable 69,4 % en 2025 (Banque mondiale SL.EMP.WORK.ZS / SL.EMP.VULN.ZS, cours Sociologie du travail) ; couvert forestier 12,1 % en 2024 (AG.LND.FRST.ZS) ; 98,8 % des adultes utilisant des services financiers (podcast ép. 7, d'après le chapitre Tanoh 2026)."
+  },
+  {
+   "nom": "index.html artifact / dépôt",
+   "ok": true,
+   "detail": "Document intérieur identique au index.html du dépôt hors ajouts SEO, contenu statique et cloud.js ; non modifié."
+  },
+  {
+   "nom": "app.js et TD (maintenance demandée par Fabrice)",
+   "ok": true,
+   "detail": "app.js (pas de redessin pendant un TD ou un quiz) et td/td-ethique.js (brouillon local, conserve l'espace enseignant protégé du 27/11) repris dans le dépôt."
   }
+ ],
+ "taches": [
+  {
+   "agent": "recherche",
+   "statut": "ok",
+   "resume": "30/11 : 10 articles ajoutés ; catalogue à 241."
+  },
+  {
+   "agent": "debats",
+   "statut": "ok",
+   "resume": "0 envoi ; contrôle du lundi : 1 débat publié, aucun retrait."
+  },
+  {
+   "agent": "profil",
+   "statut": "ok",
+   "resume": "Aucune nouvelle publication ; Google Scholar 492 citations, h 12."
+  },
+  {
+   "agent": "interface",
+   "statut": "ok",
+   "resume": "Actualités publiées à 06:50 UTC ; barre de progression de lecture et bouton « Retour en haut »."
+  },
+  {
+   "agent": "savoirs",
+   "statut": "ok",
+   "resume": "Passage réussi (08:08-10:41) après deux abandons : 13 questions (p04), leçon, concepts ; 5 parcours ouverts, modules entre 10 et 12 questions."
+  },
+  {
+   "agent": "cours",
+   "statut": "ok",
+   "resume": "« Sociologie du travail » et « Responsabilité sociale des entreprises » densifiés (14 diapositives), PowerPoint régénérés."
+  },
+  {
+   "agent": "promotion",
+   "statut": "ok",
+   "resume": "Épisode 7 du podcast (argent mobile et épargne, 230 s), 2 brouillons Gmail (UJKZ, Parakou), 2 textes réseaux ; Facebook : 1 post publié, 1 programmé à 18:00 UTC."
+  },
+  {
+   "agent": "synchronisation",
+   "statut": "ok",
+   "resume": "Commit 9ba46e7 poussé à 13:5x UTC à la demande de Fabrice (app.js, td-ethique.js, formations, content, courses, podcast + ép. 7, promotion, journal, 2 PowerPoint) ; en ligne vérifié : accueil 200, fichiers du TD à jour, /api/debats = 1 débat, /api/chat répond."
+  }
+ ],
+ "optimisations": [
+  "1. Agent Savoirs (priorité haute) : son passage dure 2 h 30 et chevauche le Superviseur et la Promotion Facebook ; avancer son horaire à 07:10 ou réduire sa mission quotidienne pour qu'il termine avant 08:00.",
+  "2. Ajouter au Superviseur une synchronisation légère vers 11:00 (après l'Agent Cours) pour que le travail de Savoirs, Promotion et Cours paraisse le jour même sur le site public.",
+  "3. Ajouter le cours « Construction d'un échantillon quantitatif » à outils/manifest.json et narrer les vidéos muettes (Éthique de la recherche, Échantillon quantitatif).",
+  "4. Débats : un seul débat publié depuis le 21/11 ; relayer l'appel à contributions (/debats/) aux étudiants du TD et sur la page Facebook.",
+  "5. Agent Recherche : tester les PDF HAL en GET et classer les 403 de SAGE/Wiley/Zenodo comme « blocage robots »."
+ ],
+ "indicateurs": {
+  "cours": 18,
+  "articles_recherche": 241,
+  "publications_auteur": 30,
+  "debats_publies": "1 (artifact : 1)",
+  "actualites": 25,
+  "episodes_podcast": 7,
+  "parcours_ouverts": 5
+ },
+ "empreintes": {
+  "app.js": "c67c172b4ae929f8e6c69816c901f277d287c8967a1150a53f230564bba8a2ca",
+  "blog.js": "fe71eb00935b5a8039228e0c38287f56db20ec0935c37102d5387463611e8438",
+  "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
+  "styles.css": "e552617db65bb739e5a4ba05c08d7461033bae3768ff0f066298ec48904e1ae0",
+  "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
+  "td/td-ethique.js": "c2cf014651697dfbb45c1c72ce4e24e881081d05acea9541b9b900c44848cdf5",
+  "data/actualites.json": "32f935577daffce261830ef30d65c01dc44d3d418d4711af037b7491558fe2e5",
+  "data/auteur.json": "bb7ec794be7f379dc30ab98921491ab78272a68281160e8543cdbf5f1e24743a",
+  "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
+  "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
+  "data/content.json": "8d1b1f7e2046ca827701be9fac618c5dd70da3411cc04869a4703d348ff6c091",
+  "data/courses.json": "67147760cee147dbdbca16efcd333d975ca4ef4ec9935b4df3073d60a708dcba",
+  "data/formations.json": "88b791a74ba30f12186cd6a94d43420eb23f4086e61a9b2b1097c558cc2f113d",
+  "data/observatoire.json": "6c5fe15e1e4b4337b4782bddc17e555980aea0f7513ba2c6efb37793e32490a2",
+  "data/podcast.json": "f9aa854eedbe5b76ee3c2b875ede2ccd87f48ed616db2f05eb7701a157b6807a",
+  "data/promotion.json": "19c94ea24ade335f23a71f6d71ec668f001960f8ec64f38d38f8d698f1fe55df",
+  "data/recherche.json": "d4a3ffbb2c4c04a94b70fc84fcf1278003adb25ee41e205ee41353f7a79e6045",
+  "data/ppt/approche-socioeconomique-du-monde-rural.json": "11e4109ca5f77c4b53049e26186091dbda0cb86558a11038d700771837c4debd",
+  "data/ppt/construction-d-un-echantillon-quantitatif.json": "d9d9f15c5dbc88d9b7c2f1e8430cfc3590eba635ef52f840faf5093caf0be116",
+  "data/ppt/culture-entrepreneuriale-et-developpement-personnel.json": "ed35182e8676afeb7525d36c6f24630d07655c3adf3301b7f55575b8d8b608ea",
+  "data/ppt/defis-globaux-en-agroeconomie.json": "f2bf44b6030b843cbd27021a6ca7b14affea660400ff46f22fab583679dbe345",
+  "data/ppt/economie-de-l-environnement.json": "cceec98c311a20640aeec2a0daf343e5ba9098c52eca4e3edc82f0f2aadaab72",
+  "data/ppt/economie-du-savoir.json": "c3825c79f25f1e9206bf762be3c60473532f717e38bf28d3aa96e544ec80ec7c",
+  "data/ppt/equite-vulnerabilite-et-developpement.json": "b340fe1ad37cd951cc1dcbba5716a999655ae561c0bec6cf0155360dcb9be9c2",
+  "data/ppt/ethique-de-la-recherche.json": "e53ea3d8ded765c42e7af4ba22c1d7d5ecdd4f75476109e882d03378a257c1c8",
+  "data/ppt/etude-de-marche.json": "86fabb0c774512915f03de8eb43316957efb549146fb812ba372caa39d9e6eb6",
+  "data/ppt/organisation-cooperative-et-opa.json": "c619005c60bd44a5c061e096ea435f27b6f46db375cce8e7a6681ad2af1d22b7",
+  "data/ppt/organisations-pauvrete-et-conflits.json": "d857ff26dfff17e91b51c25d3eeb76632543bb821b1212096919eda22b3f3b0e",
+  "data/ppt/paradigmes-de-l-entrepreneuriat-et-des-pme.json": "51fd2c963133cd051cc306f3019685ab190c976d63eb558e08f81320aed8bbf9",
+  "data/ppt/responsabilite-sociale-des-entreprises.json": "0fc13c1c33abda184e3bf8d08ddb610f2934ecd9593369235bdb6116246ee6eb",
+  "data/ppt/socio-anthropologie-du-developpement.json": "b4b56cfea99c0c2377d78f3f72f3d6ef4e10c500292aa0f3db8cccc0dc52f61d",
+  "data/ppt/sociologie-du-travail.json": "cb0124fd3cb4fa0f8a537a1733d7355d4ce7243eee57eecdd01e8cdd5ee86959",
+  "data/ppt/sociologie-et-anthropologie-economique.json": "ad481162ffdd17d2fd2704ecac418ebd230048cc0b618a970e183c7a95444155",
+  "data/ppt/theorie-du-capital-humain-et-social.json": "fb70f67bfb0bec6622dc16200a8a7d3413d3e7fb222e92edb3013d3f47da9f5e",
+  "data/ppt/theories-de-l-economie-sociale.json": "0f92754f235e47027f35fb0203768c398fa77e796ab72ade3282755a1c6062f8"
+ }
 }
