@@ -65,7 +65,12 @@
   }
 
   /* ---------------- espace groupe ---------------- */
-  const st = { v: null, ans: [], rep: ["", "", ""], prod: "", membres: [], rapporteur: "", t0: 0, timer: null };
+  const st = { v: null, ans: [], rep: ["", "", ""], prod: "", membres: [], rapporteur: "", t0: 0, timer: null, done: false };
+  /* Brouillon conservé sur l'appareil : un rechargement ou un retour sur l'onglet ne fait plus perdre le travail du groupe. */
+  const DRAFT = "td-ethique-brouillon";
+  function saveDraft() { try { localStorage.setItem(DRAFT, JSON.stringify({ code: st.v.code, g: st.v.g, ans: st.ans, rep: st.rep, prod: st.prod, membres: st.membres, rapporteur: st.rapporteur, t0: st.t0, done: st.done })); } catch (e) {} }
+  function loadDraft() { try { const d = JSON.parse(localStorage.getItem(DRAFT) || "null"); if (!d || !d.code || Date.now() - d.t0 > 6 * 3600e3) return false; Object.assign(st, d, { v: variant(d.code, d.g) }); return true; } catch (e) { return false; } }
+  function clearDraft() { try { localStorage.removeItem(DRAFT); } catch (e) {} }
 
   function renderStart(box) {
     const opts = Array.from({ length: T.groupes }, (_, i) => `<option value="${i + 1}">Groupe ${pad(i + 1)}</option>`).join("");
@@ -97,7 +102,8 @@
       if (mem.length < T.min || mem.length > T.max) err.push(`La liste doit compter entre ${T.min} et ${T.max} membres (actuellement ${mem.length}).`);
       if (new Set(mem.map(m => m.toLowerCase())).size !== mem.length) err.push("Un nom figure deux fois dans la liste.");
       if (err.length) { $("#tdErr").innerHTML = err.map(esc).join("<br>"); return; }
-      Object.assign(st, { v: variant(code, g), ans: Array(T.nbQcm).fill(-1), rep: ["", "", ""], prod: "", membres: mem, rapporteur: rap, t0: Date.now() });
+      Object.assign(st, { v: variant(code, g), ans: Array(T.nbQcm).fill(-1), rep: ["", "", ""], prod: "", membres: mem, rapporteur: rap, t0: Date.now(), done: false });
+      saveDraft();
       renderWork(box);
     };
   }
@@ -114,9 +120,10 @@
       </div>
       <div class="td-card"><div class="td-k">Partie C — Production (${T.bareme.C} points)</div><h3>${esc(v.prod.titre)}</h3><p>${esc(v.prod.consigne)}</p><textarea id="tdProd" rows="8"></textarea></div>
       <div class="td-card"><div class="td-k">Étape 3 sur 3 · Remise de la copie</div><p class="td-muted">Vérifiez vos réponses : après validation, la copie n'est plus modifiable.</p><button class="td-btn" id="tdEnd">Valider la copie du groupe</button><div class="td-err" id="tdErr2" role="alert"></div></div>`;
-    box.querySelectorAll('input[type=radio]').forEach(r => r.addEventListener("change", e => { st.ans[+e.target.name.slice(1)] = +e.target.value; }));
-    box.querySelectorAll("textarea[data-b]").forEach(t => t.addEventListener("input", e => { st.rep[+e.target.dataset.b] = e.target.value.trim(); }));
-    $("#tdProd").addEventListener("input", e => { st.prod = e.target.value.trim(); });
+    box.querySelectorAll('input[type=radio]').forEach(r => { if (st.ans[+r.name.slice(1)] === +r.value) r.checked = true; r.addEventListener("change", e => { st.ans[+e.target.name.slice(1)] = +e.target.value; saveDraft(); }); });
+    box.querySelectorAll("textarea[data-b]").forEach(t => { t.value = st.rep[+t.dataset.b] || ""; t.addEventListener("input", e => { st.rep[+e.target.dataset.b] = e.target.value.trim(); saveDraft(); }); });
+    $("#tdProd").value = st.prod || "";
+    $("#tdProd").addEventListener("input", e => { st.prod = e.target.value.trim(); saveDraft(); });
     clearInterval(st.timer);
     const tick = () => { const m = Math.floor((Date.now() - st.t0) / 60000); const left = T.duree - m; const e = $("#tdTime"); if (!e) return clearInterval(st.timer); e.textContent = left > 0 ? `${left} min restantes (indicatif)` : `Temps indicatif dépassé de ${-left} min`; e.classList.toggle("late", left <= 5); };
     tick(); st.timer = setInterval(tick, 20000);
@@ -127,6 +134,7 @@
       if (st.prod.length < 40) miss.push("C");
       if (miss.length && !confirm(`Réponses manquantes ou très courtes : ${miss.join(", ")}.\nValider quand même la copie ?`)) return;
       clearInterval(st.timer);
+      st.done = true; saveDraft();
       renderDone(box);
     };
     (box.scrollIntoView ? box.scrollIntoView({ block: "start" }) : window.scrollTo(0, 0));
@@ -139,10 +147,11 @@
     box.innerHTML = `
       <div class="td-card td-ok"><div class="td-k">Copie validée</div>
         <p><b>Dernière étape obligatoire : envoyez la copie à l'enseignant.</b> Le bouton ouvre votre messagerie avec le message déjà rempli ; il ne reste qu'à appuyer sur « Envoyer ».</p>
-        <div class="td-actions"><a class="td-btn" id="tdMail" href="${esc(href)}" target="_blank" rel="noopener">Envoyer la copie par e-mail</a><button class="td-btn td-ghost" id="tdCopy">Copier la copie</button><button class="td-btn td-ghost" id="tdDl">Télécharger (.txt)</button></div>
+        <div class="td-actions"><a class="td-btn" id="tdMail" href="${esc(href)}" target="_blank" rel="noopener">Envoyer la copie par e-mail</a><button class="td-btn td-ghost" id="tdCopy">Copier la copie</button><button class="td-btn td-ghost" id="tdDl">Télécharger (.txt)</button><button class="td-btn td-ghost" id="tdNew">Nouvelle copie (autre groupe)</button></div>
         <p class="td-muted">Si votre messagerie ne s'ouvre pas ou coupe le texte : cliquez sur « Copier la copie », puis collez-la dans un e-mail adressé à <b>${esc(T.email)}</b> avec pour objet <b>${esc(subject)}</b>.</p>
         <pre class="td-pre">${esc(txt)}</pre></div>`;
     $("#tdCopy").onclick = async () => { try { await navigator.clipboard.writeText(txt); $("#tdCopy").textContent = "Copiée ✓"; } catch { const r = document.createRange(); r.selectNodeContents($(".td-pre")); getSelection().removeAllRanges(); getSelection().addRange(r); $("#tdCopy").textContent = "Texte sélectionné : Ctrl+C"; } };
+    $("#tdNew").onclick = () => { if (!confirm("Effacer cette copie de l'appareil et recommencer pour un autre groupe ? Vérifiez d'abord qu'elle a bien été envoyée.")) return; clearDraft(); Object.assign(st, { v: null, done: false }); renderStart(box); };
     $("#tdDl").onclick = () => saveFile(`td-ethique-${st.v.code}-groupe-${pad(st.v.g)}.txt`, txt, "text/plain");
     (box.scrollIntoView ? box.scrollIntoView({ block: "start" }) : window.scrollTo(0, 0));
   }
@@ -227,5 +236,5 @@
     $("#tCsv").onclick = () => { const f = n => String(n).replace(".", ","); saveFile(`releve-td-ethique-${rows[0].code}.csv`, ["Séance;Groupe;Étudiant;Partie A;Partie B;Partie C;Note /20", ...rows.map(r => [r.code, pad(r.g), '"' + r.nom.replace(/"/g, '""') + '"', f(r.a), f(r.b), f(r.c), f(r.note)].join(";"))].join("\r\n"), "text/csv"); };
   }
 
-  window.TDEthique = { mount(box, mode) { mode === "enseignant" ? renderLogin(box) : renderStart(box); }, variant, parseCopy };
+  window.TDEthique = { mount(box, mode) { if (mode === "enseignant") return renderLogin(box); if (st.v || loadDraft()) return st.done ? renderDone(box) : renderWork(box); renderStart(box); }, variant, parseCopy };
 })();

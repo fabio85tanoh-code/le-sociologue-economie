@@ -1053,6 +1053,29 @@
     "Marché",
     "Institution"
    ]
+  },
+  {
+   "terme": "Confiance",
+   "definition": "Attente positive, fondée sur des relations, des institutions ou des expériences passées, qu'un partenaire ne profitera pas de la vulnérabilité créée par l'échange. Pour Niklas Luhmann, la confiance réduit la complexité sociale en permettant d'agir sans tout contrôler. Lynne Zucker distingue trois sources de confiance : les caractéristiques communes (origine, religion, ethnie), les échanges répétés et les institutions (droit, certification, intermédiaires). Mark Granovetter rappelle que la confiance ne découle ni de la seule morale généralisée ni des seules règles formelles, mais des réseaux concrets de relations personnelles. Dans les économies où les tribunaux commerciaux sont peu accessibles, elle soutient le crédit fournisseur et les contrats relationnels.",
+   "auteurs": "Niklas Luhmann (1979, Trust and Power, Wiley) ; Lynne G. Zucker (1986, « Production of Trust: Institutional Sources of Economic Structure, 1840-1920 », Research in Organizational Behavior, vol. 8) ; Mark Granovetter (1985, « Economic Action and Social Structure: The Problem of Embeddedness », American Journal of Sociology, 91(3)) ; Marcel Fafchamps (2004, Market Institutions in Sub-Saharan Africa: Theory and Evidence, MIT Press)",
+   "exemple_ci": "Au marché d'Adjamé, un grossiste avance souvent des marchandises à crédit à des détaillantes qu'il connaît : la relation répétée, la recommandation d'une cliente fidèle ou l'appartenance à un même réseau tiennent lieu de garantie. Dans une tontine, la confiance entre membres, entretenue par la sanction sociale, permet de confier son épargne sans contrat écrit.",
+   "voir_aussi": [
+    "Capital social",
+    "Encastrement",
+    "Tontine",
+    "Coût de transaction"
+   ]
+  },
+  {
+   "terme": "Care (travail du)",
+   "definition": "Ensemble des activités par lesquelles on prend soin des autres et du monde : soins aux enfants, aux malades et aux personnes âgées, tâches domestiques, attention et soutien. Joan Tronto définit le care comme une activité qui vise à maintenir, perpétuer et réparer notre monde, et en fait un enjeu politique. Nancy Folbre montre que ce travail, largement assuré gratuitement par les femmes, produit une richesse que les comptes économiques ignorent. Arlie Hochschild a décrit les « chaînes globales du care », par lesquelles des femmes migrantes prennent en charge le travail domestique de ménages plus aisés en déléguant le leur à d'autres. Le concept relie ainsi genre, inégalités, travail et protection sociale.",
+   "auteurs": "Joan Tronto (1993, Moral Boundaries: A Political Argument for an Ethic of Care, Routledge) ; Nancy Folbre (2001, The Invisible Heart: Economics and Family Values, The New Press) ; Arlie R. Hochschild (2000, « Global Care Chains and Emotional Surplus Value », in Hutton, W. et Giddens, A. (dir.), On the Edge: Living with Global Capitalism, Jonathan Cape)",
+   "exemple_ci": "À Abidjan, de nombreux ménages emploient des travailleuses domestiques, souvent jeunes et venues de l'intérieur du pays ou des pays voisins, dans des relations peu formalisées. Parallèlement, une grande partie du travail de soin non rémunéré (garde des enfants, soins aux malades, préparation des repas) repose sur les femmes et les filles, ce qui pèse sur leur temps disponible pour l'école ou le commerce.",
+   "voir_aussi": [
+    "Travail",
+    "Précarité",
+    "Redistribution"
+   ]
   }
  ],
  "etudes_cas": [

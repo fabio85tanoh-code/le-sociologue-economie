@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-27",
+ "maj": "2026-11-30",
  "seuil": 80,
  "regles": {
   "quiz_module": {
@@ -410,8 +410,93 @@
        "bonne": 1,
        "explication": "Le SMIG encadre les relations salariales déclarées. Les travailleurs informels, près de neuf sur dix, en sont largement exclus de fait.",
        "source": "Cours « Sociologie du travail »"
+      },
+      {
+       "id": "p01m2-q01",
+       "q": "Une caissière d'un supermarché de Cocody travaille sans contrat écrit, sans congés payés et n'est pas déclarée à la CNPS, alors que l'entreprise est immatriculée et tient une comptabilité. Selon les lignes directrices de la 17e CIST (2003), comment la classer ?",
+       "options": [
+        "Emploi formel, puisque l'entreprise est formelle",
+        "Emploi informel dans une entreprise du secteur formel",
+        "Chômeuse au sens du BIT",
+        "Travailleuse du secteur informel au sens strict de 1993"
+       ],
+       "bonne": 1,
+       "explication": "La 17e CIST définit l'emploi informel à partir de la protection attachée à l'emploi : un salarié non déclaré d'une entreprise formelle occupe un emploi informel hors du secteur informel.",
+       "source": "BIT (2003), Lignes directrices concernant une définition statistique de l'emploi informel, 17e Conférence internationale des statisticiens du travail"
+      },
+      {
+       "id": "p01m2-q02",
+       "q": "Les enquêtes 1-2-3, conduites entre 2001 et 2003 dans sept grandes agglomérations de l'UEMOA dont Abidjan, reposent sur un principe original. Lequel ?",
+       "options": [
+        "Trois phases emboîtées : une enquête emploi auprès des ménages, puis une enquête sur les unités de production informelles repérées, puis une enquête sur la consommation des ménages",
+        "Trois recensements exhaustifs des entreprises enregistrées",
+        "Une enquête unique auprès des seules entreprises formelles",
+        "Trois vagues d'entretiens qualitatifs auprès d'experts"
+       ],
+       "bonne": 0,
+       "explication": "La phase 1 mesure l'emploi, la phase 2 décrit les unités de production informelles identifiées en phase 1, la phase 3 la consommation et la place de l'informel dans la demande ; à Abidjan, la phase 3 n'a pu être menée en raison des événements.",
+       "source": "Amegashie, F., Brilleau, A., Coulibaly, S., Koriko, O., Ouedraogo, E., Roubaud, F. et Torelli, C. (2005), « La conception et la mise en œuvre des enquêtes 1-2-3 dans sept principales agglomérations de l'UEMOA », STATECO, n° 99"
       }
-     ]
+     ],
+     "lecon": {
+      "sections": [
+       {
+        "titre": "Des concepts aux mesures : secteur informel et emploi informel",
+        "texte": "Mesurer l'informel suppose d'abord de savoir ce que l'on compte. La statistique internationale distingue deux notions complémentaires. La 15e Conférence internationale des statisticiens du travail (CIST, 1993) définit le secteur informel à partir des unités de production : des entreprises individuelles non constituées en société, non enregistrées ou sans comptabilité complète, souvent de petite taille. La 17e CIST (2003) ajoute une approche par l'emploi : un emploi est informel lorsqu'il n'est pas couvert, en droit ou en pratique, par la législation du travail et la protection sociale. Les deux ensembles ne se recouvrent pas. Une couturière d'Adjamé qui travaille à son compte dans un atelier non immatriculé relève du secteur informel ; une caissière non déclarée à la CNPS dans un supermarché de Cocody occupe un emploi informel dans une entreprise formelle. En 2023, la 21e CIST a adopté une nouvelle résolution sur les statistiques de l'économie informelle, qui harmonise ces cadres. Pour l'étudiant, la leçon est simple : avant de commenter un taux, il faut identifier l'unité (l'entreprise ou l'emploi) et le critère retenu (enregistrement, comptabilité, protection sociale)."
+       },
+       {
+        "titre": "Les grandes enquêtes ivoiriennes et ouest-africaines",
+        "texte": "L'informel ne figure pas dans les registres administratifs : il se mesure donc par enquête auprès des ménages. Entre 2001 et 2003, les enquêtes 1-2-3, conduites dans sept grandes agglomérations de l'UEMOA dont Abidjan, ont proposé un dispositif en trois phases emboîtées : une enquête emploi auprès des ménages, une enquête sur les unités de production informelles repérées lors de la première phase, puis une enquête sur la consommation. À Abidjan, la troisième phase n'a pu être réalisée en raison de la crise. Plus récemment, la Côte d'Ivoire a conduit l'Enquête nationale sur la situation de l'emploi et du secteur informel (ENSESI, 2016), l'enquête régionale intégrée sur l'emploi et le secteur informel (ERI-ESI, 2017) et l'Enquête nationale sur l'emploi (ENE, 2019). Ces opérations permettent de croiser l'emploi avec le sexe, l'âge, le milieu de résidence, le niveau d'instruction ou la branche d'activité. Leur comparaison dans le temps exige toutefois de vérifier que les concepts, les questionnaires et les périodes de référence sont identiques."
+       },
+       {
+        "titre": "Lire un taux d'informalité par sexe et par milieu",
+        "texte": "Selon l'ENE 2019, 89,2 % des emplois en Côte d'Ivoire sont informels : 85,5 % chez les hommes et 94,5 % chez les femmes. Le taux d'emploi vulnérable, qui rapporte les travailleurs indépendants et les aides familiaux à l'emploi total, atteint 71,1 %. Lire ces chiffres demande de la méthode. Un taux est un rapport : il faut toujours préciser le numérateur (les emplois informels) et le dénominateur (l'ensemble des emplois, et non la population totale). L'écart entre hommes et femmes ne signifie pas que les femmes « choisissent » l'informel : il reflète leur concentration dans le petit commerce, la transformation vivrière ou le travail familial, ainsi que leur accès plus limité à l'emploi salarié protégé. De même, la comparaison entre Abidjan, les autres villes et le milieu rural doit tenir compte de la structure des activités : l'agriculture familiale, très présente en zone rurale, est presque entièrement informelle. Commenter un graphique, c'est donc décrire le chiffre, citer la source et l'année, puis proposer une interprétation prudente reliée aux rapports sociaux."
+       },
+       {
+        "titre": "Les limites de la mesure et les pièges à éviter",
+        "texte": "Les statistiques de l'informel sont indispensables, mais elles restent des constructions. Premièrement, les enquêtés peuvent sous-déclarer des activités secondaires ou des revenus, par méfiance envers l'administration ou par oubli : la pluriactivité, très fréquente à Abidjan, est difficile à saisir. Deuxièmement, le critère de protection sociale dépend des droits effectifs, que les répondants ne connaissent pas toujours. Troisièmement, un taux national masque une forte hétérogénéité : le grossiste prospère du marché d'Adjamé et l'aide familiale non rémunérée sont classés dans la même catégorie. Enfin, un chiffre isolé ne dit rien des trajectoires : une partie des travailleurs passe d'un statut à l'autre au cours de sa vie. La sociologie économique invite donc à compléter les enquêtes quantitatives par des observations et des entretiens qui éclairent les logiques d'activité, les réseaux et les formes de protection informelles (tontines, solidarités familiales). Mesurer l'informel, c'est à la fois compter avec rigueur et interroger les catégories utilisées."
+       }
+      ],
+      "a_retenir": [
+       "Le secteur informel (15e CIST, 1993) se définit par l'unité de production ; l'emploi informel (17e CIST, 2003) par l'absence de protection attachée à l'emploi.",
+       "L'informel se mesure par des enquêtes auprès des ménages : enquêtes 1-2-3 (2001-2003), ENSESI 2016, ERI-ESI 2017, ENE 2019.",
+       "Selon l'ENE 2019, 89,2 % des emplois sont informels : 85,5 % chez les hommes, 94,5 % chez les femmes.",
+       "Un taux se lit en précisant numérateur, dénominateur, source et année, puis en proposant une interprétation prudente.",
+       "Les chiffres de l'informel sont des constructions : sous-déclaration, pluriactivité et hétérogénéité appellent des méthodes qualitatives complémentaires."
+      ],
+      "references": [
+       {
+        "auteur": "BIT",
+        "annee": 1993,
+        "titre": "Résolution concernant les statistiques de l'emploi dans le secteur informel, 15e Conférence internationale des statisticiens du travail",
+        "editeur": "Bureau international du Travail"
+       },
+       {
+        "auteur": "BIT",
+        "annee": 2003,
+        "titre": "Lignes directrices concernant une définition statistique de l'emploi informel, 17e Conférence internationale des statisticiens du travail",
+        "editeur": "Bureau international du Travail"
+       },
+       {
+        "auteur": "Amegashie, F., Brilleau, A., Coulibaly, S., Koriko, O., Ouedraogo, E., Roubaud, F. et Torelli, C.",
+        "annee": 2005,
+        "titre": "La conception et la mise en œuvre des enquêtes 1-2-3 dans sept principales agglomérations de l'UEMOA. Les enseignements méthodologiques, STATECO, n° 99",
+        "editeur": "AFRISTAT, DIAL, INSEE"
+       },
+       {
+        "auteur": "Chen, M. A.",
+        "annee": 2012,
+        "titre": "The Informal Economy: Definitions, Theories and Policies, WIEGO Working Paper n° 1",
+        "editeur": "WIEGO"
+       },
+       {
+        "auteur": "Desrosières, A.",
+        "annee": 1993,
+        "titre": "La politique des grands nombres. Histoire de la raison statistique",
+        "editeur": "La Découverte"
+       }
+      ]
+     }
     },
     {
      "id": "m3",
@@ -2263,6 +2348,32 @@
        "bonne": 2,
        "explication": "L'incidence était de 54,4 % en milieu rural contre 22,2 % en milieu urbain ; 37,5 % correspond au taux national.",
        "source": "Cours « Approche socioéconomique du monde rural »"
+      },
+      {
+       "id": "p04m1-q01",
+       "q": "Des exportateurs de cacao dépensent temps et argent en démarches et en relations pour obtenir des agréments d'exportation limités. Comment Anne Krueger (1974) qualifie-t-elle ce type de comportement ?",
+       "options": [
+        "L'innovation schumpétérienne",
+        "La recherche de rente (rent-seeking) : des ressources sont consacrées à capter une rente créée par une restriction plutôt qu'à produire",
+        "L'économie morale de la subsistance",
+        "L'avantage comparatif ricardien"
+       ],
+       "bonne": 1,
+       "explication": "Krueger montre que les restrictions (licences, quotas) créent des rentes pour lesquelles les agents se font concurrence, ce qui représente un coût social.",
+       "source": "Krueger, A. O. (1974), « The Political Economy of the Rent-Seeking Society », American Economic Review, 64(3)"
+      },
+      {
+       "id": "p04m1-q02",
+       "q": "Dans Markets and States in Tropical Africa (1981), comment Robert Bates explique-t-il que des États africains aient longtemps versé aux producteurs de cultures d'exportation des prix très inférieurs aux cours mondiaux ?",
+       "options": [
+        "Par l'ignorance technique des offices de commercialisation",
+        "Par la volonté de protéger les paysans contre la volatilité, sans autre effet",
+        "Par une contrainte imposée uniquement par les acheteurs étrangers",
+        "Par une logique politique : prélever sur les agriculteurs, peu organisés, pour financer l'État et satisfaire des coalitions urbaines"
+       ],
+       "bonne": 3,
+       "explication": "Bates analyse les offices de commercialisation comme des instruments de prélèvement au profit de l'État et des groupes urbains, au détriment des producteurs dispersés.",
+       "source": "Bates, R. H. (1981), Markets and States in Tropical Africa: The Political Basis of Agricultural Policies, University of California Press"
       }
      ]
     },
@@ -2560,6 +2671,58 @@
        "bonne": 3,
        "explication": "L'AMUGA doit organiser et coordonner les modes de transport (CODATU, 2023) ; or, selon Olivier de Sardan, toute réforme se heurte aux normes pratiques déjà en vigueur, ce que montre l'étude de cas ec01.",
        "source": "CODATU (2023) ; Olivier de Sardan J.-P. (2008)"
+      },
+      {
+       "id": "p04m3-q04",
+       "q": "Un planteur burkinabè installé depuis 1975 près de Soubré veut faire reconnaître la terre qu'il exploite. Que prévoit l'article 1 de la loi n° 98-750 du 23 décembre 1998 ?",
+       "options": [
+        "Il peut devenir propriétaire après dix ans de mise en valeur paisible",
+        "Le domaine foncier rural est accessible à toute personne, mais seuls l'État, les collectivités publiques et les personnes physiques ivoiriennes peuvent en être propriétaires",
+        "Seules les personnes morales ivoiriennes peuvent détenir des terres rurales",
+        "La propriété est réservée aux familles autochtones reconnues par la chefferie"
+       ],
+       "bonne": 1,
+       "explication": "L'article 1 ouvre l'accès au domaine foncier rural à toute personne physique ou morale, mais réserve la propriété à l'État, aux collectivités publiques et aux personnes physiques ivoiriennes ; un non-national peut accéder à la terre par la location ou le bail emphytéotique.",
+       "source": "Loi n° 98-750 du 23 décembre 1998 relative au domaine foncier rural, art. 1 (texte cité dans « Comprendre l'esprit de la loi n° 98-750 », HAL hal-01116550)"
+      },
+      {
+       "id": "p04m3-q05",
+       "q": "Dans un village du Centre-Ouest, un migrant cultive depuis trente ans une parcelle cédée par un tuteur : il peut planter et récolter, mais pas vendre ni léguer la terre sans accord. Quelle notion décrit le mieux cette situation ?",
+       "options": [
+        "Le faisceau de droits : usage, gestion et aliénation peuvent être détenus par des personnes différentes",
+        "La propriété privée pleine et entière",
+        "L'accès libre à une ressource sans règles",
+        "La nationalisation coutumière des terres"
+       ],
+       "bonne": 0,
+       "explication": "Schlager et Ostrom (1992) décomposent la propriété en droits distincts (accès, prélèvement, gestion, exclusion, aliénation) ; le tutorat foncier répartit ces droits entre autochtones et migrants.",
+       "source": "Schlager, E. et Ostrom, E. (1992), « Property-Rights Regimes and Natural Resources: A Conceptual Analysis », Land Economics, 68(3) ; Chauveau, J.-P. (2006)"
+      },
+      {
+       "id": "p04m3-q06",
+       "q": "Selon les travaux de Jean-Pierre Chauveau sur le tutorat foncier dans la région de Gagnoa (pays gban), quel phénomène a fortement contribué à la remise en cause des arrangements passés avec les migrants à partir des années 1990 ?",
+       "options": [
+        "L'arrivée massive d'investisseurs étrangers dans le cacao",
+        "La suppression de la chefferie traditionnelle par l'État",
+        "Le retour au village de jeunes autochtones touchés par la crise urbaine, qui contestent les cessions consenties par leurs aînés",
+        "L'interdiction légale de la culture du cacao en zone forestière"
+       ],
+       "bonne": 2,
+       "explication": "Chauveau montre que le tutorat est une institution évolutive : les tensions intergénérationnelles, avivées par le retour des jeunes citadins sans emploi, transforment la lecture des transferts fonciers anciens.",
+       "source": "Chauveau, J.-P. (2006), « How does an institution evolve? Land, politics, intergenerational relations and the institution of the tutorat amongst autochthones and immigrants (Gban region, Côte d'Ivoire) », in Kuba, R. et Lentz, C. (dir.), Land and the Politics of Belonging in West Africa, Brill"
+      },
+      {
+       "id": "p04m3-q07",
+       "q": "Xavier Godard et ses collègues ont qualifié les transports urbains d'Afrique subsaharienne par la formule « le temps de la débrouille et du désordre inventif ». Que souligne cette expression appliquée aux gbaka et woro-woro d'Abidjan ?",
+       "options": [
+        "Le transport artisanal est une activité marginale appelée à disparaître",
+        "Les opérateurs artisanaux comblent les insuffisances de l'offre publique par une offre souple mais faiblement régulée",
+        "Les transports urbains africains sont entièrement planifiés par l'État",
+        "Le désordre provient uniquement du comportement des usagers"
+       ],
+       "bonne": 1,
+       "explication": "L'ouvrage dirigé par Godard (2002) analyse l'essor d'un transport artisanal qui répond à la demande là où les entreprises publiques reculent, au prix de dysfonctionnements (insécurité, congestion, prélèvements informels).",
+       "source": "Godard, X. (dir.) (2002), Les transports et la ville en Afrique au sud du Sahara. Le temps de la débrouille et du désordre inventif, Karthala-INRETS"
       }
      ]
     },
@@ -2714,6 +2877,32 @@
        "bonne": 2,
        "explication": "Le modèle de 1997 croise pouvoir, légitimité et urgence ; une partie prenante qui cumule les trois est dite définitive.",
        "source": "Cours « Responsabilité sociale des entreprises »"
+      },
+      {
+       "id": "p04m4-q01",
+       "q": "Un programme construit 50 km de pistes rurales dans la région du Gôh. Dans la chaîne des résultats du Comité d'aide au développement (OCDE), comment classer « 50 km de pistes construites » ?",
+       "options": [
+        "Une réalisation (extrant) : le produit direct de l'intervention",
+        "Un impact de long terme",
+        "Un intrant financier",
+        "Un effet sur les revenus des ménages"
+       ],
+       "bonne": 0,
+       "explication": "Le glossaire du CAD distingue intrants, réalisations (extrants), effets (résultats à court et moyen terme) et impacts ; les pistes construites sont un extrant, la baisse des coûts de transport un effet.",
+       "source": "OCDE-CAD (2002), Glossaire des principaux termes relatifs à l'évaluation et la gestion axée sur les résultats, OCDE"
+      },
+      {
+       "id": "p04m4-q02",
+       "q": "Pour évaluer l'effet d'une campagne d'adhésion à la CMU, une équipe compare les dépenses de santé des adhérents avant et après la campagne. Quelle est la principale limite de ce dispositif ?",
+       "options": [
+        "Il est trop coûteux à mettre en œuvre",
+        "Il ne permet pas d'interroger les ménages",
+        "Il n'a pas de contrefactuel : d'autres facteurs ont pu changer, et les adhérents diffèrent peut-être des non-adhérents",
+        "Il mesure les extrants et non les intrants"
+       ],
+       "bonne": 2,
+       "explication": "Une évaluation d'impact exige de comparer avec ce qui se serait passé sans le programme (contrefactuel), par exemple par tirage au sort ou groupe de comparaison crédible ; sinon tendances et sélection biaisent l'estimation.",
+       "source": "Duflo, E., Glennerster, R. et Kremer, M. (2008), « Using Randomization in Development Economics Research: A Toolkit », in Handbook of Development Economics, vol. 4, Elsevier"
       }
      ]
     }
@@ -3549,6 +3738,45 @@
        "bonne": 1,
        "explication": "La loi n° 2013-450 du 19 juin 2013 impose la confidentialité et la sécurité des traitements de données personnelles ; séparer identités et données et limiter l'accès réduit le risque de divulgation (quiz q06).",
        "source": "Loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel ; Béliard et Eideliman (2008)"
+      },
+      {
+       "id": "p05m4-q10",
+       "q": "Votre enquête auprès de commerçantes d'Adjamé constitue un fichier de noms, numéros de téléphone et revenus. Quelle autorité ivoirienne est chargée de la protection des données à caractère personnel au titre de la loi n° 2013-450 ?",
+       "options": [
+        "L'Institut national de la statistique",
+        "L'Autorité de régulation des télécommunications/TIC de Côte d'Ivoire (ARTCI)",
+        "La Caisse nationale de prévoyance sociale",
+        "Le Conseil économique, social, environnemental et culturel"
+       ],
+       "bonne": 1,
+       "explication": "La loi n° 2013-450 confie à l'ARTCI le rôle d'autorité de protection ; les traitements de données personnelles sont soumis à ses formalités préalables (déclaration ou autorisation selon les cas).",
+       "source": "Loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel ; CIO Mag, « ARTCI – Le traitement des données personnelles désormais soumis à une autorisation préalable »"
+      },
+      {
+       "id": "p05m4-q11",
+       "q": "Une vendeuse de vivriers perd une demi-journée de ventes pour un long entretien. Quelle pratique est la plus conforme à l'éthique de la recherche ?",
+       "options": [
+        "Ne rien proposer, car toute compensation fausse les réponses",
+        "Promettre une forte somme pour s'assurer de sa participation",
+        "Lui offrir une compensation raisonnable du temps et du revenu perdus, sans montant assez élevé pour la pousser à participer contre son gré",
+        "Payer uniquement si ses réponses sont utiles à l'enquête"
+       ],
+       "bonne": 2,
+       "explication": "Les lignes directrices du CIOMS (2016, ligne directrice 13) recommandent de rembourser les frais et de compenser le temps perdu, tout en évitant une incitation excessive qui compromettrait le caractère libre du consentement.",
+       "source": "CIOMS (2016), International Ethical Guidelines for Health-related Research Involving Humans, ligne directrice 13 ; Rapport Belmont (1979)"
+      },
+      {
+       "id": "p05m4-q12",
+       "q": "Beaud et Weber recommandent de tenir un journal de terrain tout au long de l'enquête. Quel rôle joue-t-il pour l'éthique et la rigueur de l'enquête ?",
+       "options": [
+        "Il remplace le consentement des enquêtés",
+        "Il sert uniquement à noter les rendez-vous",
+        "Il est destiné à être publié tel quel avec les noms des enquêtés",
+        "Il consigne observations, relations nouées et position du chercheur, ce qui permet une analyse réflexive des conditions de production des données"
+       ],
+       "bonne": 3,
+       "explication": "Le journal de terrain garde la trace des situations d'enquête et des rapports entre enquêteur et enquêtés : il fonde la réflexivité et doit lui-même être protégé (pseudonymes, accès restreint).",
+       "source": "Beaud, S. et Weber, F. (2010 [1997]), Guide de l'enquête de terrain, La Découverte"
       }
      ],
      "lecon": {

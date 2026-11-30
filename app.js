@@ -60,7 +60,7 @@ async function initCaps() {
   } catch {}
 }
 let refreshT;
-function refreshIfAny() { clearTimeout(refreshT); refreshT = setTimeout(() => { const y = scrollY; const a = document.activeElement; if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName) && a.value) return; route(true); scrollTo(0, y); }, 250); }
+function refreshIfAny() { clearTimeout(refreshT); refreshT = setTimeout(() => { const y = scrollY; const a = document.activeElement; if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName) && a.value) return; if (document.querySelector("#tdBox, #cq")) return; route(true); scrollTo(0, y); }, 250); }
 const canPost = () => S.db && S.canWrite !== false;
 async function audit(agent, action) { if (!S.db || !S.canEdit) return; try { await S.db.collection("audit").add({ agent, action, by: S.uid || "", at: Date.now() }); } catch {} }
 

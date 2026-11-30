@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -344,9 +344,45 @@
    "email_public": "contact@cnrst.bf",
    "statut": "brouillon prêt",
    "date": "2026-11-29"
+  },
+  {
+   "nom": "UFR Sciences humaines (UFR-SH), Université Joseph Ki-Zerbo (Ouagadougou)",
+   "type": "université",
+   "pays": "Burkina Faso",
+   "public": "étudiants de licence et enseignants de sociologie",
+   "angle": "Cours débutant « Construction d'un échantillon quantitatif »",
+   "url_contact": "https://www.ujkz.bf/contact",
+   "email_public": "contact@ujkz.bf",
+   "statut": "brouillon prêt",
+   "date": "2026-11-30",
+   "note": "Adresse générale officielle de l'université (aucune adresse propre à l'UFR-SH publiée) ; message adressé à l'attention des enseignants de sociologie de l'UFR-SH."
+  },
+  {
+   "nom": "Faculté des Lettres, Arts et Sciences Humaines (FLASH), Université de Parakou",
+   "type": "université",
+   "pays": "Bénin",
+   "public": "étudiants de master et enseignants de sociologie et d'anthropologie",
+   "angle": "Cours avancé « Socio-anthropologie du développement »",
+   "url_contact": "https://univ-parakou.bj/contact",
+   "email_public": "contact.up@gouv.bj",
+   "statut": "brouillon prêt",
+   "date": "2026-11-30",
+   "note": "Adresse institutionnelle officielle de l'université (l'adresse Gmail également affichée n'a pas été retenue) ; message à l'attention des enseignants de sociologie et d'anthropologie de la FLASH."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-11-30",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "En 2024, la Côte d'Ivoire comptait 99,6 millions de comptes de monnaie électronique et 98,8 % des adultes utilisaient des services financiers. Pourtant, le taux d'épargne intérieure brute est passé de 25,5 % du PIB en 2016 à 21,7 % en 2024. Pourquoi l'inclusion financière numérique ne fait-elle pas épargner davantage ? Dans un chapitre de l'ouvrage collectif « Intelligence artificielle et métiers d'avenir » (2026), Dr Fabrice TANOH relit ce paradoxe avec Weber, Bourdieu et Granovetter, met en évidence trois décalages entre accès, usage et accumulation d'épargne, et propose une stratégie nationale de mobilisation de l'épargne augmentée par l'intelligence artificielle. Chapitre disponible sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/publications/ #SociologieÉconomique #CôteDIvoire #InclusionFinancière #IntelligenceArtificielle"
+  },
+  {
+   "date": "2026-11-30",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Comment 13 693 ménages suffisent-ils pour parler des conditions de vie de 29 millions d'Ivoiriens ? Le cours de travaux dirigés « Construction d'un échantillon quantitatif » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » explique pas à pas : population cible et accessible, base de sondage, méthodes probabilistes (aléatoire simple, systématique, stratifiée, en grappes) et non probabilistes (accidentelle, par quotas, intentionnelle, boule de neige), biais et calcul de la taille de l'échantillon, à partir du RGPH 2021 et de l'EHCVM 2021-2022. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/construction-d-un-echantillon-quantitatif/ Suivez aussi la page Facebook du blog. #MéthodesDEnquête #SociologieÉconomique #CôteDIvoire #Étudiants"
+  },
   {
    "date": "2026-11-29",
    "reseau": "LinkedIn / Facebook",
@@ -447,7 +483,7 @@
    "date": "2026-11-20",
    "reseau": "LinkedIn",
    "statut": "à publier par Fabrice",
-   "texte": "Une école de meilleure qualité peut-elle faire reculer le travail des enfants dans les plantations de cacao ? L'épisode 5 du podcast Socio-Éco présente une étude menée auprès de 2 168 élèves de 41 écoles rurales ivoiriennes (Wortsman et al., Research in Comparative & International Education, 2024, DOI 10.1177/17454999241255182), qui relie la qualité de l'école à un moindre travail des enfants. Moins de deux minutes d'écoute, transcription et sources en ligne : https://le-sociologue-economie.pages.dev/podcast/-ep05-ecole-travail"
+   "texte": "Une école de meilleure qualité peut-elle faire reculer le travail des enfants dans les plantations de cacao ? L'épisode 5 du podcast Socio-Éco présente une étude menée auprès de 2 168 élèves de 41 écoles rurales ivoiriennes (Wortsman et al., Research in Comparative & International Education, 2024, DOI 10.1177/17454999241255182), qui relie la qualité de l'école à un moindre travail des enfants. Moins de deux minutes d'écoute, transcription et sources en ligne : https://le-sociologue-economie.pages.dev/podcast/ep05-ecole-travail/"
   },
   {
    "date": "2026-11-20",
@@ -459,7 +495,7 @@
    "date": "2026-11-19",
    "reseau": "Facebook / groupes d'étudiants",
    "statut": "à publier par Fabrice",
-   "texte": "Vous débutez en sociologie économique ? Le cours « Sociologie et anthropologie économique » (niveau débutant) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : notions clés, exemples ivoiriens, diaporama animé, quiz, et des graphiques actualisés (dont l'accès aux comptes financiers d'après le Global Findex 2024 de la Banque mondiale). Idéal pour réviser ou préparer un exposé : https://le-sociologue-economie.pages.dev/#cours-sociologie-et-anthropologie-economique"
+   "texte": "Vous débutez en sociologie économique ? Le cours « Sociologie et anthropologie économique » (niveau débutant) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : notions clés, exemples ivoiriens, diaporama animé, quiz, et des graphiques actualisés (dont l'accès aux comptes financiers d'après le Global Findex 2024 de la Banque mondiale). Idéal pour réviser ou préparer un exposé : https://le-sociologue-economie.pages.dev/cours/sociologie-et-anthropologie-economique/"
   },
   {
    "date": "2026-11-19",
@@ -611,13 +647,23 @@
    "date": "2026-11-19",
    "cible": "CODESRIA",
    "objet": "Ressource en libre accès : catalogue de recherches en sociologie économique de la Côte d'Ivoire"
+  },
+  {
+   "date": "2026-11-30",
+   "cible": "UFR Sciences humaines (UFR-SH), Université Joseph Ki-Zerbo (Ouagadougou)",
+   "objet": "À l'attention de l'UFR Sciences humaines : un cours libre sur l'échantillonnage pour vos étudiants en sociologie"
+  },
+  {
+   "date": "2026-11-30",
+   "cible": "Faculté des Lettres, Arts et Sciences Humaines (FLASH), Université de Parakou",
+   "objet": "À l'attention des enseignants de sociologie et d'anthropologie de la FLASH : un cours libre de socio-anthropologie du développement"
   }
  ],
  "indicateurs": {
-  "cibles": 29,
-  "brouillons_prets": 25,
+  "cibles": 31,
+  "brouillons_prets": 27,
   "contacts_envoyes": 0,
-  "episodes_podcast": 6
+  "episodes_podcast": 7
  },
  "nom_reseaux": "Blog de Sociologie de l'économie - Dr Fabrice TANOH",
  "comptes_reseaux": {
@@ -750,6 +796,20 @@
     "sujet": "Cours enrichi « Théories de l'économie sociale » (emprunts aux proches et aux tontines, Global Findex 2025 fin22b/fin22c)",
     "post_id": "photo 122104579353560327",
     "programme_pour": "2026-11-30T12:00:00Z"
+   },
+   {
+    "date": "2026-11-30",
+    "cle": "10.47814/ijssrr.v8i12.3064",
+    "sujet": "Article : confiance, réciprocité et argent au marché Gouro d'Abidjan (Kra Valérie Koffi, IJSSRR 2025)",
+    "post_id": "1497944830062628_122105507931560327",
+    "programme_pour": "publié le 2026-11-30T08:44Z"
+   },
+   {
+    "date": "2026-11-30",
+    "cle": "10.4314/akiri.v4i3.69",
+    "sujet": "Article : savoirs endogènes et maladies du cacao à Téapleu (Siaky Motihé Kamara, AKIRI 2026)",
+    "post_id": "1497944830062628_122105507991560327",
+    "programme_pour": "2026-11-30T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

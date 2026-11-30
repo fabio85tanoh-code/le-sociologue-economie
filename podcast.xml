@@ -10,6 +10,18 @@
   <itunes:category text="Science"><itunes:category text="Social Sciences"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Argent mobile : tout le monde a un compte, alors pourquoi épargne-t-on moins ?</title>
+    <link>https://le-sociologue-economie.pages.dev/#podcast-ep07-finance-numerique</link>
+    <guid isPermaLink="false">ep07-finance-numerique</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+    <description>La Côte d'Ivoire est devenue le principal marché de monnaie électronique de l'UEMOA, et 98,8 % des adultes utilisent des services financiers. Pourtant, l'épargne intérieure brute recule. À partir d'un chapitre de Dr Fabrice TANOH (2026) et des grilles de Weber, Bourdieu et Granovetter, cet épisode explore les trois décalages entre accès, usage et accumulation d'épargne, et la place de l'intelligence artificielle.
+
+Sources : Tanoh F. (2026), Intelligence artificielle et inclusion financière numérique en Côte d'Ivoire : des leviers stratégiques pour une mobilisation de l'épargne intérieure au service du financement de développement, in Intelligence Artificielle (IA) et métiers d'avenir (ouvrage collectif, 8e édition), chapitre 56, p. 1283-1323, Maison d'édition de l'Agence Francophone (ISBN 978-9920-213-10-3) ; Granovetter M. (1985), Economic Action and Social Structure: The Problem of Embeddedness, American Journal of Sociology, 91(3), 481-510 ; Bourdieu P. (1986), The Forms of Capital, in Richardson J. (dir.), Handbook of Theory and Research for the Sociology of Education, Greenwood ; Weber M. (1922), Wirtschaft und Gesellschaft (trad. fr. Économie et société, Plon, 1971)</description>
+    <enclosure url="https://le-sociologue-economie.pages.dev/media/podcast/ep07-finance-numerique.mp3" length="1841572" type="audio/mpeg"/>
+    <itunes:duration>230</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+  </item>
+  <item>
     <title>Coopératives agricoles : qui détient vraiment le pouvoir ?</title>
     <link>https://le-sociologue-economie.pages.dev/#podcast-ep06-cooperatives</link>
     <guid isPermaLink="false">ep06-cooperatives</guid>
