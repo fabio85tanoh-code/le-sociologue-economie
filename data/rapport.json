@@ -83,7 +83,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Synchronisation du soir : td/td-ethique.js (correctif de l'espace enseignant) et data/journal.json, data/rapport.json poussés sur GitHub ; contrôle du site public après déploiement ci-dessous."
+   "resume": "Synchronisation du soir (commit 48a6f1e) : td/td-ethique.js (correctif de l'espace enseignant), data/journal.json et data/rapport.json poussés sur GitHub. Contrôle 2 min après : site public 200, td/td-ethique.js déployé (empreinte conforme), /api/debats renvoie 1 débat, /api/chat répond."
   }
  ],
  "optimisations": [
