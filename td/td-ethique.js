@@ -68,7 +68,7 @@
   const st = { v: null, ans: [], rep: ["", "", ""], prod: "", membres: [], rapporteur: "", t0: 0, timer: null, done: false };
   /* Brouillon conservé sur l'appareil : un rechargement ou un retour sur l'onglet ne fait plus perdre le travail du groupe. */
   const DRAFT = "td-ethique-brouillon";
-  function saveDraft() { try { localStorage.setItem(DRAFT, JSON.stringify({ code: st.v.code, g: st.v.g, ans: st.ans, rep: st.rep, prod: st.prod, membres: st.membres, rapporteur: st.rapporteur, t0: st.t0, done: st.done })); } catch (e) {} }
+  function saveDraft() { try { localStorage.setItem(DRAFT, JSON.stringify({ code: st.v.code, g: st.v.g, ans: st.ans, rep: st.rep, prod: st.prod, membres: st.membres, rapporteur: st.rapporteur, t0: st.t0, done: st.done, depot: st.depot || null })); } catch (e) {} }
   function loadDraft() { try { const d = JSON.parse(localStorage.getItem(DRAFT) || "null"); if (!d || !d.code || Date.now() - d.t0 > 6 * 3600e3) return false; Object.assign(st, d, { v: variant(d.code, d.g) }); return true; } catch (e) { return false; } }
   function clearDraft() { try { localStorage.removeItem(DRAFT); } catch (e) {} }
 
@@ -102,7 +102,7 @@
       if (mem.length < T.min || mem.length > T.max) err.push(`La liste doit compter entre ${T.min} et ${T.max} membres (actuellement ${mem.length}).`);
       if (new Set(mem.map(m => m.toLowerCase())).size !== mem.length) err.push("Un nom figure deux fois dans la liste.");
       if (err.length) { $("#tdErr").innerHTML = err.map(esc).join("<br>"); return; }
-      Object.assign(st, { v: variant(code, g), ans: Array(T.nbQcm).fill(-1), rep: ["", "", ""], prod: "", membres: mem, rapporteur: rap, t0: Date.now(), done: false });
+      Object.assign(st, { v: variant(code, g), ans: Array(T.nbQcm).fill(-1), rep: ["", "", ""], prod: "", membres: mem, rapporteur: rap, t0: Date.now(), done: false, depot: null });
       saveDraft();
       renderWork(box);
     };
@@ -146,14 +146,35 @@
     const href = `mailto:${T.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(txt)}`;
     box.innerHTML = `
       <div class="td-card td-ok"><div class="td-k">Copie validée</div>
-        <p><b>Dernière étape obligatoire : envoyez la copie à l'enseignant.</b> Le bouton ouvre votre messagerie avec le message déjà rempli ; il ne reste qu'à appuyer sur « Envoyer ».</p>
+        <div class="td-note" id="tdDepot" role="status">Enregistrement de la copie sur le site…</div>
+        <p><b>Envoyez aussi la copie par e-mail à l'enseignant</b> (double sécurité) : le bouton ouvre votre messagerie avec le message déjà rempli ; il ne reste qu'à appuyer sur « Envoyer ».</p>
         <div class="td-actions"><a class="td-btn" id="tdMail" href="${esc(href)}" target="_blank" rel="noopener">Envoyer la copie par e-mail</a><button class="td-btn td-ghost" id="tdCopy">Copier la copie</button><button class="td-btn td-ghost" id="tdDl">Télécharger (.txt)</button><button class="td-btn td-ghost" id="tdNew">Nouvelle copie (autre groupe)</button></div>
         <p class="td-muted">Si votre messagerie ne s'ouvre pas ou coupe le texte : cliquez sur « Copier la copie », puis collez-la dans un e-mail adressé à <b>${esc(T.email)}</b> avec pour objet <b>${esc(subject)}</b>.</p>
         <pre class="td-pre">${esc(txt)}</pre></div>`;
     $("#tdCopy").onclick = async () => { try { await navigator.clipboard.writeText(txt); $("#tdCopy").textContent = "Copiée ✓"; } catch { const r = document.createRange(); r.selectNodeContents($(".td-pre")); getSelection().removeAllRanges(); getSelection().addRange(r); $("#tdCopy").textContent = "Texte sélectionné : Ctrl+C"; } };
-    $("#tdNew").onclick = () => { if (!confirm("Effacer cette copie de l'appareil et recommencer pour un autre groupe ? Vérifiez d'abord qu'elle a bien été envoyée.")) return; clearDraft(); Object.assign(st, { v: null, done: false }); renderStart(box); };
+    $("#tdNew").onclick = () => { if (!confirm("Effacer cette copie de l'appareil et recommencer pour un autre groupe ? Vérifiez d'abord qu'elle a bien été envoyée.")) return; clearDraft(); Object.assign(st, { v: null, done: false, depot: null }); renderStart(box); };
     $("#tdDl").onclick = () => saveFile(`td-ethique-${st.v.code}-groupe-${pad(st.v.g)}.txt`, txt, "text/plain");
+    deposer(txt);
     (box.scrollIntoView ? box.scrollIntoView({ block: "start" }) : window.scrollTo(0, 0));
+  }
+
+  /* Dépôt de la copie sur le site public (espace enseignant protégé). Sur claude.ai, l'API n'existe pas : on le signale. */
+  async function deposer(txt) {
+    const el = $("#tdDepot"); if (!el) return;
+    const show = (html, ok) => { el.innerHTML = html; el.style.borderLeftColor = ok ? "var(--green)" : "var(--orange)"; };
+    if (st.depot && st.depot.txt === txt) return show(`<b>Copie enregistrée sur le site</b> le ${esc(st.depot.quand)} ✓ L'enseignant la retrouve dans son espace protégé.`, true);
+    show("Enregistrement de la copie sur le site…");
+    try {
+      const r = await fetch("/api/td-copies", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ td: "ethique", code: st.v.code, g: st.v.g, rapporteur: st.rapporteur, membres: st.membres, copie: txt, verif: (txt.match(/TDETH1\|[^\n]+/) || [""])[0] }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || !d.ok) throw new Error(d.error || "Erreur " + r.status);
+      const t = new Date(d.recu || Date.now());
+      st.depot = { txt, quand: t.toLocaleDateString("fr-FR") + " à " + t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }) }; saveDraft();
+      show(`<b>Copie enregistrée sur le site</b> le ${esc(st.depot.quand)} ✓ L'enseignant la retrouve dans son espace protégé.`, true);
+    } catch (e) {
+      show(`<b>La copie n'a pas pu être enregistrée sur le site</b> (${esc(e.message || "connexion")}). Vérifiez la connexion puis <a href="#" id="tdRetry">réessayez</a> ; envoyez-la en tout cas par e-mail ci-dessous.`, false);
+      const a = $("#tdRetry"); if (a) a.onclick = ev => { ev.preventDefault(); deposer(txt); };
+    }
   }
 
   async function saveFile(name, text, type) {
@@ -176,6 +197,7 @@
     $("#tBack").onclick = () => renderStart(box);
   }
   const releve = [];
+  let ONLINE = [], CUR = null;
   function parseCopy(txt) {
     const m = String(txt).match(/TDETH1\|([A-Z0-9\-_.]+)\|(\d{1,2})\|([A-D\-]+)\|([A-Z0-9]+)/);
     if (!m) return null;
@@ -191,15 +213,43 @@
   function renderTeacher(box) {
     if (!KEY) return renderLogin(box);
     box.innerHTML = `
+      <div class="td-card"><div class="td-k">Copies reçues sur le site</div>
+        <p class="td-muted">Les copies validées par les groupes s'enregistrent ici automatiquement (le dernier envoi d'un groupe remplace le précédent). Cliquez sur « Corriger » : la copie s'ouvre dans le correcteur ci-dessous et la note est enregistrée sur le site.</p>
+        <div class="td-row"><label>Code de séance (facultatif)<input id="tOnCode" placeholder="Toutes les séances" maxlength="20"></label><button class="td-btn" id="tOnLoad" style="align-self:end">Afficher les copies reçues</button></div>
+        <div id="tOnTok" hidden><label>Jeton administrateur du site (le même que pour la console de modération)<input id="tOnTokIn" type="password" autocomplete="off"></label><button class="td-btn td-ghost" id="tOnTokOk">Enregistrer le jeton sur cet appareil</button></div>
+        <div id="tOnList"></div></div>
       <div class="td-card"><div class="td-k">Préparer la séance</div>
         <p class="td-muted">Choisissez un code de séance nouveau pour chaque séance (par exemple ETH-0312) et écrivez-le au tableau. Les 14 sujets en découlent automatiquement.</p>
         <div class="td-row"><label>Code de séance<input id="tCode" placeholder="ETH-0312" maxlength="20"></label><button class="td-btn" id="tShow" style="align-self:end">Voir les 14 sujets et corrigés</button></div>
         <div id="tList"></div></div>
       <div class="td-card"><div class="td-k">Corriger une copie reçue</div>
-        <p class="td-muted">Collez ici l'e-mail reçu d'un groupe : la partie A est recalculée automatiquement à partir du code de vérification ; notez les parties B et C avec la grille.</p>
+        <p class="td-muted">Copie ouverte depuis la liste ci-dessus, ou collez ici l'e-mail reçu d'un groupe : la partie A est recalculée automatiquement à partir du code de vérification ; notez les parties B et C avec la grille.</p>
         <textarea id="tPaste" rows="6" placeholder="Collez le texte complet de la copie…"></textarea>
         <button class="td-btn" id="tParse">Analyser la copie</button><div id="tRes"></div></div>
       <div class="td-card"><div class="td-k">Relevé de notes de la séance</div><div id="tReleve" class="td-muted">Aucune copie notée pour l'instant.</div></div>`;
+    const tokGet = () => { try { return localStorage.getItem("lse_admin_token") || ""; } catch (e) { return ""; } };
+    const tokSet = v => { try { localStorage.setItem("lse_admin_token", v); } catch (e) {} };
+    async function loadOnline() {
+      const out = $("#tOnList"), tok = tokGet();
+      if (!tok) { $("#tOnTok").hidden = false; out.innerHTML = `<div class="td-err">Saisissez votre jeton administrateur pour afficher les copies.</div>`; return; }
+      out.innerHTML = `<p class="td-muted">Chargement…</p>`;
+      try {
+        const code = normCode($("#tOnCode").value);
+        const r = await fetch(`/api/td-copies?td=ethique${code ? "&code=" + encodeURIComponent(code) : ""}`, { headers: { authorization: "Bearer " + tok } });
+        if (r.status === 401) { $("#tOnTok").hidden = false; out.innerHTML = `<div class="td-err">Jeton refusé : saisissez à nouveau le jeton administrateur du site.</div>`; return; }
+        const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "Erreur " + r.status);
+        ONLINE = d.items || [];
+        if (!ONLINE.length) { out.innerHTML = `<p class="td-muted">Aucune copie reçue${code ? " pour la séance " + esc(code) : ""}.</p>`; return; }
+        const f = n => String(n).replace(".", ",");
+        out.innerHTML = `<table class="td-t"><thead><tr><th>Séance</th><th>Groupe</th><th>Rapporteur</th><th>Membres</th><th>Reçue</th><th>Note</th><th></th></tr></thead><tbody>${ONLINE.map((c, i) => { const t = new Date(c.updated); return `<tr><td>${esc(c.code)}</td><td><b>${pad(c.g)}</b></td><td>${esc(c.rapporteur)}</td><td>${c.membres.length}</td><td>${t.toLocaleDateString("fr-FR")} ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}${c.nb > 1 ? ` <span class="td-muted">(${c.nb} envois)</span>` : ""}</td><td>${c.notes ? `<span class="td-good">${f(c.notes.note)} / 20</span>` : `<span class="td-bad">à corriger</span>`}</td><td><button class="td-btn td-ghost" data-on="${i}" style="margin:0;padding:6px 10px">Corriger</button></td></tr>`; }).join("")}</tbody></table>
+          <p class="td-muted">${ONLINE.length} copie(s) · ${ONLINE.filter(c => c.notes).length} corrigée(s).</p>`;
+        out.querySelectorAll("[data-on]").forEach(bt => bt.onclick = () => { const c = ONLINE[+bt.dataset.on]; CUR = c; $("#tPaste").value = c.copie; $("#tParse").click(); const res = $("#tRes"); if (res && res.scrollIntoView) res.scrollIntoView({ block: "start" }); });
+      } catch (e) { out.innerHTML = `<div class="td-err">Impossible de charger les copies (${esc(e.message || "connexion")}). Sur claude.ai, cette liste n'est disponible que sur le site public.</div>`; }
+    }
+    $("#tOnLoad").onclick = loadOnline;
+    $("#tOnTokOk").onclick = () => { const v = $("#tOnTokIn").value.trim(); if (v.length < 20) return; tokSet(v); $("#tOnTok").hidden = true; loadOnline(); };
+    $("#tPaste").addEventListener("input", () => { CUR = null; });
+    if (tokGet()) loadOnline();
     $("#tShow").onclick = () => {
       const code = normCode($("#tCode").value); if (code.length < 4) return;
       $("#tList").innerHTML = `<table class="td-t"><thead><tr><th>Groupe</th><th>Clé QCM</th><th>Cas (partie B)</th><th>Production (partie C)</th></tr></thead><tbody>${Array.from({ length: T.groupes }, (_, i) => { const v = variant(code, i + 1); return `<tr><td><b>${pad(i + 1)}</b></td><td><code>${v.qs.map(q => L[q.b]).join(" ")}</code></td><td>${esc(v.cas.titre)}</td><td>${esc(v.prod.titre)}</td></tr>`; }).join("")}</tbody></table>`;
@@ -208,6 +258,7 @@
       const p = parseCopy($("#tPaste").value), out = $("#tRes");
       if (!p) { out.innerHTML = `<div class="td-err">Code de vérification introuvable : collez la copie complète, jusqu'à la dernière ligne.</div>`; return; }
       const v = variant(p.code, p.g), a = scoreA(v, p.ans);
+      const cur = CUR && CUR.code === p.code && CUR.g === p.g ? CUR : null;
       out.innerHTML = `
         <div class="td-res">
           <p><b>Groupe ${pad(p.g)}</b> · séance ${esc(p.code)} · ${p.mem.length} membres · ${p.intact ? '<span class="td-good">copie intacte</span>' : '<span class="td-bad">attention : liste des membres ou réponses modifiées après validation</span>'}</p>
@@ -228,7 +279,14 @@
         p.mem.forEach((m, i) => releve.push({ code: p.code, g: p.g, nom: m, a, b, c, note: $(`[data-m="${i}"]`).checked ? note : "ABS" }));
         $("#tNote").innerHTML = `<p class="td-good">Note du groupe ${pad(p.g)} : A ${String(a).replace(".", ",")} + B ${String(b).replace(".", ",")} + C ${String(c).replace(".", ",")} = <b>${String(note).replace(".", ",")} / 20</b>, attribuée à ${p.mem.filter((_, i) => $(`[data-m="${i}"]`).checked).length} étudiants.</p>`;
         renderReleve();
+        if (cur) {
+          const absents = p.mem.filter((_, i) => !$(`[data-m="${i}"]`).checked);
+          fetch("/api/td-copies", { method: "PUT", headers: { "content-type": "application/json", authorization: "Bearer " + tokGet() }, body: JSON.stringify({ id: cur.id, notes: { a, b, c, note, absents } }) })
+            .then(r => { if (!r.ok) throw 0; cur.notes = { a, b, c, note, absents }; $("#tNote").insertAdjacentHTML("beforeend", `<p class="td-good">Note enregistrée sur le site.</p>`); loadOnline(); })
+            .catch(() => $("#tNote").insertAdjacentHTML("beforeend", `<div class="td-err">La note n'a pas pu être enregistrée sur le site (elle reste dans le relevé ci-dessous).</div>`));
+        }
       };
+      if (cur && cur.notes) { $("#tB").value = String(cur.notes.b).replace(".", ","); $("#tC").value = String(cur.notes.c).replace(".", ","); (cur.notes.absents || []).forEach(n => { const k = p.mem.indexOf(n); if (k >= 0) $(`[data-m="${k}"]`).checked = false; }); }
     };
   }
   function renderReleve() {
