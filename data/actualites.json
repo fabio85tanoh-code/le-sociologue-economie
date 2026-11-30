@@ -1,6 +1,46 @@
 {
-  "maj": "2026-11-29T06:40:00Z",
+  "maj": "2026-11-30T06:45:00Z",
   "items": [
+    {
+      "date": "2026-11-29",
+      "theme": "politiques",
+      "titre": "Économie bleue : 8 % du PIB et environ 450 000 emplois, selon une étude",
+      "texte": "Évaluation présentée à Grand-Bassam (atelier ouvert le 24 nov. 2026, appui de la CEA) : 4 055 Mds FCFA de valeur ajoutée brute, soit 8 % du PIB national.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-leconomie-bleue-contribue-a-hauteur-de-8-au-pib-national-etude/"
+    },
+    {
+      "date": "2026-11-29",
+      "theme": "agriculture",
+      "titre": "SIETTA 2026 : 45 milliards FCFA d'investissements annoncés dans l'anacarde",
+      "texte": "Bilan de clôture du 28 nov. 2026 : 45 Mds FCFA d'annonces, 150 exposants et plus de 20 000 visiteurs ; plus de la moitié de la récolte 2026 transformée sur place.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-sietta-2026-des-perspectives-dinvestissements-de-45-milliards-fcfa-annoncees-dans-la-filiere-anacarde/"
+    },
+    {
+      "date": "2026-11-29",
+      "theme": "genre",
+      "titre": "Odienné : une usine de riz de plus d'1 milliard FCFA pour l'autonomie des femmes",
+      "texte": "Inaugurée le 28 nov. 2026 (programme USIFEM-CI) : 15 t de riz blanc par jour, plus de 120 emplois directs ; 9 des 12 unités réalisées sont opérationnelles.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-une-usine-de-plus-dun-milliard-fcfa-implantee-a-odienne-pour-renforcer-lautonomisation-des-femmes-mffe/"
+    },
+    {
+      "date": "2026-11-29",
+      "theme": "numerique",
+      "titre": "Données personnelles : l'ARTCI lance les contrôles de terrain en janvier 2027",
+      "texte": "Annonce du 29 nov. 2026 après un atelier (25-27 nov.) réunissant 42 participants de 35 structures : organismes publics et privés devront prouver leur conformité.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-controles-de-terrain-en-janvier-2027/"
+    },
+    {
+      "date": "2026-11-28",
+      "theme": "politiques",
+      "titre": "Patrimoine public : 15 000 gestionnaires de crédit à former à la comptabilité des matières",
+      "texte": "Session du 24 au 27 nov. 2026 : 320 gestionnaires de dix ministères formés, 890 au total à ce jour ; nouvelle session prévue du 16 au 18 déc. 2026.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/11/28/cote-divoire/economie/cote-divoire-comptabilite-des-matieres-cap-sur-la-formation-de-15-000-gestionnaires-de-credit-pour-renforcer-la-gestion-du-patrimoine-de-letat_203142.html"
+    },
     {
       "date": "2026-11-28",
       "theme": "agriculture",
@@ -139,27 +179,11 @@
     },
     {
       "date": "2026-11-25",
-      "theme": "agriculture",
-      "titre": "Cacao durable : le programme Équité 3 mobilise 8 M€ sur quatre ans",
-      "texte": "Atelier du 25 nov. 2026 à Abidjan : coopératives, institutions et partenaires cherchent une approche commune ; budget de 8 M€ sur 4 ans.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-programme-equite-3-les-acteurs-de-la-filiere-cacao-recherchent-une-approche-collective-pour-relever-les-defis-de-durabilite/"
-    },
-    {
-      "date": "2026-11-25",
       "theme": "informel",
       "titre": "Informalité : le PNRI vise 73,5 % d'emploi informel en 2030, contre 82,4 %",
       "texte": "Détaillé le 24 nov. 2026 : 71,3 Mds FCFA sur quatre ans pour formaliser 170 000 unités et créer ou consolider 290 000 emplois formels.",
       "source": "APA",
       "url": "https://fr.apanews.net/cote-divoire/cote-divoire-le-pnri-lance-contre-leconomie-informelle/"
-    },
-    {
-      "date": "2026-11-25",
-      "theme": "industrie",
-      "titre": "R&D : dix projets pilotes pour rapprocher recherche et industrie",
-      "texte": "Restitués le 24 nov. 2026 : 95 besoins exprimés et 38 projets collaboratifs ; l'industrie pèse environ 23 % du PIB, avec 25 % visés en 2030.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/aip-la-cote-divoire-retient-dix-projets-prioritaires-pour-rapprocher-la-recherche-des-besoins-industriels/"
     },
     {
       "date": "2026-11-25",
@@ -176,30 +200,6 @@
       "texte": "Annonce du 24 nov. 2026 : plus de 250 décideurs, chercheurs et entrepreneurs d'une vingtaine de pays attendus ; plus de 150 chercheurs déjà inscrits.",
       "source": "AIP",
       "url": "https://www.aip.ci/cote-divoire-aip-abidjan-veut-lever-les-obstacles-aux-echanges-economiques-entre-pays-francophones/"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "agriculture",
-      "titre": "Élevage et pêche : 2 300 milliards FCFA d'investissements privés visés d'ici 2030",
-      "texte": "Forum des 20-21 nov. 2026 : la production nationale ne couvre que 49 % des besoins en viande et 15 % en lait ; plus de 720 Mds FCFA d'importations par an.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-economie-animale-le-gouvernement-veut-mobiliser-2-300-milliards-fcfa-dinvestissements-prives-dici-2030-mirah/"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "numerique",
-      "titre": "Numérique : la Côte d'Ivoire élargit sa coopération avec la BERD",
-      "texte": "Le PND vise à doubler la part du numérique dans le PIB (3 % en 2021, 6 % en 2030) ; 192,9 Mds FCFA prévus pour l'administration numérique et 700 services publics.",
-      "source": "We Are Tech",
-      "url": "https://www.wearetech.africa/fr/fils/actualites/tech/ia-start-up-infrastructures-la-cote-d-ivoire-elargit-sa-cooperation-numerique-avec-la-berd"
-    },
-    {
-      "date": "2026-11-24",
-      "theme": "politiques",
-      "titre": "PND 2026-2030 : 70,2 % du financement attendu du secteur privé",
-      "texte": "Face aux investisseurs allemands (24 nov. 2026), le gouvernement chiffre la part privée à 80 614,7 Mds FCFA sur une enveloppe de 114 838,5 Mds FCFA.",
-      "source": "Pi Business Info",
-      "url": "https://www.pibusinessinfo.com/cote-divoire-pnd-2026-2030-investissement-secteur-prive-allemand/"
     }
   ],
   "indicateurs": [

@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
-  "titre": "Rapport du Superviseur — 29 novembre 2026",
-  "resume": "Site en bonne santé : tous les contrôles techniques sont au vert (JSON, scripts, 18 cours et 18 PowerPoint, 38 graphiques cohérents, 9 pages × 2 largeurs sans erreur ni débordement). Les agents de la nuit (Recherche, Débats, Profil, Interface) ont réussi ; le catalogue Recherche passe à 231 articles (+11) et les actualités ont été publiées à 06:40 UTC. Seule alerte : le passage de l'Agent Savoirs du 28/11 a été abandonné sans publication ni journal ; il repasse ce matin à 08:07. Fait marquant : le cours « Construction d'un échantillon quantitatif » dispose désormais de sa vidéo et de sa couverture, synchronisées ce matin sur le site public. Aucune restauration n'a été nécessaire.",
+  "date": "2026-11-30",
+  "titre": "Rapport du Superviseur — 30 novembre 2026",
+  "resume": "Site en bonne santé : tous les contrôles techniques sont au vert (JSON, scripts, 18 cours et 18 PowerPoint, 40 graphiques cohérents, 9 pages × 2 largeurs sans erreur ni débordement). Les agents de la nuit (Recherche, Débats, Profil, Interface) ont réussi ; le catalogue Recherche passe à 241 articles (+10) et les actualités ont été publiées à 06:50 UTC (5 nouveautés, 3 chiffres vérifiés à la source). Alerte : l'Agent Savoirs a de nouveau abandonné son passage (29/11, après celui du 28/11), sans publication ni journal ; data/formations.json n'a pas évolué depuis le 27/11. Fait marquant : l'Agent Interface a ajouté une barre de progression de lecture et un bouton « Retour en haut » accessibles. Aucune restauration n'a été nécessaire.",
   "controles": [
     {
       "nom": "JSON valides",
@@ -11,32 +11,32 @@
     {
       "nom": "Syntaxe JavaScript",
       "ok": true,
-      "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
+      "detail": "node --check OK sur app.js, blog.js, formations.js, cloud.js et td/*.js."
     },
     {
       "nom": "Cours et diapositives",
       "ok": true,
-      "detail": "18 cours, 18 data/ppt/<id>.json ; 38 graphiques : labels et valeurs de même longueur, source et url présentes."
+      "detail": "18 cours, 18 data/ppt/<id>.json ; 40 graphiques : labels et valeurs de même longueur, source et url présentes."
     },
     {
       "nom": "Absence de codes UE/ECUE, enseignants, universités dans les cours",
       "ok": true,
-      "detail": "Aucune mention détectée."
+      "detail": "Aucune mention nominative ; seules occurrences génériques (« universités publiques », « diplômés de l'université ») et l'éditeur « De Boeck Université »."
     },
     {
       "nom": "Fraîcheur des actualités",
       "ok": true,
-      "detail": "maj 2026-11-29T06:40:00Z, 25 items du 24 au 28/11/2026 (tous < 90 jours), 10 indicateurs."
+      "detail": "maj 2026-11-30T06:45:00Z, 25 items du 25 au 29/11/2026 (tous < 90 jours), 10 indicateurs."
     },
     {
       "nom": "Liens data/recherche.json (10)",
       "ok": true,
-      "detail": "8/10 répondent 200 ; 2 blocages anti-robots (Cairn via doi.org 403, revues.imist.ma 302), pas de lien mort."
+      "detail": "10/10 répondent 200 (dont 3 parmi les ajouts du jour) ; le PDF HAL hal-05719061 renvoie 500 à une requête HEAD mais 200 en GET."
     },
     {
       "nom": "Liens data/auteur.json (5)",
       "ok": true,
-      "detail": "3/5 répondent 200 (dont le PDF du chapitre IA sur le site public) ; 2 blocages éditeurs (SAGE/AERA 403, ACM 403)."
+      "detail": "4/5 répondent 200 (OSF) ; 1 blocage anti-robots (Zenodo 403), pas de lien mort."
     },
     {
       "nom": "Affichage Playwright",
@@ -46,7 +46,7 @@
     {
       "nom": "Qualité éditoriale (3 chiffres)",
       "ok": true,
-      "detail": "Conformes à l'API Banque mondiale : Findex fin22c Côte d'Ivoire 12,7 % (2024) et 4,3 % (2021) ; fin22b 39,0 % (2024) ; SE.TER.ENRR 8,5 % (2015) → 12,3 % (2024)."
+      "detail": "Conformes à leur source AIP : économie bleue 4 055 Mds FCFA, 8 % du PIB, ~450 000 emplois ; anacarde 54 % transformé localement en 2026, 1,345 Mt (1,5 Mt en 2025) ; VBG 10 747 cas en 2025 dont 47,4 % économiques. Source APA du PNRI non vérifiable (403 aux robots)."
     },
     {
       "nom": "index.html artifact / dépôt",
@@ -58,75 +58,75 @@
     {
       "agent": "recherche",
       "statut": "ok",
-      "resume": "11 articles ajoutés (marchés, travail, politiques, genre, inégalités, migrations…) dont 6 sur la Côte d'Ivoire ; catalogue à 231."
+      "resume": "10 articles ajoutés (savoir ×3, inégalités, migrations, agriculture, genre, organisations, entrepreneuriat, marchés) dont 8 sur la Côte d'Ivoire ; catalogue à 241."
     },
     {
       "agent": "debats",
       "statut": "ok",
-      "resume": "Collection submissions vide : rien à modérer ; 1 débat publié (site public et artifact)."
+      "resume": "0 envoi à modérer ; contrôle hebdomadaire du lundi : 1 débat publié, aucune réplique, aucun retrait. 1 débat publié (site public et artifact)."
     },
     {
       "agent": "profil",
       "statut": "ok",
-      "resume": "Aucune nouvelle publication ; Google Scholar 492 citations, h 12 (inchangé) ; DOI du chapitre IA toujours introuvable."
+      "resume": "Aucune nouvelle publication ; Google Scholar 492 citations, h 12, i10 15 (inchangé) ; prépublication OSF 2023 non ajoutée (version antérieure de l'article JEP:LMC 2026)."
     },
     {
       "agent": "interface",
       "statut": "ok",
-      "resume": "Actualités publiées à 06:40 UTC (3 nouveautés) ; amélioration : visionneuse de la galerie du chercheur accessible (boîte de dialogue, focus, Échap, flèches)."
+      "resume": "Actualités publiées à 06:50 UTC (5 nouveautés) ; amélioration : barre de progression de lecture et bouton « Retour en haut » (accessibles, mode sombre)."
     },
     {
       "agent": "savoirs",
-      "statut": "alerte",
-      "resume": "Passage du 28/11 à 08:07 ABANDONNÉ : ni publication ni entrée de journal. Prochain passage ce matin à 08:07."
+      "statut": "echec",
+      "resume": "Deuxième abandon consécutif (28/11 et 29/11 à 08:07) : ni publication ni entrée de journal ; formations.json et content.json inchangés depuis le 27/11. Nouveau passage ce matin à 08:07."
     },
     {
       "agent": "cours",
       "statut": "ok",
-      "resume": "28/11 : « Théorie du capital humain et social » et « Théories de l'économie sociale » densifiés (2 nouveaux graphiques WDI/Findex), PowerPoint régénérés. Vidéo et couverture du cours « Construction d'un échantillon quantitatif » ajoutées le 29/11 sur demande de Fabrice."
+      "resume": "29/11 : « Culture entrepreneuriale et développement personnel » et « Organisation coopérative et OPA » densifiés (14 diapositives chacun), PowerPoint régénérés."
     },
     {
       "agent": "promotion",
       "statut": "ok",
-      "resume": "28/11 : Promotion (3 cibles, 1 brouillon Gmail, 2 textes réseaux) et Promotion Facebook (1 post publié, 2 programmés) réussis."
+      "resume": "29/11 : Promotion (3 cibles, 3 brouillons Gmail, textes réseaux) et Promotion Facebook (1 post publié, 1 programmé le 30/11 à 12:00 UTC) réussis."
     },
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Commit 7199228 poussé (blog.js, styles.css, actualites, auteur, courses, promotion, recherche, journal, rapport, 2 PowerPoint) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats = 1 débat, /api/chat répond, actualités du 29/11 en ligne ; pages indexables régénérées (b1be5ea)."
+      "resume": "En cours au moment de la rédaction (voir l'entrée de journal du Superviseur)."
     }
   ],
   "optimisations": [
-    "1. Agent Savoirs : son passage abandonné du 28/11 n'a laissé aucune trace ; lui demander d'écrire une entrée de journal provisoire dès le début du passage, pour qu'un abandon soit visible.",
-    "2. Ajouter le cours « Construction d'un échantillon quantitatif » à outils/manifest.json (signalé le 27/11 par l'Agent Cours, hors de sa liste autorisée) : décision de Fabrice sur l'agent qui peut le modifier.",
+    "1. Agent Savoirs (priorité haute) : deux passages abandonnés de suite sans trace. Lui faire écrire une entrée de journal provisoire dès le début, et limiter sa mission quotidienne (ex. 8 questions + 1 concept au lieu de 10-16 questions, leçon, 2 concepts) pour qu'il termine dans le temps imparti ; ou décaler son horaire à 07:15 pour qu'il ne chevauche plus le Superviseur.",
+    "2. Ajouter le cours « Construction d'un échantillon quantitatif » à outils/manifest.json : décision de Fabrice sur l'agent qui peut le modifier.",
     "3. Ajouter une narration aux vidéos des cours « Éthique de la recherche » et « Construction d'un échantillon quantitatif » (actuellement muettes).",
-    "4. Agent Recherche : marquer comme « blocage robots » les liens Cairn/doi.org 403 pour éviter leur retrait à tort lors des contrôles de liens.",
-    "5. Débats : un seul débat publié depuis le 21/11 ; relayer l'appel à contributions (page /debats/) dans les prochains textes de l'Agent Promotion."
+    "4. Agent Recherche : marquer comme « blocage robots » les liens doi.org/Zenodo/Cairn en 403 et tester en GET (et non HEAD) les PDF HAL, pour éviter des retraits à tort.",
+    "5. Débats : toujours un seul débat publié depuis le 21/11 ; relayer l'appel à contributions (/debats/) dans les textes de l'Agent Promotion et sur la page Facebook."
   ],
   "indicateurs": {
     "cours": 18,
-    "articles_recherche": 231,
+    "articles_recherche": 241,
     "publications_auteur": 30,
     "debats_publies": "1 (artifact : 1)",
     "actualites": 25
   },
   "empreintes": {
     "app.js": "3c2e1671b5224964400a0c99c8d7c9d646d3e2e48de284563fe52e45b3223811",
-    "blog.js": "a35ce7e9ae0da68a3d5c409ac03b06dff45d0f985b50e9f4106d32a3d1061d53",
+    "blog.js": "fe71eb00935b5a8039228e0c38287f56db20ec0935c37102d5387463611e8438",
     "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-    "styles.css": "3fef3a22ba1c552199bfad442744ecab2fc519c392905c6722cf0b56a8e72dd9",
+    "styles.css": "e552617db65bb739e5a4ba05c08d7461033bae3768ff0f066298ec48904e1ae0",
     "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
     "td/td-ethique.js": "02496f547efd6fc3fabf9dcf540e903aab673d13debc0e2f77de3b7880c1063a",
-    "data/actualites.json": "2ea5bd9d99777b6a5320d5bc46d3679ba72f9ed629e49bda3cef601e48e4c0be",
-    "data/auteur.json": "8a13eb65d684eea3449b65ff6d1fce5eed8fa93b45329b1092e1b2b1e90ad8a0",
+    "data/actualites.json": "32f935577daffce261830ef30d65c01dc44d3d418d4711af037b7491558fe2e5",
+    "data/auteur.json": "bb7ec794be7f379dc30ab98921491ab78272a68281160e8543cdbf5f1e24743a",
     "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
     "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
     "data/content.json": "b403c561ed59d3b0e49e66cb1afc731554e75c51d8d7f4dfdc468b2cb0f66527",
-    "data/courses.json": "2615611272381de5c1412a7631b2bcbd8ce6d2da0845e6c0be87bb1bb823031c",
+    "data/courses.json": "9f0b9ce8c471b62ea0e00f709831f4c18a02982d1f2cdf14e941a32b7cd6f4e5",
     "data/formations.json": "4a14502958e2b4bc7a087cda9e0c863ae43091408fc22a801484e6f7c7485840",
     "data/observatoire.json": "6c5fe15e1e4b4337b4782bddc17e555980aea0f7513ba2c6efb37793e32490a2",
     "data/podcast.json": "1eead074d3197dc483bf1543410de5a959ca60b9e0bed4b777768aae530f697b",
-    "data/promotion.json": "4fe03f9136171c2866114882feaa8f06c8f67ed1d6b30113027c4e9c99d38084",
-    "data/recherche.json": "ea87f7fb30296de17610907b3d997a5cdb5cb831a9257d3b469d4bfab677dc97"
+    "data/promotion.json": "e54182d442cabff966d69742fde3c0832d7c29ab3f77c3007964de78a69f3648",
+    "data/recherche.json": "d4a3ffbb2c4c04a94b70fc84fcf1278003adb25ee41e205ee41353f7a79e6045"
   }
 }

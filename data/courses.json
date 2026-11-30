@@ -2340,9 +2340,9 @@
       "source": "MEPS, ENE 2019"
      },
      {
-      "valeur": "2,9 %",
-      "label": "taux de chômage (BIT)",
-      "source": "MEPS, ENE 2019"
+      "valeur": "2,3 %",
+      "label": "taux de chômage (BIT) en 2022",
+      "source": "BIT, ILOSTAT, d'après l'EHCVM 2021-2022 (Africa Check, 14/10/2025)"
      },
      {
       "valeur": "26 948",
@@ -2355,7 +2355,7 @@
      "L'auto-emploi informel est la norme, pas une exception",
      "La formalisation progresse mais reste minoritaire face à l'informel"
     ],
-    "notes": "Ces chiffres sont décisifs pour comprendre votre propre avenir professionnel. Selon l'Enquête nationale sur l'emploi de 2019, près de neuf emplois sur dix sont informels, alors que le chômage au sens du BIT ne touche que 2,9 % des actifs. Comment est-ce possible ? Parce que, sans allocation chômage, presque personne ne peut rester inactif : on se débrouille, on crée une petite activité. Le CEPICI annonce 26 948 entreprises créées en 2025, soit 6 % de plus qu'en 2024 : la dynamique de formalisation est réelle. Mais rapportées à la masse des activités informelles, ces créations restent minoritaires. L'entrepreneuriat ivoirien est donc d'abord une stratégie sociale de survie et d'insertion."
+    "notes": "Selon l'Enquête nationale sur l'emploi de 2019, près de neuf emplois sur dix sont informels, alors que le chômage au sens du BIT ne touche que 2,3 % des actifs en 2022, selon l'estimation du BIT tirée de l'enquête EHCVM 2021-2022 ; les résultats de la nouvelle enquête nationale sur l'emploi lancée en 2024 restent attendus. Comment est-ce possible ? Parce que, sans allocation chômage, presque personne ne peut rester inactif : on se débrouille, on crée une petite activité. Le CEPICI annonce 26 948 entreprises créées en 2025, soit 6 % de plus qu'en 2024 : la dynamique de formalisation est réelle. Mais rapportées à la masse des activités informelles, ces créations restent minoritaires. L'entrepreneuriat ivoirien est donc d'abord une stratégie sociale de survie et d'insertion."
    },
    {
     "type": "graphique",
@@ -2542,6 +2542,68 @@
     "maj": "2026-11",
     "lecture": "En 2025, selon les estimations de l'OIT, 80,9 % des femmes en emploi travaillent à leur compte, contre 63,4 % des hommes. L'indépendance recule lentement mais reste la norme, surtout pour les femmes.",
     "notes": "Ce graphique montre la part des travailleurs indépendants, c'est-à-dire à leur compte ou aidant familial, dans l'emploi de chaque sexe. En Côte d'Ivoire, cette part baisse depuis 2000, mais reste très élevée : 80,9 % des femmes et 63,4 % des hommes en 2025 (81,2 % et 63,8 % en 2024). Il s'agit d'estimations modélisées par l'OIT, la valeur 2025 étant la plus récente publiée le 11 novembre 2026, à lire comme des ordres de grandeur. Le point clé pour notre cours : beaucoup d'« entrepreneurs » le sont par nécessité, faute d'emploi salarié. Demandez aux étudiants si une vendeuse de vivriers relève de la culture entrepreneuriale au même titre qu'un créateur de start-up, et ce que l'écart femmes-hommes révèle des contraintes d'accès au salariat."
+   },
+   {
+    "type": "graphique",
+    "titre": "Crédit bancaire au privé : un accès étroit",
+    "kind": "line",
+    "labels": [
+     "2005",
+     "2010",
+     "2015",
+     "2020",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       8.85,
+       13.09,
+       16.74,
+       20.57,
+       20.85,
+       21.9,
+       22.52,
+       22.68
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       15.63,
+       21.31,
+       27.3,
+       29.31,
+       32.18,
+       31.45,
+       29.81,
+       30.88
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       15.54,
+       16.66,
+       17.93,
+       13.06,
+       13.29,
+       9.45,
+       8.92,
+       7.91
+      ]
+     }
+    ],
+    "unite": "% du PIB",
+    "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB, données FMI)",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=300&date=2005:2025",
+    "maj": "2026-11",
+    "lecture": "Le crédit au secteur privé passe de 8,9 % à 22,7 % du PIB ivoirien entre 2005 et 2025, sous le niveau sénégalais (30,9 %). Un financement bancaire rare, qui renvoie les créateurs vers l'épargne, la famille et les tontines.",
+    "notes": "Ce graphique mesure le volume total des crédits accordés par les banques et institutions financières aux entreprises et aux ménages, rapporté au PIB. En Côte d'Ivoire, il a plus que doublé en vingt ans, pour atteindre 22,7 % du PIB en 2025, mais reste inférieur au Sénégal, tandis que le Ghana recule fortement depuis sa crise de la dette. C'est un indicateur macroéconomique : il ne dit pas qui obtient ces crédits, et l'on sait qu'ils vont surtout aux grandes entreprises. Lecture prudente : pour la plupart des créateurs, le capital de départ vient d'abord de l'épargne personnelle, des proches et des tontines. Demandez aux étudiants comment ils financeraient leur propre projet."
    },
    {
     "type": "schema",
@@ -2774,7 +2836,7 @@
    ]
   },
   "id": "culture-entrepreneuriale-et-developpement-personnel",
-  "maj_densification": "2026-11-21"
+  "maj_densification": "2026-11-29"
  },
  {
   "titre": "Organisation coopérative et OPA",
@@ -2885,9 +2947,9 @@
     "contexte": "Premier producteur mondial de cacao, la Côte d'Ivoire organise la collecte via coopératives et acheteurs agréés, sous la régulation du Conseil du Café-Cacao créé par la réforme de 2011.",
     "chiffres": [
      {
-      "valeur": "≈ 1,67 Mt",
-      "label": "fèves produites en 2023/24 (estimation)",
-      "source": "ICCO, 2024"
+      "valeur": "≈ 1,68 Mt",
+      "label": "fèves produites en 2024/25 (estimation)",
+      "source": "ICCO, Rapport annuel 2024-2025"
      },
      {
       "valeur": "60 %",
@@ -2905,7 +2967,7 @@
      "Délégués et gérants peuvent capter les primes et l'information sur les prix",
      "Traçabilité et certification renforcent le rôle des coopératives, mais aussi leur dépendance"
     ],
-    "notes": "Le cacao montre bien les ambiguïtés de la coopération. L'ICCO estime la production ivoirienne de 2023/24 à environ 1,67 million de tonnes. Depuis la réforme de 2011, le producteur doit recevoir au moins 60 % du prix CAF. Pour la campagne 2026-2027, seules 37 sociétés coopératives sont agréées comme exportatrices, aux côtés de 70 sociétés commerciales : la plupart des coopératives restent donc des collecteurs au service des exportateurs. Les enquêtes de terrain révèlent aussi des coopératives dirigées par quelques notables qui contrôlent les primes de certification. Le Conseil du Café-Cacao a d'ailleurs lancé en 2026 des diagnostics de coopératives dans plusieurs régions de l'Ouest. Interrogez toujours qui décide réellement."
+    "notes": "Le cacao montre bien les ambiguïtés de la coopération. Selon son rapport annuel 2024-2025, l'ICCO estime la production ivoirienne de 2024/25 à environ 1,68 million de tonnes, quasi stable sur un an. Depuis la réforme de 2011, le producteur doit recevoir au moins 60 % du prix CAF. Pour la campagne 2026-2027, seules 37 sociétés coopératives sont agréées comme exportatrices, aux côtés de 70 sociétés commerciales : la plupart des coopératives restent donc des collecteurs au service des exportateurs. Les enquêtes de terrain révèlent aussi des coopératives dirigées par quelques notables qui contrôlent les primes de certification. Le Conseil du Café-Cacao a d'ailleurs lancé en 2026 des diagnostics de coopératives dans plusieurs régions de l'Ouest. Interrogez toujours qui décide réellement."
    },
    {
     "type": "cas_ci",
@@ -2987,7 +3049,7 @@
      }
     ],
     "unite": "milliers de tonnes",
-    "source": "FAO, FAOSTAT, Production : cultures (produits 661 cacao en fèves et 217 noix de cajou en coque), via Our World in Data (mise à jour du 25/02/2026)",
+    "source": "FAO, FAOSTAT, Production : cultures (produits 661 cacao en fèves et 217 noix de cajou en coque), via Our World in Data (mise à jour du 23/11/2026)",
     "url": "https://ourworldindata.org/grapher/cocoa-bean-production ; https://ourworldindata.org/grapher/cashew-nut-production",
     "maj": "2026-11",
     "lecture": "Le cacao culmine à 2,36 Mt en 2022 puis chute à 1,82 Mt en 2023 ; le cajou passe de 0,55 à 1,23 Mt entre 2014 et 2023. Des revenus paysans très variables, que les coopératives doivent amortir.",
@@ -3090,6 +3152,81 @@
     "maj": "2026-11",
     "lecture": "Près d'un actif ivoirien sur deux travaille dans l'agriculture (45,4 % en 2025, estimation OIT), une part stable depuis 2000, quand le Ghana passe de 64,0 % à 34,6 %. Les organisations paysannes concernent une population immense.",
     "notes": "Ce graphique situe l'enjeu des coopératives : en Côte d'Ivoire, l'agriculture occupe 45,4 % des actifs en 2025 selon les dernières estimations de l'OIT, une part remarquablement stable depuis vingt ans. La moyenne subsaharienne baisse régulièrement, et le Ghana connaît une transformation beaucoup plus rapide, de 64,0 % à 34,6 %. Ce sont des estimations modélisées par l'OIT : retenez les tendances plutôt que chaque point. Pour notre cours, le message est clair : coopératives et organisations professionnelles agricoles touchent directement près de la moitié des travailleurs. Leur qualité de gouvernance pèse donc sur les revenus de millions de ménages. Demandez aux étudiants quelles filières dominent dans leur région."
+   },
+   {
+    "type": "graphique",
+    "titre": "Agriculture : beaucoup d'emplois, peu de valeur",
+    "kind": "line",
+    "labels": [
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       16.2,
+       16.07,
+       17.49,
+       18.36,
+       16.93,
+       15.94,
+       15.86,
+       16.76
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       15.41,
+       15.05,
+       15.84,
+       16.31,
+       20.15,
+       19.3,
+       17.97,
+       17.91
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       35.27,
+       37.45,
+       28.04,
+       19.98,
+       18.85,
+       20.94,
+       20.58,
+       21.28
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       16.44,
+       15.18,
+       15.95,
+       14.28,
+       16.15,
+       17.41,
+       15.57,
+       17.08
+      ]
+     }
+    ],
+    "unite": "% du PIB",
+    "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur NV.AGR.TOTL.ZS (agriculture, sylviculture et pêche, valeur ajoutée, % du PIB)",
+    "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;SEN/indicator/NV.AGR.TOTL.ZS?format=json&per_page=300&date=2000:2025",
+    "maj": "2026-11",
+    "lecture": "L'agriculture produit 16,8 % du PIB ivoirien en 2025, alors qu'elle occupe environ 45 % des actifs. Ce décalage signale une faible valeur captée par actif agricole, enjeu central pour les coopératives.",
+    "notes": "Mettez ce graphique en regard du précédent. L'agriculture ivoirienne pèse environ 16 à 18 % du PIB depuis 2000, soit 16,8 % en 2025, alors qu'elle emploie près de la moitié des actifs selon les estimations de l'OIT. Les deux indicateurs viennent de sources différentes : la comparaison donne un ordre de grandeur, pas une mesure exacte de la productivité. Elle suggère néanmoins qu'une grande partie de la valeur des filières se forme en aval, dans le négoce, la transformation et l'exportation. C'est précisément là que se joue l'utilité des coopératives : regrouper l'offre, négocier, transformer. Demandez aux étudiants quels maillons une coopérative de leur région pourrait reconquérir."
    },
    {
     "type": "schema",
@@ -3322,7 +3459,7 @@
    ]
   },
   "id": "organisation-cooperative-et-opa",
-  "maj_densification": "2026-11-21"
+  "maj_densification": "2026-11-29"
  },
  {
   "titre": "Sociologie du travail",

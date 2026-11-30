@@ -551,3 +551,38 @@ AFTER.podcast = (arg) => {
     lb.addEventListener("touchend", e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
   };
 })();
+
+/* ---------- Agent Interface 30/11/2026 : barre de progression de lecture + bouton « Retour en haut » ----------
+   Barre fine en haut de l'écran (orange ivoirien) qui indique l'avancement dans la page ; bouton rond en bas à gauche,
+   visible après un écran et demi de défilement. Le bouton remet le focus sur le contenu principal (#main).
+   Défilement instantané si l'utilisateur préfère réduire les animations. */
+(() => {
+  if (document.getElementById("rdBar")) return;
+  const bar = document.createElement("div");
+  bar.id = "rdBar"; bar.className = "rd-bar"; bar.setAttribute("aria-hidden", "true");
+  bar.innerHTML = '<span class="rd-fill"></span>';
+  const up = document.createElement("button");
+  up.type = "button"; up.id = "toTop"; up.className = "to-top"; up.hidden = true;
+  up.setAttribute("aria-label", "Retour en haut de la page"); up.title = "Retour en haut";
+  up.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+  document.body.appendChild(bar); document.body.appendChild(up);
+  const fill = bar.firstChild;
+  const reduce = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let tick = false;
+  const upd = () => {
+    tick = false;
+    const de = document.documentElement, max = Math.max(1, de.scrollHeight - innerHeight), y = scrollY || de.scrollTop || 0;
+    fill.style.transform = `scaleX(${Math.min(1, Math.max(0, y / max)).toFixed(4)})`;
+    bar.classList.toggle("on", de.scrollHeight > innerHeight * 1.6);
+    const show = y > innerHeight * 1.5; if (up.hidden === show) up.hidden = !show;
+  };
+  const req = () => { if (!tick) { tick = true; requestAnimationFrame(upd); } };
+  addEventListener("scroll", req, { passive: true }); addEventListener("resize", req);
+  addEventListener("hashchange", () => setTimeout(req, 60));
+  if ("ResizeObserver" in window) { try { new ResizeObserver(req).observe(document.body); } catch (e) {} }
+  up.addEventListener("click", () => {
+    scrollTo({ top: 0, behavior: reduce() ? "auto" : "smooth" });
+    const m = document.getElementById("main"); if (m) m.focus({ preventScroll: true });
+  });
+  req();
+})();
