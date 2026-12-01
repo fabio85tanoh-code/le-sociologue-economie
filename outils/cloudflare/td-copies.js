@@ -3,6 +3,7 @@
 // POST /api/td-copies {td, code, g, rapporteur, membres:[], copie, verif}      → {ok, id, recu}      (public, anti-abus)
 // GET  /api/td-copies?td=ethique[&code=ETH-0312]   (Authorization: Bearer <ADMIN_TOKEN>) → {items:[…]}
 // PUT  /api/td-copies {id, notes:{a,b,c,note,absents:[…]}}  (Authorization: Bearer <ADMIN_TOKEN>) → {ok}
+// DELETE /api/td-copies {id}                                   (Authorization: Bearer <ADMIN_TOKEN>) → {ok}  (copie et note supprimées)
 // Si l'envoi d'e-mails est configuré (secrets MAIL_*), une copie est aussi envoyée à l'enseignant.
 import { json, db, quota, clean, ipHash, isAdmin } from "../../lib/api.js";
 import { sendMany, mailConfigured, esc } from "../../lib/mail.js";
@@ -76,6 +77,16 @@ export async function onRequestPut({ request, env }) {
   const notes = { a: num(n.a, 20), b: num(n.b, 20), c: num(n.c, 20), note: num(n.note, 20), absents: (Array.isArray(n.absents) ? n.absents : []).slice(0, 40).map(x => clean(x, 120)), at: Date.now() };
   const D = await table(env);
   const r = await D.prepare(`UPDATE td_copies SET notes = ? WHERE id = ?`).bind(JSON.stringify(notes), clean(b.id, 80)).run();
+  if (!r.meta || !r.meta.changes) return json({ error: "Copie introuvable" }, 404);
+  return json({ ok: true });
+}
+
+export async function onRequestDelete({ request, env }) {
+  if (!isAdmin(request, env)) return refus(request, env);
+  const b = await request.json().catch(() => ({}));
+  const id = clean(b.id, 80); if (!id) return json({ error: "Copie non précisée" }, 400);
+  const D = await table(env);
+  const r = await D.prepare(`DELETE FROM td_copies WHERE id = ?`).bind(id).run();
   if (!r.meta || !r.meta.changes) return json({ error: "Copie introuvable" }, 404);
   return json({ ok: true });
 }

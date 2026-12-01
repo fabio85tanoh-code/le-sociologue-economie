@@ -247,8 +247,19 @@
         ONLINE = d.items || [];
         if (!ONLINE.length) { out.innerHTML = `<p class="td-muted">Aucune copie reçue${code ? " pour la séance " + esc(code) : ""}.</p>`; return; }
         const f = n => String(n).replace(".", ",");
-        out.innerHTML = `<table class="td-t"><thead><tr><th>Séance</th><th>Groupe</th><th>Rapporteur</th><th>Membres</th><th>Reçue</th><th>Note</th><th></th></tr></thead><tbody>${ONLINE.map((c, i) => { const t = new Date(c.updated); return `<tr><td>${esc(c.code)}</td><td><b>${pad(c.g)}</b></td><td>${esc(c.rapporteur)}</td><td>${c.membres.length}</td><td>${t.toLocaleDateString("fr-FR")} ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}${c.nb > 1 ? ` <span class="td-muted">(${c.nb} envois)</span>` : ""}</td><td>${c.notes ? `<span class="td-good">${f(c.notes.note)} / 20</span>` : `<span class="td-bad">à corriger</span>`}</td><td><button class="td-btn td-ghost" data-on="${i}" style="margin:0;padding:6px 10px">Corriger</button></td></tr>`; }).join("")}</tbody></table>
+        out.innerHTML = `<table class="td-t"><thead><tr><th>Séance</th><th>Groupe</th><th>Rapporteur</th><th>Membres</th><th>Reçue</th><th>Note</th><th></th></tr></thead><tbody>${ONLINE.map((c, i) => { const t = new Date(c.updated); return `<tr><td>${esc(c.code)}</td><td><b>${pad(c.g)}</b></td><td>${esc(c.rapporteur)}</td><td>${c.membres.length}</td><td>${t.toLocaleDateString("fr-FR")} ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}${c.nb > 1 ? ` <span class="td-muted">(${c.nb} envois)</span>` : ""}</td><td>${c.notes ? `<span class="td-good">${f(c.notes.note)} / 20</span>` : `<span class="td-bad">à corriger</span>`}</td><td><button class="td-btn td-ghost" data-on="${i}" style="margin:0;padding:6px 10px">Corriger</button> <button class="td-btn td-ghost" data-del="${i}" style="margin:0;padding:6px 10px" title="Supprimer cette copie">Supprimer</button></td></tr>`; }).join("")}</tbody></table>
           <p class="td-muted">${ONLINE.length} copie(s) · ${ONLINE.filter(c => c.notes).length} corrigée(s).</p>`;
+        out.querySelectorAll("[data-del]").forEach(bt => bt.onclick = async () => {
+          const c = ONLINE[+bt.dataset.del];
+          if (!confirm(`Supprimer définitivement la copie du groupe ${pad(c.g)} (séance ${c.code}, rapporteur : ${c.rapporteur || "?"}) ?${c.notes ? "\nSa note enregistrée sera aussi supprimée." : ""}\nCette action est irréversible.`)) return;
+          bt.disabled = true;
+          try {
+            const r = await fetch("/api/td-copies", { method: "DELETE", headers: { "content-type": "application/json", authorization: "Bearer " + tokGet() }, body: JSON.stringify({ id: c.id }) });
+            const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "Erreur " + r.status);
+            if (CUR && CUR.id === c.id) CUR = null;
+            loadOnline();
+          } catch (e) { bt.disabled = false; alert("Suppression impossible : " + (e.message || "connexion")); }
+        });
         out.querySelectorAll("[data-on]").forEach(bt => bt.onclick = () => { const c = ONLINE[+bt.dataset.on]; CUR = c; $("#tPaste").value = c.copie; $("#tParse").click(); const res = $("#tRes"); if (res && res.scrollIntoView) res.scrollIntoView({ block: "start" }); });
       } catch (e) { out.innerHTML = `<div class="td-err">Impossible de charger les copies (${esc(e.message || "connexion")}). Sur claude.ai, cette liste n'est disponible que sur le site public.</div>`; }
     }
