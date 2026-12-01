@@ -181,7 +181,10 @@
 
   async function saveFile(name, text, type) {
     const blob = new Blob(["﻿" + text], { type: type + ";charset=utf-8" });
-    try { const d = window.claude && window.claude.use ? await window.claude.use("downloads") : null; if (d) { await d.save({ filename: name, data: blob }); return; } } catch (e) { return; }
+    /* Sur claude.ai : capacité « downloads ». Sur le site public, elle n'existe pas (cloud.js lève une erreur) : téléchargement classique. */
+    let d = null; try { d = window.claude && window.claude.use ? await window.claude.use("downloads") : null; } catch (e) { d = null; }
+    if (d && d.save) { try { await d.save({ filename: name, data: blob }); } catch (e) {} return; }
+    if (navigator.msSaveOrOpenBlob) { navigator.msSaveOrOpenBlob(blob, name); return; }
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   }
 
@@ -245,6 +248,13 @@
         if (r.status === 401) { const d401 = await r.json().catch(() => ({})); tokSet(""); tokUi(); out.innerHTML = `<div class="td-err"><b>Jeton refusé par le site.</b> ${esc(d401.error && d401.error !== "Accès refusé" ? d401.error : "Vérifiez qu'il s'agit exactement du jeton ADMIN_TOKEN défini dans Cloudflare (sans espace avant ou après), puis collez-le à nouveau.")}</div>`; return; }
         const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || "Erreur " + r.status);
         ONLINE = d.items || [];
+        /* Relevé de notes : reconstruit à partir des notes enregistrées sur le site. */
+        ONLINE.filter(c => c.notes).forEach(c => {
+          for (let i = releve.length - 1; i >= 0; i--) if (releve[i].code === c.code && releve[i].g === c.g) releve.splice(i, 1);
+          const pc = parseCopy(c.copie), noms = pc && pc.mem.length ? pc.mem : c.membres, abs = c.notes.absents || [];
+          noms.forEach(nom => releve.push({ code: c.code, g: c.g, nom, a: c.notes.a, b: c.notes.b, c: c.notes.c, note: abs.includes(nom) ? "ABS" : c.notes.note }));
+        });
+        renderReleve();
         if (!ONLINE.length) { out.innerHTML = `<p class="td-muted">Aucune copie reçue${code ? " pour la séance " + esc(code) : ""}.</p>`; return; }
         const f = n => String(n).replace(".", ",");
         out.innerHTML = `<table class="td-t"><thead><tr><th>Séance</th><th>Groupe</th><th>Rapporteur</th><th>Membres</th><th>Reçue</th><th>Note</th><th></th></tr></thead><tbody>${ONLINE.map((c, i) => { const t = new Date(c.updated); return `<tr><td>${esc(c.code)}</td><td><b>${pad(c.g)}</b></td><td>${esc(c.rapporteur)}</td><td>${c.membres.length}</td><td>${t.toLocaleDateString("fr-FR")} ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}${c.nb > 1 ? ` <span class="td-muted">(${c.nb} envois)</span>` : ""}</td><td>${c.notes ? `<span class="td-good">${f(c.notes.note)} / 20</span>` : `<span class="td-bad">à corriger</span>`}</td><td><button class="td-btn td-ghost" data-on="${i}" style="margin:0;padding:6px 10px">Corriger</button> <button class="td-btn td-ghost" data-del="${i}" style="margin:0;padding:6px 10px" title="Supprimer cette copie">Supprimer</button></td></tr>`; }).join("")}</tbody></table>
@@ -316,10 +326,11 @@
   }
   function renderReleve() {
     const box = $("#tReleve"); if (!releve.length) return;
-    const rows = releve.slice().sort((x, y) => x.g - y.g || x.nom.localeCompare(y.nom, "fr"));
-    box.innerHTML = `<table class="td-t"><thead><tr><th>Groupe</th><th>Étudiant</th><th>A</th><th>B</th><th>C</th><th>Note /20</th></tr></thead><tbody>${rows.map(r => `<tr><td>${pad(r.g)}</td><td>${esc(r.nom)}</td><td>${r.a}</td><td>${r.b}</td><td>${r.c}</td><td><b>${r.note}</b></td></tr>`).join("")}</tbody></table>
+    const rows = releve.slice().sort((x, y) => x.g - y.g || x.code.localeCompare(y.code) || x.nom.localeCompare(y.nom, "fr"));
+    const codes = [...new Set(rows.map(r => r.code))];
+    box.innerHTML = `<table class="td-t"><thead><tr><th>Séance</th><th>Groupe</th><th>Étudiant</th><th>A</th><th>B</th><th>C</th><th>Note /20</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r.code)}</td><td>${pad(r.g)}</td><td>${esc(r.nom)}</td><td>${r.a}</td><td>${r.b}</td><td>${r.c}</td><td><b>${r.note}</b></td></tr>`).join("")}</tbody></table>
       <div class="td-actions"><button class="td-btn" id="tCsv">Exporter le relevé (Excel / CSV)</button></div>`;
-    $("#tCsv").onclick = () => { const f = n => String(n).replace(".", ","); saveFile(`releve-td-ethique-${rows[0].code}.csv`, ["Séance;Groupe;Étudiant;Partie A;Partie B;Partie C;Note /20", ...rows.map(r => [r.code, pad(r.g), '"' + r.nom.replace(/"/g, '""') + '"', f(r.a), f(r.b), f(r.c), f(r.note)].join(";"))].join("\r\n"), "text/csv"); };
+    $("#tCsv").onclick = () => { const f = n => String(n).replace(".", ","); saveFile(`releve-td-ethique-${codes.length === 1 ? codes[0] : new Date().toISOString().slice(0, 10)}.csv`, ["Séance;Groupe;Étudiant;Partie A;Partie B;Partie C;Note /20", ...rows.map(r => [r.code, pad(r.g), '"' + r.nom.replace(/"/g, '""') + '"', f(r.a), f(r.b), f(r.c), f(r.note)].join(";"))].join("\r\n"), "text/csv"); };
   }
 
   window.TDEthique = { mount(box, mode) { if (mode === "enseignant") return renderLogin(box); if (st.v || loadDraft()) return st.done ? renderDone(box) : renderWork(box); renderStart(box); }, variant, parseCopy };
