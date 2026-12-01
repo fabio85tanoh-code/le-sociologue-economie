@@ -1701,7 +1701,8 @@
         "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 18 PowerPoint, actualités du 01/12 (25 items du 25 au 30/11), liens 10/10 et 2/5 (+3 blocages éditeurs), Playwright 9 pages × 2 largeurs sans erreur ni débordement",
         "Qualité : 3 chiffres des actualités conformes à l'AIP (exportations 2025 et ZLECAf, transferts de la diaspora, usine USIFEM d'Odienné)",
         "Rapport réécrit ; data/agents.json inchangé (horaire 08:00 confirmé) ; aucune restauration nécessaire",
-        "Synchronisation du site public : app.js, data/observatoire.json, blog.js, styles.css, data/actualites.json, data/recherche.json, data/auteur.json, data/journal.json, data/rapport.json ; index.html inchangé"
+        "Synchronisation du site public : app.js, data/observatoire.json, blog.js, styles.css, data/actualites.json, data/recherche.json, data/auteur.json, data/journal.json, data/rapport.json ; index.html inchangé",
+        "Site public vérifié après le commit 034c21f : accueil 200, /api/debats OK (1 débat), /api/chat OK"
       ],
       "problemes": [
         "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)",

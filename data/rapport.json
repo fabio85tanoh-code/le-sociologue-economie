@@ -93,7 +93,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Voir l'entrée de journal du Superviseur du 01/12 pour le commit et les contrôles du site public."
+      "resume": "Commit 034c21f poussé sur main (9 fichiers : app.js, blog.js, styles.css, actualites, recherche, auteur, observatoire, journal, rapport ; index.html inchangé). Site public contrôlé après déploiement : accueil 200, /api/debats renvoie {\"items\":[…]} (1 débat), /api/chat répond (définition de l'encastrement), app.js et actualités du jour en ligne."
     }
   ],
   "optimisations": [
