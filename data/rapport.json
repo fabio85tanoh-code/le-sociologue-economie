@@ -1,150 +1,139 @@
 {
- "date": "2026-11-30",
- "titre": "Rapport du Superviseur — 30 novembre 2026 (passage de nuit)",
- "resume": "Quatrième passage du Superviseur ce 30 novembre (déclenché à 22:25 UTC, hors horaire) : tous les agents du jour ont terminé en succès et rien n'a été publié par eux depuis le passage du soir. Seule nouveauté : une maintenance demandée par Fabrice sur le TD Éthique en ligne (td/td-ethique.js : dépôt des copies sur le site et carte « Copies reçues » dans l'espace enseignant) et une nouvelle fonction serveur outils/cloudflare/td-copies.js. Les contrôles techniques sont au vert (JSON, JavaScript, 18 cours / 18 PowerPoint / 42 graphiques, 10 pages × 2 largeurs sans erreur ni débordement). Le correctif td/td-ethique.js et le fichier outils/cloudflare/td-copies.js sont synchronisés sur le site public, mais la fonction n'est PAS déployée dans functions/api/ : la consigne du Superviseur lui interdit de toucher à functions/ ; tant que Fabrice ne l'a pas fait ou autorisé, les groupes verront « copie non enregistrée sur le site, envoyez-la par e-mail » (l'envoi par e-mail reste fonctionnel).",
- "controles": [
-  {
-   "nom": "Agents (list_triggers)",
-   "ok": true,
-   "detail": "Recherche, Débats, Profil, Interface, Savoirs, Promotion Facebook, Promotion et Cours : dernier passage du 30/11 en SUCCEEDED, chacun avec une entrée de journal ; aucune tâche bloquée « en cours »."
+  "date": "2026-12-01",
+  "titre": "Rapport du Superviseur — 1er décembre 2026",
+  "resume": "Le site progresse : le catalogue Recherche passe de 241 à 254 articles en libre accès (13 ajouts 2025-2026), les actualités défilantes ont été renouvelées avant 07:45 (6 nouveautés, 25 items du 25/11 au 30/11) et l'Agent Interface a ajouté sur l'accueil une visualisation animée « L'actualité en thèmes ». Tous les agents de la nuit et ceux passés après le Superviseur hier (Savoirs, Promotion Facebook, Promotion, Cours) ont terminé en succès et ont écrit au journal. Les contrôles techniques sont au vert : JSON valides, aucune erreur JavaScript, 18 cours et 18 PowerPoint, aucun débordement sur mobile. Aucune restauration n'a été nécessaire ; le site public a été synchronisé (app.js et data/observatoire.json publiés à 08:07 UTC par une session non journalisée, contrôlés sains ; blog.js, styles.css, actualités, recherche, profil, journal, rapport). Aucun débat en attente : 0 envoi cette nuit, 1 débat publié.",
+  "controles": [
+    {
+      "nom": "Publication non journalisée pendant le contrôle",
+      "ok": true,
+      "detail": "À 08:07 UTC, une autre session a publié app.js (carte de l'Observatoire : titre qui suit l'indicateur choisi, note sous la source, échelle corrigée) et data/observatoire.json (maj 2026-12-01, nouveaux indicateurs par district), sans entrée de journal. Fichiers relus et testés : node --check OK, Playwright sans erreur ; intégrés à la synchronisation. app.js n'appartient à aucun agent programmé : à confirmer par Fabrice s'il s'agit de sa session de maintenance."
+    },
+    {
+      "nom": "Statut des agents (list_triggers)",
+      "ok": true,
+      "detail": "Recherche (03:18-03:23), Débats (04:21-04:22), Profil (05:09-05:10), Interface (06:23-06:29) le 01/12 ; Savoirs (08:08-10:41), Promotion Facebook (08:43-08:45), Promotion (09:44-09:53), Cours (10:37-10:39) le 30/11 : tous SUCCEEDED, chacun avec une entrée de journal ; aucune tâche bloquée."
+    },
+    {
+      "nom": "JSON",
+      "ok": true,
+      "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
+    },
+    {
+      "nom": "JavaScript",
+      "ok": true,
+      "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
+    },
+    {
+      "nom": "Cours et PowerPoint",
+      "ok": true,
+      "detail": "18 cours (le nombre réel dépasse les 16 de la consigne), 18 data/ppt/<id>.json ; graphiques : labels et valeurs de même longueur, source et url présentes ; aucune mention de code UE/ECUE, d'enseignant ou d'université (seules occurrences : « UEMOA »)."
+    },
+    {
+      "nom": "Actualités",
+      "ok": true,
+      "detail": "data/actualites.json mis à jour le 01/12 à 06:45 UTC ; 25 items datés du 25/11 au 30/11/2026 (< 90 jours) ; 10 indicateurs."
+    },
+    {
+      "nom": "Liens Recherche (échantillon de 10)",
+      "ok": true,
+      "detail": "10/10 répondent 200 (HAL, OpenEdition, SAJEMS, Ziglôbitha, DOI Akofena), dont 3 parmi les ajouts du jour."
+    },
+    {
+      "nom": "Liens Profil (échantillon de 5)",
+      "ok": true,
+      "detail": "2/5 en 200 (PMC, OSF) ; 3 blocages éditeurs aux robots (ACM 403, Oxford Academic 403, SPIE délai dépassé), pas de lien mort avéré."
+    },
+    {
+      "nom": "Affichage Playwright",
+      "ok": true,
+      "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement horizontal."
+    },
+    {
+      "nom": "Qualité éditoriale (3 chiffres)",
+      "ok": true,
+      "detail": "Conformes à la source AIP : exportations 2025 de 17 016,41 Mds FCFA dont 15,7 % vers l'Afrique et 56,9 % vers l'Europe (ZLECAf) ; transferts de la diaspora 1 007 Mds FCFA en 2025 et note BCEAO du 13/03/2026 ; usine USIFEM d'Odienné (15 t/jour, plus de 120 emplois directs, 9 unités opérationnelles sur 12)."
+    },
+    {
+      "nom": "index.html",
+      "ok": true,
+      "detail": "Document intérieur de l'artifact identique au index.html du dépôt (hors bloc SEO, contenu seo-static et cloud.js) : non modifié."
+    }
+  ],
+  "taches": [
+    {
+      "agent": "recherche",
+      "statut": "ok",
+      "resume": "13 articles réels ajoutés (254 au total, 16 à 18 par thème), 11 nouveaux PDF vérifiés, 56 liens existants recontrôlés."
+    },
+    {
+      "agent": "debats",
+      "statut": "ok",
+      "resume": "0 envoi examiné ; 1 débat publié dans l'artifact comme sur le site public."
+    },
+    {
+      "agent": "profil",
+      "statut": "ok",
+      "resume": "Aucune nouvelle publication ; Google Scholar : 493 citations, h-index 12, i10 15 ; 30 publications."
+    },
+    {
+      "agent": "interface",
+      "statut": "ok",
+      "resume": "Actualités publiées avant 07:45 (6 nouveautés) ; nouvelle section animée « L'actualité en thèmes » sur l'accueil (blog.js, styles.css), testée sans erreur."
+    },
+    {
+      "agent": "savoirs",
+      "statut": "ok",
+      "resume": "30/11 : 13 questions (219 au total, 5 parcours ouverts), leçon p01/m2, 2 concepts de glossaire (25 entrées)."
+    },
+    {
+      "agent": "cours",
+      "statut": "ok",
+      "resume": "30/11 : Sociologie du travail et RSE densifiés (14 diapositives chacun), PowerPoint régénérés."
+    },
+    {
+      "agent": "synchronisation",
+      "statut": "ok",
+      "resume": "Voir l'entrée de journal du Superviseur du 01/12 pour le commit et les contrôles du site public."
+    }
+  ],
+  "optimisations": [
+    "1. Quota : quatre passages du Superviseur le 30/11 et des agents longs (Savoirs 2 h 30) ; alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine), comme prévu par le rappel du 19/12.",
+    "2. Mettre à jour la consigne du Superviseur : 18 cours et 18 PowerPoint au lieu de 16, et autoriser explicitement la copie de outils/cloudflare/*.js vers functions/api/ quand Fabrice le demande.",
+    "3. Profil : remplacer les liens DOI bloqués aux robots (ACM, Oxford Academic, SPIE) par des versions libres (OSF, PMC, HAL) quand elles existent, pour la visibilité Google Scholar.",
+    "4. Taux d'informalité ANStat 2025 (82,4 %) toujours sans document méthodologique consultable : l'Agent Cours et l'Agent Interface devraient citer la source primaire dès sa publication.",
+    "5. Débats : aucune contribution depuis le 21/11 ; relayer l'appel à contributions dans les brouillons de l'Agent Promotion et sur la page Facebook."
+  ],
+  "indicateurs": {
+    "cours": 18,
+    "articles_recherche": 254,
+    "publications_auteur": 30,
+    "debats_publies": "1 (artifact : 1)",
+    "actualites": 25,
+    "episodes_podcast": 7,
+    "parcours_ouverts": 5,
+    "questions_formations": 219
   },
-  {
-   "nom": "JSON",
-   "ok": true,
-   "detail": "32 fichiers data/ valides."
-  },
-  {
-   "nom": "JavaScript",
-   "ok": true,
-   "detail": "node --check OK : app.js, blog.js, formations.js, cloud.js, td/td-ethique.js, td/td-ethique-data.js, outils/cloudflare/td-copies.js (module)."
-  },
-  {
-   "nom": "Cours et PowerPoint",
-   "ok": true,
-   "detail": "18 cours, 18 data/ppt/<id>.json, 42 graphiques cohérents (labels/valeurs, source et url) ; aucune mention de code UE/ECUE, d'enseignant ou d'université."
-  },
-  {
-   "nom": "Actualités",
-   "ok": true,
-   "detail": "Mises à jour le 30/11 à 06:45 UTC ; 25 items du 25 au 29/11/2026 (moins de 90 jours)."
-  },
-  {
-   "nom": "Liens recherche (10)",
-   "ok": true,
-   "detail": "10/10 accessibles (2 PDF HAL refusent la requête HEAD mais répondent en GET et sont confirmés en libre accès par l'API HAL)."
-  },
-  {
-   "nom": "Liens auteur (5)",
-   "ok": true,
-   "detail": "3/5 OK ; 2 blocages éditeurs (Zenodo 403, SPIE sans réponse au robot), pas de lien mort avéré."
-  },
-  {
-   "nom": "Affichage Playwright",
-   "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations, #td-ethique en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement."
-  },
-  {
-   "nom": "Qualité éditoriale (3 chiffres)",
-   "ok": true,
-   "detail": "Salariat 29,0 % et emploi vulnérable 69,4 % en 2025 (cours Sociologie du travail) conformes à l'API Banque mondiale ; eau potable Sud-Comoé (31,5 + 5,17 Mds FCFA, projet d'Aboisso 7,556 Mds réalisé à 57 %) conforme à l'AIP du 27/11/2026."
-  },
-  {
-   "nom": "Fonction td-copies",
-   "ok": false,
-   "detail": "outils/cloudflare/td-copies.js (dépendances lib/api.js et lib/mail.js présentes) attend d'être copiée dans functions/api/td-copies.js : action réservée à Fabrice ou à une consigne explicite modifiant la tâche du Superviseur."
+  "empreintes": {
+    "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
+    "blog.js": "f7d5b5131ec5a000890338373aa7184ebcaa5bf58b2e68b448d9c39ffa9e64da",
+    "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
+    "styles.css": "d8f469abce97a36dce77b8d9deb9deb3d184ac56aefec4c8773b02494d952dd0",
+    "td/td-ethique.js": "e270ce7d573339168b2e241e64bce1fbc38bf0958adadc45cab6ed82c4222c96",
+    "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
+    "td/td.css": "50fe2d25509d123727319574c12a7b27f7bce1a39a525f509cf78cd12b1045f4",
+    "data/actualites.json": "69a411634aa6eaab19e6c872a592ac2510b376873ecd403ec72c186d228848e5",
+    "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946",
+    "data/auteur.json": "04486745bb0e5161344034d45a375f67bb2cd428d3dc83c641543ba7e72012be",
+    "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
+    "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
+    "data/content.json": "8d1b1f7e2046ca827701be9fac618c5dd70da3411cc04869a4703d348ff6c091",
+    "data/courses.json": "67147760cee147dbdbca16efcd333d975ca4ef4ec9935b4df3073d60a708dcba",
+    "data/formations.json": "88b791a74ba30f12186cd6a94d43420eb23f4086e61a9b2b1097c558cc2f113d",
+    "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
+    "data/podcast.json": "f9aa854eedbe5b76ee3c2b875ede2ccd87f48ed616db2f05eb7701a157b6807a",
+    "data/promotion.json": "19c94ea24ade335f23a71f6d71ec668f001960f8ec64f38d38f8d698f1fe55df",
+    "data/recherche.json": "25ff26b159e20271769f82b1cfbc3594d0060711f23330fd5666dcc801d96aaf",
+    "podcast.xml": "dfd7afdb7d8cba5a1508bbda2b164f480add7f86e1da508ff6e52e9dd7b4bb01",
+    "index.html (document intérieur)": "9438c8888adf2fd2e886c60eaac8d623db896163f662d0c681c037ef66663d19"
   }
- ],
- "taches": [
-  {
-   "agent": "recherche",
-   "statut": "ok",
-   "resume": "10 articles ajoutés, catalogue à 241 ; 57 PDF recontrôlés."
-  },
-  {
-   "agent": "debats",
-   "statut": "ok",
-   "resume": "0 envoi à examiner ; contrôle hebdomadaire du débat publié, aucun retrait."
-  },
-  {
-   "agent": "profil",
-   "statut": "ok",
-   "resume": "Aucune nouvelle publication ; 492 citations, h-index 12 (Google Scholar)."
-  },
-  {
-   "agent": "interface",
-   "statut": "ok",
-   "resume": "5 actualités ajoutées avant 07:45 ; barre de progression de lecture et bouton de retour en haut."
-  },
-  {
-   "agent": "savoirs",
-   "statut": "ok",
-   "resume": "13 questions, leçon p01/m2, 2 concepts (Confiance, Care) ; 5 parcours ouverts, 219 questions. Passage de 2 h 30."
-  },
-  {
-   "agent": "cours",
-   "statut": "ok",
-   "resume": "Sociologie du travail et RSE densifiés (14 diapositives, PowerPoint régénérés)."
-  },
-  {
-   "agent": "synchronisation",
-   "statut": "alerte",
-   "resume": "td/td-ethique.js, outils/cloudflare/td-copies.js, data/journal.json, data/rapport.json synchronisés ; fonction td-copies non déployée dans functions/api/ (en attente de Fabrice). Contrôle du site public : voir journal."
-  }
- ],
- "optimisations": [
-  "Priorité 1 — TD Éthique : déployer outils/cloudflare/td-copies.js en functions/api/td-copies.js (Fabrice, ou autoriser explicitement le Superviseur en modifiant sa consigne) avant la prochaine séance, sinon chaque groupe recevra un message d'échec de dépôt.",
-  "Priorité 2 — Limiter les passages supplémentaires du Superviseur (4 le 30/11) pour préserver le quota d'utilisation ; une maintenance ponctuelle peut se limiter à la synchronisation.",
-  "Priorité 3 — Agent Savoirs : plafonner son passage à environ 60 minutes (2 h 30 le 30/11).",
-  "Priorité 4 — Agent Profil : interroger HAL sous « Fabrice Oswald Tanoh » pour retrouver la thèse.",
-  "Priorité 5 — data/auteur.json : préférer le DOI ou une version OSF aux liens Zenodo et SPIE bloquant les robots."
- ],
- "indicateurs": {
-  "cours": 18,
-  "articles_recherche": 241,
-  "publications_auteur": 30,
-  "debats_publies": "1 (artifact : 1)",
-  "actualites": 25,
-  "episodes_podcast": 7,
-  "parcours_ouverts": 5
- },
- "empreintes": {
-  "app.js": "c67c172b4ae929f8e6c69816c901f277d287c8967a1150a53f230564bba8a2ca",
-  "blog.js": "fe71eb00935b5a8039228e0c38287f56db20ec0935c37102d5387463611e8438",
-  "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "e552617db65bb739e5a4ba05c08d7461033bae3768ff0f066298ec48904e1ae0",
-  "td/td-ethique-data.js": "0c2916060b2ab38416326eea818c5289346ca1c8ad44a4411fd637051f68e6eb",
-  "td/td-ethique.js": "44ab1ede746c0330a60639ba662dd6947a5a2c50dfeefccf8d5cc62ca976e5e6",
-  "td/td.css": "78a4bfd907973bf7192ca18f34a2360bd93cd41526da9e7802d2d95d07756eee",
-  "outils/cloudflare/td-copies.js": "ca6d18cf4d1fd31b056bd89965d98fbb6eb8eee6d5e919a04f0787bd73d07da6",
-  "outils/cloudflare/certificats.js": "b12344eaf1db25dcbfc12ad83fbc218fbd6259e69dec5c99ed5cbe32e5c8d21a",
-  "data/actualites.json": "32f935577daffce261830ef30d65c01dc44d3d418d4711af037b7491558fe2e5",
-  "data/auteur.json": "bb7ec794be7f379dc30ab98921491ab78272a68281160e8543cdbf5f1e24743a",
-  "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
-  "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
-  "data/content.json": "8d1b1f7e2046ca827701be9fac618c5dd70da3411cc04869a4703d348ff6c091",
-  "data/courses.json": "67147760cee147dbdbca16efcd333d975ca4ef4ec9935b4df3073d60a708dcba",
-  "data/formations.json": "88b791a74ba30f12186cd6a94d43420eb23f4086e61a9b2b1097c558cc2f113d",
-  "data/observatoire.json": "6c5fe15e1e4b4337b4782bddc17e555980aea0f7513ba2c6efb37793e32490a2",
-  "data/podcast.json": "f9aa854eedbe5b76ee3c2b875ede2ccd87f48ed616db2f05eb7701a157b6807a",
-  "data/promotion.json": "19c94ea24ade335f23a71f6d71ec668f001960f8ec64f38d38f8d698f1fe55df",
-  "data/recherche.json": "d4a3ffbb2c4c04a94b70fc84fcf1278003adb25ee41e205ee41353f7a79e6045",
-  "data/ppt/approche-socioeconomique-du-monde-rural.json": "11e4109ca5f77c4b53049e26186091dbda0cb86558a11038d700771837c4debd",
-  "data/ppt/construction-d-un-echantillon-quantitatif.json": "d9d9f15c5dbc88d9b7c2f1e8430cfc3590eba635ef52f840faf5093caf0be116",
-  "data/ppt/culture-entrepreneuriale-et-developpement-personnel.json": "ed35182e8676afeb7525d36c6f24630d07655c3adf3301b7f55575b8d8b608ea",
-  "data/ppt/defis-globaux-en-agroeconomie.json": "f2bf44b6030b843cbd27021a6ca7b14affea660400ff46f22fab583679dbe345",
-  "data/ppt/economie-de-l-environnement.json": "cceec98c311a20640aeec2a0daf343e5ba9098c52eca4e3edc82f0f2aadaab72",
-  "data/ppt/economie-du-savoir.json": "c3825c79f25f1e9206bf762be3c60473532f717e38bf28d3aa96e544ec80ec7c",
-  "data/ppt/equite-vulnerabilite-et-developpement.json": "b340fe1ad37cd951cc1dcbba5716a999655ae561c0bec6cf0155360dcb9be9c2",
-  "data/ppt/ethique-de-la-recherche.json": "e53ea3d8ded765c42e7af4ba22c1d7d5ecdd4f75476109e882d03378a257c1c8",
-  "data/ppt/etude-de-marche.json": "86fabb0c774512915f03de8eb43316957efb549146fb812ba372caa39d9e6eb6",
-  "data/ppt/organisation-cooperative-et-opa.json": "c619005c60bd44a5c061e096ea435f27b6f46db375cce8e7a6681ad2af1d22b7",
-  "data/ppt/organisations-pauvrete-et-conflits.json": "d857ff26dfff17e91b51c25d3eeb76632543bb821b1212096919eda22b3f3b0e",
-  "data/ppt/paradigmes-de-l-entrepreneuriat-et-des-pme.json": "51fd2c963133cd051cc306f3019685ab190c976d63eb558e08f81320aed8bbf9",
-  "data/ppt/responsabilite-sociale-des-entreprises.json": "0fc13c1c33abda184e3bf8d08ddb610f2934ecd9593369235bdb6116246ee6eb",
-  "data/ppt/socio-anthropologie-du-developpement.json": "b4b56cfea99c0c2377d78f3f72f3d6ef4e10c500292aa0f3db8cccc0dc52f61d",
-  "data/ppt/sociologie-du-travail.json": "cb0124fd3cb4fa0f8a537a1733d7355d4ce7243eee57eecdd01e8cdd5ee86959",
-  "data/ppt/sociologie-et-anthropologie-economique.json": "ad481162ffdd17d2fd2704ecac418ebd230048cc0b618a970e183c7a95444155",
-  "data/ppt/theorie-du-capital-humain-et-social.json": "fb70f67bfb0bec6622dc16200a8a7d3413d3e7fb222e92edb3013d3f47da9f5e",
-  "data/ppt/theories-de-l-economie-sociale.json": "0f92754f235e47027f35fb0203768c398fa77e796ab72ade3282755a1c6062f8"
- }
 }

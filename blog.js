@@ -586,3 +586,42 @@ AFTER.podcast = (arg) => {
   });
   req();
 })();
+
+/* ---------- ACCUEIL : « L'actualité en thèmes » — barres animées tirées de data/actualites.json (Agent Interface, 01/12/2026) ----------
+   Compte les brèves du bandeau (90 derniers jours) par thème ; chaque barre se déplie (<details>) pour lister les brèves et leurs sources.
+   Placée après « Tendances longues » (ou « Le pouls »). Animation des barres à l'apparition, désactivée si l'utilisateur réduit les animations. */
+(function () {
+  const LAB = { politiques: "Politiques publiques", agriculture: "Agriculture et filières", genre: "Genre", numerique: "Numérique", finance: "Finance et inclusion", emploi: "Emploi", entrepreneuriat: "Entrepreneuriat", "programmes sociaux": "Programmes sociaux", regional: "Intégration régionale", industrie: "Industrie", foncier: "Foncier", informel: "Économie informelle", education: "Éducation et formation", prix: "Prix", sante: "Santé" };
+  const lab = t => LAB[t] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "Divers");
+  const fdate = d => String(d || "").split("-").reverse().join("/");
+  function themeBlock() {
+    const all = ((ACTU || {}).items || []); if (!all.length) return "";
+    const lim = Date.now() - 90 * 864e5;
+    const items = all.filter(i => { const t = Date.parse(i.date); return !isNaN(t) && t >= lim; });
+    if (items.length < 3) return "";
+    const G = {}; items.forEach(i => { const k = String(i.theme || "divers").toLowerCase(); (G[k] = G[k] || []).push(i); });
+    const rows = Object.entries(G).sort((a, b) => b[1].length - a[1].length || lab(a[0]).localeCompare(lab(b[0]), "fr"));
+    const max = rows[0][1].length;
+    const html = rows.map(([k, L], n) => {
+      L.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      const pct = Math.round(100 * L.length / items.length);
+      return `<details class="th-r" style="--d:${n * 60}ms"><summary><span class="th-l">${esc(lab(k))}</span><span class="th-b" aria-hidden="true"><i style="--w:${(100 * L.length / max).toFixed(1)}%"></i></span><span class="th-n">${L.length}<small> brève${L.length > 1 ? "s" : ""} · ${pct} %</small></span></summary>
+        <ul>${L.map(i => `<li><time datetime="${esc(i.date)}">${esc(fdate(i.date))}</time> <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titre)}</a> <small>(${esc(i.source || "")})</small></li>`).join("")}</ul></details>`;
+    }).join("");
+    const d0 = items.map(i => i.date).sort()[0], d1 = items.map(i => i.date).sort().slice(-1)[0];
+    return `<section class="s themes" aria-labelledby="thH"><div class="wrap"><div class="sh"><div><div class="kicker">Lecture sociologique de l'actualité</div><h2 id="thH">L'actualité en thèmes</h2><p>De quoi parle l'actualité économique ivoirienne ? Répartition des ${items.length} brèves du bandeau par thème, du ${esc(fdate(d0))} au ${esc(fdate(d1))}. Touchez un thème pour lire les brèves et leurs sources.</p></div><a href="#observatoire">L'observatoire →</a></div>
+      <div class="th-list">${html}</div><p class="th-note">Source : brèves du bandeau d'actualités, rédigées à partir de sources publiques citées (AIP, KOACI, APA…), mises à jour chaque jour. Un thème très présent indique l'agenda médiatique et institutionnel, pas forcément l'importance sociale d'un enjeu.</p></div></section>`;
+  }
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); let b = ""; try { b = themeBlock(); } catch (e) { b = ""; } if (!b) return h;
+    for (const re of [/(<section class="s trend[\s\S]*?<\/section>)/, /(<section class="s pulse[\s\S]*?<\/section>)/, /(<section class="hero[\s\S]*?<\/section>)/]) if (re.test(h)) return h.replace(re, "$1" + b);
+    return h + b; };
+  const accA = AFTER.accueil;
+  AFTER.accueil = (a) => { accA(a);
+    const box = $(".th-list"); if (!box) return;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !("IntersectionObserver" in window)) { box.classList.add("in"); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { box.classList.add("in"); io.disconnect(); } }), { threshold: .2 });
+    io.observe(box);
+  };
+})();

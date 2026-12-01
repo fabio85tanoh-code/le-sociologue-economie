@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-17",
+ "maj": "2026-12-01",
  "series": [
   {
    "id": "pib-croissance",
@@ -384,7 +384,200 @@
    "Zanzan": 1344866
   },
   "note": "La somme des 14 districts fait exactement 29 389 150, le total officiel du RGPH 2021. Abidjan pèse 21,5 % de la population, ce que confirme Abidjan.net. Ces chiffres viennent d'un site de compilation, pas directement d'un rapport de l'INS : à recouper avec le rapport RGPH 2021 de l'INS (ins.ci).",
-  "autres_indicateurs": []
+  "autres_indicateurs": [
+   {
+    "indicateur": "Électricité — Ménages ayant l'électricité",
+    "unite": "% des ménages",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur HC_ELEC_H_ELC",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=HC_ELEC_H_ELC&f=html",
+    "note": "Part des ménages qui déclarent avoir l'électricité dans leur logement. Moyenne nationale : 73,5 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 92.5,
+     "Bas-Sassandra": 62.2,
+     "Comoé": 81.6,
+     "Denguélé": 76.8,
+     "Gôh-Djiboua": 81.2,
+     "Lacs": 75.8,
+     "Lagunes": 72.6,
+     "Montagnes": 57.1,
+     "Sassandra-Marahoué": 56.9,
+     "Savanes": 60.8,
+     "Vallée du Bandama": 76.3,
+     "Woroba": 47.4,
+     "Yamoussoukro": 89.5,
+     "Zanzan": 60.6
+    }
+   },
+   {
+    "indicateur": "Téléphone — Ménages possédant un téléphone portable",
+    "unite": "% des ménages",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur HC_HEFF_H_MPH",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=HC_HEFF_H_MPH&f=html",
+    "note": "Part des ménages dont au moins un membre possède un téléphone portable. L'équipement est presque général : les écarts entre districts sont faibles. Moyenne nationale : 94,1 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 96.5,
+     "Bas-Sassandra": 94.7,
+     "Comoé": 94.7,
+     "Denguélé": 91.1,
+     "Gôh-Djiboua": 96.1,
+     "Lacs": 92.8,
+     "Lagunes": 94.2,
+     "Montagnes": 92.6,
+     "Sassandra-Marahoué": 94.4,
+     "Savanes": 90.3,
+     "Vallée du Bandama": 93,
+     "Woroba": 94.3,
+     "Yamoussoukro": 97.4,
+     "Zanzan": 85.9
+    }
+   },
+   {
+    "indicateur": "Téléphone — Femmes de 15-49 ans possédant un téléphone portable",
+    "unite": "% des femmes de 15-49 ans",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur CO_MOBB_W_MOB",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=CO_MOBB_W_MOB&f=html",
+    "note": "Possession personnelle d'un téléphone portable par les femmes : un indicateur plus discriminant que l'équipement du ménage, utile pour l'inclusion financière numérique. Moyenne nationale : 78,2 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 87,
+     "Bas-Sassandra": 78.3,
+     "Comoé": 85.4,
+     "Denguélé": 63.4,
+     "Gôh-Djiboua": 84.2,
+     "Lacs": 76.2,
+     "Lagunes": 75.1,
+     "Montagnes": 70.5,
+     "Sassandra-Marahoué": 74.1,
+     "Savanes": 68,
+     "Vallée du Bandama": 77,
+     "Woroba": 66.7,
+     "Yamoussoukro": 89.7,
+     "Zanzan": 61.3
+    }
+   },
+   {
+    "indicateur": "Éducation — Femmes de 15-49 ans alphabétisées",
+    "unite": "% des femmes de 15-49 ans",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur ED_LITR_W_LIT",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=ED_LITR_W_LIT&f=html",
+    "note": "Femmes ayant atteint le secondaire ou capables de lire tout ou partie d'une phrase lors de l'entretien. Moyenne nationale : 44,6 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 61.7,
+     "Bas-Sassandra": 39,
+     "Comoé": 47.9,
+     "Denguélé": 21.5,
+     "Gôh-Djiboua": 43.7,
+     "Lacs": 49.7,
+     "Lagunes": 46.5,
+     "Montagnes": 31.7,
+     "Sassandra-Marahoué": 32.9,
+     "Savanes": 27.1,
+     "Vallée du Bandama": 47.7,
+     "Woroba": 19.3,
+     "Yamoussoukro": 61.7,
+     "Zanzan": 30.4
+    }
+   },
+   {
+    "indicateur": "Éducation — Hommes de 15-49 ans alphabétisés",
+    "unite": "% des hommes de 15-49 ans",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur ED_LITR_M_LIT",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=ED_LITR_M_LIT&f=html",
+    "note": "Hommes ayant atteint le secondaire ou capables de lire tout ou partie d'une phrase lors de l'entretien. Moyenne nationale : 64,6 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 83.1,
+     "Bas-Sassandra": 58.1,
+     "Comoé": 68.4,
+     "Denguélé": 48.8,
+     "Gôh-Djiboua": 61.7,
+     "Lacs": 66.7,
+     "Lagunes": 66.3,
+     "Montagnes": 56.2,
+     "Sassandra-Marahoué": 60.4,
+     "Savanes": 35,
+     "Vallée du Bandama": 56.1,
+     "Woroba": 37.1,
+     "Yamoussoukro": 70.6,
+     "Zanzan": 55.8
+    }
+   },
+   {
+    "indicateur": "Santé — Accouchements dans un établissement de santé",
+    "unite": "% des naissances des 5 dernières années",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur RH_DELP_C_DHF",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=RH_DELP_C_DHF&f=html",
+    "note": "Part des naissances vivantes des cinq années précédant l'enquête qui ont eu lieu dans un établissement de santé. Moyenne nationale : 80,9 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 94.5,
+     "Bas-Sassandra": 79.1,
+     "Comoé": 93.9,
+     "Denguélé": 63.4,
+     "Gôh-Djiboua": 81.8,
+     "Lacs": 76.1,
+     "Lagunes": 81.6,
+     "Montagnes": 69.2,
+     "Sassandra-Marahoué": 72.6,
+     "Savanes": 82.9,
+     "Vallée du Bandama": 86.1,
+     "Woroba": 60.3,
+     "Yamoussoukro": 85.6,
+     "Zanzan": 78.5
+    }
+   },
+   {
+    "indicateur": "Santé — Retard de croissance des enfants de moins de 5 ans",
+    "unite": "% des enfants de moins de 5 ans",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur CN_NUTS_C_HA2",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=CN_NUTS_C_HA2&f=html",
+    "note": "Enfants dont la taille pour l'âge est inférieure à -2 écarts-types de la norme OMS (malnutrition chronique). Attention : ici, une couleur foncée signale une situation plus défavorable. Moyenne nationale : 23,4 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 13.3,
+     "Bas-Sassandra": 20.3,
+     "Comoé": 13.8,
+     "Denguélé": 28.8,
+     "Gôh-Djiboua": 25.8,
+     "Lacs": 24.2,
+     "Lagunes": 18.5,
+     "Montagnes": 30.2,
+     "Sassandra-Marahoué": 29,
+     "Savanes": 28.4,
+     "Vallée du Bandama": 23.2,
+     "Woroba": 30.4,
+     "Yamoussoukro": 15.8,
+     "Zanzan": 30.5
+    }
+   },
+   {
+    "indicateur": "Niveau de vie — Population appartenant aux 20 % de ménages les plus aisés",
+    "unite": "% de la population",
+    "annee": 2021,
+    "source": "INS et ICF, Enquête démographique et de santé de Côte d'Ivoire 2021 (EDS-CI 2021), données du DHS Program (API STATcompiler, consultée le 01/12/2026) — indicateur HC_WIXQ_P_HGH",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?surveyIds=CI2021DHS&breakdown=subnational&indicatorIds=HC_WIXQ_P_HGH&f=html",
+    "note": "Indicateur indirect de l'activité économique : part de la population classée dans le quintile le plus riche de l'indice de richesse national (biens du ménage, logement, accès aux services). Il n'existe pas de PIB officiel publié par district : cet indice mesure le patrimoine des ménages, pas la production. Moyenne nationale : 20 %. Ce sont des estimations par sondage : les petits écarts entre districts ne sont pas forcément significatifs.",
+    "valeurs": {
+     "Abidjan": 55.4,
+     "Bas-Sassandra": 6.8,
+     "Comoé": 17.5,
+     "Denguélé": 7.1,
+     "Gôh-Djiboua": 9.9,
+     "Lacs": 7,
+     "Lagunes": 11.8,
+     "Montagnes": 2.7,
+     "Sassandra-Marahoué": 7.3,
+     "Savanes": 9.7,
+     "Vallée du Bandama": 15.1,
+     "Woroba": 4.3,
+     "Yamoussoukro": 29.1,
+     "Zanzan": 6.3
+    }
+   }
+  ]
  },
  "data_stories": [
   {
