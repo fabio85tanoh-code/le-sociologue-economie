@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "seuil": 80,
  "regles": {
   "quiz_module": {
@@ -186,6 +186,32 @@
        "bonne": 1,
        "explication": "Les substantivistes (Polanyi, puis Sahlins) définissent l'économie par la subsistance et ses institutions, et non par le seul calcul de maximisation.",
        "source": "Cours « Sociologie et anthropologie économique »"
+      },
+      {
+       "id": "p01m1-q01",
+       "q": "Une couturière de Treichville travaille à son compte à domicile ; son activité n'est ni immatriculée ni dotée d'une comptabilité. Selon la définition de la 15e Conférence internationale des statisticiens du travail (1993), son unité de production relève :",
+       "options": [
+        "du secteur formel, puisqu'elle vend des biens sur un marché",
+        "du secteur informel, car c'est une entreprise individuelle non constituée en société et non enregistrée",
+        "de la production domestique non marchande, puisqu'elle travaille à domicile",
+        "du chômage déguisé, faute de contrat de travail"
+       ],
+       "bonne": 1,
+       "explication": "La 15e CIST (BIT, 1993) définit le secteur informel à partir de l'unité de production : entreprises individuelles non constituées en société, non enregistrées ou sans comptabilité complète. Le travail à domicile marchand n'en sort pas.",
+       "source": "BIT (1993), Résolution concernant les statistiques de l'emploi dans le secteur informel, 15e CIST"
+      },
+      {
+       "id": "p01m1-q02",
+       "q": "Selon le rapport de l'OIT « Women and Men in the Informal Economy: A Statistical Picture » (3e édition, 2018), quelle part de l'emploi est informelle en Afrique ?",
+       "options": [
+        "45,2 %",
+        "61 %",
+        "72,5 %",
+        "85,8 %"
+       ],
+       "bonne": 3,
+       "explication": "L'OIT (2018) estime que 85,8 % de l'emploi est informel en Afrique ; à l'échelle mondiale, plus de 60 % des personnes en emploi, soit environ 2 milliards, travaillent dans l'économie informelle.",
+       "source": "OIT (2018), Women and Men in the Informal Economy: A Statistical Picture, 3e éd. ; communiqué OIT du 30/04/2018"
       }
      ],
      "lecon": {
@@ -668,7 +694,72 @@
        "explication": "Meagher (2010) montre que les réseaux identitaires structurent l'économie informelle d'Aba, mais que, sous l'effet de la libéralisation et des pressions politiques, ils peuvent se fragmenter au lieu de soutenir le développement.",
        "source": "Meagher (2010), Identity Economics: Social Networks and the Informal Economy in Nigeria, James Currey"
       }
-     ]
+     ],
+     "lecon": {
+      "sections": [
+       {
+        "titre": "Des règles derrière l'apparent désordre",
+        "texte": "Vu de loin, le marché d'Adjamé ou une gare routière de Yopougon donnent une impression de désordre. Vus de près, ils sont saturés de règles. Qui peut s'installer à tel endroit ? Combien faut-il verser, et à qui, pour occuper une place ? Comment règle-t-on un litige entre deux vendeuses ou entre un chauffeur et un client ? L'informalité ne désigne pas l'absence de normes, mais le fait que ces normes ne sont pas, ou pas seulement, celles du droit écrit. Jean-Pierre Olivier de Sardan propose de parler de « normes pratiques » : des règles non officielles, rarement formulées, qui organisent effectivement les comportements et s'écartent plus ou moins des normes officielles. Keith Hart, dès 1973, montrait que les activités « informelles » d'Accra reposaient sur des savoir-faire, des clientèles et des arrangements stables. Étudier l'informel comme organisation, c'est donc décrire ces règles, repérer qui les édicte, qui les fait respecter et qui en tire profit, plutôt que de le définir seulement par ce qui lui manque : l'enregistrement, la comptabilité ou la protection sociale."
+       },
+       {
+        "titre": "Hiérarchies, apprentissage et dépendances",
+        "texte": "L'économie informelle est hiérarchisée. Dans un garage de mécanique, un atelier de couture ou un salon de coiffure, on distingue le patron, les ouvriers confirmés, les apprentis et parfois les aides familiaux. L'apprentissage dit « traditionnel » ou informel en est une institution centrale : le jeune apprend le métier sur le tas, souvent pendant plusieurs années, en échange d'un travail peu ou pas rémunéré, et parfois d'une somme versée par sa famille au maître. Le BIT (2012) y voit le principal système de formation professionnelle dans de nombreux pays africains, qu'il recommande d'améliorer plutôt que de remplacer : contenus, durée, sécurité, reconnaissance des compétences. Cette relation est ambivalente. Elle transmet des savoir-faire et ouvre la perspective de s'installer à son compte ; elle repose aussi sur une dépendance personnelle forte, sur une durée parfois indéterminée et sur une main-d'œuvre bon marché. Le sociologue y lit à la fois un dispositif de formation, un rapport de travail et une relation de patronage, que le droit du travail ne saisit qu'imparfaitement."
+       },
+       {
+        "titre": "Rentes, intermédiaires et régulation de fait",
+        "texte": "Là où l'État régule peu ou de manière négociée, d'autres acteurs organisent l'accès aux ressources et prélèvent une rente. Le transport artisanal abidjanais en offre un exemple : le propriétaire d'un gbaka ou d'un woro-woro confie le véhicule à un chauffeur qui doit lui verser une « recette » journalière fixe ; ce qu'il gagne au-delà constitue son revenu, ce qui l'incite à multiplier les rotations. Aux gares, des syndicats et des intermédiaires organisent les files, perçoivent des droits de passage et arbitrent les conflits. Au marché, des responsables de rangée ou d'association collectent des contributions en échange d'une place ou d'une protection. Xavier Godard parlait, pour les transports des villes africaines, d'un temps « de la débrouille et du désordre inventif ». Ces dispositifs remplissent des fonctions réelles, coordination, sécurité, résolution des différends, mais ils produisent aussi des inégalités : ceux qui contrôlent l'accès captent une part du revenu de ceux qui travaillent. Toute politique de formalisation doit composer avec ces positions acquises."
+       },
+       {
+        "titre": "Réseaux et encastrement : une ressource ambivalente",
+        "texte": "Mark Granovetter (1985) rappelle que les actions économiques sont encastrées dans des réseaux de relations personnelles qui produisent confiance et sanctions. C'est particulièrement visible dans l'informel : on obtient un crédit fournisseur parce qu'on est connu, on trouve un apprenti par la famille ou le village, on épargne dans une tontine dont la discipline repose sur la réputation. Ces réseaux réduisent l'incertitude dans un univers où les contrats écrits et les tribunaux sont peu mobilisés. Mais ils ne sont pas toujours une force. Étudiant les artisans du vêtement et de la chaussure d'Aba, au Nigeria, Kate Meagher (2010) montre que les réseaux fondés sur l'identité peuvent structurer des grappes dynamiques, puis se fragmenter ou être captés par des intérêts politiques lorsque le contexte se dégrade. Pour l'analyse d'un cas ivoirien, on retiendra donc trois questions : quelles relations rendent l'activité possible, qui en est exclu, et quels coûts ces relations imposent-elles à ceux qui en dépendent."
+       }
+      ],
+      "a_retenir": [
+       "L'informel n'est pas l'absence de règles : il est organisé par des « normes pratiques » distinctes du droit écrit (Olivier de Sardan, 2008).",
+       "L'apprentissage informel est à la fois un système de formation et une relation de dépendance personnelle (BIT, 2012).",
+       "Des intermédiaires (propriétaires, syndicats, responsables de marché) régulent l'accès et prélèvent des rentes, comme la recette journalière du transport artisanal.",
+       "Les réseaux sociaux réduisent l'incertitude, mais peuvent exclure, se fragmenter ou être captés (Granovetter, 1985 ; Meagher, 2010).",
+       "Analyser une activité informelle, c'est décrire qui fixe les règles, qui les fait respecter et qui en tire profit."
+      ],
+      "references": [
+       {
+        "auteur": "Hart K.",
+        "annee": 1973,
+        "titre": "Informal Income Opportunities and Urban Employment in Ghana",
+        "editeur": "Journal of Modern African Studies, 11(1)"
+       },
+       {
+        "auteur": "Granovetter M.",
+        "annee": 1985,
+        "titre": "Economic Action and Social Structure: The Problem of Embeddedness",
+        "editeur": "American Journal of Sociology, 91(3)"
+       },
+       {
+        "auteur": "Olivier de Sardan J.-P.",
+        "annee": 2008,
+        "titre": "À la recherche des normes pratiques de la gouvernance réelle en Afrique",
+        "editeur": "Africa Power and Politics Programme, Discussion Paper n° 5"
+       },
+       {
+        "auteur": "Meagher K.",
+        "annee": 2010,
+        "titre": "Identity Economics: Social Networks and the Informal Economy in Nigeria",
+        "editeur": "James Currey"
+       },
+       {
+        "auteur": "Bureau international du travail",
+        "annee": 2012,
+        "titre": "Upgrading Informal Apprenticeship: A Resource Guide for Africa",
+        "editeur": "BIT"
+       },
+       {
+        "auteur": "Godard X. (dir.)",
+        "annee": 2002,
+        "titre": "Les transports et la ville en Afrique au sud du Sahara. Le temps de la débrouille et du désordre inventif",
+        "editeur": "Karthala / INRETS"
+       }
+      ]
+     }
     },
     {
      "id": "m4",
@@ -1005,6 +1096,32 @@
        "bonne": 0,
        "explication": "13,6 % contre 30,7 % pour les hommes, soit 23,7 % au total.",
        "source": "Quiz « Travail, jeunesse et inégalités »"
+      },
+      {
+       "id": "p02m1-q01",
+       "q": "Selon la Banque mondiale, l'indice de Gini de la consommation des ménages ivoiriens est passé de 38,0 (2015, série révisée) à 35,1 (2018/19). Cette évolution signifie :",
+       "options": [
+        "une légère réduction des inégalités de répartition de la consommation entre ménages",
+        "une baisse de 35,1 % du nombre de pauvres",
+        "une baisse de la consommation moyenne des ménages",
+        "un doublement des inégalités de revenu"
+       ],
+       "bonne": 0,
+       "explication": "Le Gini mesure la concentration d'une distribution (0 = égalité parfaite, 100 = concentration maximale) : son recul de 38,0 à 35,1 traduit une légère baisse des inégalités, sans rien dire du niveau moyen de consommation ni du nombre de pauvres.",
+       "source": "Banque mondiale, Poverty & Equity Brief Côte d'Ivoire (Global POVEQ CIV)"
+      },
+      {
+       "id": "p02m1-q02",
+       "q": "La Banque mondiale compare un taux de pauvreté de 44,0 % en 2015 à 39,5 % en 2018/19, alors que le taux publié en 2015 était différent. Pourquoi le chiffre de 2015 a-t-il été révisé ?",
+       "options": [
+        "Parce que la pauvreté avait été sous-déclarée par les ménages",
+        "Parce que le seuil de pauvreté international a été supprimé",
+        "Parce que les deux enquêtes ne sont pas directement comparables (différences méthodologiques) : on a recalculé 2015 selon la méthode de 2018/19",
+        "Parce que la population de 2015 a été recensée de nouveau"
+       ],
+       "bonne": 2,
+       "explication": "Le changement de méthode d'enquête (passage à l'EHCVM en 2018/19) crée une rupture de série ; la Banque mondiale a révisé l'estimation de 2015 pour la rendre comparable. Comparer des taux issus d'enquêtes différentes sans cette précaution est une erreur classique.",
+       "source": "Banque mondiale, Poverty & Equity Brief Côte d'Ivoire (Global POVEQ CIV)"
       }
      ]
     },
@@ -1193,6 +1310,11 @@
        "type": "cas",
        "id": "ec03",
        "titre": "La tontine des vendeuses : épargne, discipline et conflit"
+      },
+      {
+       "type": "cas",
+       "id": "ec05",
+       "titre": "L'agent mobile money : intermédiaire indispensable et travailleur précaire"
       }
      ],
      "activite": "Identifier, dans l'article sur le genre, deux mécanismes sociaux qui expliquent un écart chiffré.",
@@ -1326,6 +1448,32 @@
        "bonne": 1,
        "explication": "Bandura considère les expériences de maîtrise, c'est-à-dire les réussites personnelles, comme la source la plus puissante d'auto-efficacité, devant l'observation de modèles et la persuasion verbale.",
        "source": "Cours « Culture entrepreneuriale et développement personnel »"
+      },
+      {
+       "id": "p02m3-q01",
+       "q": "D'après la Global Findex (Banque mondiale, indicateurs WDI), la part des adultes ivoiriens disposant d'un compte (institution financière ou mobile money) était de 37,4 % chez les femmes et 64,0 % chez les hommes en 2021, puis de 53,8 % et 61,2 % en 2024. Que peut-on conclure ?",
+       "options": [
+        "L'écart s'est creusé au détriment des femmes",
+        "L'écart s'est fortement réduit, passant d'environ 27 points à environ 7 points",
+        "L'écart est resté stable, autour de 15 points",
+        "Les femmes dépassent désormais les hommes"
+       ],
+       "bonne": 1,
+       "explication": "Écart 2021 : 64,0 − 37,4 ≈ 26,6 points ; écart 2024 : 61,2 − 53,8 ≈ 7,4 points. La progression a été bien plus rapide chez les femmes, sans que l'écart disparaisse.",
+       "source": "Banque mondiale, WDI, indicateurs FX.OWN.TOTL.FE.ZS et FX.OWN.TOTL.MA.ZS (Global Findex 2021 et 2025), consultés le 01/12/2026"
+      },
+      {
+       "id": "p02m3-q02",
+       "q": "Que prévoit l'article 58 nouveau de la loi ivoirienne relative au mariage, issu de la loi n° 2013-33 du 25 janvier 2013 ?",
+       "options": [
+        "Le mari reste seul chef de famille et gère les biens du ménage",
+        "L'épouse doit obtenir l'autorisation du mari pour exercer une profession",
+        "Le chef de famille est désigné par le conseil de famille",
+        "La famille est gérée conjointement par les époux, qui en assurent ensemble la direction morale et matérielle"
+       ],
+       "bonne": 3,
+       "explication": "La réforme de 2013 a modifié les articles 58 à 60 et 67 de la loi de 1964 : « La famille est gérée conjointement par les époux dans l'intérêt du ménage et des enfants ». Le droit change ; reste à étudier comment les normes sociales et les pratiques suivent.",
+       "source": "Loi n° 2013-33 du 25 janvier 2013 modifiant la loi n° 64-375 relative au mariage (texte rapporté par Abidjan.net, 14/11/2012, et loidici.biz)"
       }
      ]
     },
@@ -1669,6 +1817,32 @@
        "bonne": 1,
        "explication": "Les substantivistes (Polanyi, puis Sahlins) définissent l'économie par la subsistance et ses institutions, et non par le seul calcul de maximisation.",
        "source": "Cours « Sociologie et anthropologie économique »"
+      },
+      {
+       "id": "p03m1-q01",
+       "q": "Un diplômé de Yopougon obtient un emploi grâce à un ancien camarade de stage qu'il voyait rarement, après avoir sollicité en vain ses proches. Quelle thèse de Mark Granovetter (1973) ce cas illustre-t-il ?",
+       "options": [
+        "Les liens forts sont les seuls utiles sur le marché du travail",
+        "Le marché du travail fonctionne sans réseaux sociaux",
+        "Les liens faibles relient à des cercles différents et font circuler des informations nouvelles",
+        "Les relations familiales garantissent toujours un emploi"
+       ],
+       "bonne": 2,
+       "explication": "Dans « The Strength of Weak Ties » (American Journal of Sociology, 1973), Granovetter montre que les liens faibles servent de ponts vers d'autres cercles sociaux et apportent des informations, notamment sur les emplois, que les proches, qui partagent les mêmes réseaux, ne possèdent pas.",
+       "source": "Granovetter M. (1973), The Strength of Weak Ties, American Journal of Sociology, 78(6)"
+      },
+      {
+       "id": "p03m1-q02",
+       "q": "Pourquoi Karl Polanyi (1944) qualifie-t-il la terre de « marchandise fictive », une idée utile pour analyser les conflits fonciers ivoiriens ?",
+       "options": [
+        "Parce qu'elle n'est pas produite pour être vendue, alors que le marché la traite comme une marchandise",
+        "Parce que son prix est toujours fixé par l'État",
+        "Parce qu'elle n'a aucune valeur économique",
+        "Parce qu'elle ne peut jamais être louée"
+       ],
+       "bonne": 0,
+       "explication": "Dans La Grande Transformation (1944), Polanyi range le travail, la terre et la monnaie parmi les marchandises fictives : elles ne sont pas produites pour le marché, et leur marchandisation complète menace la société, qui réagit par des protections.",
+       "source": "Polanyi K. (1944), The Great Transformation, Farrar & Rinehart (trad. fr. La Grande Transformation, Gallimard, 1983)"
       }
      ]
     },
@@ -2177,6 +2351,32 @@
        "bonne": 1,
        "explication": "Bandura considère les expériences de maîtrise, c'est-à-dire les réussites personnelles, comme la source la plus puissante d'auto-efficacité, devant l'observation de modèles et la persuasion verbale.",
        "source": "Cours « Culture entrepreneuriale et développement personnel »"
+      },
+      {
+       "id": "p03m4-q01",
+       "q": "Selon la définition classique de Shirley Ardener (1964), quel élément est au cœur d'une association rotative d'épargne et de crédit (tontine rotative) ?",
+       "options": [
+        "Un prêt bancaire garanti par un groupe",
+        "Un placement collectif rémunéré par un taux d'intérêt fixe",
+        "Des contributions régulières versées à un fonds attribué, en tout ou partie, à chaque membre à tour de rôle",
+        "Une assurance mutuelle sans cotisation"
+       ],
+       "bonne": 2,
+       "explication": "Ardener (1964) définit la ROSCA comme une association dont les membres s'engagent à verser des contributions régulières à un fonds remis, en totalité ou en partie, à chacun à tour de rôle : c'est le principe des tontines des marchés ivoiriens.",
+       "source": "Ardener S. (1964), The Comparative Study of Rotating Credit Associations, Journal of the Royal Anthropological Institute, 94(2)"
+      },
+      {
+       "id": "p03m4-q02",
+       "q": "D'après la Global Findex (Banque mondiale, WDI), quelle part des adultes ivoiriens (15 ans et plus) détenait un compte dans une institution financière ou auprès d'un service de mobile money en 2024 ?",
+       "options": [
+        "Environ 34 %",
+        "Environ 41 %",
+        "Environ 51 %",
+        "Environ 58 %"
+       ],
+       "bonne": 3,
+       "explication": "La part est passée de 34,3 % (2014) à 41,3 % (2017), 50,8 % (2021) puis 57,6 % (2024), une progression portée en grande partie par le mobile money. Ces chiffres d'enquête diffèrent des taux administratifs de la BCEAO, calculés autrement.",
+       "source": "Banque mondiale, WDI, indicateur FX.OWN.TOTL.ZS (Global Findex), consulté le 01/12/2026"
       }
      ]
     }
@@ -2538,6 +2738,32 @@
        "bonne": 2,
        "explication": "Le taux de transformation locale a atteint environ 21 % en 2023, contre environ 6 % en 2016. L'essentiel de la noix brute reste exporté, surtout vers l'Asie.",
        "source": "Cours « Organisation coopérative et OPA »"
+      },
+      {
+       "id": "p04m2-q01",
+       "q": "Dans la typologie de Gary Gereffi (1994), une chaîne de marchandises « pilotée par les acheteurs » (buyer-driven) se caractérise par :",
+       "options": [
+        "le contrôle de la chaîne par les producteurs agricoles organisés",
+        "le pouvoir de grands distributeurs et de marques qui fixent normes, volumes et prix sans posséder les unités de production",
+        "l'intégration verticale complète par des industriels possédant les usines",
+        "l'absence de toute coordination entre acteurs"
+       ],
+       "bonne": 1,
+       "explication": "Gereffi (1994) oppose les chaînes pilotées par les producteurs (industries à forte intensité de capital et de technologie) et celles pilotées par les acheteurs, où distributeurs et marques coordonnent des réseaux de fournisseurs décentralisés.",
+       "source": "Gereffi G. (1994), The Organization of Buyer-Driven Global Commodity Chains, in Gereffi et Korzeniewicz (dir.), Commodity Chains and Global Capitalism, Praeger"
+      },
+      {
+       "id": "p04m2-q02",
+       "q": "Un exportateur fournit intrants, crédit et appui technique à une coopérative d'anacarde, qui ne peut vendre qu'à lui et dont il contrôle étroitement la production, sans en être propriétaire. Selon Gereffi, Humphrey et Sturgeon (2005), cette gouvernance est :",
+       "options": [
+        "captive",
+        "de marché",
+        "modulaire",
+        "hiérarchique (intégration verticale)"
+       ],
+       "bonne": 0,
+       "explication": "La gouvernance captive associe des fournisseurs de faible capacité à un acheteur dominant qui les encadre et les rend dépendants ; la hiérarchie supposerait la propriété des unités de production, le marché des transactions simples et réversibles.",
+       "source": "Gereffi G., Humphrey J. et Sturgeon T. (2005), The Governance of Global Value Chains, Review of International Political Economy, 12(1)"
       }
      ]
     },

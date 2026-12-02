@@ -625,3 +625,31 @@ AFTER.podcast = (arg) => {
     io.observe(box);
   };
 })();
+
+/* ===== Agent Interface 02/12/2026 — accessibilité des formulaires et repères =====
+   1) Chaque liste déroulante ou champ de filtre sans étiquette reçoit un nom accessible
+      (« Filtrer par … »), lu par les lecteurs d'écran (WCAG 4.1.2, règle axe select-name).
+   2) Le bandeau d'actualités devient une région nommée (repère de page, règle axe region).
+   3) Les liens placés dans un paragraphe sont soulignés (CSS) pour ne pas dépendre de la seule couleur. */
+(function () {
+  const NAMES = { puT: "Filtrer les publications par type", puQ: "Rechercher dans les publications",
+    cNiv: "Filtrer les cours par niveau", cPar: "Filtrer les cours par thème",
+    rT: "Filtrer les articles par thème", rR: "Filtrer les articles par région", rL: "Filtrer les articles par langue",
+    rA: "Filtrer les articles par année", rY: "Filtrer les articles par année", rD: "Filtrer les articles par type de document" };
+  const named = el => el.getAttribute("aria-label") || el.getAttribute("aria-labelledby") || el.closest("label") || (el.id && document.querySelector('label[for="' + CSS.escape(el.id) + '"]'));
+  function label(root) {
+    (root || document).querySelectorAll("select, input:not([type=hidden]):not([type=submit]):not([type=button]), textarea").forEach(el => {
+      if (named(el)) return;
+      let n = NAMES[el.id];
+      if (!n && el.tagName === "SELECT") { const o = el.options[0]; const t = o ? o.textContent.trim().replace(/^(tous|toutes)\s+(les\s+)?/i, "") : ""; n = t ? "Filtrer : " + t : "Filtrer la liste"; }
+      if (!n) n = el.getAttribute("placeholder") || el.getAttribute("title") || "";
+      if (n) el.setAttribute("aria-label", n);
+    });
+  }
+  function ticker() { const t = document.getElementById("ticker"); if (t && !t.getAttribute("role")) t.setAttribute("role", "region"); }
+  function run() { try { ticker(); label(document.getElementById("main")); label(document.querySelector(".cb")); label(document.getElementById("so")); } catch (e) {} }
+  run();
+  const main = document.getElementById("main");
+  if (main && "MutationObserver" in window) { let t; new MutationObserver(() => { clearTimeout(t); t = setTimeout(run, 80); }).observe(main, { childList: true, subtree: true }); }
+  window.addEventListener("hashchange", () => setTimeout(run, 150));
+})();

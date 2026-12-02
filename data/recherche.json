@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "methode": "Articles repérés via les API de HAL (filtre openAccess_bool:true, type ART) et du DOAJ (revues en libre accès), puis enrichis et contrôlés via Unpaywall (statut OA, PDF, licence) ; OpenAlex (filtre is_oa:true, type article) est de nouveau interrogé depuis le 2026-11-23. Ne sont retenus que des articles publiés dans une revue identifiée, en libre accès vérifié, portant sur les thèmes de la sociologie économique (priorité à la Côte d'Ivoire et à l'Afrique de l'Ouest) ; doublons et prépublications écartés. Chaque lien a été testé : seuls les PDF renvoyant effectivement un fichier PDF sont conservés, et les landing pages bloquées par un anti-robot sont remplacées par le lien DOI. Les liens PDF sont recontrôlés par rotation (un tiers à chaque passage, date dans « pdf_verifie ») ; pour HAL, protégé par un anti-robot, la présence du fichier est confirmée via l'API HAL.",
  "articles": [
   {
@@ -378,7 +378,7 @@
    "pdf": "https://uirtus.net/wp-content/uploads/2025/11/uirtus.2025.2635.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1038/s42949-025-00299-5",
@@ -402,7 +402,7 @@
    "pdf": "https://www.nature.com/articles/s42949-025-00299-5.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.14208601",
@@ -425,7 +425,7 @@
    "pdf": "https://hal.science/hal-04810804/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.48346/IMIST.PRSM/ajlp-gs.v7i3.47909",
@@ -515,7 +515,7 @@
    "pdf": "https://hal.science/hal-04887432/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.57832/ytqz-f895",
@@ -582,7 +582,7 @@
    "pdf": "https://hal.science/hal-04633467/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.60842/RASS-PGPA.4.VOL.4.N5.2024",
@@ -714,7 +714,7 @@
    "pdf": "https://imt-mines-ales.hal.science/hal-04748611/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1016/j.teler.2023.100114",
@@ -847,7 +847,7 @@
    "pdf": "https://hal.science/hal-04315661/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "hal:hal-04371452",
@@ -869,7 +869,7 @@
    "pdf": "https://hal.science/hal-04371452/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.3389/fenvs.2023.1154091",
@@ -892,7 +892,7 @@
    "pdf": "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154091/pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1016/j.wds.2023.100074",
@@ -915,7 +915,7 @@
    "pdf": "https://hal.science/hal-05182390/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.19182/bft2023.356.a37132",
@@ -938,7 +938,7 @@
    "pdf": "https://hal.science/hal-05181050/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "doaj:80792734224b490aa04162bc53c3b8f9",
@@ -1005,7 +1005,7 @@
    "pdf": "https://hal.science/hal-03983251/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "doaj:0691ef055dd74a6e8d3f841b0d2f443d",
@@ -2117,7 +2117,7 @@
    "pdf": "https://amu.hal.science/hal-01473033/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/nrt.859",
@@ -2140,7 +2140,7 @@
    "pdf": "https://sciencespo.hal.science/hal-01053702/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/geocarrefour.9015",
@@ -2162,7 +2162,7 @@
    "pdf": "https://hal.science/hal-05253366/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "doaj:c731c518eb934cb382c61a2ec1b37d23",
@@ -2227,7 +2227,7 @@
    "pdf": "https://hal.science/hal-02010895/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.3406/casec.2008.1046",
@@ -2249,7 +2249,7 @@
    "pdf": "https://hal.science/hal-00786756/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/interventionseconomiques.245",
@@ -2380,7 +2380,7 @@
    "pdf": "https://hal.science/hal-00452124/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/remi.4218",
@@ -2472,7 +2472,7 @@
    "pdf": "https://sciencespo.hal.science/hal-01322050/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.3917/soco.055.0021",
@@ -2516,7 +2516,7 @@
    "pdf": "https://shs.hal.science/halshs-00476445/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/remi.461",
@@ -2559,7 +2559,7 @@
    "pdf": "https://hal.science/hal-00452120/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "hal:halshs-00009834",
@@ -2581,7 +2581,7 @@
    "pdf": "https://shs.hal.science/halshs-00009834/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4102/sajems.v5i3.2745",
@@ -2603,7 +2603,7 @@
    "pdf": "https://sajems.org/index.php/sajems/article/download/2745/1523",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1051/ocl.2001.0577",
@@ -3305,7 +3305,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1787/1416",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1080/23322039.2026.2740883",
@@ -3350,7 +3350,7 @@
    "pdf": "https://hal.science/hal-04751148/document",
    "licence": "CC BY",
    "source_verification": "openalex+hal-api",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/14ywu",
@@ -3393,7 +3393,7 @@
    "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2026/10/51-Art-Kurukanfuga-Sept-2026-TAP-Yannick-.pdf",
    "licence": "CC BY 4.0",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.22228749",
@@ -3415,7 +3415,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/2170/1514",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.62197/wjqw6244",
@@ -3440,7 +3440,7 @@
    "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2025/10/37-Art-Kurukanfuga-Sept-2025-TAP_-Zie_et_al_Lu.pdf",
    "licence": "CC BY 4.0",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1080/23322039.2026.2738477",
@@ -3486,7 +3486,7 @@
    "pdf": "https://ccsenet.org/journal/index.php/ijbm/article/download/0/0/52639/57344",
    "licence": "CC BY",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.1186/s13561-025-00627-6",
@@ -3555,7 +3555,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2466/1889",
    "licence": "CC BY-NC",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.22336421",
@@ -3577,7 +3577,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2165/2030",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.25518/0770-7576.7452",
@@ -3602,7 +3602,7 @@
    "pdf": "https://popups.uliege.be/0770-7576/index.php?id=7452&file=1",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.51185/journals/rhca.2024.060701",
@@ -3626,7 +3626,7 @@
    "pdf": "https://oap.unige.ch/journals/rhca/article/download/1831/1634",
    "licence": "CC BY-NC",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.19044/esj.2025.v21n19p241",
@@ -4219,7 +4219,7 @@
    "pdf": "https://editionslumumba.com/wp-content/uploads/2026/09/rpj-v4n3-17.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.55595/szxm7448",
@@ -4242,7 +4242,7 @@
    "pdf": "https://flashumng.com/index.php/mazayu/article/download/551/556",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.21494/iste.op.2026.1440",
@@ -4267,7 +4267,7 @@
    "pdf": "https://www.openscience.fr/IMG/pdf/iste_std26v6n1_1.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.60632/ziglobitha.n018.13.vol.5.2026",
@@ -4289,7 +4289,7 @@
    "pdf": "https://www.ziglobitha.org/wp-content/uploads/2026/06/13-Art.-KOUASSI-Mangoua-Akissi-pp.201-214.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.12691/jfnr-13-9-3",
@@ -4317,7 +4317,7 @@
    "pdf": "https://pubs.sciepub.com/jfnr/13/9/3/jfnr-13-9-3.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.47456/geo.v6i42.51448",
@@ -4339,7 +4339,7 @@
    "pdf": "https://periodicos.ufes.br/geografares/article/download/51448/36374",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.22253363",
@@ -4363,7 +4363,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2155/2022",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.18335407",
@@ -4386,7 +4386,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/1569/1451",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.17561246",
@@ -4410,7 +4410,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/307/196",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.22285171",
@@ -4433,7 +4433,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2159/2026",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.21606113",
@@ -4967,7 +4967,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/483/313",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+page revue (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-28"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.62197/apwt1673",
@@ -4989,7 +4989,7 @@
    "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2026/07/10-Art-Kurukanfuga-Juin-2026-TAP-.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi ; PDF vérifié via Firecrawl (application/pdf, 17 p., CC BY 4.0) ; accès direct filtré par anti-robot (406)",
-   "pdf_verifie": "2026-11-28"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.18001530",
@@ -5011,7 +5011,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1599/1296",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+page revue (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-28"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.19182/remvt.37200",
@@ -5040,7 +5040,7 @@
    "pdf": "https://revues.cirad.fr/index.php/REMVT/article/download/37200/37398",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-28"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.3917/ecru.387.0033",
@@ -5087,7 +5087,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/1542/1423",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.4000/152dd",
@@ -5136,7 +5136,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/2021/1038",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.5281/zenodo.17986143",
@@ -5160,7 +5160,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1573/1271",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-02"
   },
   {
    "id": "10.60842/rass-pgpa.06.vol.6.n3.2026",
@@ -5824,6 +5824,303 @@
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
    "pdf_verifie": "2026-12-01"
+  },
+  {
+   "id": "10.4314/akiri.v4i3.65",
+   "titre": "« Travail des enfants dans le transport routier à Daloa : cas des minibus » Centre-ouest Côte d’Ivoire",
+   "auteurs": [
+    "Nawan Issouf Ouattara",
+    "Issiaka Kone"
+   ],
+   "annee": 2026,
+   "revue": "AKIRI (Revue des sciences humaines et sociales, lettres, langues et civilisations)",
+   "volume": "4",
+   "numero": "3",
+   "pages": "1032-1047",
+   "doi": "10.4314/akiri.v4i3.65",
+   "langue": "fr",
+   "theme": "travail",
+   "region": "Côte d'Ivoire",
+   "resume": "À partir d'une approche mixte (questionnaire, entretiens, observation) menée à Daloa, l'article analyse les logiques qui sous-tendent le travail des enfants dans le transport routier par minibus, malgré les moyens mobilisés par l'État et les organisations pour protéger l'enfance. Il montre que ce travail est une réalité aux activités multiples et qu'il s'explique surtout par les conditions socioéconomiques et culturelles des parents.",
+   "url": "https://doi.org/10.4314/akiri.v4i3.65",
+   "pdf": "https://www.ajol.info/index.php/akiri/article/download/338401/317800",
+   "licence": "cc-by",
+   "source_verification": "openalex+crossref (PDF AJOL vérifié via Firecrawl : application/pdf ; accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.4000/14dky",
+   "titre": "Pratiques professionnelles des chauffeurs de taxis informels à Dakar",
+   "auteurs": [
+    "Gaële Lesteven",
+    "Momar Diongue",
+    "Pascal Pochet",
+    "Papa Sakho"
+   ],
+   "annee": 2025,
+   "revue": "EchoGéo",
+   "volume": "72",
+   "numero": "",
+   "pages": "",
+   "doi": "10.4000/14dky",
+   "langue": "fr",
+   "theme": "informel",
+   "region": "Sénégal",
+   "resume": "À partir d'enquêtes menées dans les garages auprès des chauffeurs de taxis collectifs clandestins (« clandos »), l'article montre pourquoi ce transport informel continue de se développer à Dakar malgré la modernisation des transports urbains. Jugée attractive mais éprouvante (demande fluctuante, pannes, petite corruption), l'activité se maintient grâce à l'organisation spatiale, sociale et économique du garage, qui permet d'affronter collectivement ces aléas.",
+   "url": "https://doi.org/10.4000/14dky",
+   "pdf": "https://journals.openedition.org/echogeo/pdf/29163",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF vérifié via Firecrawl : application/pdf ; accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.51185/journals/rhca.2024.060703",
+   "titre": "Grèves à Conakry (1950 et 1953) : le salaire minimum en question",
+   "auteurs": [
+    "Abdrahmane Tagourla"
+   ],
+   "annee": 2024,
+   "revue": "Revue d'histoire contemporaine de l'Afrique",
+   "volume": "",
+   "numero": "6-7",
+   "pages": "43-56",
+   "doi": "10.51185/journals/rhca.2024.060703",
+   "langue": "fr",
+   "theme": "travail",
+   "region": "Guinée",
+   "resume": "L'article étudie les dimensions économiques des grèves générales de 1950 et 1953 en Guinée : le pouvoir d'achat des salariés et leurs revendications de hausse du salaire minimum, introduit en AOF au milieu des années 1930 pour suivre l'inflation. Il éclaire les difficiles négociations entre syndicats et administration coloniale ainsi que les mobilisations des travailleurs pendant les grèves.",
+   "url": "https://doi.org/10.51185/journals/rhca.2024.060703",
+   "pdf": "https://oap.unige.ch/journals/rhca/article/download/1834/1636",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.5281/zenodo.22766039",
+   "titre": "Dividende démographique, précarité du marché de l'emploi et croissance économique en Afrique de l'Ouest",
+   "auteurs": [
+    "Aliou Agne",
+    "Ndéné Ka"
+   ],
+   "annee": 2026,
+   "revue": "African Scientific Journal",
+   "volume": "3",
+   "numero": "37",
+   "pages": "",
+   "doi": "10.5281/zenodo.22766039",
+   "langue": "fr",
+   "theme": "developpement",
+   "region": "Afrique de l'Ouest",
+   "resume": "Sur données de panel 1991-2023 (estimateur Pooled Mean Group), l'article examine comment les conditions du marché du travail, mesurées par un indice de précarité combinant chômage et emploi vulnérable, conditionnent la capacité des pays ouest-africains à tirer parti du dividende démographique. Le ratio de soutien économique accroît le PIB réel par habitant à long terme tandis que la précarité de l'emploi freine la croissance, ce qui fait de la création d'emplois productifs une condition du dividende.",
+   "url": "https://doi.org/10.5281/zenodo.22766039",
+   "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2206/2066",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.5281/zenodo.19070781",
+   "titre": "Les programmes de filets sociaux favorisent-ils la sortie de la pauvreté des ménages en Afrique subsaharienne ? Cas de la République du Congo",
+   "auteurs": [
+    "Séverin Aimé Blanchard Ouadika",
+    "Mervy Ever Viboudoulou Vilpoux"
+   ],
+   "annee": 2026,
+   "revue": "Revue Française d'Économie et de Gestion",
+   "volume": "7",
+   "numero": "3",
+   "pages": "",
+   "doi": "10.5281/zenodo.19070781",
+   "langue": "fr",
+   "theme": "developpement",
+   "region": "République du Congo",
+   "resume": "À partir d'une cohorte de 74 553 ménages, dont les bénéficiaires du programme de filets sociaux sur la période 2015-2018, et d'une méthode par variable instrumentale, l'article évalue l'effet de ce programme sur la sortie de la pauvreté au Congo. Les filets sociaux accroissent la probabilité de sortir de la pauvreté ; les auteurs recommandent de reconduire le programme en améliorant le ciblage des bénéficiaires.",
+   "url": "https://doi.org/10.5281/zenodo.19070781",
+   "pdf": "https://revuefreg.fr/index.php/home/article/download/2688/2152",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.3917/ecru.388.0015",
+   "titre": "L’utilisation des téléphones mobiles et la pauvreté des ménages agricoles au Niger",
+   "auteurs": [
+    "Ousmane Djibo",
+    "Malam Maman Nafiou"
+   ],
+   "annee": 2024,
+   "revue": "Économie rurale",
+   "volume": "388",
+   "numero": "2",
+   "pages": "15-34",
+   "doi": "10.3917/ecru.388.0015",
+   "langue": "fr",
+   "theme": "numerique",
+   "region": "Niger",
+   "resume": "Par appariement sur score de propension (PSM) et ajustement de régression pondéré (IPWRA), l'article évalue l'effet de l'usage du téléphone mobile sur la pauvreté des ménages agricoles nigériens. L'usage du mobile réduit significativement l'intensité et la gravité de la pauvreté, mais les ménages ruraux y ont moins accès, d'où l'appel à en favoriser la diffusion en milieu rural.",
+   "url": "https://doi.org/10.3917/ecru.388.0015",
+   "pdf": "https://journals.openedition.org/economierurale/pdf/12588",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+doi (PDF vérifié via Firecrawl : application/pdf ; accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.4000/15fz9",
+   "titre": "Effet du triple ensachage du niébé sur le pouvoir de marché des producteurs dans la région nord du Burkina Faso",
+   "auteurs": [
+    "Issa Zongo",
+    "Marie-Hélène Dabat"
+   ],
+   "annee": 2025,
+   "revue": "Économie rurale",
+   "volume": "394",
+   "numero": "",
+   "pages": "75-92",
+   "doi": "10.4000/15fz9",
+   "langue": "fr",
+   "theme": "marches",
+   "region": "Burkina Faso",
+   "resume": "Combinant analyses statistiques, économétriques et comptables, l'article montre que l'accès aux sacs à triple fond (PICS) pour stocker le niébé dans le nord du Burkina Faso s'inscrit dans un ensemble de conditions : accès au crédit, groupements de vente collective et recherche de nouveaux débouchés. Ces innovations liées permettent aux producteurs de mieux négocier leurs prix, renforçant leur pouvoir de marché et leurs revenus.",
+   "url": "https://doi.org/10.4000/15fz9",
+   "pdf": "https://journals.openedition.org/economierurale/pdf/14662",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+doi (PDF vérifié via Firecrawl : application/pdf ; accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.4000/162o1",
+   "titre": "Les académies de football à Abidjan : entre « coopétition » locale et rêve d’Europe",
+   "auteurs": [
+    "Clément Lopez"
+   ],
+   "annee": 2025,
+   "revue": "Revue européenne des migrations internationales",
+   "volume": "41",
+   "numero": "4",
+   "pages": "131-145",
+   "doi": "10.4000/162o1",
+   "langue": "fr",
+   "theme": "migrations",
+   "region": "Côte d'Ivoire",
+   "resume": "L'article analyse l'essor des intermédiaires dans les migrations de footballeurs ouest-africains depuis les années 1990, porté par la mondialisation du football et un projet migratoire perçu par les jeunes comme une voie d'ascension sociale. L'enquête menée à Abidjan montre que les académies, des structures formatrices encadrées aux organisations informelles parfois frauduleuses, sont des acteurs clés de ces stratégies et forment un réseau mêlant coopération et concurrence.",
+   "url": "https://doi.org/10.4000/162o1",
+   "pdf": "https://journals.openedition.org/remi/pdf/30566",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF vérifié via Firecrawl : application/pdf ; accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.59384/uirtus.aug2026.n211",
+   "titre": "Reciprocity, Symbolic Kinship, and the Normalization of Rule Violations in a Public Hospital in Abidjan",
+   "auteurs": [
+    "Loulou Guy Gbaka"
+   ],
+   "annee": 2026,
+   "revue": "Uirtus",
+   "volume": "6",
+   "numero": "2",
+   "pages": "416-437",
+   "doi": "10.59384/uirtus.aug2026.n211",
+   "langue": "en",
+   "theme": "organisations",
+   "region": "Côte d'Ivoire",
+   "resume": "À partir d'une ethnographie menée dans un hôpital public d'Abidjan en 2024 (observation, entretiens semi-directifs, conversations informelles), l'article montre comment solidarité professionnelle, échanges réciproques et parenté symbolique transforment des violations des règles en pratiques socialement acceptées. Entraide, arrangements pour couvrir les absences, transferts financiers informels et liens de parenté symbolique entre personnels et responsables concurrencent les règles formelles et protègent face aux contraintes institutionnelles.",
+   "url": "https://doi.org/10.59384/uirtus.aug2026.n211",
+   "pdf": "https://doi.org/10.59384/uirtus.aug2026.n211",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.62197/twaz9022",
+   "titre": "Gouvernance de la mobilité à Bamako : analyse des pratiques et de l’influence des syndicats de Sotramas",
+   "auteurs": [
+    "Issa Togola",
+    "Issa Fofana"
+   ],
+   "annee": 2025,
+   "revue": "Kurukan Fuga (Revue africaine des lettres, des sciences humaines et sociales)",
+   "volume": "4",
+   "numero": "15",
+   "pages": "48-58",
+   "doi": "10.62197/twaz9022",
+   "langue": "fr",
+   "theme": "politiques",
+   "region": "Mali",
+   "resume": "À partir de données qualitatives et d'une analyse comparative de contenu, l'article étudie le rôle des syndicats de transporteurs dans la gouvernance de la mobilité à Bamako, un syndicalisme dont l'origine remonte à la grève des cheminots de la région de Kayes. Déterminants dans la gestion des gares, la répartition des infrastructures entre chauffeurs de Sotrama, la structuration du réseau et la fixation des tarifs, ces syndicats privilégient la rentabilité au détriment des usagers, ce qui complique la mobilité des Bamakois.",
+   "url": "https://doi.org/10.62197/twaz9022",
+   "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2026/01/4-Art-Kurukanfuga-Dec-2025-TAP-Issa-TOGOLA-et-Issa-1.pdf",
+   "licence": "CC BY 4.0",
+   "source_verification": "openalex+pdf (PDF vérifié : signature %PDF ; auteurs et pagination relevés sur le PDF)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.62920/mes75187",
+   "titre": "Politiques éducatives et développement en Afrique de l’Ouest : où en sommes-nous ?",
+   "auteurs": [
+    "Louis Camara"
+   ],
+   "annee": 2026,
+   "revue": "Facteurs humains",
+   "volume": "3",
+   "numero": "1",
+   "pages": "181-194",
+   "doi": "10.62920/mes75187",
+   "langue": "fr",
+   "theme": "savoir",
+   "region": "Guinée",
+   "resume": "Cette note de recherche doctorale interroge la cohérence entre les curricula guinéens et les priorités de développement socioéconomique dans le contexte d'une économie du savoir, alors que l'inadéquation formation-emploi alimente un fort chômage des jeunes. Appuyée sur une revue de littérature, une analyse documentaire et des entretiens, elle met en évidence des facteurs structurels, institutionnels et politiques de cette incohérence et conclut à l'urgence d'un meilleur alignement des programmes.",
+   "url": "https://doi.org/10.62920/mes75187",
+   "pdf": "https://revues.ulaval.ca/ojs/index.php/facteurs-humains/article/download/54504/2591",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.64707/revstlsh.v40i2.1673",
+   "titre": "Les obstacles à la création d’entreprises : le cas des femmes entrepreneures burkinabè",
+   "auteurs": [
+    "Lirassê Akouwerabou",
+    "Bayemboué Désiré Philippe Bakouan",
+    "Wend-kuûni Raïssa Yerbanga"
+   ],
+   "annee": 2024,
+   "revue": "Lettres, Sciences sociales et humaines (Revue des sciences et techniques du Burkina)",
+   "volume": "40",
+   "numero": "2",
+   "pages": "316-340",
+   "doi": "10.64707/revstlsh.v40i2.1673",
+   "langue": "fr",
+   "theme": "entrepreneuriat",
+   "region": "Burkina Faso",
+   "resume": "À partir d'entretiens semi-directifs menés avec vingt femmes entrepreneures, l'article examine les obstacles qui limitent l'accès des femmes à l'entrepreneuriat au Burkina Faso. Les femmes y restent minoritaires en raison de difficultés spécifiques : manque d'instruction et de formation professionnelle, absence de financement, accès difficile aux réseaux, conciliation vie privée-vie professionnelle et normes sociales.",
+   "url": "https://doi.org/10.64707/revstlsh.v40i2.1673",
+   "pdf": "https://revuesciences-techniquesburkina.org/index.php/lettres_sciences_sociales_et_hum/article/download/1673/1413",
+   "licence": "",
+   "source_verification": "openalex+ojs (PDF vérifié : signature %PDF ; année corrigée d'après le PDF : publié le 31 décembre 2024)",
+   "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.54825/deez4582",
+   "titre": "What is radical? Silent and noisy intersections in Abidjan’s struggles against housing precarity",
+   "auteurs": [
+    "Andrea Guida"
+   ],
+   "annee": 2024,
+   "revue": "Radical Housing Journal",
+   "volume": "6",
+   "numero": "1",
+   "pages": "63-81",
+   "doi": "10.54825/deez4582",
+   "langue": "en",
+   "theme": "inegalites",
+   "region": "Côte d'Ivoire",
+   "resume": "À partir des programmes de déguerpissement liés au Schéma directeur d'urbanisme du Grand Abidjan (SDUGA), l'article compare trois quartiers et les pratiques, collectives ou individuelles, que leurs habitants opposent à l'éviction, en croisant documents, revue de presse, entretiens et observation participante. Ces formes de réaction, conventionnelles ou non, invitent à repenser la radicalité des luttes pour le logement comme une notion liée au but plutôt qu'au résultat et à la perception de ceux qui luttent.",
+   "url": "https://doi.org/10.54825/deez4582",
+   "pdf": "https://radicalhousingjournal.org/wp-content/uploads/2024/01/RHJ_Issue-6.1_04_Long-Read_Guida_63-81.pdf",
+   "licence": "cc-by-nc-sa",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-02"
   }
  ]
 }

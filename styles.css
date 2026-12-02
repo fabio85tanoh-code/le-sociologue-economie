@@ -563,3 +563,7 @@ body.lb-open{overflow:hidden}
 [data-theme="dark"] .th-b i{background:linear-gradient(90deg,#4F8FD1,#F7A64A)}
 @media (max-width:640px){.th-r summary{grid-template-columns:1fr auto;grid-template-areas:"l n" "b b";gap:6px 10px;padding:10px 12px}.th-l{grid-area:l;font-size:.9rem}.th-n{grid-area:n;font-size:1rem;min-width:0}.th-b{grid-area:b;height:10px}.th-r ul{padding:2px 12px 12px 30px;font-size:.86rem}}
 @media (prefers-reduced-motion:reduce){.th-b i{transition:none;transform:none}.th-l::before{transition:none}}
+
+/* ===== Agent Interface 02/12/2026 — liens dans le texte distingués autrement que par la couleur ===== */
+main p a:not([class]), main li a[rel="noopener"]:not([class]):not(.th-list a), #sMeta a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+main p a:not([class]):hover, #sMeta a:hover{text-decoration-thickness:2px}
