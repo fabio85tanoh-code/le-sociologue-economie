@@ -1815,7 +1815,9 @@
     "Contrôle des agents : 8 tâches en succès (Recherche, Débats, Profil, Interface du 02/12 ; Savoirs, Promotion Facebook, Promotion, Cours du 01/12), aucune USAGE_LIMIT_REACHED ; Agent Débats du 02/12 terminé sans entrée de journal (base inchangée : 1 débat publié)",
     "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 18 PowerPoint, actualités du 02/12 (25 items du 26/11 au 01/12), liens Recherche 10/10, liens Profil 1/5 (+3 blocages éditeurs, osf.io/cmb7x/download en erreur 500, page OSF en 200), Playwright 9 pages × 2 largeurs sans erreur ni débordement",
     "Qualité : 3 chiffres des actualités conformes à leur source (carburants de décembre, KOACI ; budget 2027 de Daloa, AIP ; prévalence du VIH 1,03 % et 350 Mds FCFA, AIP)",
-    "Rapport réécrit ; data/agents.json inchangé (horaire 08:00 confirmé) ; aucune restauration nécessaire ; index.html identique au site public hors ajouts SEO/cloud.js"
+    "Rapport réécrit ; data/agents.json inchangé (horaire 08:00 confirmé) ; aucune restauration nécessaire ; index.html identique au site public hors ajouts SEO/cloud.js",
+    "Synchronisation du site public (commit f162952) : blog.js, styles.css, data/actualites.json, data/auteur.json, data/content.json, data/courses.json, data/formations.json, data/promotion.json, data/recherche.json, 2 PowerPoint (monde rural, agroéconomie), data/journal.json, data/rapport.json ; index.html inchangé",
+    "Site public vérifié après déploiement : accueil 200, /api/debats OK (1 débat), /api/chat OK"
    ],
    "problemes": [
     "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)",

@@ -57,6 +57,11 @@
    "nom": "index.html",
    "ok": true,
    "detail": "Document intérieur de l'artifact identique au index.html du site public une fois retirés le bloc SEO, le contenu seo-static et cloud.js."
+  },
+  {
+   "nom": "Site public",
+   "ok": true,
+   "detail": "Après le commit f162952 : accueil 200, /api/debats {\"items\":[…]} avec 1 débat, /api/chat renvoie un texte, data/actualites.json (maj 2026-12-02T06:28Z) et data/recherche.json (267 articles) servis."
   }
  ],
  "taches": [
@@ -93,7 +98,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Voir l'entrée « Superviseur » du journal pour le résultat de la synchronisation et des contrôles du site public."
+   "resume": "Commit f162952 poussé sur main (blog.js, styles.css, actualités, profil, content, cours + 2 PowerPoint, formations, promotion, recherche, journal, rapport ; index.html inchangé). Contrôle à +2 min : accueil 200, /api/debats OK (1 débat), /api/chat OK (réponse non vide), actualités du 02/12 et 267 articles en ligne."
   }
  ],
  "optimisations": [
