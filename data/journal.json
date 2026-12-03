@@ -1955,7 +1955,8 @@
         "Contrôle des agents : 8 tâches en succès (Recherche, Débats, Profil, Interface du 03/12 ; Savoirs, Promotion Facebook, Promotion, Cours du 02/12), aucun USAGE_LIMIT_REACHED, aucune tâche bloquée ; Agent Savoirs du 02/12 : passage de près de 6 h (08:08 → 13:59)",
         "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 46 graphiques valides / 18 PowerPoint, aucune mention UE/ECUE, enseignant ou université ; actualités du 03/12 (25 items du 27/11 au 03/12) ; liens Recherche 10/10 (dont 1 blocage Taylor & Francis), liens Profil 3/5 + 2 blocages éditeurs ; Playwright 9 pages × 2 largeurs : 0 erreur, 0 débordement",
         "Qualité éditoriale : 3 chiffres confirmés (carburants de décembre, loi microfinance 24 %/14 %, PNIA 13 Mds $) ; alerte : date « 6 mai 2026 » du vote de la loi ESS encore présente dans le cours « Théories de l'économie sociale » (12 mai 2026 selon la vérification de l'Agent Savoirs)",
-        "Rapport du 03/12 publié (data/rapport.json) ; data/agents.json inchangé (horaire du Superviseur à 08:00 confirmé)"
+        "Rapport du 03/12 publié (data/rapport.json) ; data/agents.json inchangé (horaire du Superviseur à 08:00 confirmé)",
+        "Synchronisation du site public : commit 7cd8c14 (13 fichiers, index.html inchangé) ; contrôle à 08:12 UTC : accueil 200, /api/debats 1 débat, /api/chat opérationnel, actualités et rapport du jour servis"
       ],
       "problemes": [
         "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)",

@@ -61,7 +61,7 @@
     {
       "nom": "Site public",
       "ok": true,
-      "detail": "Avant synchronisation (08:05 UTC) : /api/debats répond {\"items\":[…]} avec 1 débat publié. Contrôle complet après déploiement noté à la suite."
+      "detail": "Commit 7cd8c14 poussé sur main à 08:08 UTC (13 fichiers : blog.js, styles.css, actualités, auteur, content, courses, formations, promotion, recherche, 2 PowerPoint, journal, rapport ; index.html du dépôt inchangé). Contrôle à 08:12 UTC : accueil 200, /api/debats renvoie {\"items\":[…]} avec 1 débat publié, /api/chat répond (définition de l'encastrement non vide), actualités et rapport du 03/12 bien servis par le site public."
     }
   ],
   "taches": [
@@ -98,7 +98,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Synchronisation du dépôt GitHub en cours après publication de ce rapport (14 fichiers modifiés dans l'artifact depuis la veille ; index.html sans autre différence que les trois ajouts propres au site public, donc non modifié). Résultat des contrôles du site public ajouté à la suite."
+      "resume": "Commit 7cd8c14 poussé sur main à 08:08 UTC (13 fichiers : blog.js, styles.css, actualités, auteur, content, courses, formations, promotion, recherche, 2 PowerPoint, journal, rapport ; index.html du dépôt inchangé). Contrôle à 08:12 UTC : accueil 200, /api/debats renvoie {\"items\":[…]} avec 1 débat publié, /api/chat répond (définition de l'encastrement non vide), actualités et rapport du 03/12 bien servis par le site public."
     }
   ],
   "optimisations": [
