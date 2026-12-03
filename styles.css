@@ -567,3 +567,19 @@ body.lb-open{overflow:hidden}
 /* ===== Agent Interface 02/12/2026 — liens dans le texte distingués autrement que par la couleur ===== */
 main p a:not([class]), main li a[rel="noopener"]:not([class]):not(.th-list a), #sMeta a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 main p a:not([class]):hover, #sMeta a:hover{text-decoration-thickness:2px}
+
+/* ===== Agent Interface 03/12/2026 — « Pour aller plus loin » sous les cours ===== */
+.pm{padding-top:10px}
+.pm h2{margin:4px 0 18px}
+.pm-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.pm-c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow);min-width:0}
+.pm-c h3{margin:0 0 10px;font-size:1rem}
+.pm-c ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.pm-c li{line-height:1.35;font-size:.93rem}
+.pm-c li a{font-weight:600;overflow-wrap:anywhere}
+.pm-c li small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.pm-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.pm-tags .chip{text-decoration:none}
+.pm-all{display:inline-block;margin-top:12px;font-weight:600;font-size:.9rem}
+.pm-c a:focus-visible{outline:3px solid #F77F00;outline-offset:2px;border-radius:4px}
+@media (max-width:640px){.pm-c{padding:16px}.pm-g{gap:12px}}

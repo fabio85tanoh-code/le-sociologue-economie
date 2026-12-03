@@ -653,3 +653,33 @@ AFTER.podcast = (arg) => {
   if (main && "MutationObserver" in window) { let t; new MutationObserver(() => { clearTimeout(t); t = setTimeout(run, 80); }).observe(main, { childList: true, subtree: true }); }
   window.addEventListener("hashchange", () => setTimeout(run, 150));
 })();
+
+/* ===== Agent Interface 03/12/2026 — maillage interne : « Pour aller plus loin » sous chaque cours =====
+   Référencement (liens internes) et navigation : sous chaque page de cours (#cours-<id>), un bloc relie
+   1) les autres cours du même thème, 2) les articles de fond du blog sur ce thème, 3) les concepts du glossaire
+   cités dans le cours, 4) les 3 articles scientifiques les plus récents du thème, avec un lien vers le catalogue filtré
+   (#recherche-<thème>). Liens internes visibles par les robots et les lecteurs ; aucun fichier de données modifié. */
+(function () {
+  const lab = k => (typeof THEMES !== "undefined" && THEMES[k]) || k || "";
+  function moreBlock(code) {
+    const c = (COURSES || []).find(x => x.id === code); if (!c) return "";
+    const th = c.theme_site || "", L = lab(th);
+    const others = (COURSES || []).filter(x => x.id !== c.id && x.theme_site === th).slice(0, 3);
+    const stem = th === "numerique" ? "digital" : fold(th).slice(0, 6);
+    const arts = ((C || {}).articles || []).filter(a => th && (fold(a.theme) === fold(L) || fold(a.theme).includes(stem) || (th === "numerique" && fold(a.theme).includes("numerique")))).slice(0, 3);
+    const txt = fold([c.titre, c.resume, c.accroche, ...(c.objectifs || []), ...((c.synthese || {}).points || []), ...(c.slides || []).map(s => [s.titre, s.definition, s.contexte, ...(s.points || [])].join(" "))].join(" "));
+    const concepts = ((C || {}).glossaire || []).filter(g => { const t = fold(g.terme).replace(/\s*\(.*\)$/, "").trim(); return t.length > 3 && txt.includes(t); }).slice(0, 8);
+    const R = ((RECH || {}).articles || []).filter(a => a.theme === th);
+    const recent = R.slice().sort((a, b) => String(b.annee || "").localeCompare(String(a.annee || ""))).slice(0, 3);
+    if (!others.length && !arts.length && !concepts.length && !recent.length) return "";
+    const col = (t, body) => `<div class="pm-c"><h3>${t}</h3>${body}</div>`;
+    let h = "";
+    if (others.length) h += col("Autres cours sur ce thème", `<ul>${others.map(x => `<li><a href="#cours-${esc(x.id)}">${esc(x.titre)}</a> <small>${esc(x.niveau || "")}</small></li>`).join("")}</ul>`);
+    if (arts.length) h += col("Articles de fond du blog", `<ul>${arts.map(a => `<li><a href="#article-${slug(a.id)}">${esc(a.titre)}</a> <small>${esc(a.temps_lecture || "")}</small></li>`).join("")}</ul>`);
+    if (concepts.length) h += col("Concepts clés du cours", `<p class="pm-tags">${concepts.map(g => `<a class="chip" href="#savoirs-glossaire" title="${esc(String(g.definition || "").slice(0, 140))}">${esc(g.terme)}</a>`).join(" ")}</p><a class="pm-all" href="#savoirs-glossaire">Tout le glossaire →</a>`);
+    if (recent.length) h += col("Recherche en libre accès", `<ul>${recent.map(a => `<li><a href="${esc(a.url || ("https://doi.org/" + a.doi))}" target="_blank" rel="noopener">${esc(a.titre)}</a> <small>${esc(a.revue || "")}${a.annee ? ", " + esc(a.annee) : ""}</small></li>`).join("")}</ul><a class="pm-all" href="#recherche-${esc(th)}">Les ${R.length} articles « ${esc(L)} » →</a>`);
+    return `<section class="s pm" aria-labelledby="pmH"><div class="wrap"><div class="kicker">Pour aller plus loin</div><h2 id="pmH">Prolonger le cours « ${esc(c.titre)} »</h2><div class="pm-g">${h}</div></div></section>`;
+  }
+  const old = ROUTES.cours;
+  ROUTES.cours = (code) => { const h = old(code); if (!code) return h; let b = ""; try { b = moreBlock(code); } catch (e) { b = ""; } return b ? h + b : h; };
+})();

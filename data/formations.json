@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "seuil": 80,
  "regles": {
   "quiz_module": {
@@ -587,8 +587,8 @@
         "En mai 2026, à l'unanimité"
        ],
        "bonne": 3,
-       "explication": "Le projet, adopté en commission le 2 avril 2026, a été voté à l'unanimité en plénière le 6 mai 2026. L'Acte uniforme OHADA de 2010 concerne les sociétés coopératives.",
-       "source": "Cours « Théories de l'économie sociale »"
+       "explication": "Examiné en commission le 2 avril 2026, le projet de loi relatif à l'économie sociale et solidaire a été adopté à l'unanimité en séance plénière le mardi 12 mai 2026, puis par la commission des affaires sociales et culturelles du Sénat le 9 juin 2026 ; le texte compte 5 chapitres et 17 articles. L'Acte uniforme OHADA de 2010 concerne les sociétés coopératives.",
+       "source": "Nord-Sud (12 mai 2026), « Assemblée nationale : les députés adoptent les 4 derniers projets de loi en plénière » ; AIP (6 mai 2026) ; ministère de la Solidarité, solidarite.gouv.ci (9 juin 2026)"
       },
       {
        "id": "theories-de-l-economie-s-4",
@@ -693,6 +693,19 @@
        "bonne": 2,
        "explication": "Meagher (2010) montre que les réseaux identitaires structurent l'économie informelle d'Aba, mais que, sous l'effet de la libéralisation et des pressions politiques, ils peuvent se fragmenter au lieu de soutenir le développement.",
        "source": "Meagher (2010), Identity Economics: Social Networks and the Informal Economy in Nigeria, James Currey"
+      },
+      {
+       "id": "p01m3-r7",
+       "q": "Selon Marcel Fafchamps (« Market Institutions in Sub-Saharan Africa », 2004), comment les commerçants africains font-ils le plus souvent respecter leurs accords commerciaux ?",
+       "options": [
+        "Ils recourent systématiquement aux tribunaux de commerce",
+        "Ils s'appuient surtout sur des relations durables, la réputation et la renégociation, plutôt que sur l'exécution judiciaire",
+        "Ils exigent toujours un paiement intégral à l'avance et refusent tout crédit",
+        "Ils confient l'exécution des contrats aux banques commerciales"
+       ],
+       "bonne": 1,
+       "explication": "À partir d'enquêtes auprès de commerçants de plusieurs pays africains, Fafchamps (2004) montre que l'exécution des contrats repose principalement sur les relations répétées, la confiance et la réputation ; le recours au juge reste rare.",
+       "source": "Fafchamps (2004), Market Institutions in Sub-Saharan Africa: Theory and Evidence, MIT Press"
       }
      ],
      "lecon": {
@@ -930,8 +943,99 @@
        "bonne": 1,
        "explication": "L'Acte uniforme révisé relatif au droit commercial général (Lomé, 15 décembre 2010, en vigueur le 15 mai 2011) définit l'entreprenant (art. 30), déclaré sans frais (art. 62) et tenu d'un livre recettes-dépenses.",
        "source": "OHADA, Acte uniforme révisé relatif au droit commercial général (2010), art. 30 et 62 ; Lauboué, « Réflexions sur l'attractivité du statut de l'entreprenant dans l'espace OHADA », Afrilex, 2024"
+      },
+      {
+       "id": "p01m4-r7",
+       "q": "Adoptée par la Conférence internationale du Travail en 2012, la Recommandation n° 202 de l'OIT invite chaque État à mettre en place :",
+       "options": [
+        "un salaire minimum identique dans tous les pays membres",
+        "l'interdiction progressive du travail indépendant",
+        "la privatisation des caisses de sécurité sociale",
+        "des socles nationaux de protection sociale garantissant au minimum l'accès aux soins de santé essentiels et une sécurité élémentaire de revenu tout au long de la vie"
+       ],
+       "bonne": 3,
+       "explication": "La Recommandation n° 202 (2012) définit les socles de protection sociale : accès aux soins essentiels et sécurité élémentaire de revenu pour les enfants, les personnes d'âge actif et les personnes âgées.",
+       "source": "OIT (2012), Recommandation (n° 202) sur les socles de protection sociale"
+      },
+      {
+       "id": "p01m4-r8",
+       "q": "En juillet 2025, la CNAM annonçait plus de 20 millions d'enrôlés à la Couverture maladie universelle (CMU), soit près de 68 % de la population. Quelle lecture sociologique de ce chiffre est la plus rigoureuse ?",
+       "options": [
+        "Il prouve que 68 % des Ivoiriens se soignent désormais gratuitement",
+        "Il montre que l'économie informelle a disparu",
+        "Il mesure l'inscription au régime : pour juger de la couverture réelle, il faut aussi examiner le paiement effectif des cotisations, le recours aux soins et l'offre disponible",
+        "Il signifie que la CMU remplace toutes les mutuelles et assurances privées"
+       ],
+       "bonne": 2,
+       "explication": "Le cap de 20 012 861 enrôlés (près de 68 % de la population) a été franchi le 18 juillet 2025 ; mais l'enrôlement ne dit rien à lui seul de l'accès effectif aux soins, qui dépend aussi de la cotisation de 1 000 FCFA par mois et par personne et des centres conventionnés.",
+       "source": "Africa24 (juillet 2025), « Couverture maladie universelle (CMU) : 20 millions de personnes enrôlées, représentant près de 68 % de la population ivoirienne » ; Abidjan Économie (30 septembre 2025)"
       }
-     ]
+     ],
+     "lecon": {
+      "sections": [
+       {
+        "titre": "Obstacle ou amortisseur : deux lectures de l'informel",
+        "texte": "Les politiques publiques envers l'économie informelle reposent sur des diagnostics opposés. Dans « L'autre sentier » (1986), Hernando de Soto voit dans l'informalité une réponse rationnelle au coût excessif de la légalité : il suffirait de simplifier l'enregistrement et de sécuriser la propriété pour libérer l'esprit d'entreprise. Rafael La Porta et Andrei Shleifer (2014) concluent au contraire que la plupart des entreprises informelles sont petites, peu productives et dirigées par des personnes peu instruites : elles ne deviennent pas formelles parce qu'elles n'en ont ni les moyens ni l'intérêt, et l'informel recule surtout avec la croissance. Le rapport de la Banque mondiale dirigé par Guillermo Perry (2007) propose de distinguer l'« exclusion », quand les travailleurs sont tenus à l'écart des protections, et la « sortie », quand ils choisissent de rester hors du système faute d'en voir les bénéfices. Pour la sociologie, ces lectures ne s'excluent pas : à Adjamé, la vendeuse qui n'a jamais été enregistrée et le grossiste qui évite l'impôt ne vivent pas la même informalité. Une politique efficace part donc d'une typologie fine des situations plutôt que d'un remède unique."
+       },
+       {
+        "titre": "Des normes internationales : socles et transition",
+        "texte": "Deux instruments de l'Organisation internationale du Travail encadrent aujourd'hui le débat. La Recommandation n° 202 (2012) invite chaque État à construire des « socles de protection sociale » : un accès aux soins de santé essentiels et une sécurité élémentaire de revenu pour les enfants, les personnes d'âge actif et les personnes âgées. La Recommandation n° 204 (2015) porte sur la transition de l'économie informelle vers l'économie formelle ; elle insiste sur la préservation des moyens d'existence pendant cette transition, sur l'extension progressive de la protection sociale et sur la participation des organisations de travailleurs informels. Ces textes déplacent la question : il ne s'agit plus seulement de faire payer l'impôt aux petites activités, mais de protéger des personnes. Le défi reste considérable : selon le profil-pays d'ILOSTAT, seulement 12,1 % de la population ivoirienne était couverte par au moins une prestation de protection sociale en 2022 (indicateur ODD 1.3.1). Un tel chiffre rappelle que la protection sociale a été historiquement construite autour du salariat formel, qui reste minoritaire."
+       },
+       {
+        "titre": "Les dispositifs ivoiriens : CMU, RSTI et statut d'entreprenant",
+        "texte": "La Côte d'Ivoire a engagé plusieurs réformes destinées à atteindre les travailleurs non salariés. La loi n° 2014-131 du 24 mars 2014 institue la Couverture maladie universelle (CMU), gérée par la Caisse nationale d'assurance maladie (CNAM) ; elle repose sur une cotisation mensuelle de 1 000 FCFA par personne, avec une prise en charge des personnes économiquement faibles. Le 18 juillet 2025, la CNAM a annoncé avoir dépassé 20 millions d'enrôlés, soit près de 68 % de la population. Pour les risques professionnels et la vieillesse, l'ordonnance n° 2019-636 du 17 juillet 2019 a créé le Régime social des travailleurs indépendants (RSTI), géré par la CNPS : couturières, mécaniciens, commerçantes ou chauffeurs peuvent y cotiser sur la base d'un revenu déclaré. Sur le plan juridique, l'Acte uniforme OHADA révisé relatif au droit commercial général (2010) a créé le statut d'« entreprenant », obtenu sur simple déclaration et assorti d'une comptabilité allégée. Ces dispositifs dessinent une stratégie graduelle : protéger d'abord, formaliser ensuite, plutôt que de conditionner la protection à une formalisation préalable."
+       },
+       {
+        "titre": "Évaluer une politique : de l'inscription à l'usage",
+        "texte": "Évaluer une politique de protection sociale suppose de ne pas confondre l'inscription et la couverture effective. Un enrôlement à la CMU ne garantit ni le paiement régulier des cotisations, ni la proximité d'un centre conventionné, ni la disponibilité des médicaments. Les travaux de Jean-Pierre Olivier de Sardan et Valéry Ridde (2014) sur la gratuité des soins au Burkina Faso, au Mali et au Niger montrent l'écart entre une politique proclamée et sa mise en œuvre : ruptures de stocks, retards de remboursement aux formations sanitaires, arrangements informels des soignants. Pour les travailleurs informels, trois obstacles reviennent : des revenus irréguliers qui rendent difficile une cotisation fixe, une faible confiance dans des institutions perçues comme lointaines, et des démarches administratives coûteuses en temps. Une enquête sociologique de terrain combinera donc des données administratives (enrôlés, cotisants, prestations servies) avec des entretiens auprès des usagers, des agents et des soignants. Elle demandera qui bénéficie réellement du dispositif, qui en reste exclu et pourquoi, en distinguant les situations selon le sexe, le milieu de résidence et l'activité."
+       }
+      ],
+      "a_retenir": [
+       "L'informel est lu tantôt comme obstacle au développement, tantôt comme amortisseur social : ces lectures renvoient à des situations différentes.",
+       "Les Recommandations n° 202 (2012) et n° 204 (2015) de l'OIT associent extension de la protection sociale et transition progressive vers la formalité.",
+       "La CMU (loi n° 2014-131), le RSTI (ordonnance n° 2019-636) et le statut OHADA d'entreprenant visent les travailleurs non salariés.",
+       "Un nombre d'enrôlés mesure l'inscription, pas la couverture effective : il faut observer cotisations, recours aux soins et offre disponible.",
+       "L'évaluation sociologique croise données administratives et enquête de terrain auprès des usagers et des agents."
+      ],
+      "references": [
+       {
+        "auteur": "Hernando de Soto",
+        "annee": 1986,
+        "titre": "El otro sendero. La revolución informal",
+        "editeur": "Instituto Libertad y Democracia"
+       },
+       {
+        "auteur": "Guillermo E. Perry et al.",
+        "annee": 2007,
+        "titre": "Informality: Exit and Exclusion",
+        "editeur": "Banque mondiale"
+       },
+       {
+        "auteur": "Organisation internationale du Travail",
+        "annee": 2012,
+        "titre": "Recommandation (n° 202) sur les socles de protection sociale",
+        "editeur": "OIT"
+       },
+       {
+        "auteur": "Organisation internationale du Travail",
+        "annee": 2015,
+        "titre": "Recommandation (n° 204) sur la transition de l'économie informelle vers l'économie formelle",
+        "editeur": "OIT"
+       },
+       {
+        "auteur": "Rafael La Porta et Andrei Shleifer",
+        "annee": 2014,
+        "titre": "Informality and Development",
+        "editeur": "Journal of Economic Perspectives, 28(3)"
+       },
+       {
+        "auteur": "Jean-Pierre Olivier de Sardan et Valéry Ridde (dir.)",
+        "annee": 2014,
+        "titre": "Une politique publique de santé et ses contradictions. La gratuité des soins au Burkina Faso, au Mali et au Niger",
+        "editeur": "Karthala"
+       }
+      ]
+     }
     }
    ],
    "statut": "ouvert"
@@ -1289,6 +1393,19 @@
        "bonne": 0,
        "explication": "Harris et Todaro (1970) montrent que la migration dépend de l'écart entre revenu rural et revenu urbain anticipé ; elle peut donc se poursuivre malgré un chômage urbain élevé (American Economic Review, 60(1)).",
        "source": "Harris J. R. et Todaro M. P. (1970), « Migration, Unemployment and Development: A Two-Sector Analysis », American Economic Review, 60(1)"
+      },
+      {
+       "id": "p02m2-q07",
+       "q": "Selon les Indicateurs du développement dans le monde (Banque mondiale), 93,9 % de la population urbaine ivoirienne avait accès à l'électricité en 2023. Quelle était la proportion en milieu rural ?",
+       "options": [
+        "Environ 48 %",
+        "Environ 90 %",
+        "Environ 75 %",
+        "Environ 15 %"
+       ],
+       "bonne": 0,
+       "explication": "En 2023, l'accès à l'électricité atteint 48,0 % en milieu rural contre 93,9 % en milieu urbain (WDI, EG.ELC.ACCS.RU.ZS et EG.ELC.ACCS.UR.ZS) : un écart qui pèse sur la scolarité, la conservation des produits et les activités non agricoles.",
+       "source": "Banque mondiale, World Development Indicators, EG.ELC.ACCS.RU.ZS et EG.ELC.ACCS.UR.ZS (consulté le 02/12/2026)"
       }
      ]
     },
@@ -1500,6 +1617,11 @@
        "type": "glossaire",
        "id": "Capital social",
        "titre": "Glossaire : Capital social"
+      },
+      {
+       "type": "glossaire",
+       "id": "Habitus",
+       "titre": "Habitus"
       }
      ],
      "activite": "Raconter une donnée : choisir un chiffre d'inégalité et rédiger une « data story » de 250 mots avec sa source.",
@@ -1646,6 +1768,19 @@
        "bonne": 1,
        "explication": "Portes (1998) identifie quatre effets négatifs du capital social : exclusion des non-membres, demandes excessives envers les membres, restriction des libertés individuelles et normes de nivellement par le bas (Annual Review of Sociology, 24).",
        "source": "Portes A. (1998), « Social Capital: Its Origins and Applications in Modern Sociology », Annual Review of Sociology, 24"
+      },
+      {
+       "id": "p02m4-q07",
+       "q": "Dans « Les Héritiers » (1964), Pierre Bourdieu et Jean-Claude Passeron montrent que la réussite universitaire des étudiants issus de milieux favorisés :",
+       "options": [
+        "s'explique uniquement par des revenus permettant d'acheter des livres",
+        "doit beaucoup à un héritage culturel que l'école reconnaît et transforme en « don » ou en mérite individuel",
+        "est sans lien avec l'origine sociale",
+        "résulte d'une sélection explicitement fondée sur la fortune des parents"
+       ],
+       "bonne": 1,
+       "explication": "Bourdieu et Passeron décrivent une « idéologie du don » : l'école valorise une familiarité avec la culture savante acquise dans la famille, puis la présente comme une aptitude naturelle.",
+       "source": "Bourdieu et Passeron (1964), Les Héritiers. Les étudiants et la culture, Minuit"
       }
      ]
     }
@@ -2015,6 +2150,19 @@
        "bonne": 3,
        "explication": "Gartner (1988) critique l'approche par les traits et recentre la recherche sur les comportements et le processus d'émergence organisationnelle (American Journal of Small Business, 12(4)).",
        "source": "Gartner W. B. (1988), « \"Who Is an Entrepreneur?\" Is the Wrong Question », American Journal of Small Business, 12(4)"
+      },
+      {
+       "id": "p03m2-q07",
+       "q": "Pour Frank Knight (« Risk, Uncertainty and Profit », 1921), le profit de l'entrepreneur rémunère avant tout :",
+       "options": [
+        "le travail de surveillance des salariés",
+        "la propriété du capital prêté",
+        "la prise d'un risque assurable dont la probabilité est connue",
+        "l'exposition à l'incertitude, c'est-à-dire à des situations dont on ne peut pas calculer les probabilités"
+       ],
+       "bonne": 3,
+       "explication": "Knight distingue le risque, probabilisable et donc assurable, de l'incertitude, non mesurable ; le profit naît de la décision prise en situation d'incertitude, comme lorsqu'une commerçante lance un produit nouveau sans connaître la demande.",
+       "source": "Knight (1921), Risk, Uncertainty and Profit, Houghton Mifflin"
       }
      ]
     },
@@ -2187,6 +2335,19 @@
        "bonne": 0,
        "explication": "C'est le problème de l'anti-sélection décrit par Akerlof (1970) ; garanties, réputation et intermédiaires de confiance (souvent des relations personnelles) sont les réponses sociales qui permettent au marché d'exister (Quarterly Journal of Economics, 84(3)).",
        "source": "Akerlof G. A. (1970), « The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism », Quarterly Journal of Economics, 84(3)"
+      },
+      {
+       "id": "p03m3-q07",
+       "q": "Au marché de gros de Bouaké, le prix de la tomate varie au jour le jour selon les arrivages et la demande. Parmi les trois formes d'intégration distinguées par Karl Polanyi (1957), laquelle domine ici ?",
+       "options": [
+        "L'échange marchand, qui suppose un système de marchés formateurs de prix",
+        "La réciprocité, fondée sur des groupes symétriques",
+        "La redistribution, fondée sur un centre qui collecte et répartit",
+        "L'administration domestique en autarcie"
+       ],
+       "bonne": 0,
+       "explication": "Polanyi distingue la réciprocité (symétrie), la redistribution (centralité) et l'échange (système de marchés créateurs de prix) ; un prix qui varie avec l'offre et la demande relève de l'échange, même si les relations de clientèle y restent présentes.",
+       "source": "Polanyi (1957), « The Economy as Instituted Process », in Polanyi, Arensberg et Pearson (dir.), Trade and Market in the Early Empires, Free Press"
       }
      ]
     },
@@ -3303,6 +3464,32 @@
        "bonne": 3,
        "explication": "W. S. Robinson (1950) a montré qu'une corrélation observée entre unités territoriales ne permet pas de conclure à la même relation entre individus : il faut des données au niveau individuel.",
        "source": "Robinson (1950), « Ecological Correlations and the Behavior of Individuals », American Sociological Review, 15(3)"
+      },
+      {
+       "id": "p05m1-q12",
+       "q": "Dans le « Manuel de recherche en sciences sociales », Raymond Quivy et Luc Van Campenhoudt organisent la démarche scientifique en trois « actes ». Lesquels ?",
+       "options": [
+        "Observation, description, prédiction",
+        "Rupture, construction, constatation",
+        "Hypothèse, expérimentation, loi",
+        "Lecture, rédaction, soutenance"
+       ],
+       "bonne": 1,
+       "explication": "Dans la lignée de Bachelard et du « Métier de sociologue », Quivy et Van Campenhoudt distinguent la rupture avec les prénotions, la construction d'un modèle d'analyse et la constatation, c'est-à-dire l'épreuve des faits.",
+       "source": "Quivy et Van Campenhoudt, Manuel de recherche en sciences sociales, Dunod (1re éd. 1988)"
+      },
+      {
+       "id": "p05m1-q13",
+       "q": "Un étudiant veut expliquer « la paresse des jeunes d'Abobo ». Au regard des « Règles de la méthode sociologique » d'Émile Durkheim (1895), quel est le premier problème de ce projet ?",
+       "options": [
+        "Abobo est une commune trop peuplée pour être étudiée",
+        "Il faudrait d'abord mener une enquête quantitative nationale",
+        "Le sujet est trop récent pour intéresser la sociologie",
+        "« Paresse » est une prénotion chargée de jugement : il faut l'écarter et définir l'objet par des caractères observables (temps de travail, activités exercées, revenus)"
+       ],
+       "bonne": 3,
+       "explication": "Durkheim demande d'écarter systématiquement les prénotions et de définir l'objet de recherche par des caractères extérieurs communs, observables par tous (Les Règles de la méthode sociologique, 1895, chap. II).",
+       "source": "Durkheim (1895), Les Règles de la méthode sociologique, Alcan"
       }
      ],
      "lecon": {
@@ -3534,6 +3721,32 @@
        "bonne": 0,
        "explication": "Isabelle Guérin (2015) montre qu'un fort taux de remboursement peut masquer un « jonglage » entre dettes : les emprunteuses remboursent parfois en s'endettant ailleurs, ce que seule l'enquête sur les circuits de dettes révèle.",
        "source": "Guérin (2015), La microfinance et ses dérives. Émanciper, discipliner ou exploiter ?, Demopolis / IRD Éditions"
+      },
+      {
+       "id": "p05m2-q12",
+       "q": "Selon Stuart Rutherford (« The Poor and Their Money », 2000), quel est le besoin financier fondamental des ménages pauvres, qu'ils satisfont notamment grâce aux tontines et aux gardes-monnaie ?",
+       "options": [
+        "Obtenir des taux d'intérêt élevés sur des placements de long terme",
+        "Accéder en priorité aux marchés boursiers",
+        "Transformer de nombreuses petites sommes en sommes suffisamment importantes, par l'épargne préalable, l'emprunt ou l'épargne « au fil de l'eau »",
+        "Éviter toute forme d'épargne pour consommer immédiatement"
+       ],
+       "bonne": 2,
+       "explication": "Rutherford montre que les pauvres cherchent surtout à convertir de petites sommes en « sommes utilement importantes » (usefully large lump sums), soit en épargnant d'abord (saving up), soit en empruntant puis en remboursant (saving down), soit par des dispositifs comme la tontine (saving through).",
+       "source": "Rutherford (2000), The Poor and Their Money, Oxford University Press"
+      },
+      {
+       "id": "p05m2-q13",
+       "q": "Une enquête demande à des ménages de Bouaké les emprunts contractés « au cours des 12 derniers mois ». Certains citent un prêt obtenu il y a 18 mois. Comment nomme-t-on ce biais de mémoire, et comment le limiter ?",
+       "options": [
+        "L'effet de télescopage ; on le limite par des repères calendaires (fêtes, récoltes, rentrée scolaire) ou par un premier entretien qui délimite la période",
+        "L'effet de halo ; on le limite en augmentant la taille de l'échantillon",
+        "Le biais de non-réponse ; on le limite par des relances téléphoniques",
+        "L'effet d'enquêteur ; on le limite en changeant d'enquêteur à chaque question"
+       ],
+       "bonne": 0,
+       "explication": "Neter et Waksberg (1964) ont mis en évidence le télescopage, qui consiste à rapporter dans la période de référence des événements plus anciens ; un entretien de délimitation (bounded recall) et des repères datés le réduisent.",
+       "source": "Neter et Waksberg (1964), « A Study of Response Errors in Expenditures Data from Household Interviews », Journal of the American Statistical Association, 59(305)"
       }
      ],
      "lecon": {
@@ -3755,6 +3968,19 @@
        "bonne": 2,
        "explication": "P0 mesure l'incidence (taux de pauvreté), P1 la profondeur (écart moyen relatif au seuil) et P2 la sévérité, qui donne plus de poids aux plus pauvres (Foster, Greer et Thorbecke, 1984, Econometrica, 52(3)).",
        "source": "Foster, Greer et Thorbecke (1984), « A Class of Decomposable Poverty Measures », Econometrica, 52(3)"
+      },
+      {
+       "id": "p05m3-q07",
+       "q": "Dans un échantillon aléatoire simple de 400 vendeuses d'un grand marché, 50 % déclarent cotiser à une tontine. Au niveau de confiance de 95 %, la marge d'erreur de cette proportion est d'environ :",
+       "options": [
+        "± 1 point",
+        "± 2,5 points",
+        "± 5 points",
+        "± 10 points"
+       ],
+       "bonne": 2,
+       "explication": "Marge = 1,96 × √(0,5 × 0,5 / 400) = 1,96 × 0,025 ≈ 0,049, soit environ ± 5 points de pourcentage (sans correction de population finie) ; pour diviser cette marge par deux, il faut quadrupler l'échantillon.",
+       "source": "Ardilly (2006), Les techniques de sondage, 2e éd., Technip"
       }
      ],
      "lecon": {

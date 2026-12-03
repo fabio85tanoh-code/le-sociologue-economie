@@ -1098,6 +1098,28 @@
     "Marchandisation",
     "Tontine"
    ]
+  },
+  {
+   "terme": "Habitus",
+   "definition": "Système de dispositions durables, acquises au cours de la socialisation, qui orientent les manières de percevoir, de juger et d'agir. Pierre Bourdieu le définit comme une « structure structurée prédisposée à fonctionner comme structure structurante » : produit des conditions d'existence passées, l'habitus engendre des pratiques ajustées à ces conditions sans calcul explicite. En sociologie économique, la notion permet de comprendre que le rapport à l'épargne, au crédit, au temps ou au risque n'est pas une donnée universelle : il s'acquiert. Dans ses enquêtes en Algérie, Bourdieu montre que des paysans socialisés dans une économie de l'honneur et de la prévoyance à court terme se trouvent désajustés face aux exigences de calcul et d'anticipation de l'économie capitaliste. L'habitus explique ainsi à la fois la reproduction des positions et les décalages vécus lors des transformations économiques rapides.",
+   "auteurs": "Pierre Bourdieu (1972, Esquisse d'une théorie de la pratique, Droz) ; Pierre Bourdieu (1977, Algérie 60. Structures économiques et structures temporelles, Minuit) ; Pierre Bourdieu (1980, Le Sens pratique, Minuit) ; Pierre Bourdieu (2000, Les structures sociales de l'économie, Seuil)",
+   "exemple_ci": "Exemple illustratif : deux jeunes Abidjanais disposant du même capital de départ ne l'utilisent pas de la même façon. Celui qui a grandi auprès d'une mère commerçante d'Adjamé a appris très tôt à négocier, à tenir une recette, à faire crédit à des clients connus et à cotiser à une tontine ; celui qui a grandi dans une famille de salariés du public aura plutôt intériorisé le modèle de l'emploi stable et du diplôme. Leurs choix économiques, que l'on serait tenté d'attribuer à un simple calcul, traduisent aussi des dispositions acquises.",
+   "voir_aussi": [
+    "Capital culturel",
+    "Champ",
+    "Entrepreneuriat"
+   ]
+  },
+  {
+   "terme": "Économie sociale et solidaire",
+   "definition": "Ensemble des organisations qui produisent des biens et des services en plaçant l'objectif social ou collectif avant la rémunération du capital : coopératives, mutuelles, associations, fondations et entreprises sociales. Elles partagent plusieurs principes : adhésion volontaire, gouvernance démocratique (une personne, une voix), lucrativité limitée et affectation prioritaire des excédents au projet commun. L'expression réunit deux traditions : l'« économie sociale » héritée des coopératives et mutuelles du XIXe siècle, analysée notamment par Henri Desroche, et l'« économie solidaire » théorisée par Jean-Louis Laville, qui insiste sur l'hybridation des ressources marchandes, publiques et réciprocitaires. La reconnaissance internationale s'est accélérée : résolution de la Conférence internationale du Travail sur le travail décent et l'économie sociale et solidaire (2022), puis résolution 77/281 de l'Assemblée générale des Nations unies (18 avril 2023). La sociologie interroge l'écart possible entre les principes affichés et les pratiques, par exemple la captation du pouvoir par quelques dirigeants.",
+   "auteurs": "Henri Desroche (1983, Pour un traité d'économie sociale, CIEM) ; Jean-Louis Laville (dir., 1994, L'économie solidaire. Une perspective internationale, Desclée de Brouwer) ; Jacques Defourny et Patrick Develtere (1999, « Origines et contours de l'économie sociale au Nord et au Sud », in Defourny, Develtere et Fonteneau (dir.), L'économie sociale au Nord et au Sud, De Boeck) ; OIT (2022, Résolution concernant le travail décent et l'économie sociale et solidaire)",
+   "exemple_ci": "En Côte d'Ivoire, l'économie sociale et solidaire rassemble notamment les coopératives agricoles de cacao, d'anacarde ou de vivriers, régies depuis 2010 par l'Acte uniforme OHADA relatif au droit des sociétés coopératives, les mutuelles de santé, les associations de développement villageois et de nombreuses tontines. Les enquêtes de terrain sur les coopératives cacaoyères montrent à la fois leur rôle dans la commercialisation et la certification, et les tensions qui peuvent naître autour de la gestion des primes et de la représentation des petits producteurs.",
+   "voir_aussi": [
+    "Tontine",
+    "Don et réciprocité",
+    "Communs"
+   ]
   }
  ],
  "etudes_cas": [

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "methode": "Articles repérés via les API de HAL (filtre openAccess_bool:true, type ART) et du DOAJ (revues en libre accès), puis enrichis et contrôlés via Unpaywall (statut OA, PDF, licence) ; OpenAlex (filtre is_oa:true, type article) est de nouveau interrogé depuis le 2026-11-23. Ne sont retenus que des articles publiés dans une revue identifiée, en libre accès vérifié, portant sur les thèmes de la sociologie économique (priorité à la Côte d'Ivoire et à l'Afrique de l'Ouest) ; doublons et prépublications écartés. Chaque lien a été testé : seuls les PDF renvoyant effectivement un fichier PDF sont conservés, et les landing pages bloquées par un anti-robot sont remplacées par le lien DOI. Les liens PDF sont recontrôlés par rotation (un tiers à chaque passage, date dans « pdf_verifie ») ; pour HAL, protégé par un anti-robot, la présence du fichier est confirmée via l'API HAL.",
  "articles": [
   {
@@ -25,7 +25,7 @@
    "pdf": "https://hal.science/hal-05840884/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.48734/akofena.n020.vol.1.07.2026",
@@ -48,7 +48,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/05/07-J20v01-13-Souhena-Marie-Antoinette-DEGOUA-Kouassi-Kra-Joseph-ADJEI_073-086.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1051/cagri/2025041",
@@ -72,7 +72,7 @@
    "pdf": "https://hal.science/hal-05677801/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.48734/akofena.n020.vol.3.18.2026",
@@ -94,7 +94,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/06/18-J20v03-21-Sogo-Jacques-BLE_191-204.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1080/14735903.2026.2683296",
@@ -122,7 +122,7 @@
    "pdf": "https://hal.science/hal-05668826/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.60632/ziglobitha.n013.06.vol.1.2025",
@@ -168,7 +168,7 @@
    "pdf": "http://journals.openedition.org/echogeo/pdf/29090",
    "licence": "cc-by-nc-nd",
    "source_verification": "openedition",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "doaj:9bd4e2f1edf64212b2c5632cc769668d",
@@ -823,7 +823,7 @@
    "pdf": "https://www.econstor.eu/bitstream/10419/304164/1/10.1080_23322039.2023.2242662.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-27"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.10051711",
@@ -1049,7 +1049,7 @@
    "pdf": "https://hal.science/hal-05180303/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/conflits.23914",
@@ -1072,7 +1072,7 @@
    "pdf": "https://lilloa.hal.science/hal-03926915/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/vertigo.38129",
@@ -1164,7 +1164,7 @@
    "pdf": "https://journals.openedition.org/echogeo/pdf/24335",
    "licence": "cc-by-nc-nd",
    "source_verification": "openedition",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.48734/akofena.s09v2.032.2022",
@@ -1253,7 +1253,7 @@
    "pdf": "https://hal.science/hal-03715661/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.5914565",
@@ -1275,7 +1275,7 @@
    "pdf": "https://hal.science/hal-03563680/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1080/23311886.2022.2035046",
@@ -1300,7 +1300,7 @@
    "pdf": "https://research.edgehill.ac.uk/ws/files/63240500/The_informal_palm_oil_and_kernel_processing_industry_in_Ghana_A_safe_haven_or_a_poverty_trap_for_women_1_.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "hal:hal-03684532",
@@ -1325,7 +1325,7 @@
    "pdf": "https://hal.science/hal-03684532/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/economierurale.9058",
@@ -1350,7 +1350,7 @@
    "pdf": "https://hal.science/hal-05177590/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.5651849",
@@ -1373,7 +1373,7 @@
    "pdf": "https://cnam.hal.science/hal-04118919/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.3917/ried.245.0011",
@@ -1418,7 +1418,7 @@
    "pdf": "https://hal.science/hal-05177682/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4102/jef.v14i1.655",
@@ -1441,7 +1441,7 @@
    "pdf": "https://jefjournal.org.za/index.php/jef/article/download/655/1280",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/cybergeo.36017",
@@ -2271,7 +2271,7 @@
    "pdf": "http://journals.openedition.org/interventionseconomiques/pdf/245",
    "licence": "cc-by",
    "source_verification": "openedition",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/interventionseconomiques.282",
@@ -2314,7 +2314,7 @@
    "pdf": "http://journals.openedition.org/interventionseconomiques/pdf/292",
    "licence": "cc-by",
    "source_verification": "openedition",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.3917/reru.083.0311",
@@ -2403,7 +2403,7 @@
    "pdf": "http://journals.openedition.org/remi/pdf/4218",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/interventionseconomiques.804",
@@ -2425,7 +2425,7 @@
    "pdf": "http://journals.openedition.org/interventionseconomiques/pdf/804",
    "licence": "cc-by",
    "source_verification": "openedition",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "doaj:2548a96c76d94ab9be20b98969574634",
@@ -2690,7 +2690,7 @@
    "pdf": "https://ird.hal.science/ird-00275232/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "hal:hal-05078227",
@@ -2714,7 +2714,7 @@
    "pdf": "https://hal.science/hal-05078227/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.19332769",
@@ -2736,7 +2736,7 @@
    "pdf": "https://hal.science/hal-05578415/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.16937953",
@@ -2759,7 +2759,7 @@
    "pdf": "https://hal.science/hal-05297998/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.21827943",
@@ -2781,7 +2781,7 @@
    "pdf": "https://hal.science/hal-05719061/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "hal:hal-05171380",
@@ -2804,7 +2804,7 @@
    "pdf": "https://hal.science/hal-05171380/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/138i8",
@@ -2827,7 +2827,7 @@
    "pdf": "https://hal.science/hal-05828773/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/166pf",
@@ -2850,7 +2850,7 @@
    "pdf": "https://hal.science/hal-05743469/document",
    "licence": "cc-by-sa",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "hal:hal-05281093",
@@ -2874,7 +2874,7 @@
    "pdf": "https://hal.science/hal-05281093/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/w89z",
@@ -2896,7 +2896,7 @@
    "pdf": "https://hal.science/hal-05378761/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1522/revueot.v33n3.1868",
@@ -2921,7 +2921,7 @@
    "pdf": "https://hal.science/hal-04926338/document",
    "licence": "cc-by-nc",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.14920601",
@@ -2944,7 +2944,7 @@
    "pdf": "https://hal.science/hal-05011598/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1111/ajae.12507",
@@ -2988,7 +2988,7 @@
    "pdf": "https://hal.science/hal-04738103/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/12f13",
@@ -3649,7 +3649,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/19850/19427",
    "licence": "cc-by",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1016/j.regsciurbeco.2024.104008",
@@ -3672,7 +3672,7 @@
    "pdf": "https://univ-eiffel.hal.science/hal-04525074v1/document",
    "licence": "Manuscrit auteur déposé sur HAL",
    "source_verification": "openalex+hal-api",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1111/issr.12373",
@@ -3739,7 +3739,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2410/1847",
    "licence": "cc-by-nc",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.18559/rielf.2025.1.2277",
@@ -3762,7 +3762,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/2277/1063",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.25518/0770-7576.7477",
@@ -3786,7 +3786,7 @@
    "pdf": "https://popups.uliege.be/0770-7576/index.php?id=7477&file=1",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.19044/esj.2026.v22n5p77",
@@ -3808,7 +3808,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/20699/20128",
    "licence": "cc-by",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1017/s0022278x24000430",
@@ -3831,7 +3831,7 @@
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F1AC0541250A2DC5BDA7592D08D1C329/S0022278X24000430a.pdf/div-class-title-business-elites-and-the-political-economy-of-philanthropy-in-west-and-central-africa-div.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4000/11nd9",
@@ -3856,7 +3856,7 @@
    "pdf": "https://journals.openedition.org/belgeo/pdf/67863",
    "licence": "cc-by",
    "source_verification": "openalex+openedition",
-   "pdf_verifie": "2026-11-24"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.62920/y9yqsf27",
@@ -3878,7 +3878,7 @@
    "pdf": "https://revues.ulaval.ca/ojs/index.php/facteurs-humains/article/download/54035/2583",
    "licence": "cc-by",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4314/rasp.v6i3.3",
@@ -4455,7 +4455,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/2057/1433",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.18449210",
@@ -4477,7 +4477,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2314/1784",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.24209260",
@@ -4501,7 +4501,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2570/1976",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1051/cagri/2026010",
@@ -4549,7 +4549,7 @@
    "pdf": "https://ijssrr.com/journal/article/download/3188/2192",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.18559/rielf.2024.2.1840",
@@ -4572,7 +4572,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/1840/986",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.22716124",
@@ -4595,7 +4595,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2201/2062",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.22844111",
@@ -4619,7 +4619,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2967/2344",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.22844724",
@@ -4641,7 +4641,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2973/2350",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.18449183",
@@ -4665,7 +4665,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2312/1782",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.17912897",
@@ -4688,7 +4688,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2522/2017",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.22860957",
@@ -4712,7 +4712,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2985/2362",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.18559/rielf.2025.2.2703",
@@ -4736,7 +4736,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/2703/1126",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.48734/akofena.n021.vol.5.04.2026",
@@ -4759,7 +4759,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/09/04-S21v04-30-Ernest-KPAN-Gon-Emile-GUEU_35-46.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1111/1758-5899.70031",
@@ -4831,7 +4831,7 @@
    "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/306018/287679",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-28"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.19044/esj.2024.v20n29p69",
@@ -4875,7 +4875,7 @@
    "pdf": "http://journals.openedition.org/rdctss/pdf/8348",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+unpaywall (PDF éditeur signalé par Unpaywall ; OpenEdition protégé par un anti-robot, page DOI répondant)",
-   "pdf_verifie": "2026-11-28"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.57054/ad.v49i4.5627",
@@ -5184,7 +5184,7 @@
    "pdf": "https://www.rass-pgpa.org/wp-content/uploads/2026/07/VOL6-N3-06.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doaj (PDF vérifié : signature %PDF, le DOI y renvoie directement)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.3917/rjpa.012.0208",
@@ -5250,7 +5250,7 @@
    "pdf": "https://www.rass-pgpa.org/wp-content/uploads/2026/07/VOL6-N3-10.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doaj (PDF vérifié : signature %PDF, le DOI y renvoie directement)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.23882/emss26249",
@@ -5273,7 +5273,7 @@
    "pdf": "https://ojs.nmdjournals.org/index.php/emss/article/download/249/187",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.21494/iste.op.2024.1238",
@@ -5295,7 +5295,7 @@
    "pdf": "https://www.openscience.fr/IMG/pdf/iste_std24v4n1_15.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-29"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.4314/akiri.v4i3.69",
@@ -5317,7 +5317,7 @@
    "pdf": "https://www.ajol.info/index.php/akiri/article/download/338411/317809",
    "licence": "cc-by",
    "source_verification": "openalex+doi ; page AJOL vérifiée via Firecrawl (PDF déclaré dans citation_pdf_url, accès direct filtré par anti-robot)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.5281/zenodo.19607017",
@@ -5341,7 +5341,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/1694/1153",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-11-30"
+   "pdf_verifie": "2026-12-03"
   },
   {
    "id": "10.1007/s44217-024-00204-9",
@@ -6121,6 +6121,250 @@
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
    "pdf_verifie": "2026-12-02"
+  },
+  {
+   "id": "10.1002/ppp3.70026",
+   "titre": "Evaluating the determinants of deforestation and approaches to reforestation by cocoa farmers in Côte d'Ivoire",
+   "auteurs": [
+    "Alain René Atangana",
+    "Juvenal Zahoui Gnangoh",
+    "Christophe Kouamé",
+    "Peter A. Minang",
+    "Damase Phambu Khasa"
+   ],
+   "annee": 2025,
+   "revue": "Plants, People, Planet",
+   "volume": "7",
+   "numero": "6",
+   "pages": "1674-1683",
+   "doi": "10.1002/ppp3.70026",
+   "langue": "en",
+   "theme": "environnement",
+   "region": "Côte d'Ivoire",
+   "resume": "Auprès de 753 cacaoculteurs installés dans des forêts classées, l'étude analyse ce qui motive la cacaoculture en forêt classée, le choix des arbres conservés lors du défrichement et les raisons économiques de préserver des parcelles boisées : les assurances foncières données par de présumés propriétaires terriens (39,4 %) et la fertilité des sols (22,8 %) dominent, avec des différences selon l'origine des planteurs (autochtones, migrants internes ou étrangers) et la région. Les auteurs plaident pour des politiques qui concilient restauration forestière et moyens d'existence, par la sécurisation foncière et des incitations à conserver les arbres dans les plantations.",
+   "url": "https://doi.org/10.1002/ppp3.70026",
+   "pdf": "",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+doaj (revue en libre accès ; PDF éditeur filtré par anti-robot, lien PDF non renseigné)"
+  },
+  {
+   "id": "10.1038/s41598-026-42681-y",
+   "titre": "Socioeconomic and biophysical drivers of cocoa yield variability in smallholder farms in Côte d’Ivoire",
+   "auteurs": [
+    "Nanga Yéo",
+    "Serge Déméango Zon",
+    "Ebagnerin Jérôme Tondoh"
+   ],
+   "annee": 2026,
+   "revue": "Scientific Reports",
+   "volume": "16",
+   "numero": "1",
+   "pages": "15958",
+   "doi": "10.1038/s41598-026-42681-y",
+   "langue": "en",
+   "theme": "agriculture",
+   "region": "Côte d'Ivoire",
+   "resume": "À partir des données de 158 cacaoculteurs de cinq sous-préfectures réparties sur deux zones climatiques, l'étude montre que les rendements (372 à 812 kg/ha/an) augmentent avec la fertilisation minérale, la plantation en lignes et l'usage de matériel végétal identifié, et diminuent avec l'âge du planteur. Les auteurs concluent qu'il faut combiner innovations techniques, accès aux intrants, encadrement agricole et renouvellement générationnel pour améliorer durablement les rendements et réduire la pression de l'expansion cacaoyère sur la forêt.",
+   "url": "https://doi.org/10.1038/s41598-026-42681-y",
+   "pdf": "https://www.nature.com/articles/s41598-026-42681-y.pdf",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.4314/ijbcs.v18i6.5",
+   "titre": "Adaptation strategies of cocoa producers in the face of forest rarefaction in the Sub-Prefecture of Bonon (West-Central Côte d'Ivoire)",
+   "auteurs": [
+    "Kobenan Pierre N’Gouran",
+    "Golou Gizèle Zanh",
+    "Akoua Tamia Madeleine Kouakou",
+    "Pingue Mikouaba Coulibaly",
+    "Yao Sadaiou Sabas Barima"
+   ],
+   "annee": 2024,
+   "revue": "International Journal of Biological and Chemical Sciences",
+   "volume": "18",
+   "numero": "6",
+   "pages": "2113-2126",
+   "doi": "10.4314/ijbcs.v18i6.5",
+   "langue": "en",
+   "theme": "agriculture",
+   "region": "Côte d'Ivoire",
+   "resume": "Combinant une cartographie de l'occupation du sol (image Landsat de 2021) et une enquête par questionnaire, l'étude montre que les planteurs de Bonon attribuent la raréfaction des forêts aux activités agricoles et à la croissance démographique. Face au manque de terres et à la baisse de productivité, ils replantent des cacaoyers, se reconvertissent vers d'autres cultures et diversifient leurs sources de revenus ; les auteurs recommandent l'agroforesterie à base de cacaoyers.",
+   "url": "https://doi.org/10.4314/ijbcs.v18i6.5",
+   "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/290010/272884",
+   "licence": "cc-by-nc-sa",
+   "source_verification": "openalex+doi (PDF AJOL confirmé via Firecrawl : application/pdf, accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.18697/ajfand.144.25160",
+   "titre": "Economic Analysis of Agroecological Practices in Mali, West Africa: a Gender Perspective",
+   "auteurs": [
+    "Fatoumata Sidibé",
+    "Lassana Touré",
+    "B. Dembélé"
+   ],
+   "annee": 2025,
+   "revue": "African Journal of Food, Agriculture, Nutrition and Development",
+   "volume": "25",
+   "numero": "7",
+   "pages": "27246-27264",
+   "doi": "10.18697/ajfand.144.25160",
+   "langue": "en",
+   "theme": "agriculture",
+   "region": "Mali",
+   "resume": "Fondée sur une enquête auprès de 451 productrices et producteurs de trois villages des régions de Koulikoro, Ségou et Sikasso (campagne 2020-2021), l'étude analyse par un probit multivarié les facteurs socioéconomiques et démographiques des pratiques agroécologiques selon le genre. Le genre, l'instruction, l'âge, l'expérience et l'accès au conseil technique influencent significativement ces pratiques, d'où la recommandation de renforcer la formation et l'intégration des femmes et des jeunes.",
+   "url": "https://doi.org/10.18697/ajfand.144.25160",
+   "pdf": "https://hal.science/hal-05553501/document",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "hal+crossref (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.1016/j.jrurstud.2026.104349",
+   "titre": "Reconstructing women's entrepreneurial identity among rural small agrifood entrepreneurs: Agency, rural embeddedness, and stakeholder influence",
+   "auteurs": [
+    "Blandine A. Ekpodilè-Domingo",
+    "Matthew Ayamga",
+    "Maria Aina"
+   ],
+   "annee": 2026,
+   "revue": "Journal of Rural Studies",
+   "volume": "127",
+   "numero": "",
+   "pages": "104349",
+   "doi": "10.1016/j.jrurstud.2026.104349",
+   "langue": "en",
+   "theme": "genre",
+   "region": "Bénin",
+   "resume": "À partir d'entretiens avec quinze femmes dirigeant de petites entreprises agroalimentaires et cinq représentants d'organisations d'appui (ONG, projets, institutions de microfinance), l'article montre comment ces femmes passent de rôles genrés traditionnels à une identité d'entrepreneure reconnue, sous l'effet des normes de genre, de la réputation locale, des charges domestiques et de la validation des acteurs d'appui. Leur motivation, leur sentiment d'efficacité et leur pratique quotidienne les aident à contester les contraintes socioculturelles, même si la reconnaissance communautaire reste négociée.",
+   "url": "https://doi.org/10.1016/j.jrurstud.2026.104349",
+   "pdf": "https://edepot.wur.nl/721618",
+   "licence": "cc-by",
+   "source_verification": "openalex+crossref (PDF du dépôt de Wageningen vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.18535/sshj.v9i09.2026",
+   "titre": "Micro-Parcellization and Intensification Practices in Women's Market Gardening in Korhogo (Côte d’Ivoire)",
+   "auteurs": [
+    "Adiko F. Adiko"
+   ],
+   "annee": 2025,
+   "revue": "Social Science and Humanities Journal",
+   "volume": "9",
+   "numero": "9",
+   "pages": "9049-9059",
+   "doi": "10.18535/sshj.v9i09.2026",
+   "langue": "en",
+   "theme": "genre",
+   "region": "Côte d'Ivoire",
+   "resume": "L'enquête menée auprès de 150 maraîchères de trois sous-préfectures du département de Korhogo révèle une micro-parcellisation extrême (84,6 % des parcelles ne dépassent pas 0,25 ha) et un accès très limité à la propriété foncière, seules 5 % des productrices détenant un titre. Face à ces contraintes, les femmes développent des stratégies d'intensification diversifiées et différenciées selon les villages (fertilisation chimique et organique, traitements phytosanitaires), signe de leur capacité d'innovation.",
+   "url": "https://doi.org/10.18535/sshj.v9i09.2026",
+   "pdf": "https://sshjournal.com/index.php/sshj/article/download/2026/842",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.1017/dap.2025.10007",
+   "titre": "Informal savings groups and food security during the COVID-19 pandemic: evidence from Nigeria",
+   "auteurs": [
+    "Didier Yélognissè Alia",
+    "C. Leigh Anderson",
+    "Marlous P. M. de Milliano",
+    "Aline Meysonnat",
+    "Conor Hennessy",
+    "Thomas de Hoop"
+   ],
+   "annee": 2025,
+   "revue": "Data & Policy",
+   "volume": "7",
+   "numero": "",
+   "pages": "e46",
+   "doi": "10.1017/dap.2025.10007",
+   "langue": "en",
+   "theme": "finance",
+   "region": "Nigeria",
+   "resume": "En combinant l'enquête LSMS-ISA 2018/19 et quatre vagues de l'enquête téléphonique longitudinale nigériane menée pendant la pandémie, les auteurs montrent que l'appartenance à un groupe d'épargne réduit la probabilité de sauter un repas, sans effet significatif sur les deux autres indicateurs de sécurité alimentaire. La présence d'au moins une femme du ménage dans un groupe d'épargne est associée à une baisse de 5 à 15 % des privations alimentaires, une association dont les auteurs soulignent qu'elle n'établit pas de causalité.",
+   "url": "https://doi.org/10.1017/dap.2025.10007",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/73227B9D9066CB6E5F3CFCAAE1E2C727/S2632324925100072a.pdf/div-class-title-informal-savings-groups-and-food-security-during-the-covid-19-pandemic-evidence-from-nigeria-div.pdf",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.1057/s41302-026-00339-7",
+   "titre": "Fintech and Savings in African Countries: The Case of Mobile Money",
+   "auteurs": [
+    "Claudia Chilundo",
+    "Hermine Vedogbeton"
+   ],
+   "annee": 2026,
+   "revue": "Eastern Economic Journal",
+   "volume": "52",
+   "numero": "3",
+   "pages": "590-612",
+   "doi": "10.1057/s41302-026-00339-7",
+   "langue": "en",
+   "theme": "finance",
+   "region": "Afrique de l'Est (Malawi, Tanzanie, Ouganda)",
+   "resume": "À partir des enquêtes FinScope harmonisées du Malawi, de la Tanzanie et de l'Ouganda (2013, 2017, 2021), en instrumentant l'usage du mobile money par la distance à l'agent le plus proche, l'article montre que cet usage accroît la probabilité d'épargner, d'emprunter et d'envoyer ou recevoir des transferts. Le mobile money recompose les portefeuilles d'épargne des ménages : il renforce l'épargne via les plateformes numériques et d'autres institutions financières, tout en réduisant le recours aux banques et aux tontines.",
+   "url": "https://doi.org/10.1057/s41302-026-00339-7",
+   "pdf": "https://link.springer.com/content/pdf/10.1057/s41302-026-00339-7.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF Springer confirmé via Firecrawl : application/pdf, accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.1080/13549839.2025.2596724",
+   "titre": "Informal waste pickers in Africa: social reproduction, marginalisation and sustainability",
+   "auteurs": [
+    "Alpha Koroma",
+    "Rebecca Scott",
+    "James Esson"
+   ],
+   "annee": 2025,
+   "revue": "Local Environment",
+   "volume": "31",
+   "numero": "12",
+   "pages": "2117-2141",
+   "doi": "10.1080/13549839.2025.2596724",
+   "langue": "en",
+   "theme": "environnement",
+   "region": "Afrique",
+   "resume": "L'article examine les contributions, les difficultés et l'expérience vécue des récupérateurs informels de déchets dans les villes africaines autour de quatre thèmes : communautés durables, marginalisation systémique, reproduction sociale et risques professionnels, en montrant comment leur travail maintient des fonctions urbaines essentielles là où les systèmes formels sont défaillants. Les auteurs formulent des recommandations pour une gestion des déchets plus inclusive et appellent à penser ces travailleurs comme une « infrastructure humaine » de la ville africaine.",
+   "url": "https://doi.org/10.1080/13549839.2025.2596724",
+   "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/13549839.2025.2596724?needAccess=true",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF Taylor & Francis confirmé via Firecrawl : application/pdf, accès direct filtré par anti-robot)",
+   "pdf_verifie": "2026-12-03"
+  },
+  {
+   "id": "10.4102/sajems.v29i1.6768",
+   "titre": "Entrepreneurial hustle in the informal tourism economy: Gender and contextual insights from southern Africa",
+   "auteurs": [
+    "Alicia Fourie",
+    "Carike Claassen",
+    "Andrea Saayman",
+    "Derick Blaauw"
+   ],
+   "annee": 2026,
+   "revue": "South African Journal of Economic and Management Sciences",
+   "volume": "29",
+   "numero": "1",
+   "pages": "a6768",
+   "doi": "10.4102/sajems.v29i1.6768",
+   "langue": "en",
+   "theme": "informel",
+   "region": "Afrique australe (Afrique du Sud, Namibie)",
+   "resume": "À partir de 448 questionnaires administrés à des vendeurs de rue du tourisme informel en Afrique du Sud et en Namibie, l'étude fait émerger deux formes de « débrouille » entrepreneuriale (adaptative et persévérante), distinctes du modèle élaboré dans les contextes formels du Nord. Elle met en évidence des écarts selon le genre et le pays : en Namibie, les hommes déclarent davantage de débrouille, alors qu'en Afrique du Sud les femmes locales font preuve d'une persévérance supérieure à celle des hommes.",
+   "url": "https://doi.org/10.4102/sajems.v29i1.6768",
+   "pdf": "https://sajems.org/index.php/sajems/article/download/6768/4076",
+   "licence": "cc-by",
+   "source_verification": "openalex+crossref (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-03"
   }
  ]
 }

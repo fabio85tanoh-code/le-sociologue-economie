@@ -5968,7 +5968,7 @@
       "nom": "Côte d'Ivoire",
       "valeurs": [
        1.4,
-       3.1,
+       3.0,
        4.1,
        4.5,
        7.8,
@@ -5999,9 +5999,9 @@
      }
     ],
     "unite": "nouvelles immatriculations pour 1 000 personnes de 15 à 64 ans",
-    "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de nouvelles entreprises : immatriculations de sociétés à responsabilité limitée pour 1 000 personnes de 15 à 64 ans), mise à jour du 11/11/2026, consultée le 24/11/2026",
+    "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de nouvelles entreprises : immatriculations de sociétés à responsabilité limitée pour 1 000 personnes de 15 à 64 ans), mise à jour du 11/11/2026, consultée le 02/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/IC.BUS.NDNS.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "La densité de nouvelles sociétés passe de 1,4 à 8,3 pour 1 000 adultes entre 2014 et 2024 (pic à 8,6 en 2023), loin devant le Ghana et le Sénégal. Elle ne mesure que l'entrepreneuriat formel.",
     "notes": "Ce graphique mesure la création formelle d'entreprises : le nombre de nouvelles sociétés à responsabilité limitée immatriculées chaque année pour 1 000 personnes en âge de travailler. La Côte d'Ivoire passe de 1,4 en 2014 à 8,3 en 2024, après un pic à 8,6 en 2023, très au-dessus du Ghana et du Sénégal ; la dernière moyenne subsaharienne disponible est de 1,9 en 2022. Les réformes du guichet unique expliquent une partie de cette hausse. Rappelez les limites : l'indicateur ignore les entreprises individuelles et le secteur informel, et une immatriculation ne garantit ni activité réelle ni survie. Demandez quel paradigme de l'entrepreneuriat cet indicateur privilégie."
    },
@@ -6047,17 +6047,75 @@
        15.6,
        21.3,
        27.3,
-       29.3,
+       31.4,
        31.5
       ]
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI, indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB), mise à jour du 11/11/2026, consultée le 24/11/2026",
+    "source": "Banque mondiale, WDI, indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB), mise à jour du 11/11/2026, consultée le 02/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=100",
-    "maj": "2026-11",
-    "lecture": "Le crédit au secteur privé ivoirien double entre 2005 et 2023 (de 8,9 à 21,9 % du PIB) mais reste inférieur au Sénégal. Le financement des projets passe largement par d'autres canaux.",
-    "notes": "Cet indicateur rapporte au PIB l'ensemble des crédits accordés aux entreprises et aux ménages par les institutions financières. En Côte d'Ivoire, il passe de 8,9 % du PIB en 2005 à 21,9 % en 2023, et 22,7 % en 2025 selon la même base, mais reste en dessous du Sénégal (31,5 % en 2023). La moyenne subsaharienne est tirée vers le haut par quelques grands systèmes bancaires : comparez avec prudence. Pour le sociologue, ce faible crédit bancaire rend visibles les autres circuits : épargne familiale, tontines, microfinance, crédit fournisseur. Demandez aux étudiants comment un commerçant d'Adjamé finance concrètement son stock et ce que cela dit du rôle du capital social."
+    "maj": "2026-12",
+    "lecture": "Le crédit au secteur privé ivoirien passe de 8,9 % du PIB en 2005 à 21,9 % en 2023 (22,7 % en 2025), sous le Sénégal. Le financement des projets passe largement par d'autres canaux.",
+    "notes": "Cet indicateur rapporte au PIB l'ensemble des crédits accordés aux entreprises et aux ménages par les institutions financières. En Côte d'Ivoire, il passe de 8,9 % du PIB en 2005 à 21,9 % en 2023, et 22,7 % en 2025 selon la même base, mais reste en dessous du Sénégal (31,4 % en 2023, 30,9 % en 2025). La moyenne subsaharienne est tirée vers le haut par quelques grands systèmes bancaires : comparez avec prudence. Pour le sociologue, ce faible crédit bancaire rend visibles les autres circuits : épargne familiale, tontines, microfinance, crédit fournisseur. Demandez aux étudiants comment un commerçant d'Adjamé finance concrètement son stock et ce que cela dit du rôle du capital social."
+   },
+   {
+    "type": "graphique",
+    "titre": "Le travail indépendant reste majoritaire",
+    "kind": "line",
+    "labels": [
+     "1991",
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020",
+     "2025"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       81.9,
+       81.1,
+       81.1,
+       79.6,
+       74.8,
+       73.9,
+       71.0
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       88.1,
+       82.8,
+       80.9,
+       78.9,
+       76.4,
+       70.2,
+       67.5
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       68.7,
+       68.4,
+       67.8,
+       67.3,
+       66.6,
+       66.5,
+       64.3
+      ]
+     }
+    ],
+    "unite": "% de l'emploi total",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.SELF.ZS (travailleurs indépendants : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 11/11/2026, consultée le 02/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SL.EMP.SELF.ZS?format=json&per_page=100",
+    "maj": "2026-12",
+    "lecture": "En 2025, 71,0 % des actifs ivoiriens travaillent à leur compte ou comme aides familiaux, contre 81,9 % en 1991 (moyenne subsaharienne : 77,7 %). Être « indépendant » ne signifie pas entreprendre par choix.",
+    "notes": "Ce graphique mesure la part des travailleurs indépendants dans l'emploi : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux. En Côte d'Ivoire, elle recule de 81,9 % en 1991 à 71,0 % en 2025, comme au Ghana, tandis que la moyenne subsaharienne reste à 77,7 %. Ce sont des estimations modélisées de l'OIT : à manier avec prudence. Le point sociologique est central pour ce cours : la majorité des « entrepreneurs » sont des travailleurs à leur compte sans salariés, souvent par nécessité. Demandez aux étudiants quel paradigme rend compte de la vendeuse d'attiéké ou du réparateur de téléphones : opportunité, organisation, valeur ou innovation ?"
    },
    {
     "type": "schema",
@@ -6290,7 +6348,7 @@
    ]
   },
   "id": "paradigmes-de-l-entrepreneuriat-et-des-pme",
-  "maj_densification": "2026-11-24"
+  "maj_densification": "2026-12-02"
  },
  {
   "titre": "Socio-anthropologie du développement",
@@ -6533,9 +6591,9 @@
      }
     ],
     "unite": "% de la population",
-    "source": "Banque mondiale, WDI, indicateur SM.POP.TOTL.ZS (stock de migrants internationaux, % de la population), mise à jour du 11/11/2026, consultée le 24/11/2026 : 2024 reste la dernière année disponible",
+    "source": "Banque mondiale, WDI, indicateur SM.POP.TOTL.ZS (stock de migrants internationaux, % de la population), mise à jour du 11/11/2026, consultée le 02/12/2026 : 2024 reste la dernière année disponible",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SM.POP.TOTL.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Les migrants internationaux représentent 9,0 % de la population ivoirienne en 2024, contre 15,0 % en 1990, soit plus de quatre fois la moyenne subsaharienne (2,0 %). L'économie de plantation s'est construite avec eux.",
     "notes": "Ce graphique mesure la part des personnes nées à l'étranger dans la population. En 1990, elles représentaient 15,0 % des habitants de la Côte d'Ivoire ; en 2024, encore 9,0 %, contre 2,0 % en moyenne en Afrique subsaharienne. La baisse relative s'explique notamment par la croissance démographique nationale et par les crises des années 2000. Précisez que ce stock ne compte pas les descendants de migrants nés en Côte d'Ivoire, pourtant au cœur des débats sur le foncier et la citoyenneté. Faites le lien avec le cas des migrations et de l'économie de plantation : les projets de développement interviennent dans des arènes locales marquées par ces mobilités."
    },
@@ -6599,11 +6657,65 @@
      }
     ],
     "unite": "% du revenu national brut",
-    "source": "Banque mondiale, WDI, indicateur DT.ODA.ODAT.GN.ZS (aide publique au développement nette reçue, % du RNB), données OCDE-CAD, mise à jour du 11/11/2026, consultée le 24/11/2026",
+    "source": "Banque mondiale, WDI, indicateur DT.ODA.ODAT.GN.ZS (aide publique au développement nette reçue, % du RNB), données OCDE-CAD, mise à jour du 11/11/2026, consultée le 02/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/DT.ODA.ODAT.GN.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "L'aide nette reçue par la Côte d'Ivoire oscille fortement : 21,1 % du RNB en 1994, 0,6 % en 2005, 3,1 % en 2023. Ces pics suivent des moments de crise et d'allègement de dette.",
     "notes": "Ce graphique rapporte l'aide publique au développement nette reçue au revenu national brut. La série ivoirienne est très irrégulière : 21,1 % en 1994, année de la dévaluation du franc CFA, un creux à 0,6 % en 2005 pendant la crise politique, puis des pics en 2009 et 2012, années du point de décision et du point d'achèvement de l'initiative PPTE, car les annulations de dette sont comptées comme de l'aide. En 2023, elle représente 3,1 %, comme la moyenne subsaharienne et deux fois moins qu'au Sénégal. Lecture prudente : un faible poids macroéconomique de l'aide n'empêche pas les bailleurs de structurer localement des arènes de projets."
+   },
+   {
+    "type": "graphique",
+    "titre": "Transferts des migrants : trajectoires contrastées",
+    "kind": "line",
+    "labels": [
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020",
+     "2023"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       0.7,
+       0.7,
+       1.1,
+       0.7,
+       0.5,
+       1.6
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       3.9,
+       7.2,
+       9.2,
+       9.9,
+       10.6,
+       10.6
+      ]
+     },
+     {
+      "nom": "Burkina Faso",
+      "valeurs": [
+       2.3,
+       0.9,
+       1.2,
+       3.3,
+       3.0,
+       2.9
+      ]
+     }
+    ],
+    "unite": "% du PIB",
+    "source": "Banque mondiale, WDI, indicateur BX.TRF.PWKR.DT.GD.ZS (envois de fonds des travailleurs migrants reçus, % du PIB), mise à jour du 11/11/2026, consultée le 02/12/2026 ; montant envoyé depuis la Côte d'Ivoire : indicateur BM.TRF.PWKR.CD.DT",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN;BFA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=100",
+    "maj": "2026-12",
+    "lecture": "En 2023, les transferts reçus pèsent 10,6 % du PIB au Sénégal contre 1,6 % en Côte d'Ivoire. Pays d'accueil, la Côte d'Ivoire voit aussi partir des fonds : environ 2 milliards de dollars envoyés en 2024.",
+    "notes": "Ce graphique compare le poids des envois de fonds des migrants dans trois économies. Au Sénégal, ils atteignent 10,6 % du PIB en 2023 : la migration est une ressource majeure pour les familles. En Côte d'Ivoire, ils restent faibles, 1,6 % en 2023, car le pays est surtout une terre d'accueil ; selon la même base, environ 2 milliards de dollars en sont sortis en 2024 vers les pays d'origine. Seuls les flux enregistrés sont comptés : les transferts informels échappent aux statistiques. Faites le lien avec le cas des plantations : les revenus du cacao financent aussi des maisons et des projets au Burkina Faso ou au Mali."
    },
    {
     "type": "schema",
@@ -6836,7 +6948,7 @@
    ]
   },
   "id": "socio-anthropologie-du-developpement",
-  "maj_densification": "2026-11-24"
+  "maj_densification": "2026-12-02"
  },
  {
   "titre": "Organisations, pauvreté et conflits",
