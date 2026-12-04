@@ -1,6 +1,46 @@
 {
-  "maj": "2026-12-03T06:26:00Z",
+  "maj": "2026-12-04T17:10:00Z",
   "items": [
+    {
+      "date": "2026-12-04",
+      "theme": "programmes sociaux",
+      "titre": "IDH 2026 : la Côte d'Ivoire gagne sept places et prend la tête de l'UEMOA",
+      "texte": "Rapport mondial du PNUD (4 déc. 2026) : IDH de 0,590, meilleur niveau depuis 1990 ; 158e rang sur 193 pays, soit sept places gagnées depuis 2020.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "politiques",
+      "titre": "Budget 2025 : la Cour des comptes relève dix insuffisances d'exécution",
+      "texte": "Rapport présenté le 3 déc. 2026 : taux de réalisation de 85,89 % des programmes ministériels ; 62 des 92 recommandations antérieures mises en œuvre.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-la-cour-des-comptes-releve-dix-insuffisances-dans-lexecution-du-budget-de-letat-en-2025/"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "finance",
+      "titre": "BCEAO : le principal taux directeur maintenu à 3,00 %",
+      "texte": "Dernier Comité de politique monétaire de 2026, le 2 déc. : taux inchangé ; inflation de 1,5 % au 3e trimestre 2026 dans l'Union et croissance attendue autour de 6 %.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "politiques",
+      "titre": "AFD : 60 milliards FCFA pour la mobilité à Bouaké et l'alerte climatique",
+      "texte": "Accords signés le 3 déc. 2026 : 90 M€ (env. 60 Mds FCFA) pour le projet MAMBO à Bouaké et VIGICLIMM 2 ; plus de 700 000 habitants de zones vulnérables visés.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-60-milliards-fcfa-de-lafd-pour-accelerer-la-mobilite-urbaine-et-renforcer-la-securite-climatique_203298.html"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "genre",
+      "titre": "Numérique et entrepreneuriat : 20 femmes financées à Abidjan",
+      "texte": "Cérémonie du 2 déc. 2026 (programme « Coup de Cœur Ô Féminin ») : depuis 2016, plus de 10 000 femmes formées et 246 projets financés via les Maisons Digitales.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-numerique-20-femmes-beneficient-de-financements-pour-lancer-leurs-activites-entrepreneuriales/"
+    },
     {
       "date": "2026-12-03",
       "theme": "finance",
@@ -16,6 +56,14 @@
       "texte": "Concertation du 2 au 4 déc. 2026 : la production céréalière régionale varierait de -3 % à +2 % sur un an, restant de 11 % à 31 % au-dessus de la moyenne quinquennale.",
       "source": "AIP",
       "url": "https://www.aip.ci/cote-divoire-aip-securite-alimentaire-le-cilss-reunit-les-experts-regionaux-a-abidjan-pour-affiner-les-previsions-agricoles-2026-2027/"
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "numerique",
+      "titre": "Paiement instantané : la BCEAO presse les microfinances d'adopter le PI-SPI",
+      "texte": "Visioconférence du 2 déc. 2026 avec plus de 280 participants : plateforme lancée en sept. 2025 dans les 8 pays de l'UMOA, intégration attendue d'ici mi-2027.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-microfinances-le-gouverneur-de-la-bceao-invite-les-acteurs-a-sapproprier-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi_203246.html"
     },
     {
       "date": "2026-12-02",
@@ -152,54 +200,6 @@
       "texte": "Bilan de clôture du 28 nov. 2026 : 45 Mds FCFA d'annonces, 150 exposants et plus de 20 000 visiteurs ; plus de la moitié de la récolte 2026 transformée sur place.",
       "source": "AIP",
       "url": "https://www.aip.ci/cote-divoire-aip-sietta-2026-des-perspectives-dinvestissements-de-45-milliards-fcfa-annoncees-dans-la-filiere-anacarde/"
-    },
-    {
-      "date": "2026-11-29",
-      "theme": "genre",
-      "titre": "Odienné : une usine de riz de plus d'1 milliard FCFA pour l'autonomie des femmes",
-      "texte": "Inaugurée le 28 nov. 2026 (programme USIFEM-CI) : 15 t de riz blanc par jour, plus de 120 emplois directs ; 9 des 12 unités réalisées sont opérationnelles.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-une-usine-de-plus-dun-milliard-fcfa-implantee-a-odienne-pour-renforcer-lautonomisation-des-femmes-mffe/"
-    },
-    {
-      "date": "2026-11-29",
-      "theme": "numerique",
-      "titre": "Données personnelles : l'ARTCI lance les contrôles de terrain en janvier 2027",
-      "texte": "Annonce du 29 nov. 2026 après un atelier (25-27 nov.) réunissant 42 participants de 35 structures : organismes publics et privés devront prouver leur conformité.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-controles-de-terrain-en-janvier-2027/"
-    },
-    {
-      "date": "2026-11-28",
-      "theme": "politiques",
-      "titre": "Patrimoine public : 15 000 gestionnaires de crédit à former à la comptabilité des matières",
-      "texte": "Session du 24 au 27 nov. 2026 : 320 gestionnaires de dix ministères formés, 890 au total à ce jour ; nouvelle session prévue du 16 au 18 déc. 2026.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/11/28/cote-divoire/economie/cote-divoire-comptabilite-des-matieres-cap-sur-la-formation-de-15-000-gestionnaires-de-credit-pour-renforcer-la-gestion-du-patrimoine-de-letat_203142.html"
-    },
-    {
-      "date": "2026-11-28",
-      "theme": "agriculture",
-      "titre": "Cajou : cap sur 80 % de transformation locale à la clôture du SIETTA 2026",
-      "texte": "Clôture du 28 nov. 2026 : plus de 50 % de la noix de cajou transformée localement en 2026 par une quarantaine d'usines ; objectif de 80 % et d'une centaine d'unités.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/11/28/cote-divoire/societe/cote-divoire-sietta-2026-le-cajou-ivoirien-prend-le-virage-industriel-cap-sur-80-de-transformation-locale-bruno-kone-salue-les-progres-accomplis_203143.html"
-    },
-    {
-      "date": "2026-11-27",
-      "theme": "politiques",
-      "titre": "Eau potable : plus de 36 milliards FCFA investis dans le Sud-Comoé",
-      "texte": "Point du 25 nov. 2026 à Aboisso : plus de 31,5 Mds FCFA pour l'hydraulique urbaine et 5,17 Mds pour le rural ; le projet d'Aboisso (7,556 Mds) est réalisé à 57 %.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-plus-de-36-milliards-fcfa-mobilises-pour-ameliorer-lapprovisionnement-en-eau-potable-dans-le-sud-comoe/"
-    },
-    {
-      "date": "2026-11-27",
-      "theme": "finance",
-      "titre": "Gagnoa : Goh-Finance lance ses activités pour financer des projets agricoles",
-      "texte": "Lancée le 26 nov. 2026 avec un capital de 10 M FCFA, la société vise une capacité de financement de 300 M FCFA ; premiers financements prévus en 2027.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-la-societe-goh-finance-lance-ses-activites-pour-accompagner-les-projets-agricoles-a-gagnoa/"
     }
   ],
   "indicateurs": [
@@ -207,13 +207,6 @@
       "label": "Croissance du PIB (prévision)",
       "valeur": "6,2 %",
       "periode": "2026",
-      "source": "Ministère des Finances (via KOACI)",
-      "url": "https://www.koaci.com/article/2026/11/05/cote-divoire/politique/cote-divoire-finances-publiques-adama-coulibaly-defend-le-bilan-2025-et-les-nouvelles-orientations-budgetaires-de-2026_202316.html"
-    },
-    {
-      "label": "Croissance du PIB",
-      "valeur": "6,5 %",
-      "periode": "2025",
       "source": "Ministère des Finances (via KOACI)",
       "url": "https://www.koaci.com/article/2026/11/05/cote-divoire/politique/cote-divoire-finances-publiques-adama-coulibaly-defend-le-bilan-2025-et-les-nouvelles-orientations-budgetaires-de-2026_202316.html"
     },
@@ -269,9 +262,16 @@
     {
       "label": "Taux directeur BCEAO",
       "valeur": "3,00 %",
-      "periode": "Sept. 2026",
-      "source": "BCEAO (via Financial Afrik)",
-      "url": "https://www.financialafrik.com/2026/09/09/uemoa-la-bceao-maintient-ses-taux-directeurs-linflation-attendue-a-1-en-2026/"
+      "periode": "Déc. 2026",
+      "source": "BCEAO, CPM du 2 déc. 2026 (via KOACI)",
+      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
+    },
+    {
+      "label": "Indice de développement humain",
+      "valeur": "0,590 (158e/193)",
+      "periode": "Rapport 2026",
+      "source": "PNUD (via KOACI)",
+      "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
     }
   ]
 }

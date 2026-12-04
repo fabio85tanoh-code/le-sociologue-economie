@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-03",
+  "maj": "2026-12-04",
   "nom": "Dr Fabrice TANOH",
   "nom_complet": "Tanoh Fabrice Oswald TANOH",
   "titre": "Sociologue de l'économie, Maître-assistant",
@@ -877,14 +877,14 @@
   ],
   "metriques": {
     "source": "Google Scholar (profil « Dr Fabrice TANOH »)",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "citations": 493,
     "h_index": 12
   },
   "points_a_verifier": [
     "ORCID : la fiche 0000-0002-6944-8829 affiche bien « Fabrice Tanoh » (36 travaux, dont la thèse HAL et les articles de ce JSON) et c’est aussi l’ORCID rattaché à l’auteur OpenAlex A5090688882. La fiche 0000-0002-9836-1722, mentionnée auparavant, appartient à « Hang (Heather) Do » : elle ne correspond PAS à Fabrice Tanoh et doit être abandonnée.",
     "Article IJAFAME 2026 « Programme de transfert monétaire : entre autonomisation des femmes, qualité de l’éducation et réduction du travail des enfants… » (vol. 7, n°10, p. 54-81) : RÉTRACTÉ à la demande de l’auteur (notice du 20 septembre 2026 : autorisation d’utilisation des données du projet SEMÉ et réutilisation de matériel déjà publié). Volontairement exclu de la liste ; OpenAlex le recense encore sans mention de rétractation.",
-    "Deux travaux de santé publique attribués à « Fabrice Tanoh » par OpenAlex (Indoor and Built Environment, 2013 ; Revue d’Épidémiologie et de Santé Publique, 2012) : homonymes, exclus du blog. Leur retrait du profil OpenAlex A5090688882, ainsi que le signalement de la rétractation de l’article IJAFAME 2026, doivent être demandés par l’auteur lui-même (formulaire de correction OpenAlex) : l’agent ne peut pas modifier OpenAlex.",
+    "Deux travaux de santé publique attribués à « Fabrice Tanoh » par OpenAlex (Indoor and Built Environment, 2013 ; Revue d’Épidémiologie et de Santé Publique, 2012) : homonymes, exclus du blog. Depuis le 4 décembre 2026, OpenAlex rattache aussi au profil A5090688882 l’article de bio-informatique « BioCatalogue: a universal catalogue of web services for the life sciences » (Nucleic Acids Research, 2010, doi:10.1093/nar/gkq394, 247 citations) : homonyme probable, exclu du blog ; il gonfle le total OpenAlex (≈ 710 citations, h-index 13) qui ne doit donc pas être repris tel quel. Leur retrait du profil OpenAlex A5090688882, ainsi que le signalement de la rétractation de l’article IJAFAME 2026, doivent être demandés par l’auteur lui-même (formulaire de correction OpenAlex) : l’agent ne peut pas modifier OpenAlex.",
     "Article Lida & Tanoh (Cahiers de l’IREA) : le PDF fourni ne comporte ni année ni numéro ; année 2020 reprise de Google Scholar. Le titre en tête d’article (« Analyse structurale de l’épargne des ménages de cacaoculteur : par la technique de reconnaissance de l’objet ») diffère de celui de l’éditorial et de Google Scholar, retenu ici.",
     "Article Tanoh, Lida & Lognon (RISES) : numéro daté « N°1, décembre 2020 » mais copyright L’Harmattan-Sénégal 2021 ; Google Scholar indique 2021. Année retenue : 2020.",
     "Article CHI 2019 : le titre de l’article dans les actes (« …with Children’s Literacy in Côte d’Ivoire ») diffère de celui du programme et de Google Scholar (« …with a Mobile Literacy Technology in Côte d’Ivoire »).",

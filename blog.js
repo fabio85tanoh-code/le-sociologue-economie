@@ -683,3 +683,61 @@ AFTER.podcast = (arg) => {
   const old = ROUTES.cours;
   ROUTES.cours = (code) => { const h = old(code); if (!code) return h; let b = ""; try { b = moreBlock(code); } catch (e) { b = ""; } return b ? h + b : h; };
 })();
+
+/* ===== Agent Interface 04/12/2026 — page « Actualités socio-économiques » (#actualites) =====
+   Page complète et lisible du bandeau : indicateurs clés sourcés, filtres par thème (boutons aria-pressed),
+   brèves groupées par jour avec leur source. Le libellé « Actualités » du bandeau et la section
+   « L'actualité en thèmes » de l'accueil mènent désormais à cette page (maillage interne). */
+(function () {
+  const LAB = { politiques: "Politiques publiques", agriculture: "Agriculture et filières", genre: "Genre", numerique: "Numérique", finance: "Finance et inclusion", emploi: "Emploi", entrepreneuriat: "Entrepreneuriat", "programmes sociaux": "Programmes sociaux", regional: "Intégration régionale", industrie: "Industrie", foncier: "Foncier", informel: "Économie informelle", education: "Éducation et formation", prix: "Prix", sante: "Santé" };
+  const lab = t => LAB[t] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "Divers");
+  const key = t => String(t || "divers").toLowerCase();
+  const JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  const longDate = d => { const x = new Date(d + "T12:00:00Z"); return isNaN(x) ? d : `${JOURS[x.getUTCDay()]} ${x.getUTCDate() === 1 ? "1er" : x.getUTCDate()} ${MOIS[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
+  const DESC = "Actualités économiques et sociales de la Côte d'Ivoire et de l'UEMOA, résumées et sourcées chaque jour : prix, emploi, agriculture, finance, politiques publiques, et indicateurs clés.";
+
+  ROUTES.actualites = () => {
+    const A = ACTU || {}; const items = (A.items || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const inds = A.indicateurs || [];
+    const crumb = `<a href="#accueil">Accueil</a> › Actualités`;
+    if (!items.length && !inds.length) return head("Veille quotidienne", "Actualités socio-économiques", "Les actualités sont momentanément indisponibles. Revenez dans quelques instants.", crumb);
+    const C2 = {}; items.forEach(i => { const k = key(i.theme); C2[k] = (C2[k] || 0) + 1; });
+    const themes = Object.entries(C2).sort((a, b) => b[1] - a[1] || lab(a[0]).localeCompare(lab(b[0]), "fr"));
+    const byDay = []; items.forEach(i => { const g = byDay[byDay.length - 1]; if (g && g.d === i.date) g.L.push(i); else byDay.push({ d: i.date, L: [i] }); });
+    const maj = A.maj ? `Mise à jour le ${esc(fmtDate(String(A.maj).slice(0, 10)))}${String(A.maj).length > 15 ? " à " + esc(String(A.maj).slice(11, 16)) + " UTC" : ""}` : "";
+    const indH = inds.length ? `<section class="s ac-ind" aria-labelledby="acIH"><div class="wrap"><div class="sh"><div><div class="kicker">Repères chiffrés</div><h2 id="acIH">Indicateurs clés</h2><p>La dernière valeur publiée pour chaque indicateur, avec sa période et sa source.</p></div><a href="#observatoire">L'observatoire →</a></div>
+      <ul class="ac-ig">${inds.map((i, n) => `<li class="ac-ic" style="--d:${n * 50}ms"><b class="ac-v">${esc(i.valeur)}</b><span class="ac-lb">${esc(i.label)}</span><small>${esc(i.periode || "")}${i.url ? ` · <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source || "Source")}</a>` : (i.source ? " · " + esc(i.source) : "")}</small></li>`).join("")}</ul></div></section>` : "";
+    const listH = items.length ? `<section class="s ac-news" aria-labelledby="acNH"><div class="wrap"><div class="sh"><div><div class="kicker">Brèves sourcées</div><h2 id="acNH">Les ${items.length} dernières actualités</h2><p>Chaque brève résume une source publique consultée (le lien ouvre l'article d'origine). ${maj}.</p></div></div>
+      <div class="ac-f" role="group" aria-label="Filtrer les actualités par thème"><button type="button" class="ac-b" data-t="" aria-pressed="true">Tous <small>${items.length}</small></button>${themes.map(([k, n]) => `<button type="button" class="ac-b" data-t="${esc(k)}" aria-pressed="false">${esc(lab(k))} <small>${n}</small></button>`).join("")}</div>
+      <p class="ac-st sr-live" id="acSt" aria-live="polite"></p>
+      ${byDay.map(g => `<div class="ac-day"><h3><time datetime="${esc(g.d)}">${esc(longDate(g.d))}</time></h3><ul>${g.L.map(i => `<li class="ac-it" data-t="${esc(key(i.theme))}"><span class="chip">${esc(lab(key(i.theme)))}</span><a class="ac-t" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titre)}</a><p>${esc(i.texte)}</p><small>Source : ${esc(i.source || "")}</small></li>`).join("")}</ul></div>`).join("")}
+      <p class="th-note">Brèves rédigées à partir de sources publiques (AIP, KOACI, BCEAO, PNUD…), reformulées sans parti pris politique ; les brèves de plus de 90 jours sont retirées. Pour une lecture sociologique de cet agenda, voir <a href="#accueil">« L'actualité en thèmes » sur l'accueil</a> et les <a href="#cours">cours</a>.</p></div></section>` : "";
+    return head("Veille quotidienne", "Actualités socio-économiques de la Côte d'Ivoire", "Économie, travail, agriculture, finance et politiques publiques : l'essentiel du jour, résumé et sourcé.", crumb) + indH + listH;
+  };
+
+  const prevA = AFTER.actualites;
+  AFTER.actualites = (a) => { if (prevA) prevA(a);
+    const md = document.querySelector('meta[name="description"]'); if (md) md.content = DESC;
+    const btns = $$(".ac-b"), st = $("#acSt");
+    btns.forEach(b => b.addEventListener("click", () => {
+      const t = b.dataset.t; btns.forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+      let n = 0; $$(".ac-it").forEach(li => { const on = !t || li.dataset.t === t; li.hidden = !on; if (on) n++; });
+      $$(".ac-day").forEach(d => { d.hidden = !d.querySelector(".ac-it:not([hidden])"); });
+      if (st) st.textContent = n + " actualité" + (n > 1 ? "s" : "") + (t ? " sur le thème « " + lab(t) + " »" : "") + " affichée" + (n > 1 ? "s" : "") + ".";
+    }));
+    const g = $(".ac-ig"); if (!g) return;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !("IntersectionObserver" in window)) { g.classList.add("in"); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { g.classList.add("in"); io.disconnect(); } }), { threshold: .15 });
+    io.observe(g);
+  };
+
+  /* Accueil : la section « L'actualité en thèmes » renvoie vers la page complète */
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); return h.replace(/(<section class="s themes"[\s\S]*?)<a href="#observatoire">L'observatoire →<\/a>/, '$1<a href="#actualites">Toutes les actualités →</a>'); };
+
+  /* Bandeau : le libellé « Actualités » devient un lien vers la page */
+  function linkLabel() { const l = $("#ticker .tk-l"); if (!l || l.querySelector("a")) return;
+    l.innerHTML = `<a href="#actualites" class="tk-la" title="Voir toutes les actualités et les indicateurs">Actualités</a>`; }
+  linkLabel(); const rt = renderTicker; renderTicker = function () { rt.apply(this, arguments); linkLabel(); };
+})();

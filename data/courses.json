@@ -7175,67 +7175,98 @@
     "unite": "% de la population",
     "source": "Banque mondiale, WDI, indicateur SI.POV.DDAY (taux de pauvreté à 3,00 $ par jour, PPA 2021, % de la population)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;SSF/indicator/SI.POV.DDAY?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Au seuil international de 3 $ par jour, 20,8 % des Ivoiriens vivent dans la pauvreté en 2021, contre 46,2 % en moyenne subsaharienne. La pauvreté reste massive et inégalement répartie.",
     "notes": "Ce graphique utilise le seuil international de pauvreté de 3 dollars par jour, en parité de pouvoir d'achat 2021, qui permet de comparer les pays. En 2021, 20,8 % des Ivoiriens vivent sous ce seuil, un niveau proche du Sénégal et nettement inférieur à la moyenne subsaharienne de 46,2 %. Rappelez la différence avec le taux national de 37,5 %, calculé avec un seuil national plus élevé : les deux chiffres sont justes, mais ne mesurent pas la même chose. Pour notre cours, l'essentiel est la répartition : la pauvreté se concentre dans les zones rurales, là où coopératives et associations gèrent des ressources rares et donc conflictuelles."
+   },
+   {
+    "type": "graphique",
+    "titre": "Inégalités de revenus : un léger recul",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Sénégal"
+    ],
+    "series": [
+     {
+      "nom": "2018",
+      "valeurs": [
+       37.2,
+       38.3
+      ]
+     },
+     {
+      "nom": "2021",
+      "valeurs": [
+       35.3,
+       36.2
+      ]
+     }
+    ],
+    "unite": "indice de Gini (0 = égalité parfaite, 100 = inégalité maximale)",
+    "source": "Banque mondiale, WDI, indicateur SI.POV.GINI (indice de Gini, enquêtes harmonisées EHCVM 2018/2019 et 2021/2022)",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "maj": "2026-12",
+    "lecture": "Entre les deux enquêtes harmonisées, le Gini ivoirien passe de 37,2 à 35,3. Les inégalités de consommation reculent légèrement, sans disparaître ; ce recul ne dit rien des tensions locales autour des ressources.",
+    "notes": "Ce graphique compare uniquement les deux enquêtes harmonisées sur les conditions de vie des ménages (EHCVM), menées avec la même méthode en 2018 et 2021 dans les pays de l'UEMOA. C'est pourquoi on ne remonte pas avant 2018 : les enquêtes antérieures ne sont pas comparables. En Côte d'Ivoire, l'indice de Gini passe de 37,2 à 35,3, une évolution proche de celle du Sénégal. Restez prudents : le Gini mesure les écarts de consommation à l'échelle nationale, pas les inégalités d'accès à la terre ou aux primes coopératives. Or c'est souvent la perception d'une injustice locale, et non l'inégalité moyenne, qui alimente les conflits. Demandez aux étudiants pourquoi un Gini en baisse peut coexister avec des conflits fonciers vifs."
    },
    {
     "type": "graphique",
     "titre": "Un emploi vulnérable qui recule lentement",
     "kind": "line",
     "labels": [
-     "2000",
-     "2004",
-     "2008",
-     "2012",
-     "2016",
-     "2020",
-     "2024"
+     "2001",
+     "2005",
+     "2009",
+     "2013",
+     "2017",
+     "2021",
+     "2025"
     ],
     "series": [
      {
       "nom": "Côte d'Ivoire",
       "valeurs": [
-       80.1,
        80.2,
-       79.6,
-       77.9,
-       72.1,
-       71.4,
-       69.8
+       80.1,
+       79.1,
+       75.8,
+       72.7,
+       70.9,
+       69.4
       ]
      },
      {
       "nom": "Afrique subsaharienne",
       "valeurs": [
        74.0,
-       73.7,
-       73.0,
-       72.4,
-       71.4,
-       71.7,
-       71.2
+       73.6,
+       72.9,
+       72.1,
+       71.2,
+       71.3,
+       71.0
       ]
      },
      {
       "nom": "Ghana",
       "valeurs": [
-       77.0,
-       75.7,
-       74.2,
-       72.2,
-       69.1,
-       63.1,
-       60.3
+       76.7,
+       75.4,
+       73.9,
+       71.7,
+       67.2,
+       61.3,
+       60.0
       ]
      }
     ],
     "unite": "% de l'emploi total",
     "source": "Banque mondiale, WDI, indicateur SL.EMP.VULN.ZS (emploi vulnérable : travailleurs indépendants et aides familiaux, estimation modélisée de l'OIT)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SL.EMP.VULN.ZS?format=json&per_page=200",
-    "maj": "2026-11",
-    "lecture": "En 2024, près de sept actifs ivoiriens sur dix occupent encore un emploi vulnérable, contre huit sur dix en 2000. Le recul est réel mais plus lent qu'au Ghana.",
-    "notes": "L'emploi vulnérable regroupe les travailleurs indépendants et les aides familiaux, c'est-à-dire ceux qui ont le moins de chances d'avoir un contrat ou une protection sociale. Selon les estimations modélisées de l'OIT reprises par la Banque mondiale, la part passe en Côte d'Ivoire de 80,1 % en 2000 à 69,8 % en 2024, soit un niveau proche de la moyenne subsaharienne. Le Ghana recule plus vite, à 60,3 %. Pour notre cours, ce chiffre éclaire la forme des conflits : dans les ateliers, les gares ou les exploitations familiales, les tensions se règlent rarement par des procédures formelles, mais par la parenté, la défection ou la médiation communautaire. Prudence : ce sont des estimations modélisées, pas une enquête directe."
+    "maj": "2026-12",
+    "lecture": "En 2025, près de sept actifs ivoiriens sur dix (69,4 %) occupent encore un emploi vulnérable, contre huit sur dix en 2001. Le recul est réel mais plus lent qu'au Ghana (60,0 %).",
+    "notes": "L'emploi vulnérable regroupe les travailleurs indépendants et les aides familiaux, c'est-à-dire ceux qui ont le moins de chances d'avoir un contrat ou une protection sociale. Selon les estimations modélisées de l'OIT reprises par la Banque mondiale (mise à jour de novembre 2026), la part passe en Côte d'Ivoire de 80,2 % en 2001 à 69,4 % en 2025, un niveau proche de la moyenne subsaharienne (71,0 %). Le Ghana recule plus vite, à 60,0 %. Pour notre cours, ce chiffre éclaire la forme des conflits : dans les ateliers, les gares ou les exploitations familiales, les tensions se règlent rarement par des procédures formelles, mais par la parenté, la défection ou la médiation communautaire. Prudence : ce sont des estimations modélisées, pas une enquête directe."
    },
    {
     "type": "schema",
@@ -7469,7 +7500,7 @@
    ]
   },
   "id": "organisations-pauvrete-et-conflits",
-  "maj_densification": "2026-11-25"
+  "maj_densification": "2026-12-04"
  },
  {
   "titre": "Économie de l'environnement",
@@ -7700,7 +7731,7 @@
     "unite": "% de la superficie terrestre",
     "source": "Banque mondiale, WDI, indicateur AG.LND.FRST.ZS (superficie forestière, % de la superficie terrestre, données FAO)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA/indicator/AG.LND.FRST.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Les forêts couvrent 12,1 % du territoire ivoirien en 2024, contre 26,1 % en 1990 : plus de la moitié a disparu. Au Ghana, la série FAO progresse ; elle inclut les plantations forestières.",
     "notes": "Ce graphique, construit à partir des données de la FAO reprises par la Banque mondiale, montre l'ampleur de la déforestation ivoirienne : le couvert forestier passe de 26,1 % du territoire en 1990 à 12,1 % en 2024. Au Ghana, la série progresse de 25,5 % à 30,9 %. Prévenez les étudiants : la définition de la forêt retenue par la FAO inclut les plantations forestières, ce qui peut contribuer à la courbe ghanéenne ; elle ne dit rien de la qualité écologique. Reliez ce graphique à l'externalité : le planteur qui défriche ne paie pas la perte de biodiversité ni le dérèglement des pluies. Qui devrait payer ? C'est la question du cours."
    },
@@ -7758,9 +7789,41 @@
     "unite": "% de la population",
     "source": "Banque mondiale, WDI, indicateurs EG.CFT.ACCS.ZS, EG.CFT.ACCS.UR.ZS et EG.CFT.ACCS.RU.ZS (accès aux combustibles et technologies propres pour la cuisson, données OMS)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/EG.CFT.ACCS.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2024, 79 % des citadins ivoiriens cuisinent avec un combustible propre, contre 11 % des ruraux. Le bois et le charbon restent la norme à la campagne, avec des effets sur la forêt et la santé.",
     "notes": "Ce graphique relie l'environnement à la vie quotidienne des ménages. La part de la population ayant accès à des combustibles propres pour cuisiner passe de 20 % en 2000 à 48 % en 2024. Mais l'écart est saisissant : 79 % en ville contre 11 % en milieu rural. Le bois de chauffe et le charbon de bois pèsent donc encore sur les forêts, et la fumée domestique expose d'abord les femmes et les enfants, qui préparent les repas. Prudence : l'accès dépend du revenu, de la distribution du gaz et des habitudes, pas seulement des préférences. Demandez aux étudiants qui supporte le coût de cette externalité et quelle politique de prix du gaz serait équitable."
+   },
+   {
+    "type": "graphique",
+    "titre": "Émissions de CO2 par habitant, 2024",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Ghana",
+     "Sénégal",
+     "Afrique subsaharienne",
+     "Monde",
+     "Union européenne"
+    ],
+    "series": [
+     {
+      "nom": "2024",
+      "valeurs": [
+       0.59,
+       0.7,
+       0.77,
+       0.7,
+       4.69,
+       5.47
+      ]
+     }
+    ],
+    "unite": "tonnes de CO2 par habitant (hors usage des terres et forêts)",
+    "source": "Banque mondiale, WDI, indicateur EN.GHG.CO2.PC.CE.AR5 (émissions de CO2 hors UTCATF par habitant, données EDGAR)",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF;WLD;EUU/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "Un Ivoirien émet en moyenne 0,59 t de CO2 en 2024, environ huit fois moins que la moyenne mondiale et neuf fois moins qu'un Européen. L'indicateur exclut toutefois les émissions liées à la déforestation.",
+    "notes": "Ce graphique pose la question de la justice climatique. En 2024, les émissions de CO2 d'origine fossile et industrielle atteignent 0,59 tonne par Ivoirien, un niveau proche du Ghana et de la moyenne subsaharienne, contre 4,69 tonnes pour la moyenne mondiale et 5,47 tonnes dans l'Union européenne. Attention : l'indicateur exclut l'usage des terres et la forêt, donc les émissions dues au défrichement cacaoyer, qui sont importantes en Côte d'Ivoire. Ne concluez pas trop vite à une « innocence » climatique. Faites débattre les étudiants : qui doit financer la transition, les pays qui ont le plus émis historiquement ou ceux qui défrichent aujourd'hui ? Reliez la discussion au principe des responsabilités communes mais différenciées."
    },
    {
     "type": "schema",
@@ -7987,7 +8050,7 @@
    ]
   },
   "id": "economie-de-l-environnement",
-  "maj_densification": "2026-11-25"
+  "maj_densification": "2026-12-04"
  },
  {
   "titre": "Équité, vulnérabilité et développement",

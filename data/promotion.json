@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-04",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -440,9 +440,105 @@
    "statut": "brouillon prêt",
    "date": "2026-12-02",
    "note": "Seule adresse publiée sur le site officiel (rectorat) ; message demandant la transmission à l'UFR ECOMIJ."
+  },
+  {
+   "nom": "IPAR (Initiative Prospective Agricole et Rurale), Dakar",
+   "type": "think tank / centre de recherche",
+   "pays": "Sénégal",
+   "public": "chercheurs et analystes des politiques agricoles et rurales",
+   "angle": "Catalogue Recherche, rubrique Agriculture (articles en libre accès)",
+   "url_contact": "https://ipar.sn/",
+   "email_public": "ipar@ipar.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-03",
+   "note": "Adresse publiée sur le site officiel de l'IPAR."
+  },
+  {
+   "nom": "Institut des Sciences Humaines (ISH), Bamako",
+   "type": "institut de recherche",
+   "pays": "Mali",
+   "public": "chercheurs et doctorants affiliés en sciences humaines et sociales",
+   "angle": "Cours intermédiaire « Éthique de la recherche »",
+   "url_contact": "https://ish.edu.ml/contact/",
+   "email_public": "secretariat@ish.edu.ml",
+   "statut": "brouillon prêt",
+   "date": "2026-12-03",
+   "note": "Secrétariat publié sur la page Contact officielle ; l'ISH dispose d'un Comité d'éthique et de déontologie."
+  },
+  {
+   "nom": "Université Polytechnique de San Pedro (USP)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants des filières Agriculture & Agro-industries",
+   "angle": "Cours avancé « Défis globaux en agroéconomie »",
+   "url_contact": "https://usp.edu.ci/",
+   "email_public": "informations@usp.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-03",
+   "note": "Adresse générale publiée sur le site officiel ; message adressé aux filières Agriculture et Agro-industries."
+  },
+  {
+   "nom": "Université Virtuelle de Côte d'Ivoire (UVCI)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants en formation à distance",
+   "angle": "Formations certifiantes gratuites (5 parcours)",
+   "url_contact": "https://uvci.online/portail/Main/index/fr",
+   "email_public": "courrier@uvci.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-04",
+   "note": "Adresse « Coordonnées » publiée sur le portail officiel de l'UVCI."
+  },
+  {
+   "nom": "IDEP (Institut africain de développement économique et de planification, Nations unies / CEA), Dakar",
+   "type": "institut de formation et de recherche",
+   "pays": "Sénégal",
+   "public": "cadres de l'administration en planification du développement, chercheurs",
+   "angle": "Catalogue Recherche, rubrique Politiques publiques (18 articles en libre accès)",
+   "url_contact": "https://knowledge.uneca.org/idep/faq",
+   "email_public": "idep@un.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-04",
+   "note": "Adresse publiée dans le pied de page « Contact info » du site officiel de l'IDEP (écrite idep[at]un.org)."
+  },
+  {
+   "nom": "Université des Lettres et des Sciences Humaines de Bamako (ULSHB)",
+   "type": "université",
+   "pays": "Mali",
+   "public": "étudiants en sociologie et anthropologie",
+   "angle": "Cours débutant",
+   "url_contact": "https://www.ulshb.edu.ml/",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-12-04",
+   "note": "Site officiel inaccessible (erreur de certificat) ; aucune adresse vérifiable sur une page officielle."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-04",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Tout le monde ou presque a un compte de monnaie électronique : pourquoi épargne-t-on moins ? C'est le paradoxe exploré par l'épisode 7 de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». En moins de quatre minutes, l'épisode s'appuie sur un chapitre de Dr Fabrice TANOH (2026) consacré à l'intelligence artificielle et à l'inclusion financière numérique en Côte d'Ivoire, et relit avec Weber, Bourdieu et Granovetter les décalages entre accès aux services financiers, usage et accumulation d'épargne. Transcription et sources sur la page de l'épisode : https://le-sociologue-economie.pages.dev/podcast/ep07-finance-numerique/ #SociologieÉconomique #InclusionFinancière #MobileMoney #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-04",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Travail des enfants et travail domestique : deux lectures en libre accès pour vos exposés et mémoires, recensées dans la rubrique Travail du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». « Petites nièces » et « petites bonnes » à Abidjan (Mélanie Jacquemin, Travail, genre et sociétés, 2009) analyse la mise au travail domestique de fillettes dans les ménages abidjanais, entre circulation des enfants dans la parenté et salariat déguisé. Un article de 2026 (Nawan Issouf Ouattara et Issiaka Kone, revue AKIRI) étudie, à partir de questionnaires, d'entretiens et d'observations, le travail des enfants dans le transport par minibus à Daloa. Résumés et liens vers les textes intégraux : https://le-sociologue-economie.pages.dev/recherche/travail/ #SociologieDuTravail #CôteDIvoire #SociologieÉconomique"
+  },
+  {
+   "date": "2026-12-03",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi les femmes du Bounkani sont-elles plus exposées à l'insécurité alimentaire ? Un article en libre accès de Kouamé Abdoulaye Kouakou, Hodan Kady Yeo et Souleymane Zana Ouattara (RASS – Pensées Genre, 2026), recensé dans le catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », s'appuie sur une approche mixte (recherche documentaire, entretiens, questionnaire). Il montre que cette vulnérabilité s'enracine dans l'accès inégal à la terre, le manque de formation agricole, des outils inadaptés et des normes défavorables dans la gestion des revenus et le partage des repas. Résumé en français et texte intégral, avec les autres travaux sur les inégalités : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #Genre #SécuritéAlimentaire #SociologieÉconomique #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-03",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Transformer le cacao sur place ou d'abord nourrir le pays ? C'est la question de débat du cours « Défis globaux en agroéconomie » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». Le cours analyse les filières cacao, anacarde et coton face à la volatilité des prix, aux normes de durabilité (dont le règlement européen sur la déforestation), au changement climatique et à la souveraineté alimentaire, en s'appuyant sur Bates, Sen, Friedmann et McMichael. Diaporama, vidéo et quiz en accès libre, idéal pour les étudiants de master en sociologie, économie ou agronomie : https://le-sociologue-economie.pages.dev/cours/defis-globaux-en-agroeconomie/ Suivez aussi la page Facebook du blog. #Agroéconomie #Cacao #SociologieÉconomique #CôteDIvoire"
+  },
   {
    "date": "2026-12-02",
    "reseau": "LinkedIn / Facebook",
@@ -543,7 +639,7 @@
    "date": "2026-11-23",
    "reseau": "LinkedIn / Facebook",
    "statut": "programmé sur Facebook le 2026-11-27",
-   "texte": "Nouvel épisode du podcast Socio-Éco : « Coopératives agricoles : qui détient vraiment le pouvoir ? ». Un membre, une voix : la coopérative promet la démocratie économique. De la définition de l'Alliance coopérative internationale (1995) à l'Acte uniforme OHADA de 2010, avec Olson, Desroche et Ostrom, l'épisode interroge la gouvernance réelle des coopératives de cacao et d'anacarde. Il s'appuie sur le cours « Organisation coopérative et OPA », en accès libre avec diaporama et exercice de diagnostic d'une coopérative : https://le-sociologue-economie.pages.dev/cours/organisation-cooperative-et-opa/ (épisode à écouter sur https://le-sociologue-economie.pages.dev/podcast/) #SocioÉco #Coopératives #SociologieÉconomique #CôteDIvoire"
+   "texte": "Nouvel épisode de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : « Coopératives agricoles : qui détient vraiment le pouvoir ? ». Un membre, une voix : la coopérative promet la démocratie économique. De la définition de l'Alliance coopérative internationale (1995) à l'Acte uniforme OHADA de 2010, avec Olson, Desroche et Ostrom, l'épisode interroge la gouvernance réelle des coopératives de cacao et d'anacarde. Il s'appuie sur le cours « Organisation coopérative et OPA », en accès libre avec diaporama et exercice de diagnostic d'une coopérative : https://le-sociologue-economie.pages.dev/cours/organisation-cooperative-et-opa/ (épisode à écouter sur https://le-sociologue-economie.pages.dev/podcast/ep06-cooperatives/ ) #SocioÉco #Coopératives #SociologieÉconomique #CôteDIvoire"
   },
   {
    "date": "2026-11-23",
@@ -567,7 +663,7 @@
    "date": "2026-11-21",
    "reseau": "LinkedIn / Facebook",
    "statut": "programmé sur Facebook le 2026-11-25",
-   "texte": "Formation gratuite et certifiante : « Comprendre l'informel » (niveau débutant, environ 6 heures). Quatre modules pour définir l'informel (BIT, Keith Hart), lire les résultats de l'Enquête nationale sur l'emploi, analyser une activité informelle comme une organisation, puis discuter les politiques de formalisation et de protection sociale. Quiz par module, examen final et attestation vérifiable en ligne (réussite à partir de 80 %). Pour les étudiants de licence, journalistes, agents de développement et citoyens curieux : https://le-sociologue-economie.pages.dev/formations/ #SociologieÉconomique #ÉconomieInformelle #CôteDIvoire #FormationGratuite"
+   "texte": "Formation gratuite et certifiante du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : « Comprendre l'informel » (niveau débutant, environ 6 heures). Quatre modules pour définir l'informel (BIT, Keith Hart), lire les résultats de l'Enquête nationale sur l'emploi, analyser une activité informelle comme une organisation, puis discuter les politiques de formalisation et de protection sociale. Quiz par module, examen final et attestation vérifiable en ligne (réussite à partir de 80 %). Pour les étudiants de licence, journalistes, agents de développement et citoyens curieux : https://le-sociologue-economie.pages.dev/formations/ #SociologieÉconomique #ÉconomieInformelle #CôteDIvoire #FormationGratuite"
   },
   {
    "date": "2026-11-21",
@@ -598,24 +694,6 @@
    "reseau": "LinkedIn",
    "statut": "à publier par Fabrice",
    "texte": "Le catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » compte désormais 132 articles scientifiques en libre accès sur les économies ouest-africaines, avec résumé, DOI et lien direct vers le texte intégral. Parmi les ajouts récents : « Les entrepreneurs de l'immobilité » de Camille Cassarini (Politique africaine, 2024), sur les leaders associatifs engagés dans la lutte contre l'émigration irrégulière en Côte d'Ivoire et le « marché du développement ». À consulter et partager : https://le-sociologue-economie.pages.dev/recherche/"
-  },
-  {
-   "date": "2026-11-18",
-   "reseau": "LinkedIn",
-   "statut": "publié sur Facebook le 2026-11-23",
-   "texte": "Je lance le « Blog de Sociologie de l'économie - Dr Fabrice TANOH », un espace scientifique ouvert consacré à la sociologie économique de la Côte d'Ivoire : 16 cours libres par niveau (débutant, intermédiaire, avancé) avec PowerPoint animés, plus de cent articles en libre accès, un espace de débats entre enseignants, chercheurs et étudiants, et un podcast, Socio-Éco. Tout est gratuit et en français. Vos retours et propositions de contribution sont les bienvenus : https://le-sociologue-economie.pages.dev"
-  },
-  {
-   "date": "2026-11-18",
-   "reseau": "Facebook / groupes d'étudiants",
-   "statut": "à publier par Fabrice",
-   "texte": "Étudiants en sociologie : des cours gratuits de sociologie économique, classés par niveau, avec diaporamas, quiz et vidéos courtes, sont disponibles sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». Nouveau : le podcast Socio-Éco, des épisodes de quelques minutes sur l'informel, l'épargne, les tontines ou le cacao. https://le-sociologue-economie.pages.dev/podcast/"
-  },
-  {
-   "date": "2026-11-18",
-   "reseau": "WhatsApp (message court)",
-   "statut": "à publier par Fabrice",
-   "texte": "Nouveau : le « Blog de Sociologie de l'économie - Dr Fabrice TANOH », des cours libres de sociologie économique, des articles en libre accès et le podcast Socio-Éco. À partager avec vos étudiants et collègues : https://le-sociologue-economie.pages.dev"
   }
  ],
  "brouillons_email": [
@@ -783,11 +861,36 @@
    "date": "2026-12-02",
    "cible": "UFR ECOMIJ, Université Alioune Diop de Bambey",
    "objet": "À l'attention de l'UFR ECOMIJ : un cours libre sur les paradigmes de l'entrepreneuriat et des PME"
+  },
+  {
+   "date": "2026-12-03",
+   "cible": "IPAR, Dakar",
+   "objet": "À l'attention de l'IPAR : une vingtaine d'articles en libre accès sur l'agriculture ouest-africaine"
+  },
+  {
+   "date": "2026-12-03",
+   "cible": "Institut des Sciences Humaines (ISH), Bamako",
+   "objet": "À l'attention de l'Institut des Sciences Humaines : un cours libre sur l'éthique de la recherche de terrain"
+  },
+  {
+   "date": "2026-12-03",
+   "cible": "Université Polytechnique de San Pedro (USP)",
+   "objet": "À l'attention des filières Agriculture et Agro-industries : un cours libre sur les défis globaux de l'agroéconomie"
+  },
+  {
+   "date": "2026-12-04",
+   "cible": "Université Virtuelle de Côte d'Ivoire (UVCI)",
+   "objet": "À l'attention de l'UVCI : cinq formations certifiantes gratuites en sociologie économique"
+  },
+  {
+   "date": "2026-12-04",
+   "cible": "IDEP, Dakar",
+   "objet": "À l'attention de l'IDEP : 18 articles en libre accès sur les politiques publiques en Côte d'Ivoire et en Afrique de l'Ouest"
   }
  ],
  "indicateurs": {
-  "cibles": 37,
-  "brouillons_prets": 33,
+  "cibles": 43,
+  "brouillons_prets": 38,
   "contacts_envoyes": 0,
   "episodes_podcast": 7
  },
@@ -978,6 +1081,41 @@
     "sujet": "Concept du glossaire « Liens forts et liens faibles » (Granovetter 1973 ; Burt ; Lin)",
     "post_id": "1497944830062628_122107470351560327",
     "programme_pour": "2026-12-02T18:00:00Z"
+   },
+   {
+    "date": "2026-12-03",
+    "cle": "10.18535/sshj.v9i09.2026",
+    "sujet": "Article : micro-parcellisation du maraîchage féminin à Korhogo (Adiko, Social Science and Humanities Journal 2025)",
+    "post_id": "1497944830062628_122108585547560327",
+    "programme_pour": "publié le 2026-12-03T08:44Z"
+   },
+   {
+    "date": "2026-12-03",
+    "cle": "socio-anthropologie-du-developpement@2026-12-02",
+    "sujet": "Cours enrichi « Socio-anthropologie du développement » (transferts des migrants, WDI 2000-2023)",
+    "post_id": "1497944830062628_122108585589560327",
+    "programme_pour": "2026-12-03T12:00:00Z"
+   },
+   {
+    "date": "2026-12-03",
+    "cle": "glossaire-habitus",
+    "sujet": "Concept du glossaire « Habitus » (Bourdieu 1972, 1977, 1980)",
+    "post_id": "1497944830062628_122108585661560327",
+    "programme_pour": "2026-12-03T18:00:00Z"
+   },
+   {
+    "date": "2026-12-04",
+    "cle": "10.1038/s41598-026-42681-y",
+    "sujet": "Article : déterminants socioéconomiques et biophysiques des rendements cacaoyers (Yéo, Zon & Tondoh, Scientific Reports 2026)",
+    "post_id": "1497944830062628_122110034979560327",
+    "programme_pour": "publié le 2026-12-04T16:58Z"
+   },
+   {
+    "date": "2026-12-04",
+    "cle": "glossaire-financiarisation",
+    "sujet": "Concept du glossaire « Financiarisation » (Krippner 2005 ; van der Zwan 2014 ; Global Findex 2014-2024)",
+    "post_id": "1497944830062628_122110035027560327",
+    "programme_pour": "2026-12-04T21:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."
