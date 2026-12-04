@@ -57,6 +57,11 @@
       "nom": "index.html",
       "ok": true,
       "detail": "Document intérieur de l'artifact identique au index.html du dépôt hors ses trois ajouts propres au site public (bloc SEO, contenu statique seo-static, cloud.js) : non modifié."
+    },
+    {
+      "nom": "Site public",
+      "ok": true,
+      "detail": "Commit fb36501 poussé sur main vers 17:05 UTC (10 fichiers : blog.js, styles.css, actualités, auteur, courses, promotion, 2 PowerPoint, journal, rapport ; index.html du dépôt inchangé). Contrôle 2 min plus tard : accueil 200, /api/debats renvoie {\"items\":[…]} avec 1 débat publié, /api/chat répond (définition de l'encastrement non vide), actualités et rapport du 04/12 bien servis par le site public."
     }
   ],
   "taches": [
@@ -93,7 +98,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "À compléter après la poussée sur le dépôt public."
+      "resume": "Commit fb36501 poussé sur main vers 17:05 UTC (10 fichiers : blog.js, styles.css, actualités, auteur, courses, promotion, 2 PowerPoint, journal, rapport ; index.html du dépôt inchangé). Contrôle 2 min plus tard : accueil 200, /api/debats renvoie {\"items\":[…]} avec 1 débat publié, /api/chat répond (définition de l'encastrement non vide), actualités et rapport du 04/12 bien servis par le site public."
     }
   ],
   "optimisations": [
