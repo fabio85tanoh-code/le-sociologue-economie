@@ -57,6 +57,11 @@
       "nom": "Agents du 04/12 après le Superviseur",
       "ok": false,
       "detail": "Savoirs, Promotion Facebook, Promotion et Cours : échec USAGE_LIMIT_REACHED à leur heure ; relances tardives journalisées pour Cours, Promotion et Promotion Facebook, aucune pour Savoirs (dernière publication le 02/12)."
+    },
+    {
+      "nom": "Site public après synchronisation",
+      "ok": true,
+      "detail": "Accueil 200 ; /api/debats renvoie {items:[1]} ; /api/chat renvoie un texte ; data/actualites.json du 05/12 servi."
     }
   ],
   "taches": [
@@ -93,7 +98,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "À compléter après la poussée."
+      "resume": "Commit 903cf12 poussé sur main (blog.js, styles.css, actualites, auteur, journal, rapport, 32 vignettes WebP) ; index.html inchangé (seuls les ajouts propres au site public diffèrent). Contrôle à +2 min : accueil 200, /api/debats JSON (1 débat), /api/chat répond, actualités du jour et vignettes WebP en ligne."
     }
   ],
   "optimisations": [
