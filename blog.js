@@ -741,3 +741,22 @@ AFTER.podcast = (arg) => {
     l.innerHTML = `<a href="#actualites" class="tk-la" title="Voir toutes les actualités et les indicateurs">Actualités</a>`; }
   linkLabel(); const rt = renderTicker; renderTicker = function () { rt.apply(this, arguments); linkLabel(); };
 })();
+
+/* ===== Agent Interface 05/12/2026 — performance des images : vignettes WebP (galerie #auteur, portrait de l'accueil) =====
+   Les vignettes JPEG (≈ 1,3 Mo pour la galerie) sont doublées de versions WebP 480 px et 900 px (≈ 40 % plus légères).
+   Le navigateur choisit la WebP via <picture> ; les JPEG restent en repli. Les images HD de la visionneuse ne changent pas. */
+(function () {
+  const W = { "detente": 676, "distinction": 676, "poster-2019-pauvrete-portrait": 675, "srcd-2019-sponsors": 675, "portrait-toge": 840 };
+  const RX = /<img src="img\/thumbs\/([a-z0-9-]+)\.jpg"([^>]*?)>/g;
+  function webp(html, scope) {
+    return html.replace(scope, block => block.replace(RX, (m, n, rest) => {
+      const sz = (rest.match(/sizes="([^"]*)"/) || [])[1] || "100vw";
+      const w9 = W[n] || 900;
+      return `<picture class="pic-w"><source type="image/webp" srcset="img/thumbs/webp/${n}-480.webp 480w, img/thumbs/webp/${n}-900.webp ${w9}w" sizes="${sz}">${m}</picture>`;
+    }));
+  }
+  const au = ROUTES.auteur;
+  ROUTES.auteur = (arg) => webp(au(arg), /<div class="gallery">[\s\S]*?<\/div><\/div><\/section>/);
+  const ac = ROUTES.accueil;
+  ROUTES.accueil = (arg) => webp(ac(arg), /<figure class="hero-portrait">[\s\S]*?<\/figure>/);
+})();

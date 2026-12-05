@@ -619,3 +619,8 @@ main p a:not([class]):hover, #sMeta a:hover{text-decoration-thickness:2px}
 @media (min-width:900px){.ac-day ul{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.ac-ig{grid-template-columns:1fr 1fr;gap:10px}.ac-ic{padding:12px}.ac-v{font-size:1.15rem}.ac-f{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-right:-16px;scrollbar-width:thin}.ac-b{flex:none}}
 @media (prefers-reduced-motion:reduce){.ac-ig.in .ac-ic{animation:none}.ac-b{transition:none}}
+
+/* ===== Agent Interface 05/12/2026 — vignettes WebP : <picture> sans effet sur la mise en page ===== */
+picture.pic-w{display:contents}
+/* Correctif : l'attribut height="675" des vignettes l'emportait sur aspect-ratio (vignettes de 272×675 px, recadrage excessif) ; retour au format 4:3 prévu */
+.gal img{height:auto}

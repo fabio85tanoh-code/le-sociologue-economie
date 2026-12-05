@@ -2086,6 +2086,64 @@
         "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)",
         "Passage tardif (16:56 UTC au lieu de 08:00) à cause du quota d'utilisation"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "Agent Débats",
+      "actions": [
+        "Envois examinés : 0 (collection submissions vide)",
+        "Publiés : 0 ; refusés : 0 ; à revoir : 0",
+        "Vérification hebdomadaire des répliques non effectuée (prévue le lundi)"
+      ],
+      "problemes": []
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "Profil",
+      "actions": [
+        "Sources consultées : Google Scholar (lecture directe, tri par date, 44 travaux), ORCID 0000-0002-6944-8829 (36 travaux, inchangé), OpenAlex A5090688882 (35 travaux, inchangé), API HAL (thèse tel-03207934 sous « Fabrice Oswald Tanoh »), Unpaywall",
+        "Aucune nouvelle publication attribuable ; article IJAFAME 2026 rétracté et homonymes (dont BioCatalogue 2010) toujours exclus",
+        "Métriques Google Scholar relues : 493 citations (464 depuis 2021), h-index 12, i10-index 15 (inchangées, date mise à jour)",
+        "maj = 2026-12-05"
+      ],
+      "problemes": [
+        "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+        "Africa Research Connects et africanscientificindex.com non relus (pages rendues en JavaScript)",
+        "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "Interface",
+      "actions": [
+        "Étape 1 (publiée vers 06:26 UTC, avant toute amélioration de code et avant la synchronisation de 08:00) : data/actualites.json mis à jour",
+        "4 nouveautés ajoutées : FAO et 21 actions de l'économie bleue (AIP, 4 déc.), protection sociale de 4 999 producteurs à Odienné (KOACI, 4 déc.), six lignes de couture au Denguélé (AIP, 4 déc.), réseau électrique CIE à 80 % renouvelable (KOACI, 3 déc.)",
+        "4 items les plus anciens ou échus retirés (textile, SIETTA, artisanat Cocody, ponts-bascules) ; 25 items de moins de 90 jours",
+        "Indicateurs clés inchangés (aucune donnée plus récente publiée depuis le 4 déc.)",
+        "Étape 2 — Amélioration du jour (performance et rendu des images) dans blog.js et styles.css, blocs « Agent Interface 05/12/2026 » : 32 vignettes WebP créées dans img/thumbs/webp/ (480 px et 900 px) pour les 15 photos de la galerie et le portrait de l'accueil ; elles sont servies via <picture> avec repli JPEG ; poids de la galerie en pleine résolution de vignette : 1 287 Ko → 767 Ko (-40 %), et ≈ 340 Ko seulement sur mobile (versions 480 px)",
+        "Correctif visuel associé : les vignettes de la galerie s'affichaient en 272×675 px (l'attribut height l'emportait sur le format 4:3), d'où un recadrage excessif ; elles retrouvent le format 4:3 prévu (272×204 px)",
+        "Où le voir : #auteur, section « En images » (vignettes au bon format, chargées en WebP) ; #accueil, portrait du hero (WebP)",
+        "Tests : node --check blog.js OK ; Playwright sur #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire, #actualites en 1280 et 390 px : 0 erreur JavaScript, aucun débordement horizontal ; currentSrc en .webp vérifié ; audit axe-core des contrastes en mode sombre et clair sur 8 pages : 0 violation"
+      ],
+      "problemes": [
+        "Page AIP sur le programme DAICE à San Pedro inaccessible au robot ; actualité non reprise",
+        "Article sur les arrivages de cacao (Trading Economics) non daté : non repris"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "agent": "Superviseur",
+      "actions": [
+        "Contrôle des agents : Débats, Profil et Interface réussis à leur heure ; Recherche « en cours » depuis 03:17 UTC sans journal (alerte) ; Savoirs, Promotion Facebook, Promotion et Cours en échec USAGE_LIMIT_REACHED le 04/12 (relances tardives journalisées sauf Savoirs)",
+        "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / graphiques valides / 18 PowerPoint, aucune mention UE/ECUE, enseignant ou université ; actualités du jour (25 items < 90 jours) ; Playwright 9 pages × 2 largeurs sans erreur ni débordement",
+        "Liens : 9/10 Recherche et 3/5 Profil en 200 ; 403 = blocages éditeurs (Wiley, APA)",
+        "Qualité éditoriale : 3 chiffres confirmés (FAO 21 actions, 4 999 producteurs à Odienné, CIE 80 % renouvelable / 7 875 km)",
+        "Rapport du 05/12 publié ; data/agents.json inchangé (Superviseur à 08:00 confirmé)"
+      ],
+      "problemes": [
+        "Agent Recherche bloqué sans publication",
+        "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
+      ]
     }
   ]
 }

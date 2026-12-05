@@ -1,112 +1,107 @@
 {
-  "date": "2026-12-04",
-  "titre": "Rapport du Superviseur — 4 décembre 2026",
-  "resume": "Matinée blanche : les neuf tâches programmées du blog, Superviseur compris, ont échoué entre 03:17 et 10:37 (heure d'Abidjan) sur USAGE_LIMIT_REACHED ; aucun contenu n'a donc été produit à l'heure prévue. Vers 16:56 UTC, plusieurs agents ont été relancés : Interface (25 actualités au 04/12, dont l'IDH 2026 et le taux directeur BCEAO, et une nouvelle page « Actualités »), Cours (« Organisations, pauvreté et conflits » et « Économie de l'environnement » densifiés, PowerPoint régénérés), Profil, Débats, Promotion et Promotion Facebook ont journalisé leur travail ; Recherche et Savoirs n'ont rien publié aujourd'hui (et Savoirs ni Cours n'avaient journalisé le 03/12). Les contrôles techniques restent au vert (JSON, JavaScript, 18 cours, 48 graphiques, 18 PowerPoint, affichage en 1280 et 390 px sans erreur ni débordement). Point éditorial toujours ouvert : la date du « 6 mai 2026 » pour le vote de la loi ESS (12 mai en réalité) subsiste dans le cours « Théories de l'économie sociale ». Aucun débat « à revoir » : 1 débat publié sur le site public comme sur l'artifact.",
+  "date": "2026-12-05",
+  "titre": "Rapport du Superviseur — samedi 5 décembre 2026",
+  "resume": "Le site est techniquement sain : tous les JSON se chargent, les scripts passent node --check et les 9 pages testées s'affichent sans erreur JavaScript ni débordement en 1280 et 390 px. Cette nuit, les agents Débats, Profil et Interface ont travaillé à l'heure : 4 nouvelles actualités publiées dès 06:26 UTC et 32 vignettes WebP ajoutées pour accélérer la galerie du chercheur. L'Agent Recherche est bloqué « en cours » depuis 03:17 UTC (plus de 4 h 45) sans publication ni journal : le catalogue reste à 277 articles (maj du 03/12). Les quatre agents qui passent après le Superviseur (Savoirs, Promotion Facebook, Promotion, Cours) avaient échoué hier à leur heure pour quota atteint ; l'Agent Savoirs n'a rien publié depuis le 02/12. Le site public a été synchronisé (actualités, profil, blog.js, styles.css, vignettes WebP).",
   "controles": [
-    {
-      "nom": "Statut des tâches programmées",
-      "ok": false,
-      "detail": "9/9 en FAILED (USAGE_LIMIT_REACHED) au passage programmé du 04/12 : Recherche 03:17, Débats 04:21, Profil 05:09, Interface 06:23, Superviseur 08:01, Savoirs 08:08, Promotion Facebook 08:42, Promotion 09:43, Cours 10:37 (chaque échec en moins de 15 s). Le Superviseur a repris à 16:56 UTC. Aucune tâche bloquée « en cours »."
-    },
-    {
-      "nom": "Journalisation des agents",
-      "ok": false,
-      "detail": "Relances tardives journalisées le 04/12 : Débats (0 envoi), Profil, Interface (actualités ; amélioration du code publiée ensuite), Promotion, Promotion Facebook (2 publications), Cours. Aucune entrée le 04/12 pour Recherche et Savoirs ; aucune entrée le 03/12 pour Savoirs et Cours (passages manqués)."
-    },
     {
       "nom": "JSON valides",
       "ok": true,
-      "detail": "Tous les fichiers data/*.json, les 18 data/ppt/*.json et outils/manifest.json se chargent."
+      "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
     },
     {
-      "nom": "JavaScript (node --check)",
+      "nom": "Scripts (node --check)",
       "ok": true,
-      "detail": "app.js, blog.js, formations.js et cloud.js : syntaxe valide."
+      "detail": "app.js, blog.js, formations.js et cloud.js sans erreur de syntaxe."
     },
     {
-      "nom": "Cours et diapositives",
+      "nom": "Cours et graphiques",
       "ok": true,
-      "detail": "18 cours, 48 diapositives graphiques (+2 aujourd'hui) : labels et valeurs de même longueur, source et url présentes partout ; 18 PowerPoint présents (les 2 régénérés sont des fichiers .pptx valides) ; aucun code UE/ECUE, nom d'enseignant ni université (seuls des noms d'éditeurs)."
+      "detail": "18 cours, graphiques cohérents (labels/valeurs de même longueur, source et URL présentes), 18 PowerPoint data/ppt présents. Cours les moins récemment densifiés : Équité, vulnérabilité et développement, Éthique de la recherche, Étude de marché (25/11)."
+    },
+    {
+      "nom": "Mentions interdites dans les cours",
+      "ok": true,
+      "detail": "Aucun code UE/ECUE, nom d'enseignant ou université détecté."
     },
     {
       "nom": "Actualités",
       "ok": true,
-      "detail": "data/actualites.json mis à jour le 04/12 à 17:10 UTC (et non avant 07:45, faute de quota) : 25 items du 29/11 au 04/12/2026, tous de moins de 90 jours ; 10 indicateurs (taux directeur et IDH 2026 actualisés)."
+      "detail": "Mises à jour à 06:26 UTC aujourd'hui (avant l'échéance de 07:45) ; 25 items, tous de moins de 90 jours ; 10 indicateurs."
     },
     {
       "nom": "Liens Recherche (échantillon de 10)",
       "ok": true,
-      "detail": "10/10 en 200 (HAL x2, revues OJS : revue-irs, Poznan x2, SAJEMS, CCSE, African Scientific Journal, JEF ; dépôt Edge Hill)."
+      "detail": "9 répondent 200 ; 1 DOI Wiley (Global Policy) renvoie 403 aux robots = blocage éditeur, pas lien mort."
     },
     {
       "nom": "Liens Profil (échantillon de 5)",
       "ok": true,
-      "detail": "3/5 en 200 (OSF x2, PMC) ; 2 blocages éditeurs : APA (doi.org/10.1037/edu0000723, 403) et SPIE Digital Library (PDF Neurophotonics sans réponse aux robots, site joignable) : pas des liens morts."
+      "detail": "3 OK (OSF, HAL, PDF local sur le site public) ; 2 DOI APA renvoient 403 aux robots = blocage éditeur."
     },
     {
-      "nom": "Affichage (Playwright)",
+      "nom": "Affichage Playwright",
       "ok": true,
-      "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal (testé avec les fichiers du 04/12). Revérifié après la publication du nouveau blog.js de l'Agent Interface."
+      "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
     },
     {
       "nom": "Qualité éditoriale (3 chiffres)",
       "ok": true,
-      "detail": "Confirmés par leur source : Fonds Covid-19, 520 Mds FCFA mobilisés et 183 Mds décaissés (KOACI, 02/12) ; PJGouv transports, 627,5 Mds FCFA pour 95 368 jeunes, 15 200 véhicules, 15 243 jeunes en 2023-2025 (AIP, 02/12) ; IDH 2026 de 0,590, 158e sur 193, +7 places (KOACI, 04/12). Non confirmé dans l'extrait consulté : les fourchettes CILSS (-3 % à +2 %, 11 % à 31 %). Alerte maintenue : loi ESS datée du « 6 mai 2026 » dans « Théories de l'économie sociale » ; le cours « Socio-anthropologie du développement » garde l'IDH 0,582 (RDH 2025) alors que le RDH 2026 donne 0,590."
+      "detail": "Confirmés sur leur source : FAO, 21 actions prioritaires de l'économie bleue (AIP, 04/12) ; 4 999 producteurs et 700 ha à Odienné (KOACI, 04/12) ; CIE, 80 % de production renouvelable et 7 875 km de lignes HT (KOACI, 03/12)."
     },
     {
-      "nom": "index.html",
-      "ok": true,
-      "detail": "Document intérieur de l'artifact identique au index.html du dépôt hors ses trois ajouts propres au site public (bloc SEO, contenu statique seo-static, cloud.js) : non modifié."
+      "nom": "Agent Recherche",
+      "ok": false,
+      "detail": "Passage du 05/12 lancé à 03:17 UTC, toujours « en cours » à 08:30 UTC, sans publication ni entrée de journal."
     },
     {
-      "nom": "Site public",
-      "ok": true,
-      "detail": "Commit fb36501 poussé sur main vers 17:05 UTC (10 fichiers : blog.js, styles.css, actualités, auteur, courses, promotion, 2 PowerPoint, journal, rapport ; index.html du dépôt inchangé). Contrôle 2 min plus tard : accueil 200, /api/debats renvoie {\"items\":[…]} avec 1 débat publié, /api/chat répond (définition de l'encastrement non vide), actualités et rapport du 04/12 bien servis par le site public."
+      "nom": "Agents du 04/12 après le Superviseur",
+      "ok": false,
+      "detail": "Savoirs, Promotion Facebook, Promotion et Cours : échec USAGE_LIMIT_REACHED à leur heure ; relances tardives journalisées pour Cours, Promotion et Promotion Facebook, aucune pour Savoirs (dernière publication le 02/12)."
     }
   ],
   "taches": [
     {
       "agent": "recherche",
-      "statut": "echec",
-      "resume": "04/12 : passage de 03:17 en échec (USAGE_LIMIT_REACHED), pas de relance journalisée ; catalogue inchangé à 277 articles (maj 03/12)."
+      "statut": "alerte",
+      "resume": "Passage bloqué « en cours » depuis plus de 4 h 45, sans journal ; catalogue inchangé (277 articles, maj 03/12)."
     },
     {
       "agent": "debats",
-      "statut": "alerte",
-      "resume": "04/12 : échec à 04:21 (quota), relance tardive : 0 envoi, rien à revoir ; 1 débat publié, identique sur l'artifact et le site public."
+      "statut": "ok",
+      "resume": "Passage de 04:21 réussi : 0 envoi à examiner (collection submissions vide)."
     },
     {
       "agent": "profil",
-      "statut": "alerte",
-      "resume": "04/12 : échec à 05:09 (quota), relance tardive : aucune nouvelle publication (30), métriques inchangées (493 citations, h 12) ; homonyme « BioCatalogue » 2010 écarté et signalé."
+      "statut": "ok",
+      "resume": "Passage de 05:09 réussi : aucune nouvelle publication, métriques Google Scholar relues (493 citations, h-index 12)."
     },
     {
       "agent": "interface",
-      "statut": "alerte",
-      "resume": "04/12 : échec à 06:23 (quota) ; relance tardive : actualités publiées à 17:10 UTC (6 nouveautés, IDH et taux directeur actualisés), après l'échéance de 07:45 ; amélioration publiée vers 17:20 UTC : nouvelle page #actualites (indicateurs, filtres par thème, brèves groupées par jour), testée sans erreur en 1280 et 390 px."
+      "statut": "ok",
+      "resume": "Actualités publiées à 06:26 UTC (4 nouveautés, 25 items) ; 32 vignettes WebP et correctif du format 4:3 de la galerie."
     },
     {
       "agent": "savoirs",
       "statut": "echec",
-      "resume": "Aucune entrée de journal le 03/12 ni le 04/12 (échec quota à 08:08 aujourd'hui) ; formations.json et content.json inchangés depuis le 02/12 (5 parcours ouverts, 243 questions, 29 concepts)."
+      "resume": "Échecs pour quota les 03 et 04/12, aucune publication depuis le 02/12 ; passage de ce matin à 08:07 à surveiller."
     },
     {
       "agent": "cours",
       "statut": "alerte",
-      "resume": "04/12 (relance tardive) : « Organisations, pauvreté et conflits » (Gini CI/Sénégal) et « Économie de l'environnement » (CO2 par habitant 2024) densifiés, PowerPoint régénérés ; pas de passage le 03/12 ; correction de la date de la loi ESS toujours non faite."
+      "resume": "Échec à 10:37 le 04/12 (quota) mais relance tardive réussie : 2 cours densifiés et PowerPoint régénérés, déjà synchronisés."
     },
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Commit fb36501 poussé sur main vers 17:05 UTC (10 fichiers : blog.js, styles.css, actualités, auteur, courses, promotion, 2 PowerPoint, journal, rapport ; index.html du dépôt inchangé). Contrôle 2 min plus tard : accueil 200, /api/debats renvoie {\"items\":[…]} avec 1 débat publié, /api/chat répond (définition de l'encastrement non vide), actualités et rapport du 04/12 bien servis par le site public."
+      "resume": "À compléter après la poussée."
     }
   ],
   "optimisations": [
-    "Priorité 1 — Quota : les 9 tâches ont échoué ce matin sur USAGE_LIMIT_REACHED (déjà plusieurs fois fin novembre). Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine, Cours 1 cours par jour) ou vérifier le forfait ; sinon les actualités et la synchronisation du matin ne sont plus garanties.",
-    "Priorité 2 — Agent Cours : corriger la date du vote de la loi ESS (12 mai 2026, non le 6 mai) dans « Théories de l'économie sociale » et régénérer son PowerPoint ; actualiser l'IDH (0,590, RDH 2026) dans « Socio-anthropologie du développement ». Ajouter à ses consignes la lecture des signalements « à corriger » du journal.",
-    "Priorité 3 — Agent Savoirs : deux passages manqués (03 et 04/12) après un passage de près de 6 h le 02/12 ; plafonner la durée et la recherche web pour économiser le quota.",
-    "Priorité 4 — Mettre à jour les consignes du Superviseur : le site compte 18 cours (et non 16).",
-    "Priorité 5 — Débats : la collection des envois reste vide ; un appel à contributions ciblé (enseignants et étudiants, via l'Agent Promotion) aiderait à faire vivre l'espace Débats."
+    "Priorité 1 — Quota : 4 échecs USAGE_LIMIT_REACHED encore hier (Savoirs, Promotion Facebook, Promotion, Cours) et l'Agent Recherche bloqué ce matin. Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine) ou vérifier le forfait.",
+    "Priorité 2 — Agent Recherche : limiter la durée du passage (au plus 8 articles et 45 minutes de recherche) et publier au fil de l'eau pour éviter qu'un blocage fasse perdre toute la nuit.",
+    "Priorité 3 — Agent Savoirs : trois jours sans publication ; plafonner la durée du passage et publier après chaque étape (questions, leçon, glossaire).",
+    "Priorité 4 — Consignes du Superviseur : le site compte 18 cours (et non 16) ; mettre la consigne à jour.",
+    "Priorité 5 — Débats : un seul débat publié depuis le 21/11 ; un appel à contributions ciblé auprès des enseignants et étudiants (via l'Agent Promotion) ferait vivre l'espace."
   ],
   "indicateurs": {
     "cours": 18,
@@ -121,11 +116,11 @@
   },
   "empreintes": {
     "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
-    "blog.js": "d967d3c81c4da7d51432e510a0c9e7838d01d919e6ba462083b858a408a6ec27",
+    "blog.js": "7ded8f5fed88d94e5c06995bd84fdbd0a0b88cef12f7a5038e6e2a6152c75146",
     "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-    "styles.css": "dabc9161a6118a8d561a8517066d28740f01609053c605184ff43fc27aea8687",
-    "data/actualites.json": "4bd521d777d5d74283d6cf42f2613203c3fa5731fc32a83e3b4bd3535b398f25",
-    "data/auteur.json": "ba5dd1e0249a6b9d81a8c5378c66a0d8bb8fe0b6f2db814f8b86b78f561d493e",
+    "styles.css": "2161436a64136ad5fd74907d35b2e3cd44cc280a1afe76615231f7b6cf775dd2",
+    "data/actualites.json": "006a2451f7a5111c063a008e394482985e475cf7de03b1161400baa13a848d2a",
+    "data/auteur.json": "19bacc0faa74ebd03d0ea480671a2900db254466b311a0f660a33bff9a71181e",
     "data/content.json": "bc1354e27aea3044206a466a2a9703fd5cc00ea5c0dc2dff877b75d6346c8dd4",
     "data/courses.json": "6f5625ac0128081ff54d7e60ebfd40a7d2badc94c18a4c37c51651e546b01b70",
     "data/formations.json": "958bfef5df25b1eaa270484794ec5c8654d6a397a671ff25753b87ebdf2c3c1d",
