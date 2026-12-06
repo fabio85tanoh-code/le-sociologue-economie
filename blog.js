@@ -760,3 +760,49 @@ AFTER.podcast = (arg) => {
   const ac = ROUTES.accueil;
   ROUTES.accueil = (arg) => webp(ac(arg), /<figure class="hero-portrait">[\s\S]*?<\/figure>/);
 })();
+
+/* ---------- ACCUEIL : « Inégalités entre districts » — barres classées animées tirées de data/observatoire.json (Agent Interface, 06/12/2026) ----------
+   Compare les 14 districts sur quatre indicateurs de l'EDS-CI 2021 (électricité, alphabétisation des femmes,
+   accouchements en établissement de santé, part de la population du quintile le plus aisé), à la vraie échelle 0-100 %,
+   avec la moyenne nationale en repère et l'écart entre le premier et le dernier district.
+   Boutons à bascule (aria-pressed) ; barres animées à l'apparition et au changement d'indicateur, sans animation si l'utilisateur la réduit. */
+(function () {
+  const PICK = [["lectricit", "Électricité"], ["Femmes de 15-49 ans alphab", "Femmes alphabétisées"], ["Accouchements", "Accouchements assistés"], ["20 % de m", "Ménages les plus aisés"]];
+  const nf = v => String(Math.round(v * 10) / 10).replace(".", ",");
+  function inds() {
+    const L = (((OBS || {}).districts || {}).autres_indicateurs || []);
+    return PICK.map(([k, short]) => { const I = L.find(x => String(x.indicateur || "").includes(k)); return I && I.valeurs && Object.keys(I.valeurs).length >= 10 ? Object.assign({ short }, I) : null; }).filter(Boolean);
+  }
+  function rows(I) {
+    const E = Object.entries(I.valeurs).filter(([, v]) => typeof v === "number").sort((a, b) => b[1] - a[1]);
+    const m = /Moyenne nationale\s*:\s*([\d]+(?:[,.]\d+)?)/.exec(I.note || ""); const avg = m ? parseFloat(m[1].replace(",", ".")) : null;
+    const hi = E[0], lo = E[E.length - 1];
+    const bars = E.map(([n, v], k) => `<li class="ds-r${k === 0 ? " hi" : ""}${k === E.length - 1 ? " lo" : ""}" style="--d:${k * 45}ms"><span class="ds-l">${esc(n)}</span><span class="ds-b" aria-hidden="true"><i style="--w:${Math.max(0, Math.min(100, v)).toFixed(1)}%"></i>${avg != null ? `<em style="left:${avg}%"></em>` : ""}</span><span class="ds-v">${nf(v)} %</span></li>`).join("");
+    const head = `<p class="ds-k"><b>${esc(I.indicateur)}</b> (${esc(I.unite || "%")}, ${esc(I.annee || "")}). ${avg != null ? `Moyenne nationale : <b>${nf(avg)} %</b> (trait vertical). ` : ""}Écart de <b>${nf(hi[1] - lo[1])} points</b> entre ${esc(hi[0])} (${nf(hi[1])} %) et ${esc(lo[0])} (${nf(lo[1])} %).</p>`;
+    return head + `<ol class="ds-list" aria-label="${esc(I.short)} : districts classés du plus élevé au plus faible">${bars}</ol><p class="ds-src">Source : <a href="${esc(I.url || "#observatoire")}" target="_blank" rel="noopener">${esc(I.source || "")}</a>. ${esc(I.note || "")}</p>`;
+  }
+  function block() {
+    const L = inds(); if (L.length < 2) return "";
+    return `<section class="s dist" aria-labelledby="dsH"><div class="wrap"><div class="sh"><div><div class="kicker">Lecture territoriale des inégalités</div><h2 id="dsH">Inégalités entre districts</h2><p>Accès à l'électricité, alphabétisation, santé, niveau de vie : la Côte d'Ivoire ne vit pas au même rythme partout. Les 14 districts classés d'après l'Enquête démographique et de santé 2021.</p></div><a href="#observatoire">La carte interactive →</a></div>
+      <div class="ds-tabs" role="group" aria-label="Choisir l'indicateur">${L.map((I, k) => `<button type="button" class="ds-t" data-k="${k}" aria-pressed="${k === 0}">${esc(I.short)}</button>`).join("")}</div>
+      <div class="ds-box" id="dsBox" aria-live="polite">${rows(L[0])}</div></div></section>`;
+  }
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); let b = ""; try { b = block(); } catch (e) { b = ""; } if (!b) return h;
+    for (const re of [/(<section class="s themes[\s\S]*?<\/section>)/, /(<section class="s trend[\s\S]*?<\/section>)/, /(<section class="s pulse[\s\S]*?<\/section>)/]) if (re.test(h)) return h.replace(re, "$1" + b);
+    return h + b; };
+  const accA = AFTER.accueil;
+  AFTER.accueil = (a) => { accA(a);
+    const box = document.getElementById("dsBox"); if (!box) return;
+    const L = inds(); const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const play = () => { const ol = box.querySelector(".ds-list"); if (!ol) return; if (reduce) { ol.classList.add("in"); return; } requestAnimationFrame(() => requestAnimationFrame(() => ol.classList.add("in"))); };
+    document.querySelectorAll(".ds-t").forEach(bt => bt.addEventListener("click", () => {
+      const k = +bt.dataset.k; if (!L[k]) return;
+      document.querySelectorAll(".ds-t").forEach(x => x.setAttribute("aria-pressed", String(x === bt)));
+      box.innerHTML = rows(L[k]); play();
+    }));
+    if (reduce || !("IntersectionObserver" in window)) { play(); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { play(); io.disconnect(); } }), { threshold: .15 });
+    io.observe(box);
+  };
+})();

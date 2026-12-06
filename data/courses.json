@@ -8185,9 +8185,9 @@
       "source": "Gouvernement, AIP 2025"
      },
      {
-      "valeur": "≈ 23 millions",
-      "label": "de personnes enrôlées à la CMU (déc. 2025)",
-      "source": "MEPS / CNAM, 2025"
+      "valeur": "≈ 25,5 millions",
+      "label": "de personnes enrôlées à la CMU (juin 2026)",
+      "source": "MEPS, cité par KOACI, 21/06/2026"
      }
     ],
     "analyse": [
@@ -8195,7 +8195,7 @@
      "Les AVEC relient protection sociale et capital social féminin",
      "Enrôlement ne signifie pas accès effectif aux soins"
     ],
-    "notes": "Deux dispositifs majeurs. Les filets sociaux productifs ont touché 457 000 ménages entre 2017 et 2024, avec 36 000 francs CFA par trimestre pendant trois ans, et plus de 5 000 associations villageoises d'épargne et de crédit créées. La Couverture maladie universelle revendiquait environ 23 millions d'enrôlés à la mi-décembre 2025, pour une population recensée de 29,4 millions en 2021. Faites distinguer trois niveaux : l'enrôlement, la possession de la carte et l'usage effectif des soins. Paugam aide à penser le rapport des bénéficiaires à l'assistance : fierté, honte, stratégies de présentation de soi face aux agents."
+    "notes": "Deux dispositifs majeurs. Les filets sociaux productifs ont touché 457 000 ménages entre 2017 et 2024, avec 36 000 francs CFA par trimestre pendant trois ans, et plus de 5 000 associations villageoises d'épargne et de crédit créées. La Couverture maladie universelle revendiquait environ 23 millions d'enrôlés à la mi-décembre 2025 et près de 25,5 millions en juin 2026, selon le ministère, pour une population recensée de 29,4 millions en 2021. Faites distinguer trois niveaux : l'enrôlement, la possession de la carte et l'usage effectif des soins. Paugam aide à penser le rapport des bénéficiaires à l'assistance : fierté, honte, stratégies de présentation de soi face aux agents."
    },
    {
     "type": "concept",
@@ -8276,7 +8276,7 @@
     "unite": "indice de Gini (0 à 100)",
     "source": "Banque mondiale, WDI, indicateur SI.POV.GINI (indice de Gini, enquêtes harmonisées EHCVM 2018 et 2021)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;BFA;MLI;TGO;BEN/indicator/SI.POV.GINI?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Entre 2018 et 2021, le Gini ivoirien passe de 37,2 à 35,3, comme chez les voisins de l'UEMOA. Les deux enquêtes harmonisées sont comparables ; les séries antérieures à 2018 ne le sont pas.",
     "notes": "L'indice de Gini mesure l'inégalité de la distribution de la consommation : 0 signifie une égalité parfaite, 100 une concentration totale. Le graphique ne retient que les deux enquêtes harmonisées EHCVM de 2018 et 2021, conduites avec la même méthode dans les pays de l'UEMOA : elles seules sont comparables entre elles. En Côte d'Ivoire, l'indice passe de 37,2 à 35,3 ; la baisse s'observe aussi au Sénégal, au Burkina Faso, au Togo et au Bénin. Les anciennes enquêtes, antérieures à 2018, reposaient sur une autre méthode et ne doivent pas être mises bout à bout avec celles-ci. Rappelez surtout qu'un Gini national peut masquer de fortes inégalités territoriales et de genre."
    },
@@ -8334,9 +8334,67 @@
     "unite": "décès pour 1 000 naissances vivantes",
     "source": "Banque mondiale, WDI, indicateur SH.DYN.MORT (taux de mortalité des moins de cinq ans, estimations du groupe interagences des Nations unies, UN IGME)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SH.DYN.MORT?format=json&per_page=200",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "La mortalité des moins de cinq ans recule de 140 à 64,5 pour 1 000 entre 2000 et 2024, mais reste près de deux fois celle du Ghana. La vulnérabilité commence dès la naissance.",
     "notes": "La mortalité des enfants de moins de cinq ans est un indicateur synthétique de vulnérabilité : elle dépend de l'accès aux soins, de l'eau potable, de la nutrition et de l'instruction des mères. En Côte d'Ivoire, elle passe de 140,4 décès pour 1 000 naissances vivantes en 2000 à 64,5 en 2024, un progrès considérable, désormais un peu en dessous de la moyenne subsaharienne. Mais le Ghana voisin est à 35,9. Ces chiffres sont des estimations modélisées des Nations unies : ils donnent une tendance, pas une mesure exacte d'une année. Faites le lien avec Sen : survivre est la première des capabilités. Demandez aux étudiants quels mécanismes, de la CMU à l'éducation des filles, peuvent réduire cet écart."
+   },
+   {
+    "type": "graphique",
+    "titre": "Se soigner : qui paie la facture ?",
+    "kind": "line",
+    "labels": [
+     "2000",
+     "2004",
+     "2008",
+     "2012",
+     "2016",
+     "2020",
+     "2023"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       75.3,
+       77.0,
+       65.5,
+       52.8,
+       40.0,
+       32.0,
+       32.0
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       55.7,
+       55.1,
+       41.6,
+       52.8,
+       51.1,
+       41.6,
+       44.3
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       31.8,
+       32.5,
+       35.8,
+       31.0,
+       34.0,
+       30.4,
+       30.4
+      ]
+     }
+    ],
+    "unite": "% des dépenses courantes de santé",
+    "source": "Banque mondiale, WDI, indicateur SH.XPD.OOPC.CH.ZS (dépenses de santé à la charge des ménages, en % des dépenses courantes de santé ; base OMS GHED)",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN;SSF/indicator/SH.XPD.OOPC.CH.ZS?format=json&per_page=500",
+    "maj": "2026-12",
+    "lecture": "La part payée directement par les ménages ivoiriens recule de 75 % à 32 % entre 2000 et 2023. Moins de paiement direct réduit l'exposition aux chocs de santé, sans garantir l'accès effectif aux soins.",
+    "notes": "Ce graphique mesure la part des dépenses de santé payée directement par les ménages au moment des soins, à partir des comptes de la santé de l'OMS repris par la Banque mondiale. En 2000, les trois quarts de la dépense passaient par la poche des ménages ivoiriens ; en 2023, environ un tiers, un niveau proche de la moyenne subsaharienne. Reliez ce chiffre à Chambers : le paiement direct transforme une maladie en choc économique qui pousse à vendre des actifs ou à s'endetter. Restez prudent : ce ratio ne dit rien de la qualité des soins, des renoncements aux soins ni des écarts entre régions, et les estimations sont parfois révisées."
    },
    {
     "type": "schema",
@@ -8569,7 +8627,7 @@
    ]
   },
   "id": "equite-vulnerabilite-et-developpement",
-  "maj_densification": "2026-11-25"
+  "maj_densification": "2026-12-05"
  },
  {
   "titre": "Étude de marché",
@@ -8820,7 +8878,7 @@
     "unite": "abonnements pour 100 habitants",
     "source": "Banque mondiale, WDI, indicateur IT.CEL.SETS.P2 (abonnements à la téléphonie mobile, pour 100 habitants)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/IT.CEL.SETS.P2?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Les abonnements mobiles passent de 11,7 à 183,9 pour 100 habitants entre 2005 et 2024, deux fois la moyenne subsaharienne. Le multi-équipement signifie qu'un abonnement n'équivaut pas à une personne.",
     "notes": "Ce graphique compte les abonnements à la téléphonie mobile pour 100 habitants. En Côte d'Ivoire, ils passent de 11,7 en 2005 à 183,9 en 2024, soit environ le double de la moyenne subsaharienne. Pour une étude de marché, deux leçons. D'abord, le téléphone est devenu l'infrastructure de nombreux échanges : paiement par mobile money, commandes, enquêtes téléphoniques. Ensuite, un abonnement n'est pas un individu : beaucoup de personnes possèdent plusieurs puces, pour profiter des offres de différents opérateurs. Confondre abonnements et clients conduit à surestimer un marché. Demandez aux étudiants comment ils construiraient une base de sondage fiable à partir de ces données."
    },
@@ -8866,9 +8924,37 @@
     "unite": "% des 15 ans et plus",
     "source": "Banque mondiale, Global Findex, repris dans WDI, indicateur FX.OWN.TOTL.ZS (compte dans une institution financière ou de mobile money)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/FX.OWN.TOTL.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2024, 57,6 % des adultes ivoiriens déclarent détenir un compte, contre 34,3 % en 2014. Le Sénégal et le Ghana progressent plus vite : le marché reste ouvert, mais l'adoption n'est pas automatique.",
     "notes": "Ce graphique repose sur le Global Findex, une enquête de la Banque mondiale auprès des adultes : il mesure la part des 15 ans et plus qui déclarent posséder un compte bancaire ou de mobile money. En Côte d'Ivoire, elle passe de 34,3 % en 2014 à 57,6 % en 2024. Le Sénégal, parti de 15,4 %, atteint 76,5 %, et le Ghana 81,2 %. Comparez avec les données de la BCEAO, plus élevées, car elles comptent des comptes et non des personnes : c'est une excellente leçon sur la différence entre données administratives et données d'enquête. Demandez aux étudiants quels freins sociaux, confiance, genre, distance, documents d'identité, une étude de marché devrait explorer."
+   },
+   {
+    "type": "graphique",
+    "titre": "Internautes : le marché numérique réel",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Ghana",
+     "Sénégal",
+     "Afrique subsaharienne"
+    ],
+    "series": [
+     {
+      "nom": "2024",
+      "valeurs": [
+       41.4,
+       72.2,
+       60.1,
+       33.6
+      ]
+     }
+    ],
+    "unite": "% de la population",
+    "source": "Banque mondiale, WDI, indicateur IT.NET.USER.ZS (personnes utilisant Internet, en % de la population ; estimations UIT)",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/IT.NET.USER.ZS?format=json&per_page=500",
+    "maj": "2026-12",
+    "lecture": "En 2024, 41,4 % des Ivoiriens utilisent Internet, contre 183,9 abonnements mobiles pour 100 habitants. Pour une offre en ligne, la clientèle atteignable est bien plus étroite que le parc de cartes SIM.",
+    "notes": "Ce graphique corrige une illusion fréquente dans les études de marché : confondre abonnements et utilisateurs. La Côte d'Ivoire compte près de deux abonnements mobiles par habitant, mais seulement quatre personnes sur dix utilisent Internet en 2024, selon les estimations de l'UIT reprises par la Banque mondiale. Le Ghana et le Sénégal font nettement mieux. Pour un projet de vente en ligne ou de paiement par application, il faut donc dimensionner la demande sur les usages réels, puis segmenter par âge, lieu de résidence et niveau d'instruction. Signalez que les séries par pays connaissent des ruptures de méthode : on compare ici une seule année."
    },
    {
     "type": "schema",
@@ -9096,7 +9182,7 @@
    ]
   },
   "id": "etude-de-marche",
-  "maj_densification": "2026-11-25"
+  "maj_densification": "2026-12-05"
  },
  {
   "id": "ethique-de-la-recherche",

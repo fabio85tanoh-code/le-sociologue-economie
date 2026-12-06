@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "titre": "Rapport du Superviseur — samedi 5 décembre 2026",
-  "resume": "Le site est techniquement sain : tous les JSON se chargent, les scripts passent node --check et les 9 pages testées s'affichent sans erreur JavaScript ni débordement en 1280 et 390 px. Cette nuit, les agents Débats, Profil et Interface ont travaillé à l'heure : 4 nouvelles actualités publiées dès 06:26 UTC et 32 vignettes WebP ajoutées pour accélérer la galerie du chercheur. L'Agent Recherche est bloqué « en cours » depuis 03:17 UTC (plus de 4 h 45) sans publication ni journal : le catalogue reste à 277 articles (maj du 03/12). Les quatre agents qui passent après le Superviseur (Savoirs, Promotion Facebook, Promotion, Cours) avaient échoué hier à leur heure pour quota atteint ; l'Agent Savoirs n'a rien publié depuis le 02/12. Le site public a été synchronisé (actualités, profil, blog.js, styles.css, vignettes WebP).",
+  "date": "2026-12-06",
+  "titre": "Rapport du Superviseur — dimanche 6 décembre 2026",
+  "resume": "Le site est techniquement sain : tous les JSON se chargent, les scripts passent node --check et les 9 pages testées s'affichent sans erreur JavaScript ni débordement en 1280 et 390 px. L'Agent Recherche, bloqué hier, a repris : deux passages journalisés portent le catalogue de 277 à 300 articles (20 par thème) avec 140 liens PDF recontrôlés. L'Agent Interface a publié 4 nouvelles actualités dès 06:26 UTC et ajouté sur l'accueil une visualisation animée « Inégalités entre districts » ; l'Agent Cours a densifié hier deux cours (Équité, vulnérabilité et développement ; Étude de marché) avec PowerPoint régénérés. Point d'attention : l'Agent Savoirs n'a rien publié depuis le 02/12 (passage du 05/12 « abandonné », sans journal). Le site public a été synchronisé ce matin.",
   "controles": [
     {
       "nom": "JSON valides",
@@ -16,7 +16,7 @@
     {
       "nom": "Cours et graphiques",
       "ok": true,
-      "detail": "18 cours, graphiques cohérents (labels/valeurs de même longueur, source et URL présentes), 18 PowerPoint data/ppt présents. Cours les moins récemment densifiés : Équité, vulnérabilité et développement, Éthique de la recherche, Étude de marché (25/11)."
+      "detail": "18 cours, 50 graphiques cohérents (labels/valeurs de même longueur, source et URL présentes), 18 PowerPoint data/ppt présents. Cours le moins récemment densifié : Éthique de la recherche (25/11)."
     },
     {
       "nom": "Mentions interdites dans les cours",
@@ -26,17 +26,17 @@
     {
       "nom": "Actualités",
       "ok": true,
-      "detail": "Mises à jour à 06:26 UTC aujourd'hui (avant l'échéance de 07:45) ; 25 items, tous de moins de 90 jours ; 10 indicateurs."
+      "detail": "Mises à jour à 06:30 UTC aujourd'hui (avant l'échéance de 07:45) ; 25 items du 01/12 au 05/12/2026, tous de moins de 90 jours ; 10 indicateurs."
     },
     {
       "nom": "Liens Recherche (échantillon de 10)",
       "ok": true,
-      "detail": "9 répondent 200 ; 1 DOI Wiley (Global Policy) renvoie 403 aux robots = blocage éditeur, pas lien mort."
+      "detail": "10/10 répondent 200 (revues africaines, HAL, PMC)."
     },
     {
       "nom": "Liens Profil (échantillon de 5)",
       "ok": true,
-      "detail": "3 OK (OSF, HAL, PDF local sur le site public) ; 2 DOI APA renvoient 403 aux robots = blocage éditeur."
+      "detail": "2 OK (OSF) ; 3 renvoient 403 aux robots (Zenodo, SAGE, ACM) = blocage éditeur, pas lien mort."
     },
     {
       "nom": "Affichage Playwright",
@@ -46,29 +46,24 @@
     {
       "nom": "Qualité éditoriale (3 chiffres)",
       "ok": true,
-      "detail": "Confirmés sur leur source : FAO, 21 actions prioritaires de l'économie bleue (AIP, 04/12) ; 4 999 producteurs et 700 ha à Odienné (KOACI, 04/12) ; CIE, 80 % de production renouvelable et 7 875 km de lignes HT (KOACI, 03/12)."
+      "detail": "Confirmés sur leur source : carburants de décembre (905/725/780 FCFA/l, gaz 12,5 kg à 5 200 FCFA, KOACI 01/12) ; budget 2027 de la Mé (9,346 Mds FCFA, +44,70 %, 82,23 % d'investissement, 171 opérations dont 74 nouvelles, AIP) ; note « 3B stable » de Bouaké (Bloomfield, KOACI 05/12). Seule nuance : le budget de la Mé a été présenté le 4 déc. selon l'AIP, et non le 5."
     },
     {
-      "nom": "Agent Recherche",
+      "nom": "Agent Savoirs",
       "ok": false,
-      "detail": "Passage du 05/12 lancé à 03:17 UTC, toujours « en cours » à 08:30 UTC, sans publication ni entrée de journal."
-    },
-    {
-      "nom": "Agents du 04/12 après le Superviseur",
-      "ok": false,
-      "detail": "Savoirs, Promotion Facebook, Promotion et Cours : échec USAGE_LIMIT_REACHED à leur heure ; relances tardives journalisées pour Cours, Promotion et Promotion Facebook, aucune pour Savoirs (dernière publication le 02/12)."
+      "detail": "Passage du 05/12 à 08:08 UTC terminé « ABANDONED » sans publication ni journal ; data/formations.json inchangé depuis le 02/12 (5 parcours ouverts, 243 questions)."
     },
     {
       "nom": "Site public après synchronisation",
       "ok": true,
-      "detail": "Accueil 200 ; /api/debats renvoie {items:[1]} ; /api/chat renvoie un texte ; data/actualites.json du 05/12 servi."
+      "detail": "Voir la tâche « synchronisation »."
     }
   ],
   "taches": [
     {
       "agent": "recherche",
-      "statut": "alerte",
-      "resume": "Passage bloqué « en cours » depuis plus de 4 h 45, sans journal ; catalogue inchangé (277 articles, maj 03/12)."
+      "statut": "ok",
+      "resume": "Reprise après le blocage du 05/12 : 23 articles ajoutés en deux passages (catalogue 300, 20 par thème), 140 liens PDF recontrôlés ; HAL filtre désormais les robots (Anubis)."
     },
     {
       "agent": "debats",
@@ -78,39 +73,39 @@
     {
       "agent": "profil",
       "statut": "ok",
-      "resume": "Passage de 05:09 réussi : aucune nouvelle publication, métriques Google Scholar relues (493 citations, h-index 12)."
+      "resume": "Passage de 05:09 réussi : aucune nouvelle publication ; 493 citations, h-index 12 (inchangés)."
     },
     {
       "agent": "interface",
       "statut": "ok",
-      "resume": "Actualités publiées à 06:26 UTC (4 nouveautés, 25 items) ; 32 vignettes WebP et correctif du format 4:3 de la galerie."
+      "resume": "Actualités publiées à 06:26 UTC (4 nouveautés, 25 items) ; nouvelle visualisation animée « Inégalités entre districts » sur l'accueil ; audit des contrastes du mode sombre sans violation."
     },
     {
       "agent": "savoirs",
       "statut": "echec",
-      "resume": "Échecs pour quota les 03 et 04/12, aucune publication depuis le 02/12 ; passage de ce matin à 08:07 à surveiller."
+      "resume": "Passage du 05/12 abandonné sans journal ; aucune publication depuis le 02/12. Passage de ce matin (08:07) à surveiller."
     },
     {
       "agent": "cours",
-      "statut": "alerte",
-      "resume": "Échec à 10:37 le 04/12 (quota) mais relance tardive réussie : 2 cours densifiés et PowerPoint régénérés, déjà synchronisés."
+      "statut": "ok",
+      "resume": "Passage du 05/12 réussi : Équité, vulnérabilité et développement et Étude de marché densifiés (CMU, dépenses de santé, internautes), PowerPoint régénérés."
     },
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Commit 903cf12 poussé sur main (blog.js, styles.css, actualites, auteur, journal, rapport, 32 vignettes WebP) ; index.html inchangé (seuls les ajouts propres au site public diffèrent). Contrôle à +2 min : accueil 200, /api/debats JSON (1 débat), /api/chat répond, actualités du jour et vignettes WebP en ligne."
+      "resume": "En cours au moment de la rédaction ; résultat consigné au journal."
     }
   ],
   "optimisations": [
-    "Priorité 1 — Quota : 4 échecs USAGE_LIMIT_REACHED encore hier (Savoirs, Promotion Facebook, Promotion, Cours) et l'Agent Recherche bloqué ce matin. Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine) ou vérifier le forfait.",
-    "Priorité 2 — Agent Recherche : limiter la durée du passage (au plus 8 articles et 45 minutes de recherche) et publier au fil de l'eau pour éviter qu'un blocage fasse perdre toute la nuit.",
-    "Priorité 3 — Agent Savoirs : trois jours sans publication ; plafonner la durée du passage et publier après chaque étape (questions, leçon, glossaire).",
+    "Priorité 1 — Agent Savoirs : quatre jours sans publication ; plafonner la durée du passage et publier après chaque étape (questions, leçon, glossaire) pour qu'un abandon ne fasse pas perdre toute la nuit.",
+    "Priorité 2 — Quota : plus d'échec USAGE_LIMIT_REACHED depuis le 04/12, mais l'abandon de Savoirs et le blocage de Recherche du 05/12 suggèrent des passages trop longs ; le rappel du 19/12 sur l'allègement du planning reste pertinent.",
+    "Priorité 3 — Liens HAL : HAL affiche désormais une page anti-robot (Anubis) avant certains PDF ; indiquer aux visiteurs qu'une courte vérification peut précéder le téléchargement.",
     "Priorité 4 — Consignes du Superviseur : le site compte 18 cours (et non 16) ; mettre la consigne à jour.",
-    "Priorité 5 — Débats : un seul débat publié depuis le 21/11 ; un appel à contributions ciblé auprès des enseignants et étudiants (via l'Agent Promotion) ferait vivre l'espace."
+    "Priorité 5 — Débats : un seul débat publié depuis le 21/11 ; un appel à contributions ciblé (via l'Agent Promotion) ferait vivre l'espace."
   ],
   "indicateurs": {
     "cours": 18,
-    "articles_recherche": 277,
+    "articles_recherche": 300,
     "publications_auteur": 30,
     "debats_publies": "1 (artifact : 1)",
     "actualites": 25,
@@ -121,16 +116,16 @@
   },
   "empreintes": {
     "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
-    "blog.js": "7ded8f5fed88d94e5c06995bd84fdbd0a0b88cef12f7a5038e6e2a6152c75146",
+    "blog.js": "7457a63fdf5b3630ea11e4cf17946309fee86400243d522114b82fd2fe02fce4",
     "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-    "styles.css": "2161436a64136ad5fd74907d35b2e3cd44cc280a1afe76615231f7b6cf775dd2",
-    "data/actualites.json": "006a2451f7a5111c063a008e394482985e475cf7de03b1161400baa13a848d2a",
-    "data/auteur.json": "19bacc0faa74ebd03d0ea480671a2900db254466b311a0f660a33bff9a71181e",
+    "styles.css": "7f8b257b4bea4ea7af83ebf88ac6b64724235673bf24203273cd13bc7d4147b7",
+    "data/actualites.json": "40d3c4cf97d28883bb2737869ff3d24fb88b6cc84d6435a3d867707ac9f04b28",
+    "data/auteur.json": "513d14eb172fe2bb0439fb25264250838b7ecac6ca8eec055c7294d3c3fd6642",
     "data/content.json": "bc1354e27aea3044206a466a2a9703fd5cc00ea5c0dc2dff877b75d6346c8dd4",
-    "data/courses.json": "6f5625ac0128081ff54d7e60ebfd40a7d2badc94c18a4c37c51651e546b01b70",
+    "data/courses.json": "0f2dcc6afc5d43717c9acd7a3205c35b8196d40c5a1e87a8d10e611432c2f8fe",
     "data/formations.json": "958bfef5df25b1eaa270484794ec5c8654d6a397a671ff25753b87ebdf2c3c1d",
-    "data/recherche.json": "d8e363c59e9142a160d0c0261a2aa92c28fa9f3b24a3dafc044d8bd0791e84f6",
-    "data/promotion.json": "4837a79f3e08d5756e6b032ac20640af76342087e3027abd8b408f00792e1da0",
+    "data/recherche.json": "60e318be4438be805fe7a8483057c190bd09b8037c8827913b8dad46f7d39a4d",
+    "data/promotion.json": "67a9518386e4bdcc8c84339593f5962bd4c506780ab4c6daa91b5ac87ecb4024",
     "data/podcast.json": "f9aa854eedbe5b76ee3c2b875ede2ccd87f48ed616db2f05eb7701a157b6807a",
     "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
     "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946",

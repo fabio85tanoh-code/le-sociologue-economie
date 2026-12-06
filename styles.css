@@ -624,3 +624,30 @@ main p a:not([class]):hover, #sMeta a:hover{text-decoration-thickness:2px}
 picture.pic-w{display:contents}
 /* Correctif : l'attribut height="675" des vignettes l'emportait sur aspect-ratio (vignettes de 272×675 px, recadrage excessif) ; retour au format 4:3 prévu */
 .gal img{height:auto}
+
+/* ---------- Agent Interface 06/12/2026 : « Inégalités entre districts » (barres classées animées, accueil) ---------- */
+.ds-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.ds-t{font:600 .88rem/1.2 var(--sans);padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;min-height:40px;transition:background .2s,border-color .2s,color .2s}
+.ds-t:hover{border-color:var(--orange)}
+.ds-t[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.ds-t:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.ds-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 20px}
+.ds-k{margin:0 0 12px;font-size:.92rem;color:var(--text)}
+.ds-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.ds-r{display:grid;grid-template-columns:minmax(130px,190px) 1fr 62px;align-items:center;gap:12px;font-size:.9rem}
+.ds-l{color:var(--text);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ds-b{position:relative;height:14px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line)}
+.ds-b i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:999px;background:linear-gradient(90deg,var(--blue-2),var(--blue-3));transform-origin:left;transform:scaleX(0);transition:transform .9s cubic-bezier(.3,.7,.2,1) var(--d,0ms)}
+.ds-list.in .ds-b i{transform:scaleX(1)}
+.ds-r.hi .ds-b i{background:linear-gradient(90deg,var(--green-d),var(--green))}
+.ds-r.lo .ds-b i{background:linear-gradient(90deg,var(--orange-d),var(--orange))}
+.ds-b em{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:var(--anth);border-radius:2px;opacity:.75}
+.ds-v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;color:var(--blue)}
+.ds-src{margin:14px 0 0;font-size:.76rem;color:var(--muted)}
+section.dist .ds-src a{display:inline!important}
+[data-theme="dark"] .ds-t[aria-pressed="true"]{background:var(--blue-3);border-color:var(--blue-3)}
+[data-theme="dark"] .ds-v{color:#8EC5FF}
+[data-theme="dark"] .ds-b i{background:linear-gradient(90deg,#3F7FC0,#6FA8E0)}
+@media (max-width:560px){.ds-box{padding:14px 12px}.ds-r{grid-template-columns:112px 1fr 50px;gap:8px;font-size:.82rem}.ds-l{white-space:normal;line-height:1.15;overflow:visible}.ds-t{font-size:.82rem;padding:8px 12px}}
+@media (prefers-reduced-motion:reduce){.ds-b i{transition:none;transform:none}.ds-t{transition:none}}
+@media print{.ds-b i{transform:none!important}}
