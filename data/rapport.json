@@ -56,7 +56,7 @@
     {
       "nom": "Site public après synchronisation",
       "ok": true,
-      "detail": "Voir la tâche « synchronisation »."
+      "detail": "Accueil 200 ; /api/debats renvoie {items:[1]} ; /api/chat renvoie un texte ; data/recherche.json (300 articles) et data/actualites.json du 06/12 servis."
     }
   ],
   "taches": [
@@ -93,7 +93,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "En cours au moment de la rédaction ; résultat consigné au journal."
+      "resume": "Commit 78a0dbe poussé sur main (blog.js, styles.css, actualites, auteur, courses, promotion, recherche, 2 PowerPoint, journal, rapport) ; index.html inchangé (document intérieur identique à la veille). Contrôle à +2 min : accueil 200, /api/debats JSON (1 débat), /api/chat répond, catalogue de 300 articles et actualités du jour en ligne."
     }
   ],
   "optimisations": [
