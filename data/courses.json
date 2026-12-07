@@ -181,11 +181,41 @@
     "notes": "Trois trajectoires pour élargir la perspective. La Corée du Sud est souvent citée comme le cas d'un pays agricole devenu une économie de la connaissance, grâce à un effort éducatif puis industriel soutenu sur plusieurs décennies, porté par l'État et les grands groupes. Le Kenya montre qu'une innovation majeure peut naître en Afrique, avec M-Pesa, en partant d'un usage social existant : les transferts d'argent entre proches. L'Inde, avec Bangalore, illustre le rôle des grappes territoriales qui relient universités, entreprises et diaspora. Aucun modèle n'est transposable tel quel, mais tous soulignent l'importance des institutions et du temps long."
    },
    {
-    "type": "citation",
-    "titre": "Le savoir qui ne se dit pas",
-    "texte": "Idée : nous savons plus que nous ne pouvons dire ; une partie de nos savoirs reste incorporée dans les gestes et l'expérience.",
-    "auteur": "Michael Polanyi, The Tacit Dimension, 1966",
-    "notes": "Faisons une pause sur cette idée de Michael Polanyi. Elle est essentielle pour comprendre l'économie ivoirienne. Le mécanicien de Yopougon qui diagnostique une panne à l'oreille, la commerçante d'Adjamé qui évalue la qualité d'un pagne au toucher, la vendeuse d'attiéké qui maîtrise la fermentation : tous détiennent des savoirs tacites. Ils sont difficiles à mesurer, à certifier et à vendre séparément de la personne. Cela explique pourquoi l'apprentissage chez un patron reste si important chez nous, et pourquoi la reconnaissance des acquis de l'expérience est un enjeu de politique publique."
+    "type": "graphique",
+    "titre": "Savoir lire : un socle encore fragile",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Afrique subsaharienne",
+     "Ghana",
+     "Monde"
+    ],
+    "series": [
+     {
+      "nom": "Adultes (15 ans et plus)",
+      "valeurs": [
+       50.0,
+       67.84,
+       76.49,
+       87.17
+      ]
+     },
+     {
+      "nom": "Jeunes (15-24 ans)",
+      "valeurs": [
+       66.84,
+       78.26,
+       91.51,
+       92.76
+      ]
+     }
+    ],
+    "unite": "% de la tranche d'âge sachant lire et écrire (2021)",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateurs SE.ADT.LITR.ZS et SE.ADT.1524.LT.ZS (taux d'alphabétisation), année 2021, mise à jour du 11/11/2026, consultée le 06/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;WLD/indicator/SE.ADT.LITR.ZS?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "En 2021, un adulte ivoirien sur deux sait lire et écrire, contre deux sur trois en Afrique subsaharienne. Chez les 15-24 ans, le taux monte à 67 % : l'écart entre générations signale un rattrapage scolaire encore inachevé.",
+    "notes": "Ce graphique rappelle une condition souvent oubliée de l'économie du savoir : pour accéder au savoir codifié, il faut savoir lire. Selon les données de l'UNESCO reprises par la Banque mondiale, 50 % des adultes ivoiriens sont alphabétisés en 2021, contre 68 % en moyenne subsaharienne et 76 % au Ghana. Chez les 15-24 ans, le taux atteint 67 %. Restez prudents : les séries ivoiriennes reposent sur des enquêtes différentes et varient d'une année à l'autre, d'où le choix d'une seule année. Lecture sociologique : une large partie de la population mobilise surtout des savoirs tacites et oraux, comme le soulignait Polanyi. Demandez aux étudiants quelles langues et quels supports permettraient de mieux diffuser le savoir."
    },
    {
     "type": "graphique",
@@ -247,9 +277,9 @@
      }
     ],
     "unite": "% (taux brut de scolarisation)",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR (scolarisation dans le supérieur, % brut), mise à jour du 11/11/2026",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR (scolarisation dans le supérieur, % brut), mise à jour du 11/11/2026, consultée le 06/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SE.TER.ENRR?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 7,5 % en 2008 à 12,3 % en 2024 : une progression réelle, mais un niveau inférieur au Sénégal (15,3 %) et au Ghana (21,3 %).",
     "notes": "Ce graphique mesure la base humaine de toute économie du savoir : la part des jeunes qui accèdent à l'enseignement supérieur. La Côte d'Ivoire progresse régulièrement, de 7,5 % en 2008 à 12,3 % en 2024. Mais le Sénégal atteint 15,3 % et le Ghana 21,3 % la même année. La moyenne subsaharienne n'est plus publiée après 2021 dans la base : nous comparons donc avec deux voisins. Signalez la chute de 2011 dans les données brutes, liée à la crise post-électorale et à la fermeture des universités. Demandez aux étudiants : un taux d'accès plus élevé suffit-il à produire de la connaissance ? Il faut aussi des laboratoires, des chercheurs et des débouchés."
    },
@@ -313,9 +343,9 @@
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS (dépenses publiques d'éducation, % du PIB), mise à jour du 11/11/2026, consultée le 27/11/2026",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS (dépenses publiques d'éducation, % du PIB), mise à jour du 11/11/2026, consultée le 06/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "La dépense publique d'éducation ivoirienne oscille autour de 3,4 % du PIB (3,6 % en 2024, seule valeur 2024 publiée), comme la moyenne subsaharienne, quand le Sénégal dépasse 6 % en 2023. L'effort reste stable, non croissant.",
     "notes": "Ce graphique complète celui sur l'accès au supérieur : il montre l'effort financier public consacré à l'éducation, tous niveaux confondus. Entre 2015 et 2023, la Côte d'Ivoire reste entre 3,2 et 3,9 % du PIB, très proche de la moyenne subsaharienne. Le Sénégal, lui, passe de 5,5 % à 6,2 %. Restez prudents : un pourcentage du PIB ne dit rien de la répartition entre primaire et supérieur, ni de l'efficacité de la dépense, ni de la part payée par les familles, très importante en Côte d'Ivoire. Demandez aux étudiants qui finance réellement les études dans leur entourage, et ce que cela révèle des inégalités d'accès au savoir."
    },
@@ -379,9 +409,9 @@
      }
     ],
     "unite": "% de la population",
-    "source": "Banque mondiale, WDI (estimations UIT), indicateur IT.NET.USER.ZS (personnes utilisant Internet, % de la population), mise à jour du 11/11/2026, consultée le 27/11/2026",
+    "source": "Banque mondiale, WDI (estimations UIT), indicateur IT.NET.USER.ZS (personnes utilisant Internet, % de la population), mise à jour du 11/11/2026, consultée le 06/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;SSF/indicator/IT.NET.USER.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "L'usage d'Internet stagne autour de 36-41 % en Côte d'Ivoire depuis 2016, quand le Sénégal passe de 26 % à 60 %. Prudence : la série ivoirienne de l'UIT a été révisée en 2018.",
     "notes": "Ce graphique nuance la diapositive sur la connexion. D'après les estimations de l'Union internationale des télécommunications reprises par la Banque mondiale, 41,4 % des Ivoiriens utilisent Internet en 2024, un niveau proche de 2016. Le Sénégal, parti plus bas, atteint 60 %. La moyenne subsaharienne progresse régulièrement mais reste inférieure. Attention : la baisse ivoirienne de 2018 correspond probablement à une révision de méthode, pas à un recul réel ; évitez d'interpréter les petites variations. Lecture sociologique : l'accès à l'économie du savoir dépend du coût des données, de l'électricité, de la langue et de la scolarisation. Demandez aux étudiants qui, autour d'eux, reste hors ligne, et pourquoi."
    },
@@ -616,7 +646,7 @@
    ]
   },
   "id": "economie-du-savoir",
-  "maj_densification": "2026-11-27"
+  "maj_densification": "2026-12-06"
  },
  {
   "titre": "Sociologie et anthropologie économique",
@@ -9245,27 +9275,6 @@
     "notes": "Cette frise montre que l'éthique de la recherche est née de drames. Le Code de Nuremberg, en 1947, répond aux expériences médicales menées dans les camps nazis et pose le consentement volontaire comme absolument essentiel. La Déclaration d'Helsinki, adoptée en 1964 par l'Association médicale mondiale, exige depuis sa révision de 1975 l'examen des protocoles par un comité indépendant ; sa dernière version date d'octobre 2024. Le Rapport Belmont, en 1979, fait suite à l'étude de Tuskegee. Enfin, Didier Fassin et Alban Bensa rappellent, pour les sciences sociales, que l'enquête engage des rapports de pouvoir : l'éthique ne se réduit pas à un formulaire signé."
    },
    {
-    "type": "comparaison",
-    "titre": "Des principes aux gestes d'enquête",
-    "gauche": {
-     "titre": "Les trois principes",
-     "points": [
-      "Respect des personnes : autonomie, autodétermination",
-      "Bienfaisance : ne pas nuire, peser bénéfices et risques",
-      "Justice : sélection équitable et objective des participants"
-     ]
-    },
-    "droite": {
-     "titre": "Les quatre composantes pratiques",
-     "points": [
-      "Consentement éclairé et confidentialité des informations",
-      "Protection renforcée des populations vulnérables",
-      "Méthodes concrètes pour minimiser les risques"
-     ]
-    },
-    "notes": "Cette diapositive fait le lien entre les principes et la pratique. À gauche, les trois principes du Rapport Belmont. À droite, les quatre composantes que l'enquêteur applique concrètement : le consentement éclairé, la vie privée et la confidentialité, la protection des populations vulnérables et les méthodes pour minimiser les risques. Chaque composante découle d'un principe : le consentement traduit le respect de l'autonomie, la réduction des risques traduit la bienfaisance, la protection des vulnérables et la sélection équitable traduisent la justice. Faites relier chaque composante à son principe au tableau : c'est un excellent exercice de mémorisation."
-   },
-   {
     "type": "processus",
     "titre": "Obtenir un consentement éclairé",
     "etapes": [
@@ -9431,6 +9440,35 @@
     "notes": "Un incident inattendu est un événement qui peut faire courir un risque ou causer un tort, que l'on pense lié à l'étude ou qui pourrait avoir des conséquences sur sa conduite. Exemples : perte d'un questionnaire, ordinateur volé, identité d'un participant révélée, enquêteur qui se comporte mal, participant en grande détresse. Le personnel doit remplir le formulaire d'événement indésirable et prévenir immédiatement le coordonnateur et le comité d'éthique. Rapporter n'est pas se dénoncer : c'est protéger les participants, le personnel et l'étude, et respecter le protocole approuvé. Faites retenir les quatre questions : quoi, pourquoi, quand, à qui."
    },
    {
+    "type": "schema",
+    "titre": "Intégrité scientifique : les trois fautes graves",
+    "kind": "pyramide",
+    "noeuds": [
+     {
+      "label": "Fabrication",
+      "texte": "Inventer des données, des entretiens ou des résultats"
+     },
+     {
+      "label": "Falsification",
+      "texte": "Manipuler données, matériel ou procédures pour orienter les résultats"
+     },
+     {
+      "label": "Plagiat",
+      "texte": "S'approprier idées, textes ou résultats d'autrui sans les citer"
+     },
+     {
+      "label": "Pratiques douteuses",
+      "texte": "Auteurs fictifs, données cachées, citations de complaisance"
+     },
+     {
+      "label": "Erreur honnête",
+      "texte": "Une erreur reconnue et corrigée n'est pas une fraude"
+     }
+    ],
+    "lecture": "L'éthique protège aussi la vérité des résultats : inventer, falsifier ou plagier trahit les enquêtés, les lecteurs et la communauté scientifique.",
+    "notes": "Jusqu'ici, nous avons protégé les participants. L'éthique protège aussi la science elle-même. La réglementation américaine sur l'inconduite scientifique, reprise dans de nombreux codes, retient trois fautes graves : la fabrication, la falsification et le plagiat, résumées par le sigle FFP. Le Code européen de conduite pour l'intégrité de la recherche, révisé en 2023 par ALLEA, y ajoute des pratiques inacceptables, comme attribuer une signature à quelqu'un qui n'a pas contribué. Il précise aussi qu'une erreur honnête ou un désaccord scientifique ne constituent pas une fraude. Pour un mémoire, inventer des entretiens au lieu d'aller sur le terrain est une fabrication. Demandez aux étudiants pourquoi la pression à publier ou à rendre vite un mémoire favorise ces raccourcis."
+   },
+   {
     "type": "graphique",
     "titre": "Une production scientifique en forte hausse",
     "kind": "line",
@@ -9478,9 +9516,9 @@
      }
     ],
     "unite": "articles scientifiques et techniques publiés",
-    "source": "Banque mondiale, WDI, indicateur IP.JRN.ARTC.SC (articles de revues scientifiques et techniques, données NSF)",
+    "source": "Banque mondiale, WDI, indicateur IP.JRN.ARTC.SC (articles de revues scientifiques et techniques, données NSF), mise à jour du 11/11/2026, consultée le 06/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/IP.JRN.ARTC.SC?format=json&per_page=200",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Les articles scientifiques ivoiriens passent d'environ 100 en 2003 à 392 en 2023. Plus de recherche, c'est plus de protocoles à évaluer et plus de responsabilités éthiques.",
     "notes": "Ce graphique replace l'éthique dans la dynamique de la recherche africaine. Selon les données reprises par la Banque mondiale, les auteurs basés en Côte d'Ivoire publient environ 99 articles scientifiques et techniques en 2003 et 392 en 2023. Le Sénégal passe de 203 à 490, le Ghana de 148 à 3 270. Ces chiffres ne mesurent que les revues indexées, ce qui sous-estime la recherche publiée localement. Lecture prudente : la hausse des publications accroît le nombre d'enquêtes, de protocoles et de données personnelles à protéger. Elle accroît aussi la pression à publier, qui peut favoriser le plagiat ou des raccourcis éthiques. D'où l'importance de comités d'éthique bien équipés."
    },
@@ -9714,7 +9752,7 @@
     }
    ]
   },
-  "maj_densification": "2026-11-25",
+  "maj_densification": "2026-12-06",
   "td_en_ligne": "td-ethique"
  },
  {

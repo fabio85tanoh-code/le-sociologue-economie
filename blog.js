@@ -806,3 +806,41 @@ AFTER.podcast = (arg) => {
     io.observe(box);
   };
 })();
+
+/* ===== Agent Interface 07/12/2026 — liens de téléchargement : source affichée + avis HAL (vérification anti-robot) =====
+   Sur #recherche, #publications et #bibliotheque, chaque bouton « Télécharger le PDF » / « Lire / télécharger »
+   affiche l'hébergeur (HAL, OpenEdition, AJOL…), reçoit un libellé accessible complet (« site externe »),
+   et, si des documents sont hébergés sur HAL, un avis explique qu'une courte vérification automatique
+   peut précéder le téléchargement (point d'attention du rapport du Superviseur du 06/12/2026). */
+(() => {
+  const NAMES = [[/(^|\.)hal\.science$|archives-ouvertes\.fr$/, "HAL"], [/openedition\.org$/, "OpenEdition"], [/ajol\.info$/, "AJOL"], [/persee\.fr$/, "Persée"], [/cairn\.info$/, "Cairn"], [/ncbi\.nlm\.nih\.gov$|europepmc\.org$/, "PMC"], [/zenodo\.org$/, "Zenodo"], [/osf\.io$/, "OSF"], [/springer\.com$/, "Springer"], [/codesria\.org$/, "CODESRIA"], [/doi\.org$/, "DOI"], [/scholar\.google/, "Google Scholar"], [/researchgate\.net$/, "ResearchGate"]];
+  const host = u => { try { return new URL(u, location.href).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  const nameOf = h => { const m = NAMES.find(([r]) => r.test(h)); return m ? m[1] : h.replace(/^(journals|revues?)\./, ""); };
+  const isHal = h => /(^|\.)hal\.science$|archives-ouvertes\.fr$/.test(h);
+  function deco(root) {
+    if (!root) return 0; let hal = 0;
+    root.querySelectorAll("a.btn-b[href]").forEach(a => {
+      if (a.dataset.src) { if (a.dataset.src === "HAL") hal++; return; }
+      const t = a.textContent; if (!/pdf|télécharg|lire/i.test(t)) return;
+      const h = host(a.href); if (!h || h === location.hostname) return;
+      const nm = nameOf(h); a.dataset.src = nm;
+      const label = t.replace(/[↓↗]/g, "").trim();
+      a.setAttribute("aria-label", `${label} — ${nm} (site externe)`);
+      if (/pdf/i.test(t)) a.setAttribute("type", "application/pdf");
+      const s = document.createElement("span"); s.className = "pdf-src"; s.setAttribute("aria-hidden", "true"); s.textContent = nm; a.appendChild(s);
+      if (isHal(h)) { hal++; a.title = "HAL peut afficher une courte vérification automatique avant d'ouvrir le document."; }
+    });
+    return hal;
+  }
+  function notice(list, n) {
+    if (!list || !n || document.getElementById("halNote")) return;
+    const p = document.createElement("p"); p.id = "halNote"; p.className = "notice i hal-note"; p.setAttribute("role", "note");
+    p.innerHTML = `<b>Bon à savoir —</b> certains PDF sont hébergés sur l'archive ouverte <b>HAL</b>, qui peut afficher une courte vérification automatique (quelques secondes) avant le téléchargement. Patientez : le document s'ouvre ensuite normalement.`;
+    list.parentNode.insertBefore(p, list);
+  }
+  for (const page of ["recherche", "publications", "bibliotheque"]) {
+    const prev = AFTER[page]; if (typeof prev !== "function") continue;
+    AFTER[page] = (...args) => { const r = prev(...args); try { const main = document.getElementById("main"); const n = deco(main); const list = document.getElementById("rList") || document.getElementById("puList"); notice(list, n);
+      const more = document.getElementById("rMore"); if (more && !more.dataset.srcWired) { more.dataset.srcWired = "1"; more.addEventListener("click", () => deco(main)); } } catch (e) {} return r; };
+  }
+})();

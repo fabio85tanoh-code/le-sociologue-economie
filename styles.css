@@ -651,3 +651,9 @@ section.dist .ds-src a{display:inline!important}
 @media (max-width:560px){.ds-box{padding:14px 12px}.ds-r{grid-template-columns:112px 1fr 50px;gap:8px;font-size:.82rem}.ds-l{white-space:normal;line-height:1.15;overflow:visible}.ds-t{font-size:.82rem;padding:8px 12px}}
 @media (prefers-reduced-motion:reduce){.ds-b i{transition:none;transform:none}.ds-t{transition:none}}
 @media print{.ds-b i{transform:none!important}}
+
+/* Agent Interface 07/12/2026 — hébergeur des PDF et avis HAL */
+.btn .pdf-src{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.2);font-size:.72em;font-weight:600;letter-spacing:.02em;line-height:1.5;vertical-align:1px}
+.hal-note{margin:0 0 18px;font-size:.9rem}
+[data-theme="dark"] .btn .pdf-src{background:rgba(255,255,255,.16)}
+@media (max-width:560px){.btn .pdf-src{margin-left:4px;padding:0 6px}}

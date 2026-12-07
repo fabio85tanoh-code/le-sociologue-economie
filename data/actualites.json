@@ -1,6 +1,30 @@
 {
-  "maj": "2026-12-06T06:30:00Z",
+  "maj": "2026-12-07T06:35:00Z",
   "items": [
+    {
+      "date": "2026-12-06",
+      "theme": "agriculture",
+      "titre": "Stocks résiduels de cacao : un collectif réclame plus de 10 milliards FCFA pour les exclus",
+      "texte": "Conférence du 5 déc. 2026 : le collectif demande d'affecter un reliquat de plus de 10 Mds FCFA aux producteurs et coopératives écartés du déchargement 2025-2026.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-un-collectif-reclame-laffectation-de-plus-de-10-milliards-de-fcfa-aux-producteurs-de-cacao-exclus-du-dechargement-des-stocks-residuels/"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "entrepreneuriat",
+      "titre": "PAES : dix startups ivoiriennes face à douze investisseurs à Casablanca",
+      "texte": "Mission du 30 nov. au 4 déc. 2026 (CDC-CI Capital, AEJ) ; édition 2026 : 157 startups accompagnées sur 359 candidatures et 9 024 jeunes sensibilisés.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-dix-startups-ivoiriennes-en-quete-de-financements-internationaux-aupres-dinvestisseurs-au-maroc/"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "entrepreneuriat",
+      "titre": "BTP : le GIBTP publie un ouvrage sur 90 ans de contribution au développement",
+      "texte": "Gala du 4 déc. 2026 à Marcory : ouvrage « 1934-2024 » ; son président évoque 114 838,5 Mds FCFA cumulés pour illustrer le poids économique du secteur.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-le-gibtp-retrace-90-ans-de-contribution-du-secteur-du-btp-au-developpement-national/"
+    },
     {
       "date": "2026-12-05",
       "theme": "agriculture",
@@ -176,30 +200,6 @@
       "texte": "Du 1er au 31 déc. 2026 : super sans plomb à 905 FCFA/l, gasoil à 725 FCFA/l, pétrole lampant à 780 FCFA/l ; la bouteille de gaz de 12,5 kg reste à 5 200 FCFA.",
       "source": "KOACI",
       "url": "https://www.koaci.com/article/2026/12/01/cote-divoire/economie/cote-divoire-produits-petroliers-lannee-se-termine-sans-modification-des-prix-a-la-pompe_203206.html"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "politiques",
-      "titre": "Daloa vote un budget communal 2027 en hausse de 62,4 %",
-      "texte": "Adopté le 30 nov. 2026 : 7,436 Mds FCFA contre 4,578 Mds en 2026 ; 71 % des ressources (5,271 Mds) iront à l'investissement.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-le-conseil-municipal-de-daloa-adopte-un-budget-2027-de-7436-milliards-fcfa-en-hausse-de-624/"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "emploi",
-      "titre": "PJGouv : le ministère du Commerce vise 401 615 jeunes d'ici 2030",
-      "texte": "Bilan du 1er déc. 2026 : 25 999 jeunes touchés en 2023-2025, dont 20 171 entrepreneurs accompagnés ; objectif de 355 000 acteurs immatriculés en 2026-2030.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-pjgouv-apres-plus-de-25-000-jeunes-impactes-le-ministere-du-commerce-mise-sur-les-metiers-et-lentrepreneuriat/"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "programmes sociaux",
-      "titre": "VIH/Sida : environ 350 milliards FCFA prévus pour la riposte 2026-2030",
-      "texte": "Annonce du 1er déc. 2026 : prévalence de 1,03 % chez les 15-49 ans ; 93 % des personnes diagnostiquées sont sous traitement antirétroviral.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-sida-350-milliards-de-fcfa-prevus-pour-financer-la-riposte-nationale-sur-la-periode-2026-2030/"
     }
   ],
   "indicateurs": [

@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-05",
+  "maj": "2026-12-06",
   "lien_public": "https://le-sociologue-economie.pages.dev",
   "principes": [
     "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -548,9 +548,57 @@
       "statut": "brouillon prêt",
       "date": "2026-12-05",
       "note": "Adresse générale publiée sur la page Contact du site officiel de l'université."
+    },
+    {
+      "nom": "UFR Sciences économiques et de gestion (UFR SEG), Université Félix Houphouët-Boigny (Abidjan)",
+      "type": "université",
+      "pays": "Côte d'Ivoire",
+      "public": "étudiants de licence et enseignants en économie et gestion",
+      "angle": "Cours débutant « Économie du savoir »",
+      "url_contact": "https://www.ufr-seg.ci/",
+      "email_public": "servicecommunication-ufrseg@ufhb.edu.ci",
+      "statut": "brouillon prêt",
+      "date": "2026-12-06",
+      "note": "Adresse du service communication de l'UFR publiée en pied de page du site officiel."
+    },
+    {
+      "nom": "ENSAE Pierre Ndiaye (École nationale de la statistique et de l'analyse économique), Dakar",
+      "type": "école / institut",
+      "pays": "Sénégal",
+      "public": "élèves statisticiens et économistes, enseignants",
+      "angle": "Cours avancé « Étude de marché »",
+      "url_contact": "https://www.ensae.sn/contact/",
+      "email_public": "scolarite.ensae@ansd.sn",
+      "statut": "brouillon prêt",
+      "date": "2026-12-06",
+      "note": "Adresse de la scolarité affichée dans le bloc Contact du site officiel (le lien mailto du site pointe vers une autre adresse ; l'adresse affichée, reprise dans les brochures officielles de concours, a été retenue)."
+    },
+    {
+      "nom": "École normale supérieure (ENS) d'Abidjan",
+      "type": "école / institut",
+      "pays": "Côte d'Ivoire",
+      "public": "élèves-professeurs et formateurs",
+      "angle": "Glossaire de 29 concepts de sociologie économique",
+      "url_contact": "https://ens-abidjan.ci/",
+      "email_public": "infos@ens-abidjan.ci",
+      "statut": "brouillon prêt",
+      "date": "2026-12-06",
+      "note": "Adresse générale publiée sur le site officiel de l'ENS."
     }
   ],
   "publications_reseaux": [
+    {
+      "date": "2026-12-06",
+      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+      "statut": "à publier par Fabrice",
+      "texte": "Pourquoi la commerçante d'Adjamé fait-elle crédit à certains clients et pas à d'autres ? C'est la question d'entrée du cours « Sociologie et anthropologie économique » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». De Mauss à Granovetter, en passant par Polanyi et Keith Hart, le cours montre que les échanges, les prix et le crédit sont encastrés dans des relations sociales, puis applique ces outils au don, aux marchés, à l'informel et à la finance mobile en Côte d'Ivoire. Diaporama, courte vidéo, quiz et une question de débat : faut-il formaliser l'économie informelle ou reconnaître ses propres institutions ? Idéal pour démarrer en licence : https://le-sociologue-economie.pages.dev/cours/sociologie-et-anthropologie-economique/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #ÉconomieInformelle #CôteDIvoire #Étudiants"
+    },
+    {
+      "date": "2026-12-06",
+      "reseau": "LinkedIn / Facebook",
+      "statut": "à publier par Fabrice",
+      "texte": "La loi foncière de 1998 a-t-elle ouvert la terre aux femmes rurales ivoiriennes ? Le texte ne fixe aucune condition d'âge ni de sexe pour accéder à la propriété foncière. Pourtant, l'article d'Eric Pete (revue Pensées Genre, Penser Autrement, 2024, vol. 4, n° 1, p. 95-112) constate la persistance d'un faible accès des femmes à la terre, malgré l'espoir suscité par la loi. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur le genre, le foncier et l'économie : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #Foncier #CôteDIvoire #SociologieÉconomique"
+    },
     {
       "date": "2026-12-05",
       "reseau": "LinkedIn / Facebook",
@@ -718,18 +766,6 @@
       "reseau": "WhatsApp / groupes d'étudiants",
       "statut": "à publier par Fabrice",
       "texte": "Capital social, encastrement, rente, clientélisme, tontine, inclusion financière… Le glossaire du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » définit les concepts clés de la sociologie économique, avec les auteurs de référence et un exemple ivoirien pour chacun. Pratique pour réviser un partiel ou préparer un exposé : https://le-sociologue-economie.pages.dev/glossaire/ #SociologieÉconomique #CôteDIvoire #Étudiants"
-    },
-    {
-      "date": "2026-11-20",
-      "reseau": "LinkedIn",
-      "statut": "à publier par Fabrice",
-      "texte": "Une école de meilleure qualité peut-elle faire reculer le travail des enfants dans les plantations de cacao ? L'épisode 5 du podcast Socio-Éco du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente une étude menée auprès de 2 168 élèves de 41 écoles rurales ivoiriennes (Wortsman et al., Research in Comparative & International Education, 2024, DOI 10.1177/17454999241255182), qui relie la qualité de l'école à un moindre travail des enfants. Moins de deux minutes d'écoute, transcription et sources en ligne : https://le-sociologue-economie.pages.dev/podcast/ep05-ecole-travail/"
-    },
-    {
-      "date": "2026-11-20",
-      "reseau": "X / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Covoiturage et plateformes numériques de mobilité partagée en Afrique de l'Ouest : l'article de Raynald Ballo (NETCOM, 2024) sur le Grand-Nokoué est en libre accès dans le catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec résumé et lien vers le texte intégral. https://le-sociologue-economie.pages.dev/recherche/"
     }
   ],
   "brouillons_email": [
@@ -937,11 +973,26 @@
       "date": "2026-12-05",
       "cible": "UFR SGE, Université Nangui Abrogoua",
       "objet": "À l'attention de l'UFR Sciences et Gestion de l'Environnement : un cours libre d'économie de l'environnement"
+    },
+    {
+      "date": "2026-12-06",
+      "cible": "UFR SEG, Université Félix Houphouët-Boigny",
+      "objet": "À l'attention de l'UFR SEG : un cours libre d'économie du savoir appliqué à la Côte d'Ivoire"
+    },
+    {
+      "date": "2026-12-06",
+      "cible": "ENSAE, Dakar",
+      "objet": "À l'attention de l'ENSAE : un TD libre sur l'étude de marché en contexte d'économie informelle"
+    },
+    {
+      "date": "2026-12-06",
+      "cible": "ENS d'Abidjan",
+      "objet": "À l'attention de l'ENS d'Abidjan : un glossaire libre de 29 concepts de sociologie économique"
     }
   ],
   "indicateurs": {
-    "cibles": 46,
-    "brouillons_prets": 41,
+    "cibles": 49,
+    "brouillons_prets": 44,
     "contacts_envoyes": 0,
     "episodes_podcast": 7
   },
@@ -1188,6 +1239,27 @@
         "sujet": "Actualité : loi de 173 articles sur la microfinance adoptée en commission (AIP, 03/12/2026)",
         "post_id": "1497944830062628_122110426929560327",
         "programme_pour": "2026-12-05T18:00:00Z"
+      },
+      {
+        "date": "2026-12-06",
+        "cle": "10.4000/16ceq",
+        "sujet": "Article : « René Caillié », identité légale et économie morale de l'âge en Côte d'Ivoire (Cutolo, Archivio antropologico mediterraneo 2026)",
+        "post_id": "1497944830062628_122110967529560327",
+        "programme_pour": "publié le 2026-12-06T08:44Z"
+      },
+      {
+        "date": "2026-12-06",
+        "cle": "equite-vulnerabilite-et-developpement@2026-12-05",
+        "sujet": "Cours enrichi « Équité, vulnérabilité et développement » (dépenses de santé à la charge des ménages 2000-2023, WDI/OMS ; CMU ≈ 25,5 millions d'enrôlés en juin 2026)",
+        "post_id": "1497944830062628_122110967583560327",
+        "programme_pour": "2026-12-06T12:00:00Z"
+      },
+      {
+        "date": "2026-12-06",
+        "cle": "10.64149/edm.v36i3.1317",
+        "sujet": "Article : facteurs de croissance des entreprises formelles ivoiriennes (Traoré & Kouadio, Enterprise Development and Microfinance 2026)",
+        "post_id": "1497944830062628_122110967649560327",
+        "programme_pour": "2026-12-06T18:00:00Z"
       }
     ],
     "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."
