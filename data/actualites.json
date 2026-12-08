@@ -1,6 +1,46 @@
 {
-  "maj": "2026-12-07T06:35:00Z",
+  "maj": "2026-12-08T06:35:00Z",
   "items": [
+    {
+      "date": "2026-12-07",
+      "theme": "politiques",
+      "titre": "Budget 2027 : 18 466 milliards FCFA présentés au Sénat, croissance visée à 6,6 %",
+      "texte": "Présentation du 7 déc. 2026 à Yamoussoukro : enveloppe en hausse de 6,4 %, déficit ramené de 3,8 % à 3,5 % du PIB ; 25,1 % du budget pour l'investissement.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-budget-2027-adama-coulibaly-annonce-aux-senateurs-une-enveloppe-de-18-466-milliards-fcfa-et-mise-sur-66-de-croissance_203430.html"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "politiques",
+      "titre": "Sénat : lois de règlement 2025 et de finances rectificative 2026 adoptées",
+      "texte": "Vote unanime en commission le 7 déc. 2026 : budget 2026 révisé à 17 372,7 Mds FCFA ; 250 Mds mobilisés pour les subventions (carburant, gaz, agriculteurs).",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-le-senat-adopte-a-lunanimite-les-lois-de-reglement-du-budget-2025-et-de-finances-rectificative-2026/"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "finance",
+      "titre": "BRVM : l'introduction en bourse de Coris Bank CI sursouscrite à 237,64 %",
+      "texte": "Offre ouverte le 30 nov. 2026, close en avance : 149,1 Mds FCFA demandés par 27 641 investisseurs pour une offre de 62,74 Mds FCFA.",
+      "source": "AIP",
+      "url": "https://www.aip.ci/cote-divoire-aip-marche-financier-une-offre-publique-de-vente-sursouscrite-a-23764-par-les-investisseurs-communique/"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "agriculture",
+      "titre": "Stocks résiduels de cacao : producteurs et coopératives se concertent le 14 décembre",
+      "texte": "Annonce du 7 déc. 2026 après le rapport du Conseil Café-Cacao sur la campagne 2025-2026 : traçabilité et critères de prise en charge des stocks au menu.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-crise-du-cacao-ce-que-des-producteurs-et-cooperatives-preparent-pour-faire-entendre-leur-voix_203426.html"
+    },
+    {
+      "date": "2026-12-07",
+      "theme": "inclusion financière",
+      "titre": "Bagoué : budget 2027 de 10,87 milliards FCFA et 62 AVEC appuyées",
+      "texte": "Session du 4 déc. 2026 à Papara : budget en hausse de 22,56 %, 81,75 % pour l'investissement ; 124 M FCFA remis à 62 associations villageoises d'épargne et de crédit.",
+      "source": "KOACI",
+      "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/politique/cote-divoire-region-de-la-bagoue-1087-milliards-fcfa-adoptes-pour-2027-124-millions-destines-aux-associations-villageoises_203396.html"
+    },
     {
       "date": "2026-12-06",
       "theme": "agriculture",
@@ -160,46 +200,6 @@
       "texte": "Vote du 2 déc. 2026 (42 votants sur 43) : fonds à trois compartiments dont 50 % des ressources pour les infrastructures, adossé à l'or, au pétrole et au gaz.",
       "source": "KOACI",
       "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-or-petrole-gaz-le-gouvernement-mise-sur-un-fonds-souverain-pour-transformer-ses-richesses_203285.html"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "programmes sociaux",
-      "titre": "Fonds Covid-19 : 183 milliards FCFA décaissés sur 520 milliards mobilisés",
-      "texte": "Audition du 2 déc. 2026 : quatre fonds de soutien, dont celui du secteur informel, dissous ; l'écart s'expliquerait par des critères d'éligibilité non remplis.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-fonds-covid-19-520-milliards-mobilises-183-milliards-decaisses-adama-coulibaly-sexplique-devant-les-deputes_203284.html"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "emploi",
-      "titre": "PJGouv : 627,5 milliards FCFA pour 95 368 actions jeunes dans les transports d'ici 2030",
-      "texte": "Présenté le 1er déc. 2026 : 60 470 formations et 34 898 insertions, dont 614,5 Mds pour renouveler 15 200 véhicules ; 15 243 jeunes formés ou insérés en 2023-2025.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-le-ministere-des-transports-prevoit-6275-milliards-de-fcfa-pour-la-formation-et-linsertion-de-95-368-jeunes-dici-2030/"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "agriculture",
-      "titre": "PNIA 2026-2030 : 13 milliards de dollars nécessaires pour transformer l'agriculture",
-      "texte": "Annonce du 1er déc. 2026 : près de 9 Mds $ attendus du privé ; l'agriculture occupe près de 40 % de la population active ivoirienne.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-agriculture-13-milliards-de-dollars-necessaires-a-la-transformation-du-secteur-dici-a-2030/"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "entrepreneuriat",
-      "titre": "Dialogue public-privé : le CCESP prépare de nouveaux comités régionaux",
-      "texte": "Atelier du 2 déc. 2026 après San Pedro, Bouaké et Korhogo : foncier, financement et fiscalité locale au menu ; un baromètre des affaires auprès de 150+ entreprises.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-apres-san-pedro-bouake-et-korhogo-le-ccesp-prepare-lextension-du-dialogue-public-prive-a-de-nouvelles-regions_203270.html"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "prix",
-      "titre": "Carburants : prix à la pompe inchangés en décembre 2026",
-      "texte": "Du 1er au 31 déc. 2026 : super sans plomb à 905 FCFA/l, gasoil à 725 FCFA/l, pétrole lampant à 780 FCFA/l ; la bouteille de gaz de 12,5 kg reste à 5 200 FCFA.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/01/cote-divoire/economie/cote-divoire-produits-petroliers-lannee-se-termine-sans-modification-des-prix-a-la-pompe_203206.html"
     }
   ],
   "indicateurs": [

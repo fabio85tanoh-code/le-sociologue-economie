@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-07",
  "titre": "Socio-Éco, le podcast",
  "sous_titre": "La sociologie économique de la Côte d'Ivoire, racontée en quelques minutes",
  "presentation": "Chaque épisode part d'une question simple de la vie économique ivoirienne et la relit avec les outils de la sociologie : données publiques, enquêtes de terrain et travaux de recherche. Les épisodes s'appuient sur les cours, les études de cas et les publications présentés sur le blog, cités à la fin de chaque transcription.",
@@ -708,6 +708,122 @@
    "duree_s": 230,
    "audio": "media/podcast/ep07-finance-numerique.mp3",
    "taille": 1841572
+  },
+  {
+   "id": "ep08-orpaillage",
+   "numero": 8,
+   "titre": "Orpaillage clandestin : un désordre bien gouverné ?",
+   "theme": "environnement",
+   "date": "2026-12-07",
+   "resume": "Derrière le désordre apparent des sites d'orpaillage clandestin du nord ivoirien, des règles d'accès à la terre, de partage de la production et de gestion des sites. À partir de trois articles en libre accès du catalogue Recherche (Konan 2022 ; Ouattara et Kambire 2023 ; Badou et Atse 2025) et du cours « Économie de l'environnement » (Pigou, Coase, Ostrom), cet épisode interroge la gouvernance de l'or, les limites de la répression et le partage des dégâts.",
+   "liens": [
+    {
+     "titre": "Cours : Économie de l'environnement (niveau avancé)",
+     "url": "#cours-economie-de-l-environnement"
+    },
+    {
+     "titre": "Catalogue Recherche : rubrique Environnement",
+     "url": "#recherche"
+    },
+    {
+     "titre": "Épisode 4 : Cacao, la forêt, la rente et les planteurs",
+     "url": "#podcast-ep04-cacao"
+    }
+   ],
+   "sources": [
+    "Konan K. H. (2022), La gouvernance de l'orpaillage clandestin dans les localités ivoiriennes frontalières du Mali et du Burkina Faso, EchoGéo, 62, DOI 10.4000/echogeo.24335",
+    "Ouattara O. et Kambire B. (2023), Stratégies de lutte contre l'orpaillage illégal en Côte d'Ivoire : cas du département de Boundiali, Revue de Géographie Tropicale et d'Environnement, 2023(02)",
+    "Badou K. A. X. et Atse A. A.-P. (2025), Conséquences sociales de l'orpaillage clandestin à Papara et à Angovia en Côte d'Ivoire, International Journal of Humanities and Social Science Invention, 14(9), 81-90, DOI 10.35629/7722-14098190",
+    "Pigou A. C. (1920), The Economics of Welfare, Macmillan",
+    "Coase R. H. (1960), The Problem of Social Cost, Journal of Law and Economics, 3",
+    "Ostrom E. (1990), Governing the Commons: The Evolution of Institutions for Collective Action, Cambridge University Press",
+    "Cours du blog « Économie de l'environnement » (niveau avancé)"
+   ],
+   "dialogue": [
+    [
+     "Aïcha",
+     "Bonjour et bienvenue dans Socio-Éco, le podcast du blog Sociologie de l'Économie. Marc, aujourd'hui, on parle d'or : l'orpaillage clandestin dans le nord de la Côte d'Ivoire."
+    ],
+    [
+     "Marc",
+     "Un sujet qu'on aborde souvent sous l'angle des dégâts : rivières polluées, champs troués, couvert végétal abîmé. Ces dégâts sont réels. Mais la sociologie pose une autre question : comment cette activité est-elle organisée ?"
+    ],
+    [
+     "Aïcha",
+     "Nous partons d'un article de Kouamé Hyacinthe Konan, publié en 2022 dans la revue EchoGéo. Il a enquêté dans trois localités frontalières du Mali et du Burkina Faso : Kalamon, Gôgô et Zanikahan, dans les départements de Doropo, Téhini et Tingréla."
+    ],
+    [
+     "Marc",
+     "Et sa thèse surprend : derrière le désordre apparent des sites, l'orpaillage clandestin est très structuré. Il fonctionne avec des règles qui se construisent aux marges des normes officielles."
+    ],
+    [
+     "Aïcha",
+     "Prenons l'accès à la terre. Dans ces villages, avant l'or, la terre se prêtait plus qu'elle ne se vendait, sous l'autorité du chef de village ou du chef de terre."
+    ],
+    [
+     "Marc",
+     "Avec l'orpaillage, les transactions changent de nature. À Kalamon, par exemple, les chefs de terre octroient les sites aux opérateurs et reçoivent en retour un pourcentage de la production."
+    ],
+    [
+     "Aïcha",
+     "Vient ensuite l'unité d'exploitation, que l'article appelle le yaar. C'est un espace délimité par des barrières, protégé par des gardiens, avec une seule entrée et une seule sortie."
+    ],
+    [
+     "Marc",
+     "Le yaar est délimité par l'opérateur, en accord avec le propriétaire foncier, après le travail des prospecteurs. Et autour de l'extraction gravitent d'autres activités. On est loin de l'image d'une ruée sans règles."
+    ],
+    [
+     "Aïcha",
+     "Pour Konan, ces sites sont des espaces gouvernés, éloignés de l'idée d'anarchie généralisée qui domine les discours. Il souligne toutefois que ces mécanismes de régulation restent instables."
+    ],
+    [
+     "Marc",
+     "Et la répression ? L'État a bien tenté de reprendre la main."
+    ],
+    [
+     "Aïcha",
+     "Oui. Un deuxième article, d'Oumar Ouattara et Bêbê Kambire, publié en 2023 dans la Revue de Géographie Tropicale et d'Environnement, étudie le département de Boundiali. L'orpaillage illégal s'y est développé depuis la crise de 2002, et l'État y a déployé des stratégies de lutte à partir de 2013."
+    ],
+    [
+     "Marc",
+     "Les auteurs en évaluent les limites, face à une activité qui échappe largement au contrôle public. Konan va dans le même sens : en privilégiant la coercition plutôt qu'une gestion participative avec les populations locales, on crée des zones de non-responsabilité, où les opérateurs exploitent sans répondre des conséquences."
+    ],
+    [
+     "Aïcha",
+     "Alors pourquoi l'activité persiste-t-elle ? Une troisième étude, de Kouassi Adjoumani Xavier Badou et Achi Amédée-Pierre Atse, publiée en 2025, apporte des éléments à partir de Papara et d'Angovia."
+    ],
+    [
+     "Marc",
+     "Elle repose sur des entretiens et de l'observation auprès de 55 personnes : orpailleurs, chefferie, gérants de sites, agents du ministère des Mines et forces de l'ordre. Elle relève des dommages environnementaux et sociaux : criminalité, violences, dérégulation sociale."
+    ],
+    [
+     "Aïcha",
+     "Mais aussi des retombées concrètes, des maisons, des véhicules, qui expliquent que l'activité tienne malgré la répression."
+    ],
+    [
+     "Marc",
+     "Ce qui nous ramène au cours « Économie de l'environnement » du blog. L'économiste y parle d'externalités : le coût d'une rivière polluée n'est pas payé par celui qui la pollue. Deux réponses classiques s'opposent : taxer, à la manière de Pigou, ou négocier, à la manière de Coase."
+    ],
+    [
+     "Aïcha",
+     "Le cours ajoute la lecture d'Elinor Ostrom : des communautés peuvent gérer durablement une ressource commune quand leurs règles sont reconnues. L'orpaillage montre que des règles locales existent déjà. Reste à savoir qui les fixe, au profit de qui, et qui paie les dégâts."
+    ],
+    [
+     "Marc",
+     "D'où la question de débat du cours : pour sauver la forêt ivoirienne, faut-il taxer, payer, interdire ou confier la gestion aux communautés locales ?"
+    ],
+    [
+     "Aïcha",
+     "Les trois articles sont en libre accès dans la rubrique Environnement du catalogue Recherche du blog, et le cours vous attend dans la rubrique Cours. Toutes les sources sont citées sous la transcription."
+    ],
+    [
+     "Marc",
+     "Merci de nous avoir écoutés. Partagez l'épisode et proposez vos contributions sur le blog. À bientôt dans Socio-Éco !"
+    ]
+   ],
+   "duree_s": 246,
+   "audio": "media/podcast/ep08-orpaillage.mp3",
+   "taille": 1971975
   }
  ],
  "invitations": [

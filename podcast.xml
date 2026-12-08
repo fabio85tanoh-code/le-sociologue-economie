@@ -10,6 +10,18 @@
   <itunes:category text="Science"><itunes:category text="Social Sciences"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Orpaillage clandestin : un désordre bien gouverné ?</title>
+    <link>https://le-sociologue-economie.pages.dev/#podcast-ep08-orpaillage</link>
+    <guid isPermaLink="false">ep08-orpaillage</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Derrière le désordre apparent des sites d'orpaillage clandestin du nord ivoirien, des règles d'accès à la terre, de partage de la production et de gestion des sites. À partir de trois articles en libre accès du catalogue Recherche (Konan 2022 ; Ouattara et Kambire 2023 ; Badou et Atse 2025) et du cours « Économie de l'environnement » (Pigou, Coase, Ostrom), cet épisode interroge la gouvernance de l'or, les limites de la répression et le partage des dégâts.
+
+Sources : Konan K. H. (2022), La gouvernance de l'orpaillage clandestin dans les localités ivoiriennes frontalières du Mali et du Burkina Faso, EchoGéo, 62, DOI 10.4000/echogeo.24335 ; Ouattara O. et Kambire B. (2023), Stratégies de lutte contre l'orpaillage illégal en Côte d'Ivoire : cas du département de Boundiali, Revue de Géographie Tropicale et d'Environnement, 2023(02) ; Badou K. A. X. et Atse A. A.-P. (2025), Conséquences sociales de l'orpaillage clandestin à Papara et à Angovia en Côte d'Ivoire, International Journal of Humanities and Social Science Invention, 14(9), 81-90, DOI 10.35629/7722-14098190 ; Pigou A. C. (1920), The Economics of Welfare, Macmillan ; Coase R. H. (1960), The Problem of Social Cost, Journal of Law and Economics, 3 ; Ostrom E. (1990), Governing the Commons: The Evolution of Institutions for Collective Action, Cambridge University Press ; Cours du blog « Économie de l'environnement » (niveau avancé)</description>
+    <enclosure url="https://le-sociologue-economie.pages.dev/media/podcast/ep08-orpaillage.mp3" length="1971975" type="audio/mpeg"/>
+    <itunes:duration>246</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+  </item>
+  <item>
     <title>Argent mobile : tout le monde a un compte, alors pourquoi épargne-t-on moins ?</title>
     <link>https://le-sociologue-economie.pages.dev/#podcast-ep07-finance-numerique</link>
     <guid isPermaLink="false">ep07-finance-numerique</guid>

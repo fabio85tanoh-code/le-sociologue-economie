@@ -1120,6 +1120,28 @@
     "Don et réciprocité",
     "Communs"
    ]
+  },
+  {
+   "terme": "Capital humain",
+   "definition": "Ensemble des connaissances, compétences, qualifications et capacités physiques incorporées dans les personnes, qui accroissent leur productivité et leurs revenus futurs. Formalisée par Theodore Schultz (1961) puis Gary Becker (1964), la théorie du capital humain traite l'éducation, la formation en emploi, la santé ou la migration comme des investissements : l'individu supporte des coûts immédiats (frais, revenus auxquels il renonce) en échange de rendements différés. Jacob Mincer a relié ces investissements à la distribution des salaires. La sociologie discute ce cadre : Pierre Bourdieu y oppose la notion de capital culturel, qui montre que la « rentabilité » des études dépend des ressources héritées et des stratégies familiales ; d'autres travaux soulignent l'effet de signal du diplôme (Spence, 1973) plutôt que l'acquisition de compétences. La Banque mondiale a popularisé un indice de capital humain qui mesure la productivité attendue d'un enfant né aujourd'hui par rapport à une santé et une éducation complètes.",
+   "auteurs": "Theodore W. Schultz (1961, « Investment in Human Capital », American Economic Review, 51(1)) ; Gary S. Becker (1964, Human Capital, NBER et Columbia University Press) ; Jacob Mincer (1974, Schooling, Experience, and Earnings, NBER) ; Michael Spence (1973, « Job Market Signaling », Quarterly Journal of Economics, 87(3))",
+   "exemple_ci": "Selon l'indice de capital humain 2020 de la Banque mondiale, un enfant né en Côte d'Ivoire atteindra en moyenne 38 % de la productivité qu'il aurait avec une éducation complète et une pleine santé (score de 0,38). Pour une famille de Man, financer le lycée d'une fille implique des frais et la perte de son aide aux champs : c'est précisément l'arbitrage que la théorie décrit, et que la sociologie relie aux normes de genre et aux ressources du ménage.",
+   "voir_aussi": [
+    "Capital culturel",
+    "Capital social",
+    "Travail"
+   ]
+  },
+  {
+   "terme": "Segmentation du marché du travail",
+   "definition": "Thèse selon laquelle le marché du travail n'est pas un espace unique où l'offre et la demande s'ajustent librement, mais un ensemble de compartiments faiblement communicants, aux règles distinctes. Peter Doeringer et Michael Piore (1971) opposent un segment primaire (emplois stables, bien rémunérés, protégés, avec carrières organisées par des « marchés internes » aux entreprises) et un segment secondaire (emplois instables, mal payés, sans protection ni perspective). La mobilité de l'un à l'autre est limitée : l'appartenance au segment secondaire tient moins aux compétences qu'au sexe, à l'âge, à l'origine, au réseau ou au statut migratoire, ce qui explique la persistance des inégalités. Dans les pays où l'emploi informel domine, la thèse a été transposée à l'opposition entre emplois formels protégés et emplois informels, tout en débattant de leur degré de cloisonnement : certains travailleurs choisissent l'informel, d'autres y sont contraints.",
+   "auteurs": "Peter B. Doeringer et Michael J. Piore (1971, Internal Labor Markets and Manpower Analysis, Lexington, Heath) ; Michael J. Piore (1979, Birds of Passage. Migrant Labor and Industrial Societies, Cambridge University Press) ; Gary S. Fields (1990, « Labour Market Modelling and the Urban Informal Sector: Theory and Evidence », in OCDE, The Informal Sector Revisited)",
+   "exemple_ci": "Selon l'Enquête nationale sur l'emploi de 2019, 89,2 % des emplois ivoiriens sont informels. Un agent d'une grande entreprise du Plateau, déclaré à la CNPS et promu selon une grille, relève du segment primaire ; un apprenti de garage à Abobo, payé à la tâche et sans contrat, relève du segment secondaire. Le passage de l'un à l'autre dépend souvent davantage du diplôme reconnu et des relations que du seul savoir-faire.",
+   "voir_aussi": [
+    "Informalité",
+    "Précarité",
+    "Travail"
+   ]
   }
  ],
  "etudes_cas": [

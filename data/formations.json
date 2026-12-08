@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-07",
  "seuil": 80,
  "regles": {
   "quiz_module": {
@@ -303,6 +303,11 @@
        "type": "fiche",
        "id": "f10",
        "titre": "Lire une statistique socio-économique : pauvreté, inégalités, emploi"
+      },
+      {
+       "type": "glossaire",
+       "id": "Segmentation du marché du travail",
+       "titre": "Glossaire : Segmentation du marché du travail"
       }
      ],
      "activite": "Commenter en 150 mots un graphique de l'ENE 2019 sur l'informalité selon le sexe, en citant la source et l'année.",
@@ -1226,8 +1231,105 @@
        "bonne": 2,
        "explication": "Le changement de méthode d'enquête (passage à l'EHCVM en 2018/19) crée une rupture de série ; la Banque mondiale a révisé l'estimation de 2015 pour la rendre comparable. Comparer des taux issus d'enquêtes différentes sans cette précaution est une erreur classique.",
        "source": "Banque mondiale, Poverty & Equity Brief Côte d'Ivoire (Global POVEQ CIV)"
+      },
+      {
+       "id": "p02m1-q03",
+       "q": "Selon le profil-pays IPM 2026 du PNUD et de l'OPHI (enquête de 2021), 42,8 % des Ivoiriens sont pauvres au sens multidimensionnel, contre 20,8 % sous le seuil monétaire international de 3,00 dollars par jour (PPA 2021). Comment interpréter cet écart ?",
+       "options": [
+        "L'un des deux chiffres est forcément faux, puisqu'ils portent sur la même population",
+        "Des personnes situées au-dessus du seuil monétaire subissent tout de même des privations cumulées en santé, en éducation ou en conditions de vie",
+        "La pauvreté multidimensionnelle ne concerne que les enfants",
+        "L'IPM mesure le revenu en dollars et non en francs CFA, d'où un chiffre plus élevé"
+       ],
+       "bonne": 1,
+       "explication": "L'IPM compte les privations simultanées sur 10 indicateurs (seuil : un tiers des indicateurs pondérés) ; le PNUD souligne que son incidence dépasse de 22 points celle de la pauvreté monétaire, ce qui montre que le revenu ne dit qu'une partie de l'histoire (PNUD-OPHI, Global MPI 2026, profil Côte d'Ivoire).",
+       "source": "PNUD et OPHI (2026), Global Multidimensional Poverty Index 2026 – Statistical Update, briefing note Côte d'Ivoire (hdr.undp.org, consulté le 07/12/2026)"
+      },
+      {
+       "id": "p02m1-q04",
+       "q": "Deux régions ont le même taux de pauvreté (P0 = 40 %), mais dans la première les pauvres vivent en moyenne très en dessous du seuil, alors que dans la seconde ils en sont proches. Quel indicateur de la famille Foster-Greer-Thorbecke (1984) permet de distinguer ces deux situations ?",
+       "options": [
+        "Le taux de pauvreté P0, qui compte les pauvres",
+        "Le taux d'urbanisation de chaque région",
+        "L'écart de pauvreté P1, qui mesure la distance moyenne des pauvres au seuil (profondeur de la pauvreté)",
+        "L'indice de développement humain régional"
+       ],
+       "bonne": 2,
+       "explication": "Les indices FGT Pα forment une famille décomposable : P0 mesure l'incidence, P1 la profondeur (écart moyen au seuil) et P2 la sévérité, qui donne plus de poids aux plus pauvres (Foster, Greer et Thorbecke, Econometrica, 1984).",
+       "source": "Foster J., Greer J. et Thorbecke E. (1984), « A Class of Decomposable Poverty Measures », Econometrica, 52(3)"
       }
-     ]
+     ],
+     "lecon": {
+      "sections": [
+       {
+        "titre": "Mesurer la pauvreté monétaire : seuil, incidence, profondeur",
+        "texte": "La pauvreté monétaire se mesure en comparant la consommation par personne d'un ménage à un seuil. En Côte d'Ivoire, ces données proviennent des enquêtes harmonisées sur les conditions de vie des ménages (EHCVM), qui ont remplacé les anciennes enquêtes sur le niveau de vie. Le seuil national est construit à partir du coût d'un panier alimentaire de référence, auquel on ajoute une part de dépenses non alimentaires ; il est donc le résultat de conventions, discutables comme toute convention. L'indicateur le plus cité est l'incidence, ou taux de pauvreté (P0) : la proportion de personnes vivant sous le seuil. Selon les résultats de l'EHCVM 2021, elle atteint 37,5 % au niveau national, mais 54,4 % en milieu rural contre 22,2 % en milieu urbain. Cet indicateur reste aveugle à l'intensité des situations : une famille de Bouna très loin du seuil et une famille de Yopougon juste en dessous comptent de la même façon. James Foster, Joel Greer et Erik Thorbecke (1984) ont proposé une famille d'indices qui corrige ce défaut : P1 mesure la profondeur, c'est-à-dire l'écart moyen des pauvres au seuil, et P2 la sévérité, qui donne davantage de poids aux plus pauvres. Ces indices sont décomposables : la pauvreté nationale est la somme pondérée de la pauvreté des régions ou des groupes."
+       },
+       {
+        "titre": "Mesurer les inégalités : Gini, Theil, Palma",
+        "texte": "Pauvreté et inégalité ne se confondent pas : une société peut compter peu de pauvres et être très inégalitaire, ou l'inverse. Le coefficient de Gini résume la concentration d'une distribution à partir de la courbe de Lorenz : il vaut 0 si tous consomment autant et 100 si une seule personne concentre tout. La Banque mondiale estime que le Gini de la consommation des ménages ivoiriens est passé de 38,0 en 2015 (série révisée) à 35,1 en 2018/19, soit une légère réduction des inégalités ; ce chiffre ne dit rien, en revanche, du niveau moyen de vie ni du nombre de pauvres. Le Gini est surtout sensible au milieu de la distribution. D'autres indicateurs complètent la lecture : l'indice de Theil (1967) se décompose exactement entre inégalités « entre groupes » (villes et campagnes, régions) et « à l'intérieur des groupes », ce qui permet de savoir si la fracture territoriale pèse plus que les écarts au sein d'Abidjan ; le ratio de Palma (2011) rapporte la part des 10 % les plus aisés à celle des 40 % les plus modestes, en partant du constat que ce sont surtout les extrémités de la distribution qui varient d'un pays à l'autre. Choisir un indicateur, c'est donc choisir ce que l'on veut voir."
+       },
+       {
+        "titre": "Au-delà du revenu : capabilités, IDH et pauvreté multidimensionnelle",
+        "texte": "Amartya Sen a déplacé la question : le développement ne se réduit pas à la croissance des revenus, il consiste à élargir les « capabilités », c'est-à-dire les libertés réelles de mener la vie que l'on a des raisons de valoriser. Cette approche a inspiré l'indice de développement humain (IDH) du PNUD, qui combine santé (espérance de vie), éducation (durée de scolarisation) et niveau de vie (revenu national brut par habitant). Selon le Rapport sur le développement humain 2026, la Côte d'Ivoire atteint un IDH de 0,590 et se classe 158e sur 193 pays et territoires, dans la catégorie du développement humain moyen. Mais l'IDH est une moyenne nationale : il ne dit pas qui est privé de quoi. L'indice de pauvreté multidimensionnelle (IPM), construit selon la méthode d'Alkire et Foster (2011), compte pour chaque personne les privations simultanées sur dix indicateurs (nutrition, mortalité infantile, scolarisation, eau, électricité, logement, combustible de cuisson…). D'après le profil publié par le PNUD et l'OPHI en 2026 sur la base de l'enquête de 2021, 42,8 % des Ivoiriens sont pauvres au sens multidimensionnel, avec une intensité moyenne de privation de 49,1 %, alors que 20,8 % vivent sous le seuil monétaire international de 3,00 dollars par jour. L'écart rappelle qu'un revenu au-dessus du seuil ne garantit ni l'accès à l'école ni l'accès à l'eau potable."
+       },
+       {
+        "titre": "Lire un chiffre en sociologue : sources, conventions, ruptures de série",
+        "texte": "Alain Desrosières (1993) a montré que les statistiques sont à la fois des outils de preuve et des constructions sociales : elles supposent des catégories, des conventions d'équivalence et des institutions qui les produisent. Lire un indicateur exige donc quelques réflexes. Premièrement, identifier la source, l'année de l'enquête et la population couverte : un taux de pauvreté « 2021 » peut être publié en 2024 et cité en 2026. Deuxièmement, repérer la définition retenue : consommation ou revenu, seuil national ou international, individu ou ménage. Troisièmement, vérifier la comparabilité dans le temps. Le passage aux EHCVM en 2018/19 a constitué une rupture de série ; la Banque mondiale a recalculé le taux de 2015 selon la nouvelle méthode, ce qui donne 44,0 % en 2015 contre 39,5 % en 2018/19, alors que le chiffre publié à l'origine pour 2015 était différent. Comparer directement deux chiffres issus de méthodes distinctes conduit à des conclusions fausses, en hausse comme en baisse. Enfin, les moyennes nationales masquent des écarts régionaux, de genre ou d'âge : une bonne analyse croise toujours l'indicateur avec les terrains qu'il prétend résumer."
+       }
+      ],
+      "a_retenir": [
+       "Le taux de pauvreté (P0) compte les pauvres ; les indices FGT P1 et P2 mesurent la profondeur et la sévérité de la pauvreté.",
+       "Pauvreté et inégalités sont deux réalités distinctes : le Gini mesure la concentration, pas le niveau de vie.",
+       "L'IDH et l'IPM, inspirés de l'approche par les capabilités de Sen, montrent ce que le revenu ne dit pas : en Côte d'Ivoire, 42,8 % de pauvreté multidimensionnelle contre 20,8 % sous 3,00 dollars par jour.",
+       "Avant de comparer deux chiffres, vérifier la source, l'année, la définition et l'absence de rupture de série.",
+       "Les statistiques sont des constructions sociales utiles : il faut les lire avec leurs conventions, sans les rejeter ni les sacraliser."
+      ],
+      "references": [
+       {
+        "auteur": "Foster J., Greer J. et Thorbecke E.",
+        "annee": 1984,
+        "titre": "A Class of Decomposable Poverty Measures",
+        "editeur": "Econometrica, 52(3)"
+       },
+       {
+        "auteur": "Theil H.",
+        "annee": 1967,
+        "titre": "Economics and Information Theory",
+        "editeur": "North-Holland"
+       },
+       {
+        "auteur": "Palma J. G.",
+        "annee": 2011,
+        "titre": "Homogeneous Middles vs. Heterogeneous Tails, and the End of the “Inverted-U”: It’s All About the Share of the Rich",
+        "editeur": "Development and Change, 42(1)"
+       },
+       {
+        "auteur": "Sen A.",
+        "annee": 1999,
+        "titre": "Development as Freedom",
+        "editeur": "Oxford University Press"
+       },
+       {
+        "auteur": "Alkire S. et Foster J.",
+        "annee": 2011,
+        "titre": "Counting and Multidimensional Poverty Measurement",
+        "editeur": "Journal of Public Economics, 95(7-8)"
+       },
+       {
+        "auteur": "Desrosières A.",
+        "annee": 1993,
+        "titre": "La politique des grands nombres. Histoire de la raison statistique",
+        "editeur": "La Découverte"
+       },
+       {
+        "auteur": "PNUD et OPHI",
+        "annee": 2026,
+        "titre": "Global Multidimensional Poverty Index 2026 – Statistical Update, briefing note Côte d'Ivoire",
+        "editeur": "PNUD"
+       }
+      ]
+     }
     },
     {
      "id": "m2",
@@ -1247,6 +1349,11 @@
        "type": "cours",
        "id": "theorie-du-capital-humain-et-social",
        "titre": "Théorie du capital humain et social"
+      },
+      {
+       "type": "glossaire",
+       "id": "Capital humain",
+       "titre": "Glossaire : Capital humain"
       }
      ],
      "activite": "Comparer deux régions ivoiriennes sur trois indicateurs et proposer une interprétation sociologique prudente.",
@@ -1406,6 +1513,19 @@
        "bonne": 0,
        "explication": "En 2023, l'accès à l'électricité atteint 48,0 % en milieu rural contre 93,9 % en milieu urbain (WDI, EG.ELC.ACCS.RU.ZS et EG.ELC.ACCS.UR.ZS) : un écart qui pèse sur la scolarité, la conservation des produits et les activités non agricoles.",
        "source": "Banque mondiale, World Development Indicators, EG.ELC.ACCS.RU.ZS et EG.ELC.ACCS.UR.ZS (consulté le 02/12/2026)"
+      },
+      {
+       "id": "p02m2-q08",
+       "q": "Une équipe veut savoir quelle part des inégalités de consommation en Côte d'Ivoire tient à l'écart entre villes et campagnes, et quelle part aux inégalités à l'intérieur de chaque milieu. Quel indicateur se prête le mieux à cette décomposition ?",
+       "options": [
+        "L'indice de Theil, additivement décomposable en inégalités inter-groupes et intra-groupes",
+        "Le taux de pauvreté P0",
+        "Le revenu moyen par habitant",
+        "Le taux de chômage au sens du BIT"
+       ],
+       "bonne": 0,
+       "explication": "Henri Theil (1967) a proposé un indice issu de la théorie de l'information qui se décompose exactement en une composante « entre groupes » et une composante « à l'intérieur des groupes », ce que le Gini ne permet pas simplement.",
+       "source": "Theil H. (1967), Economics and Information Theory, Amsterdam, North-Holland"
       }
      ]
     },
@@ -1591,6 +1711,19 @@
        "bonne": 3,
        "explication": "La réforme de 2013 a modifié les articles 58 à 60 et 67 de la loi de 1964 : « La famille est gérée conjointement par les époux dans l'intérêt du ménage et des enfants ». Le droit change ; reste à étudier comment les normes sociales et les pratiques suivent.",
        "source": "Loi n° 2013-33 du 25 janvier 2013 modifiant la loi n° 64-375 relative au mariage (texte rapporté par Abidjan.net, 14/11/2012, et loidici.biz)"
+      },
+      {
+       "id": "p02m3-q03",
+       "q": "Dans Woman's Role in Economic Development (1970), Ester Boserup analyse l'introduction des cultures d'exportation en Afrique. Quelle thèse permet d'éclairer l'accès inégal des femmes aux revenus du cacao ou de l'hévéa ?",
+       "options": [
+        "Les femmes ont spontanément préféré les cultures vivrières, plus rentables",
+        "La modernisation agricole profite automatiquement aux femmes et aux hommes de manière égale",
+        "Les cultures d'exportation ont été introduites exclusivement par des coopératives féminines",
+        "Les administrations coloniales et les services d'encadrement ont réservé aux hommes la formation, la terre et les cultures de rente, réduisant le statut économique des femmes"
+       ],
+       "bonne": 3,
+       "explication": "Boserup (1970) montre que, dans les systèmes agricoles africains où les femmes jouaient un rôle central, la diffusion des cultures de rente et des techniques modernes s'est faite surtout au profit des hommes, creusant les écarts de productivité et de revenu.",
+       "source": "Boserup E. (1970), Woman's Role in Economic Development, Londres, Allen & Unwin"
       }
      ]
     },
@@ -1781,6 +1914,19 @@
        "bonne": 1,
        "explication": "Bourdieu et Passeron décrivent une « idéologie du don » : l'école valorise une familiarité avec la culture savante acquise dans la famille, puis la présente comme une aptitude naturelle.",
        "source": "Bourdieu et Passeron (1964), Les Héritiers. Les étudiants et la culture, Minuit"
+      },
+      {
+       "id": "p02m4-q08",
+       "q": "À notes égales en fin de troisième, une élève de Korhogo issue d'une famille modeste choisit une formation courte, tandis qu'une camarade de famille aisée vise de longues études. Comment Raymond Boudon (1973) explique-t-il ce type d'écart ?",
+       "options": [
+        "Par une différence innée d'aptitudes intellectuelles",
+        "Par des choix rationnels : les coûts, les risques et les bénéfices attendus d'une même orientation ne s'évaluent pas de la même façon selon la position sociale de départ",
+        "Par la seule transmission d'un habitus, sans aucun calcul des acteurs",
+        "Par l'obligation légale d'arrêter les études après le BEPC"
+       ],
+       "bonne": 1,
+       "explication": "Dans L'Inégalité des chances (1973), Boudon insiste sur les « effets secondaires » de la position sociale : à résultats scolaires égaux, les familles arbitrent différemment entre coûts et bénéfices, ce qui produit des inégalités d'orientation cumulées.",
+       "source": "Boudon R. (1973), L'Inégalité des chances. La mobilité sociale dans les sociétés industrielles, Paris, Armand Colin"
       }
      ]
     }
@@ -1978,6 +2124,19 @@
        "bonne": 0,
        "explication": "Dans La Grande Transformation (1944), Polanyi range le travail, la terre et la monnaie parmi les marchandises fictives : elles ne sont pas produites pour le marché, et leur marchandisation complète menace la société, qui réagit par des protections.",
        "source": "Polanyi K. (1944), The Great Transformation, Farrar & Rinehart (trad. fr. La Grande Transformation, Gallimard, 1983)"
+      },
+      {
+       "id": "p03m1-q03",
+       "q": "Lors de funérailles dans un village du Centre, chaque famille alliée apporte une contribution soigneusement notée, que la famille endeuillée devra « rendre » le moment venu. Selon Marcel Mauss (1925), cet échange repose sur :",
+       "options": [
+        "La triple obligation de donner, de recevoir et de rendre, qui crée et entretient des liens sociaux",
+        "Un contrat marchand anonyme exécuté par la justice",
+        "La recherche d'un profit monétaire immédiat",
+        "Une redistribution organisée par l'État"
+       ],
+       "bonne": 0,
+       "explication": "Dans l'Essai sur le don (1925), Mauss montre que le don n'est ni gratuit ni purement intéressé : il oblige à recevoir et à rendre, et ces obligations fondent des relations durables d'alliance et de prestige.",
+       "source": "Mauss M. (1925), « Essai sur le don. Forme et raison de l'échange dans les sociétés archaïques », L'Année sociologique, nouvelle série, t. 1"
       }
      ]
     },
@@ -2163,6 +2322,19 @@
        "bonne": 3,
        "explication": "Knight distingue le risque, probabilisable et donc assurable, de l'incertitude, non mesurable ; le profit naît de la décision prise en situation d'incertitude, comme lorsqu'une commerçante lance un produit nouveau sans connaître la demande.",
        "source": "Knight (1921), Risk, Uncertainty and Profit, Houghton Mifflin"
+      },
+      {
+       "id": "p03m2-q08",
+       "q": "Une ancienne vendeuse de Treichville remarque que les salariés d'une nouvelle zone de bureaux n'ont nulle part où déjeuner, teste quelques plats, puis ouvre un maquis. Shane et Venkataraman (2000) analysent l'entrepreneuriat comme :",
+       "options": [
+        "La simple création d'une entreprise immatriculée au registre du commerce",
+        "Une caractéristique de personnalité innée",
+        "Le lien entre des individus et des opportunités : leur découverte, leur évaluation et leur exploitation",
+        "La gestion courante d'une grande entreprise déjà établie"
+       ],
+       "bonne": 2,
+       "explication": "Pour Shane et Venkataraman, le champ de l'entrepreneuriat étudie comment, par qui et avec quels effets des opportunités de produire de nouveaux biens ou services sont découvertes, évaluées et exploitées (Academy of Management Review, 25(1)).",
+       "source": "Shane S. et Venkataraman S. (2000), « The Promise of Entrepreneurship as a Field of Research », Academy of Management Review, 25(1)"
       }
      ]
     },
@@ -2348,6 +2520,19 @@
        "bonne": 0,
        "explication": "Polanyi distingue la réciprocité (symétrie), la redistribution (centralité) et l'échange (système de marchés créateurs de prix) ; un prix qui varie avec l'offre et la demande relève de l'échange, même si les relations de clientèle y restent présentes.",
        "source": "Polanyi (1957), « The Economy as Instituted Process », in Polanyi, Arensberg et Pearson (dir.), Trade and Market in the Early Empires, Free Press"
+      },
+      {
+       "id": "p03m3-q08",
+       "q": "Pour choisir le couturier qui confectionnera la tenue d'un mariage, une Abidjanaise ne compare pas des prix : elle se fie aux recommandations de proches et aux réalisations qu'elle a vues. Lucien Karpik (2007) parle à ce propos de :",
+       "options": [
+        "Marché de concurrence pure et parfaite",
+        "Marché des singularités, où l'échange de biens incommensurables passe par des « dispositifs de jugement » (réseaux personnels, guides, classements)",
+        "Monopole naturel",
+        "Économie planifiée"
+       ],
+       "bonne": 1,
+       "explication": "Karpik montre que, pour des biens et services uniques et de qualité incertaine (œuvres, avocats, médecins…), la qualité prime sur le prix et le choix s'appuie sur des dispositifs de jugement, dont les réseaux personnels.",
+       "source": "Karpik L. (2007), L'économie des singularités, Paris, Gallimard"
       }
      ]
     },
@@ -2538,6 +2723,19 @@
        "bonne": 3,
        "explication": "La part est passée de 34,3 % (2014) à 41,3 % (2017), 50,8 % (2021) puis 57,6 % (2024), une progression portée en grande partie par le mobile money. Ces chiffres d'enquête diffèrent des taux administratifs de la BCEAO, calculés autrement.",
        "source": "Banque mondiale, WDI, indicateur FX.OWN.TOTL.ZS (Global Findex), consulté le 01/12/2026"
+      },
+      {
+       "id": "p03m4-q03",
+       "q": "Une institution de microfinance de Daloa prête à des groupes de cinq commerçantes solidairement responsables : si l'une ne rembourse pas, les autres doivent payer. Selon Joseph Stiglitz (1990), pourquoi ce dispositif peut-il améliorer le remboursement ?",
+       "options": [
+        "Parce qu'il supprime tout besoin d'information sur les emprunteuses",
+        "Parce que les taux d'intérêt y sont fixés par la BCEAO à zéro",
+        "Parce que les emprunteuses sont légalement obligées de se marier entre membres du groupe",
+        "Parce que la responsabilité conjointe incite les membres à se surveiller mutuellement (« peer monitoring ») et à sélectionner des partenaires fiables"
+       ],
+       "bonne": 3,
+       "explication": "Stiglitz (1990) montre que le prêt de groupe transfère une partie du risque et du contrôle aux emprunteuses, qui disposent d'informations sur leurs voisines : la surveillance par les pairs réduit l'aléa moral.",
+       "source": "Stiglitz J. E. (1990), « Peer Monitoring and Credit Markets », World Bank Economic Review, 4(3)"
       }
      ]
     }
@@ -2735,6 +2933,19 @@
        "bonne": 3,
        "explication": "Bates analyse les offices de commercialisation comme des instruments de prélèvement au profit de l'État et des groupes urbains, au détriment des producteurs dispersés.",
        "source": "Bates, R. H. (1981), Markets and States in Tropical Africa: The Political Basis of Agricultural Policies, University of California Press"
+      },
+      {
+       "id": "p04m1-q03",
+       "q": "Jean-François Bayart (1989) emploie une expression empruntée au langage populaire camerounais pour analyser l'accumulation et la redistribution par l'accès à l'État en Afrique. Laquelle ?",
+       "options": [
+        "La « politique du ventre »",
+        "La « main invisible »",
+        "La « destruction créatrice »",
+        "Le « biais urbain »"
+       ],
+       "bonne": 0,
+       "explication": "Dans L'État en Afrique. La politique du ventre (1989), Bayart montre que l'État est un lieu d'accumulation et de redistribution où se négocient les positions sociales, une approche utile pour étudier les rentes, sans en faire une explication culturaliste.",
+       "source": "Bayart J.-F. (1989), L'État en Afrique. La politique du ventre, Paris, Fayard"
       }
      ]
     },
@@ -2925,6 +3136,19 @@
        "bonne": 0,
        "explication": "La gouvernance captive associe des fournisseurs de faible capacité à un acheteur dominant qui les encadre et les rend dépendants ; la hiérarchie supposerait la propriété des unités de production, le marché des transactions simples et réversibles.",
        "source": "Gereffi G., Humphrey J. et Sturgeon T. (2005), The Governance of Global Value Chains, Review of International Political Economy, 12(1)"
+      },
+      {
+       "id": "p04m2-q03",
+       "q": "Une usine de transformation de noix de cajou s'installe à Bondoukou : elle achète la production locale et approvisionne des fabricants de produits dérivés. Dans le vocabulaire d'Albert Hirschman (1958), ces effets d'entraînement sont appelés :",
+       "options": [
+        "Des externalités négatives",
+        "Des effets de liaison (linkages) en amont et en aval",
+        "Une rente de situation",
+        "Un biais urbain"
+       ],
+       "bonne": 1,
+       "explication": "Hirschman (1958) recommande de privilégier les activités qui créent le plus de liaisons en amont (demande adressée aux fournisseurs) et en aval (offre de produits utilisables par d'autres industries).",
+       "source": "Hirschman A. O. (1958), The Strategy of Economic Development, New Haven, Yale University Press"
       }
      ]
     },
@@ -3110,6 +3334,19 @@
        "bonne": 1,
        "explication": "L'ouvrage dirigé par Godard (2002) analyse l'essor d'un transport artisanal qui répond à la demande là où les entreprises publiques reculent, au prix de dysfonctionnements (insécurité, congestion, prélèvements informels).",
        "source": "Godard, X. (dir.) (2002), Les transports et la ville en Afrique au sud du Sahara. Le temps de la débrouille et du désordre inventif, Karthala-INRETS"
+      },
+      {
+       "id": "p04m3-q08",
+       "q": "Un projet promet qu'un certificat foncier permettra aux planteurs d'emprunter en hypothéquant leur terre. Cette idée s'inspire de Hernando de Soto (2000). Quelle objection sociologique est la plus pertinente ?",
+       "options": [
+        "Aucune : un titre suffit toujours à obtenir un crédit",
+        "Les titres fonciers sont interdits en Côte d'Ivoire",
+        "Le titre ne transforme pas automatiquement la terre en capital : les banques, le coût des procédures et les droits coutumiers ou familiaux superposés pèsent sur l'usage réel du document",
+        "Le crédit agricole n'existe pas en Afrique de l'Ouest"
+       ],
+       "bonne": 2,
+       "explication": "De Soto (2000) voit dans les actifs non titrés un « capital mort » ; de nombreux travaux de terrain rappellent que l'effet d'un titre dépend des institutions de crédit, des coûts et des droits sociaux qui s'exercent sur la terre.",
+       "source": "De Soto H. (2000), The Mystery of Capital: Why Capitalism Triumphs in the West and Fails Everywhere Else, New York, Basic Books"
       }
      ]
     },
@@ -3290,6 +3527,19 @@
        "bonne": 2,
        "explication": "Une évaluation d'impact exige de comparer avec ce qui se serait passé sans le programme (contrefactuel), par exemple par tirage au sort ou groupe de comparaison crédible ; sinon tendances et sélection biaisent l'estimation.",
        "source": "Duflo, E., Glennerster, R. et Kremer, M. (2008), « Using Randomization in Development Economics Research: A Toolkit », in Handbook of Development Economics, vol. 4, Elsevier"
+      },
+      {
+       "id": "p04m4-q03",
+       "q": "Pour évaluer un programme de pistes rurales, une équipe compare l'évolution des revenus avant et après le programme dans les villages desservis, puis la même évolution dans des villages non desservis. Comment s'appelle cette méthode ?",
+       "options": [
+        "La méthode des doubles différences, qui suppose que les deux groupes auraient suivi des tendances parallèles sans le programme",
+        "Le tirage au sort",
+        "La simple comparaison avant-après",
+        "L'analyse coûts-bénéfices"
+       ],
+       "bonne": 0,
+       "explication": "La double différence retranche l'évolution du groupe de comparaison à celle du groupe traité ; elle a été popularisée par Card et Krueger (1994) et repose sur l'hypothèse de tendances parallèles, à discuter sur le terrain.",
+       "source": "Card D. et Krueger A. B. (1994), « Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania », American Economic Review, 84(4)"
       }
      ]
     }

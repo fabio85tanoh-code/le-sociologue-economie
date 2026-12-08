@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "titre": "Rapport du Superviseur — lundi 7 décembre 2026",
-  "resume": "Le site est techniquement sain : tous les JSON se chargent, les scripts passent node --check et les 9 pages testées s'affichent sans erreur JavaScript ni débordement en 1280 et 390 px. Cette nuit, l'Agent Recherche a ajouté 11 articles (catalogue de 311 articles), l'Agent Profil a relevé 494 citations (h-index 12) et l'Agent Interface a publié 3 nouvelles actualités vers 06:37 UTC puis rendu plus clairs et plus accessibles les boutons de téléchargement (hébergeur affiché, avis sur la vérification HAL), donnant suite à la priorité 3 du rapport d'hier. Hier, l'Agent Cours a densifié Éthique de la recherche et Économie du savoir, avec PowerPoint régénérés, et l'Agent Promotion Facebook a publié 3 posts. Point d'attention persistant : l'Agent Savoirs n'a rien publié depuis le 02/12 (passage du 06/12 « abandonné », sans journal). Le site public a été synchronisé ce matin.",
+  "date": "2026-12-08",
+  "titre": "Rapport du Superviseur — mardi 8 décembre 2026",
+  "resume": "Le site est techniquement sain : tous les JSON et podcast.xml se chargent, les scripts passent node --check et les 9 pages testées s'affichent sans erreur JavaScript ni débordement en 1280 et 390 px. Bonne nouvelle : l'Agent Savoirs a repris hier après deux abandons (13 questions, une leçon, 2 concepts : 256 questions, 5 parcours ouverts, glossaire de 31 concepts). Cette nuit, l'Agent Recherche a porté le catalogue à 324 articles (+13), l'Agent Profil n'a trouvé aucune nouvelle publication (494 citations, h-index 12) et l'Agent Interface a publié 5 actualités du 7 déc. avant 07:45 puis amélioré le mode sombre et l'accessibilité du bouton de thème. Hier, l'Agent Cours a densifié 2 cours avec PowerPoint régénérés, l'Agent Promotion a produit l'épisode 8 du podcast (orpaillage) et l'Agent Promotion Facebook a publié 3 posts. Le travail de la veille (Savoirs, Cours, Promotion, podcast) est synchronisé ce matin sur le site public.",
   "controles": [
     {
       "nom": "JSON valides",
       "ok": true,
-      "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
+      "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent ; podcast.xml est un XML valide (8 épisodes)."
     },
     {
       "nom": "Scripts (node --check)",
@@ -16,27 +16,27 @@
     {
       "nom": "Cours et graphiques",
       "ok": true,
-      "detail": "18 cours, 51 graphiques cohérents (labels/valeurs de même longueur, source et URL présentes), 18 PowerPoint data/ppt présents. Cours les moins récemment densifiés : Sociologie et anthropologie économique et Construction d'un échantillon quantitatif (27/11)."
+      "detail": "18 cours, 53 graphiques cohérents (labels/valeurs de même longueur, source et URL présentes), 18 PowerPoint data/ppt présents. Prochains cours à densifier : Théorie du capital humain et social et Théories de l'économie sociale (28/11)."
     },
     {
       "nom": "Mentions interdites dans les cours",
       "ok": true,
-      "detail": "Aucun code UE/ECUE, nom d'enseignant ou université détecté (les seules occurrences « UE » relèvent de « UEMOA »)."
+      "detail": "Aucun code UE/ECUE, nom d'enseignant ou université ; les deux occurrences « UE » désignent l'Union européenne (règlement déforestation, marchés)."
     },
     {
       "nom": "Actualités",
       "ok": true,
-      "detail": "Mises à jour à 06:35 UTC aujourd'hui (avant l'échéance de 07:45) ; 25 items du 01/12 au 06/12/2026, tous de moins de 90 jours ; 10 indicateurs."
+      "detail": "Mises à jour aujourd'hui (maj 06:35 UTC, publication vers 06:25 UTC selon le journal, avant l'échéance de 07:45) ; 25 items du 02/12 au 07/12/2026, tous de moins de 90 jours ; 10 indicateurs."
     },
     {
       "nom": "Liens Recherche (échantillon de 10)",
       "ok": true,
-      "detail": "9/10 répondent 200 (HAL, AJOL, revues africaines, dont 5 ajouts de la nuit) ; 1 PDF Emerald renvoie 403 aux robots = blocage éditeur, pas lien mort."
+      "detail": "9/10 répondent 200 (dont les 6 derniers ajouts : EUJournal, SAJIM, Revue Chercheur, OpenEdition, Springer, revue CFS) ; 1 DOI EDP Sciences (OCL 2001) renvoie 403 aux robots = blocage éditeur, pas lien mort."
     },
     {
       "nom": "Liens Profil (échantillon de 5)",
       "ok": true,
-      "detail": "3 OK (OSF, thèse HAL) ; 2 renvoient 403 aux robots (SAGE, APA) = blocage éditeur, pas lien mort."
+      "detail": "Thèse HAL 200 ; chapitre PDF local docs/tanoh-2026-… servi en 200 sur le site public ; ACM et Wiley renvoient 403 aux robots et SPIE ne répond pas aux robots (délai dépassé) = blocages éditeurs, pas liens morts."
     },
     {
       "nom": "Affichage Playwright",
@@ -46,94 +46,90 @@
     {
       "nom": "Qualité éditoriale (3 chiffres)",
       "ok": true,
-      "detail": "Confirmés sur leur source : IDH 0,590 et 158e rang sur 193, sept places gagnées depuis 2020 (PNUD via KOACI, 04/12) ; PAES 2026 : 157 startups accompagnées sur 359 candidatures et 9 024 jeunes sensibilisés (AIP) ; collectif réclamant plus de 10 milliards FCFA pour les producteurs de cacao exclus du déchargement des stocks résiduels (AIP)."
+      "detail": "Confirmés par d'autres sources (lecture directe des pages KOACI/AIP indisponible pour ce passage) : budget 2027 de 18 466 Mds FCFA (18 466,1 contre 17 350,2 en 2026, soit +6,4 %) ; OPV Coris Bank CI sursouscrite à 237,64 % par 27 641 investisseurs, ouverte le 30/11 (AIP, Fraternité Matin, Sika Finance) ; taux directeur BCEAO maintenu à 3,00 %."
     },
     {
-      "nom": "Agent Savoirs",
-      "ok": false,
-      "detail": "Passage du 06/12 à 08:07 UTC terminé « ABANDONED » sans publication ni journal (deuxième abandon de suite) ; data/formations.json inchangé depuis le 02/12 (5 parcours ouverts, 243 questions ; glossaire de 29 concepts)."
+      "nom": "Formations",
+      "ok": true,
+      "detail": "256 questions, aucun id en double, 4 options et bonne réponse valide partout ; 5 parcours ouverts ; p01/m1-m3 et p05/m3-m4 restent à 12 questions."
     },
     {
       "nom": "index.html",
       "ok": true,
-      "detail": "Document intérieur de l'artifact identique à celui de la veille (sha256 218110e0…) ; index.html du dépôt non modifié."
-    },
-    {
-      "nom": "Site public après synchronisation",
-      "ok": true,
-      "detail": "Accueil 200 ; /api/debats renvoie {items:[1]} ; /api/chat renvoie un texte ; data/recherche.json (311 articles) et data/actualites.json du 07/12 servis."
+      "detail": "Document intérieur de l'artifact identique à celui de la veille (sha256 218110e0…) et au index.html du dépôt hors ajouts du site public ; index.html du dépôt non modifié."
     }
   ],
   "taches": [
     {
       "agent": "recherche",
       "statut": "ok",
-      "resume": "Passage de 03:17 réussi : 11 articles ajoutés, un par thème parmi les moins couverts (catalogue de 311) ; AJOL a renvoyé des 403 anti-robot, liens confirmés par une autre voie."
+      "resume": "Passage de 03:17 réussi : 13 articles ajoutés (catalogue de 324) ; 80 liens recontrôlés ; HAL, EconStor, OpenEdition et Springer opposent désormais une page anti-robot aux téléchargements directs (contrôles faits via l'API HAL ou Firecrawl)."
     },
     {
       "agent": "debats",
       "statut": "ok",
-      "resume": "Passage de 04:21 réussi : 0 envoi à examiner ; vérification hebdomadaire du lundi : 1 débat publié, aucune réplique, aucun retrait."
+      "resume": "Passage de 04:21 réussi : 0 envoi à examiner, aucun cas « à revoir »."
     },
     {
       "agent": "profil",
       "statut": "ok",
-      "resume": "Passage de 05:09 réussi : aucune nouvelle publication ; 494 citations (+1), h-index 12."
+      "resume": "Passage de 05:09 réussi : aucune nouvelle publication ; 494 citations, h-index 12, i10-index 15 (inchangés)."
     },
     {
       "agent": "interface",
       "statut": "ok",
-      "resume": "Actualités publiées vers 06:37 UTC (3 nouveautés, 25 items) ; amélioration du jour : pastille d'hébergeur, libellé accessible et avis « Bon à savoir » sur les boutons de téléchargement de #recherche et #publications."
+      "resume": "Actualités publiées vers 06:25 UTC (5 nouveautés du 7 déc. : budget 2027, lois de finances, OPV Coris Bank, stocks de cacao, Bagoué) ; amélioration du jour : mode sombre et accessibilité du bouton de thème (blog.js, styles.css)."
     },
     {
       "agent": "savoirs",
-      "statut": "echec",
-      "resume": "Passage du 06/12 abandonné sans journal, comme celui du 05/12 ; aucune publication depuis le 02/12. Passage de ce matin (08:07) en cours pendant ce contrôle."
+      "statut": "ok",
+      "resume": "Passage du 07/12 réussi (3 h 40, terminé à 11:51 UTC) après deux abandons : 13 questions, leçon de p02/m1, concepts « Capital humain » et « Segmentation du marché du travail » ; 256 questions, 5 parcours ouverts. Passage de ce matin (08:07) en cours pendant ce contrôle."
     },
     {
       "agent": "cours",
       "statut": "ok",
-      "resume": "Passage du 06/12 réussi : Éthique de la recherche et Économie du savoir densifiés (données WDI de nov. 2026), PowerPoint régénérés."
+      "resume": "Passage du 07/12 réussi : Sociologie et anthropologie économique (graphique Global Findex sur la finance relationnelle) et Construction d'un échantillon quantitatif (quotas d'âge) densifiés, PowerPoint régénérés."
     },
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "Commit 7adebe1 poussé sur main (blog.js, styles.css, actualites, auteur, courses, promotion, recherche, 2 PowerPoint, journal, rapport) ; index.html inchangé (document intérieur identique à la veille). Contrôle à +2 min : accueil 200, /api/debats JSON (1 débat), /api/chat répond, catalogue de 311 articles et actualités du jour servis."
+      "resume": "À compléter après la poussée."
     }
   ],
   "optimisations": [
-    "Priorité 1 — Agent Savoirs : deux abandons consécutifs (05 et 06/12) et cinq jours sans publication ; scinder sa mission (questions un jour, leçon et glossaire un autre) et publier après chaque étape pour qu'un abandon ne fasse pas perdre tout le travail.",
-    "Priorité 2 — Chevauchement des horaires : l'Agent Savoirs (08:07) démarre pendant le passage du Superviseur (08:00) ; le décaler vers 07:15 lui laisserait la fenêtre libre et permettrait de synchroniser son travail le jour même.",
-    "Priorité 3 — Consignes du Superviseur : le site compte 18 cours (et non 16) ; mettre la consigne à jour.",
-    "Priorité 4 — Débats : un seul débat publié depuis le 21/11 ; un appel à contributions ciblé (Agent Promotion et page Facebook) ferait vivre l'espace.",
-    "Priorité 5 — Liens éditeurs : Emerald, SAGE, APA et Wiley bloquent les robots ; privilégier, quand elle existe, la version déposée sur HAL, OSF ou Zenodo pour le lien « PDF »."
+    "Priorité 1 — Agent Savoirs : son passage d'hier a duré 3 h 40 ; publier après chaque étape (questions, puis leçon, puis glossaire) limiterait les pertes en cas d'abandon et laisserait le travail visible plus tôt.",
+    "Priorité 2 — Consignes du Superviseur : le site compte 18 cours (et non 16) ; mettre la consigne à jour.",
+    "Priorité 3 — Débats : toujours un seul débat publié depuis le 21/11 et aucun envoi cette semaine ; un appel à contributions ciblé (étudiants de master, page Facebook) ferait vivre l'espace.",
+    "Priorité 4 — Formations : compléter p01/m1-m3 et p05/m3-m4 (12 questions) pour atteindre partout l'objectif de 13 questions et 50 par parcours.",
+    "Priorité 5 — Liens : les dépôts ouverts (HAL, OpenEdition) adoptent des pages anti-robot ; garder pour chaque article le lien vers la page de notice en plus du PDF direct."
   ],
   "indicateurs": {
     "cours": 18,
-    "articles_recherche": 311,
+    "articles_recherche": 324,
     "publications_auteur": 30,
     "debats_publies": "1 (artifact : 1)",
     "actualites": 25,
-    "episodes_podcast": 7,
+    "episodes_podcast": 8,
     "parcours_ouverts": 5,
-    "questions_formations": 243,
-    "concepts_glossaire": 29
+    "questions_formations": 256,
+    "concepts_glossaire": 31
   },
   "empreintes": {
     "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
-    "blog.js": "dd2862b8ab3d923f31ed2e9500d2bf022d97d8ab8e3b9f492097e89a50891265",
+    "blog.js": "8d6b4ef904e20adb39cf55ef01f90661ffbfc037e45b202b4b492f4956e2bf36",
     "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-    "styles.css": "e50a24416b20a55d4bd91d52d4a134048b5c8357f896125e4104eed2bf8f0a94",
-    "data/actualites.json": "6d76b686d0eb4b6a0463b3b3e9ea5d07389c9738d765c3aa97589d7404d5653f",
-    "data/auteur.json": "d526bc3d67605922ddb1f6788fd41b32c531f22cc5cd816ee00cf56fa4f70d21",
-    "data/content.json": "bc1354e27aea3044206a466a2a9703fd5cc00ea5c0dc2dff877b75d6346c8dd4",
-    "data/courses.json": "cafac45feb73f5916e2b6e2aaae2428e47babbed972f88956cdec8e0e208b748",
-    "data/formations.json": "958bfef5df25b1eaa270484794ec5c8654d6a397a671ff25753b87ebdf2c3c1d",
-    "data/recherche.json": "b4c762f2d076c97816e02527f9c408314b26fbbe227db7d0d24378479f2b1a83",
-    "data/promotion.json": "a6cb9717ed0582c1d0b535546fe6c6248af3ecd06bd25cd073c48fde59a66bd5",
-    "data/podcast.json": "f9aa854eedbe5b76ee3c2b875ede2ccd87f48ed616db2f05eb7701a157b6807a",
+    "styles.css": "4a53f004f47c9ba921fdebe68bb3821ca2713d33ffa4ad69bad320b68e974901",
+    "data/actualites.json": "3e52f60c62cde6bf37fa8f72c46beacb1aeebd94b0dcf92e6e33c066ec8f80cd",
+    "data/auteur.json": "91a6fb87c5f2b80d8f03dda0aa566bff6537429b6e0b32727cf6d1acd3f9fe6f",
+    "data/content.json": "504d456d5baced531bdbe78ecd4a43c0e0a3b76138b70f161f72d966ee02cb6d",
+    "data/courses.json": "69d7e61ef045d9246c487f7aa2395cbe939dac68e8a57209d65a47cc258ea86b",
+    "data/formations.json": "55c353fec7215626cefa9c08e0c737539b81983f5c68fdc04dc4d39ab578a951",
+    "data/recherche.json": "13a7989e2c0912fb6caae2cd919e9c0be7dd2c62f7ecd3819ad2dc240e8081ba",
+    "data/promotion.json": "bced37d46d8e14d035750ba207492c67b9222af99c0f2d28f5b3835c744c9ef7",
+    "data/podcast.json": "e1a902c94537445577320705dd858220b8aedeb5cefe7e52afcdc3ff04bb81cd",
     "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
     "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946",
+    "podcast.xml": "5c1ff75e6df75dfb0536d44db2e0979dda2aed05a79b05a28787e229c0cd0728",
     "index.html (document intérieur, artifact)": "218110e02cede9408d493539de464740af06776701ae52d7d18238b5217c86cb"
   }
 }

@@ -816,9 +816,9 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateur SL.EMP.VULN.ZS (emploi vulnérable : indépendants et travailleurs familiaux, estimations modélisées de l'OIT), mise à jour du 11/11/2026, consultée le 27/11/2026",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.VULN.ZS (emploi vulnérable : indépendants et travailleurs familiaux, estimations modélisées de l'OIT), mise à jour du 11/11/2026, consultée le 07/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SL.EMP.VULN.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Selon les estimations de l'OIT, la part de l'emploi vulnérable recule de 78,7 % à 69,4 % entre 2010 et 2025 : un recul lent, qui laisse près de sept actifs sur dix à leur compte ou en aide familiale.",
     "notes": "L'emploi vulnérable regroupe les travailleurs à leur compte et les aides familiaux, sans employeur ni salaire régulier. Ce n'est pas exactement l'informel mesuré par l'ENE, mais les deux notions se recoupent largement. Selon les estimations modélisées de l'OIT, la Côte d'Ivoire passe de 78,7 % en 2010 à 69,4 % en 2025, soit un niveau proche de la moyenne subsaharienne, alors que le Ghana descend à 60 %. Ce sont des estimations, non des mesures directes : restez prudents sur les petites variations. Lecture sociologique : ces emplois reposent sur la famille, le voisinage et la clientèle personnelle. C'est là que l'encastrement de l'économie se voit le mieux."
    },
@@ -859,9 +859,9 @@
      }
     ],
     "unite": "% de l'emploi de chaque sexe",
-    "source": "Banque mondiale, WDI, indicateurs SL.EMP.VULN.FE.ZS et SL.EMP.VULN.MA.ZS (emploi vulnérable par sexe, estimations modélisées de l'OIT), mise à jour du 11/11/2026, consultée le 27/11/2026",
+    "source": "Banque mondiale, WDI, indicateurs SL.EMP.VULN.FE.ZS et SL.EMP.VULN.MA.ZS (emploi vulnérable par sexe, estimations modélisées de l'OIT), mise à jour du 11/11/2026, consultée le 07/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.VULN.FE.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2025, huit travailleuses ivoiriennes sur dix occupent un emploi vulnérable, contre six hommes sur dix. Les deux courbes baissent, mais l'écart d'environ 19 points ne se résorbe pas.",
     "notes": "Ce graphique prolonge le cas sur l'informel en isolant le genre. Selon les estimations modélisées de l'OIT, 80,1 % des femmes en emploi sont à leur compte ou aides familiales en 2025, contre 61,3 % des hommes. Entre 2010 et 2025, les deux taux reculent, mais l'écart reste proche de 19 points. Ce sont des estimations, à manier avec prudence. Lecture sociologique : l'accès au salariat passe par des diplômes, des réseaux et des mobilités inégalement distribués ; les femmes, souvent commerçantes ou aides dans l'exploitation familiale, combinent activité marchande et obligations domestiques. Faites discuter les étudiants : l'écart relève-t-il de choix, de contraintes ou de normes sociales ?"
    },
@@ -920,6 +920,43 @@
     "notes": "La tontine, que l'anthropologue Shirley Ardener appelait en 1964 « association rotative d'épargne et de crédit », est un excellent exemple d'économie encastrée. Il n'y a pas de contrat écrit ni de garantie matérielle, et pourtant le système fonctionne. Pourquoi ? Parce que les membres se connaissent, se voient régulièrement et risquent leur réputation. Le contrôle social remplace la garantie bancaire. On retrouve ici Granovetter : la confiance est produite par les relations. Aujourd'hui, de nombreuses tontines ivoiriennes collectent les cotisations par Mobile Money et s'organisent dans des groupes de messagerie : la technologie change, la logique sociale demeure."
    },
    {
+    "type": "graphique",
+    "titre": "Tontines et proches : la finance relationnelle",
+    "kind": "bar",
+    "labels": [
+     "2014",
+     "2017",
+     "2021",
+     "2024"
+    ],
+    "series": [
+     {
+      "nom": "Épargne via un groupe d'épargne ou une personne hors famille",
+      "valeurs": [
+       22.88,
+       20.7,
+       17.28,
+       26.67
+      ]
+     },
+     {
+      "nom": "Emprunt auprès de la famille ou d'amis",
+      "valeurs": [
+       35.54,
+       25.07,
+       30.2,
+       38.97
+      ]
+     }
+    ],
+    "unite": "% des 15 ans et plus, Côte d'Ivoire",
+    "source": "Banque mondiale, Global Findex Database 2025 (indicateurs fin17c « Saved using a savings club or a person outside the family » et fin22b « Borrowed from family or friends »), mise à jour du 06/10/2025, consultée le 07/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV/indicator/fin17c?source=28&format=json",
+    "maj": "2026-12",
+    "lecture": "En 2024, 39 % des adultes ivoiriens ont emprunté à des proches et 27 % ont épargné par un groupe d'épargne ou une personne hors famille : ces circuits relationnels progressent en même temps que les comptes.",
+    "notes": "Ce graphique donne une mesure de la finance relationnelle décrite avec la tontine. L'enquête Global Findex demande aux adultes s'ils ont épargné par un groupe d'épargne, comme une tontine, ou une personne hors de la famille, et s'ils ont emprunté à la famille ou à des amis au cours des douze derniers mois. En 2024, ces taux atteignent 26,7 % et 39,0 % en Côte d'Ivoire, contre 28,1 % et 46,3 % pour l'Afrique subsaharienne hors pays à revenu élevé. Ce sont des enquêtes par sondage : les écarts d'une vague à l'autre restent à interpréter avec prudence. Lecture sociologique : l'essor des comptes n'efface pas les circuits fondés sur l'interconnaissance ; ils coexistent, comme le montre le cas d'Adjamé."
+   },
+   {
     "type": "monde",
     "titre": "L'économie encastrée ailleurs",
     "exemples": [
@@ -937,13 +974,6 @@
      }
     ],
     "notes": "L'encastrement n'est pas une spécificité africaine. Au Ghana voisin, Keith Hart observe en 1973 que les migrants d'Accra vivent de multiples activités non enregistrées, et il propose la notion de revenus informels. En Mélanésie, Bronisław Malinowski décrit la kula, un circuit d'échanges cérémoniels qui crée des alliances entre îles : Mauss s'en servira pour sa théorie du don. Aux États-Unis, Granovetter montre dans Getting a Job que de nombreux cadres trouvent leur emploi par des contacts personnels. Du marché d'Adjamé à la Silicon Valley, les relations sociales structurent l'économie."
-   },
-   {
-    "type": "citation",
-    "titre": "Le don n'est jamais gratuit",
-    "texte": "Idée : tout don crée une triple obligation, donner, recevoir et rendre, qui tisse des liens durables entre les personnes et les groupes.",
-    "auteur": "Marcel Mauss, Essai sur le don, 1925",
-    "notes": "Revenons à Mauss avec un exemple familier : les contributions lors des funérailles ou des mariages. Quand vous donnez une enveloppe, vous n'achetez rien, mais vous entrez dans un cycle. On attend que la famille qui reçoit rende le moment venu, et refuser de donner ou de recevoir est une offense. Ce système crée une forme d'assurance sociale et de solidarité, mais aussi des pressions, parfois des endettements. Le don est donc un fait social total, au sens de Mauss : il est à la fois économique, moral, religieux et politique."
    },
    {
     "type": "graphique",
@@ -985,11 +1015,11 @@
      }
     ],
     "unite": "% des 15 ans et plus",
-    "source": "Banque mondiale, WDI, indicateur FX.OWN.TOTL.ZS (Global Findex : compte dans une institution financière ou de mobile money, % des 15 ans et plus), mise à jour du 11/11/2026",
+    "source": "Banque mondiale, WDI, indicateur FX.OWN.TOTL.ZS (Global Findex : compte dans une institution financière ou de mobile money, % des 15 ans et plus), mise à jour du 11/11/2026, consultée le 07/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/FX.OWN.TOTL.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Les adultes ivoiriens détenant un compte, bancaire ou mobile money, passent de 34,3 % en 2014 à 57,6 % en 2024 ; le Sénégal et le Ghana progressent plus vite.",
-    "notes": "Ce graphique, issu de l'enquête Global Findex, compte les adultes qui possèdent un compte, à la banque ou chez un opérateur de mobile money. La Côte d'Ivoire passe de 34,3 % en 2014 à 57,6 % en 2024, tandis que le Sénégal atteint 76,5 % et le Ghana 81,2 %. La moyenne subsaharienne de 2024 n'étant pas encore publiée dans la base, nous comparons avec deux voisins. Lecture sociologique : posséder un compte ne fait pas disparaître les autres circuits. Tontines, crédit entre voisins et dépôts chez un commerçant de confiance coexistent avec le téléphone. Demandez aux étudiants quelles relations sociales organisent l'épargne de ceux qui restent hors des comptes."
+    "notes": "Ce graphique, issu de l'enquête Global Findex, compte les adultes qui possèdent un compte, à la banque ou chez un opérateur de mobile money. La Côte d'Ivoire passe de 34,3 % en 2014 à 57,6 % en 2024, tandis que le Sénégal atteint 76,5 % et le Ghana 81,2 %. La base Global Findex donne 58,2 % en 2024 pour l'Afrique subsaharienne hors pays à revenu élevé : la Côte d'Ivoire se situe donc dans la moyenne régionale, loin derrière ses deux voisins. Lecture sociologique : posséder un compte ne fait pas disparaître les autres circuits. Tontines, crédit entre voisins et dépôts chez un commerçant de confiance coexistent avec le téléphone."
    },
    {
     "type": "schema",
@@ -1222,7 +1252,7 @@
    ]
   },
   "id": "sociologie-et-anthropologie-economique",
-  "maj_densification": "2026-11-27"
+  "maj_densification": "2026-12-07"
  },
  {
   "titre": "Théorie du capital humain et social",
@@ -9782,36 +9812,11 @@
     "definition": "Procédure par laquelle on sélectionne une partie d'une population, l'échantillon, afin de tirer des conclusions valables pour l'ensemble de cette population sans interroger tout le monde.",
     "auteur": "Fortin et Gagnon, 2016",
     "points": [
-     "Population : ensemble des éléments sur lesquels porte l'étude",
-     "Échantillon : sous-groupe effectivement interrogé ou observé",
-     "Représentativité : l'échantillon reproduit les caractéristiques utiles de la population"
+     "Population cible : ceux sur qui l'on veut généraliser les résultats",
+     "Population accessible : partie de la cible réellement joignable",
+     "Échantillon : tiré dans l'accessible, il doit représenter la cible"
     ],
-    "notes": "Partez d'une image familière : pour savoir si la sauce est bien salée, on n'avale pas toute la marmite, on goûte une cuillère. Encore faut-il avoir bien remué. Échantillonner, c'est exactement cela : interroger une partie de la population pour connaître le tout. Le sociologue a deux options. Soit il interroge tout le monde, c'est une enquête exhaustive, comme un recensement. Soit il interroge une fraction choisie avec méthode, c'est un sondage. L'enjeu du cours est d'apprendre à choisir cette fraction pour qu'elle ressemble à la population. Demandez aux étudiants de citer une enquête dont ils ont entendu parler et de dire qui a été interrogé."
-   },
-   {
-    "type": "schema",
-    "titre": "De la population à l'échantillon",
-    "kind": "pyramide",
-    "noeuds": [
-     {
-      "label": "Population",
-      "texte": "Tous les éléments concernés par la question de recherche"
-     },
-     {
-      "label": "Population cible",
-      "texte": "Ceux qui remplissent les critères et sur qui on généralise"
-     },
-     {
-      "label": "Population accessible",
-      "texte": "La partie de la cible que le chercheur peut réellement atteindre"
-     },
-     {
-      "label": "Échantillon",
-      "texte": "Les personnes effectivement sélectionnées et interrogées"
-     }
-    ],
-    "lecture": "Chaque niveau est inclus dans le précédent : on tire l'échantillon dans la population accessible, mais on veut conclure sur la population cible.",
-    "notes": "Ce schéma emboîté est le cœur du cours. Prenons un exemple ivoirien : une étude sur l'usage du Mobile Money par les commerçantes. La population, ce sont toutes les commerçantes du pays. La population cible, celles qui vendent sur un marché et ont un téléphone, si ce sont nos critères. La population accessible, celles des marchés d'Abidjan que l'équipe peut visiter, par exemple Adjamé et Yopougon. L'échantillon, enfin, ce sont les trois cents commerçantes réellement interrogées. Insistez sur un piège fréquent : on tire dans la population accessible, mais on veut parler de la population cible. L'écart entre les deux doit toujours être discuté dans un mémoire."
+    "notes": "Partez d'une image familière : pour savoir si la sauce est bien salée, on goûte une cuillère, encore faut-il avoir bien remué. Échantillonner, c'est interroger une partie pour connaître le tout. Trois niveaux s'emboîtent. Exemple : une étude sur le Mobile Money des commerçantes. La population cible, ce sont les commerçantes de marché équipées d'un téléphone ; la population accessible, celles des marchés d'Abidjan que l'équipe peut visiter, comme Adjamé et Yopougon ; l'échantillon, les trois cents réellement interrogées. Insistez sur le piège fréquent : on tire dans la population accessible, mais on veut conclure sur la cible. Cet écart doit toujours être discuté dans un mémoire."
    },
    {
     "type": "processus",
@@ -9971,11 +9976,53 @@
      }
     ],
     "unite": "% de la population totale",
-    "source": "Banque mondiale, WDI, indicateur SP.URB.TOTL.IN.ZS (population urbaine, % du total, estimations ONU World Urbanization Prospects), mise à jour du 11/11/2026, consultée le 27/11/2026",
+    "source": "Banque mondiale, WDI, indicateur SP.URB.TOTL.IN.ZS (population urbaine, % du total, estimations ONU World Urbanization Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "La part de la population urbaine passe de 39,7 % en 1990 à 54,5 % en 2025 : un échantillon national doit respecter ce poids, sinon il surreprésente villes ou campagnes.",
     "notes": "Ce graphique justifie concrètement la stratification. Selon les estimations des Nations unies reprises par la Banque mondiale, la population urbaine ivoirienne passe de 39,7 % en 1990 à 54,5 % en 2025. Si l'on enquête seulement là où c'est facile, c'est-à-dire en ville, on surreprésente les urbains, plus scolarisés et plus connectés. Exercice rapide : pour un échantillon national de 400 personnes stratifié de manière proportionnelle selon le milieu, combien d'urbains et de ruraux ? Réponse : 218 urbains, soit 400 multiplié par 0,545, et 182 ruraux. Précisez enfin que la définition de l'urbain varie selon les pays : ces chiffres sont des estimations harmonisées, pas les données du recensement."
+   },
+   {
+    "type": "graphique",
+    "titre": "Quotas d'âge : une population très jeune",
+    "kind": "bar",
+    "labels": [
+     "0-14 ans",
+     "15-64 ans",
+     "65 ans et plus"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       40.46,
+       56.89,
+       2.65
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       40.38,
+       56.39,
+       3.23
+      ]
+     },
+     {
+      "nom": "Monde",
+      "valeurs": [
+       24.41,
+       65.19,
+       10.4
+      ]
+     }
+    ],
+    "unite": "% de la population totale, 2025",
+    "source": "Banque mondiale, WDI, indicateurs SP.POP.0014.TO.ZS, SP.POP.1564.TO.ZS et SP.POP.65UP.TO.ZS (structure par âge, estimations des Nations unies, World Population Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SSF;WLD/indicator/SP.POP.0014.TO.ZS?format=json&per_page=100",
+    "maj": "2026-12",
+    "lecture": "En 2025, quatre habitants sur dix ont moins de 15 ans en Côte d'Ivoire et moins de 3 % ont 65 ans ou plus : les quotas d'âge d'une enquête doivent suivre cette structure, non celle des pays vieillissants.",
+    "notes": "Ce graphique prolonge la stratification par milieu avec une autre variable de quota : l'âge. Selon les estimations des Nations unies reprises par la Banque mondiale, 40,5 % des habitants de la Côte d'Ivoire ont moins de 15 ans en 2025, 56,9 % ont entre 15 et 64 ans et 2,7 % ont 65 ans ou plus. Exercice rapide : dans un échantillon de 400 adultes de 15 ans et plus, combien de personnes de 65 ans et plus ? Calcul : 2,65 divisé par 59,54, soit 4,5 %, donc environ 18 personnes. Rappelez que ce sont des estimations harmonisées : pour une enquête réelle, on prend la structure du recensement de 2021."
    },
    {
     "type": "cas_ci",
@@ -10270,6 +10317,6 @@
     }
    ]
   },
-  "maj_densification": "2026-11-27"
+  "maj_densification": "2026-12-07"
  }
 ]

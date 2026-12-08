@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-06",
+  "maj": "2026-12-07",
   "lien_public": "https://le-sociologue-economie.pages.dev",
   "principes": [
     "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -584,9 +584,57 @@
       "statut": "brouillon prêt",
       "date": "2026-12-06",
       "note": "Adresse générale publiée sur le site officiel de l'ENS."
+    },
+    {
+      "nom": "AFRISTAT (Observatoire économique et statistique d'Afrique subsaharienne), Bamako",
+      "type": "institut / observatoire",
+      "pays": "Mali (organisation régionale)",
+      "public": "statisticiens, économistes et partenaires des instituts nationaux de statistique",
+      "angle": "Rubrique « Informel » du catalogue de recherche (21 articles en libre accès)",
+      "url_contact": "https://www.afristat.org/nous-contacter/",
+      "email_public": "afristat@afristat.org",
+      "statut": "brouillon prêt",
+      "date": "2026-12-07",
+      "note": "Adresse générale publiée sur la page « Nous contacter » du site officiel."
+    },
+    {
+      "nom": "PASRES (Programme d'appui stratégique à la recherche scientifique), Abidjan",
+      "type": "programme de recherche",
+      "pays": "Côte d'Ivoire",
+      "public": "jeunes chercheurs et doctorants boursiers, équipes de recherche financées",
+      "angle": "Catalogue de recherche (311 articles en libre accès, 15 thèmes)",
+      "url_contact": "https://www.csrs.ch/pasres/contact.php",
+      "email_public": "pasres@csrs.ci",
+      "statut": "brouillon prêt",
+      "date": "2026-12-07",
+      "note": "Adresse publiée dans le bloc Contact du site officiel du PASRES (hébergé par le CSRS)."
+    },
+    {
+      "nom": "Université de Bondoukou",
+      "type": "université",
+      "pays": "Côte d'Ivoire",
+      "public": "étudiants en sciences humaines et sociales",
+      "angle": "Cours débutant « Sociologie et anthropologie économique »",
+      "url_contact": "https://ubondoukou.edu.ci/",
+      "email_public": null,
+      "statut": "contact introuvable",
+      "date": "2026-12-07",
+      "note": "Site officiel (ubondoukou.edu.ci) en construction au 2026-12-07 : aucune adresse institutionnelle publiée. À revoir quand le site ouvrira."
     }
   ],
   "publications_reseaux": [
+    {
+      "date": "2026-12-07",
+      "reseau": "Facebook / LinkedIn / WhatsApp",
+      "statut": "à publier par Fabrice",
+      "texte": "Nouvel épisode du podcast Socio-Éco ! L'orpaillage clandestin dans le nord de la Côte d'Ivoire n'est-il qu'un désordre ? Trois articles en libre accès montrent l'inverse : à Kalamon, Gôgô et Zanikahan, l'accès à la terre, le partage de la production et la gestion des sites obéissent à des règles, en marge des normes officielles (Konan, EchoGéo, 2022). Mais la répression peine à contrôler l'activité (Ouattara et Kambire, 2023) et les dégâts sociaux et environnementaux persistent (Badou et Atse, 2025). Épisode 8, environ 4 minutes, avec transcription et sources, sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/podcast/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #Orpaillage #CôteDIvoire #Podcast"
+    },
+    {
+      "date": "2026-12-07",
+      "reseau": "LinkedIn / Facebook",
+      "statut": "à publier par Fabrice",
+      "texte": "Pourquoi tant de kiosques à café d'Adjamé sont-ils tenus par des immigrés guinéens ? À partir de 27 entretiens semi-directifs menés en 2024 auprès de gérants et de propriétaires, Diarra Krikou (Revue Panafricaine de la Jeunesse, 2025, vol. 4, n° 3) montre que cette présence repose sur des réseaux de parentèle, des stratégies collectives ou individuelles, la transmission du savoir-faire et des représentations sociales qui la légitiment. Un article en libre accès, récemment ajouté à la rubrique Migrations du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur les migrations et l'économie en Côte d'Ivoire : https://le-sociologue-economie.pages.dev/recherche/migrations/ #SociologieÉconomique #Migrations #ÉconomieInformelle #CôteDIvoire"
+    },
     {
       "date": "2026-12-06",
       "reseau": "Facebook / groupes d'étudiants / WhatsApp",
@@ -754,18 +802,6 @@
       "reseau": "WhatsApp / groupes d'étudiants",
       "statut": "à publier par Fabrice",
       "texte": "Sans hypothèque ni garantie bancaire, comment une tontine de vendeuses tient-elle ? L'épisode 3 du podcast Socio-Éco du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » explique la pression sociale, la discipline d'épargne, la protection de l'argent face aux sollicitations et l'arrivée du mobile money, en s'appuyant sur les travaux de Michel Lelart et Jean-Michel Servet. 2 min 22 s, transcription en ligne : https://le-sociologue-economie.pages.dev/podcast/ep03-tontines/ #SocioÉco #Tontines #FinancePopulaire #CôteDIvoire"
-    },
-    {
-      "date": "2026-11-21",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "programmé sur Facebook le 2026-11-25",
-      "texte": "Formation gratuite et certifiante du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : « Comprendre l'informel » (niveau débutant, environ 6 heures). Quatre modules pour définir l'informel (BIT, Keith Hart), lire les résultats de l'Enquête nationale sur l'emploi, analyser une activité informelle comme une organisation, puis discuter les politiques de formalisation et de protection sociale. Quiz par module, examen final et attestation vérifiable en ligne (réussite à partir de 80 %). Pour les étudiants de licence, journalistes, agents de développement et citoyens curieux : https://le-sociologue-economie.pages.dev/formations/ #SociologieÉconomique #ÉconomieInformelle #CôteDIvoire #FormationGratuite"
-    },
-    {
-      "date": "2026-11-21",
-      "reseau": "WhatsApp / groupes d'étudiants",
-      "statut": "à publier par Fabrice",
-      "texte": "Capital social, encastrement, rente, clientélisme, tontine, inclusion financière… Le glossaire du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » définit les concepts clés de la sociologie économique, avec les auteurs de référence et un exemple ivoirien pour chacun. Pratique pour réviser un partiel ou préparer un exposé : https://le-sociologue-economie.pages.dev/glossaire/ #SociologieÉconomique #CôteDIvoire #Étudiants"
     }
   ],
   "brouillons_email": [
@@ -988,13 +1024,23 @@
       "date": "2026-12-06",
       "cible": "ENS d'Abidjan",
       "objet": "À l'attention de l'ENS d'Abidjan : un glossaire libre de 29 concepts de sociologie économique"
+    },
+    {
+      "date": "2026-12-07",
+      "cible": "AFRISTAT, Bamako",
+      "objet": "À l'attention d'AFRISTAT : 21 articles en libre accès sur l'économie informelle en Afrique"
+    },
+    {
+      "date": "2026-12-07",
+      "cible": "PASRES, Abidjan",
+      "objet": "À l'attention du PASRES : un catalogue de 311 articles en libre accès pour les jeunes chercheurs"
     }
   ],
   "indicateurs": {
-    "cibles": 49,
-    "brouillons_prets": 44,
+    "cibles": 52,
+    "brouillons_prets": 46,
     "contacts_envoyes": 0,
-    "episodes_podcast": 7
+    "episodes_podcast": 8
   },
   "nom_reseaux": "Blog de Sociologie de l'économie - Dr Fabrice TANOH",
   "comptes_reseaux": {
@@ -1260,6 +1306,27 @@
         "sujet": "Article : facteurs de croissance des entreprises formelles ivoiriennes (Traoré & Kouadio, Enterprise Development and Microfinance 2026)",
         "post_id": "1497944830062628_122110967649560327",
         "programme_pour": "2026-12-06T18:00:00Z"
+      },
+      {
+        "date": "2026-12-07",
+        "cle": "10.60659/geotrope.2.2025.1",
+        "sujet": "Article : approvisionnement des supermarchés SOCOFRAIS en produits vivriers locaux dans le district d'Abidjan (Kone & Koffi-Didia, GEOTROPE 2025)",
+        "post_id": "1497944830062628_122111613225560327",
+        "programme_pour": "publié le 2026-12-07T08:44Z"
+      },
+      {
+        "date": "2026-12-07",
+        "cle": "economie-du-savoir@2026-12-06",
+        "sujet": "Cours enrichi « Économie du savoir » (alphabétisation des adultes et des 15-24 ans en 2021, WDI/UNESCO-ISU)",
+        "post_id": "photo 122111613309560327",
+        "programme_pour": "2026-12-07T12:00:00Z"
+      },
+      {
+        "date": "2026-12-07",
+        "cle": "10.1051/cagri/2024027",
+        "sujet": "Article : leviers de substitution aux pesticides dans les systèmes cacaopiscicoles intégrés en Côte d'Ivoire (Kouadio et al., Cahiers Agricultures 2024)",
+        "post_id": "1497944830062628_122111613519560327",
+        "programme_pour": "2026-12-07T18:00:00Z"
       }
     ],
     "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

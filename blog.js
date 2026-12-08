@@ -844,3 +844,36 @@ AFTER.podcast = (arg) => {
       const more = document.getElementById("rMore"); if (more && !more.dataset.srcWired) { more.dataset.srcWired = "1"; more.addEventListener("click", () => deco(main)); } } catch (e) {} return r; };
   }
 })();
+
+/* ===== Agent Interface 08/12/2026 — mode sombre : bouton accessible (état, libellé, icône soleil/lune), barre d'adresse mobile assortie, suivi du thème système =====
+   Ne modifie pas app.js : complète le gestionnaire existant de #btnTheme. */
+(function () {
+  const btn = document.getElementById("btnTheme"); if (!btn) return;
+  const root = document.documentElement;
+  const MOON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  const SUN = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+  let meta = document.querySelector('meta[name="theme-color"]');
+  if (!meta) { meta = document.createElement("meta"); meta.name = "theme-color"; document.head.appendChild(meta); }
+  const isDark = () => root.dataset.theme === "dark";
+  function sync() {
+    const d = isDark();
+    btn.setAttribute("aria-pressed", d ? "true" : "false");
+    const l = d ? "Passer en mode clair" : "Passer en mode sombre";
+    btn.setAttribute("aria-label", l); btn.title = l;
+    btn.innerHTML = d ? SUN : MOON;
+    meta.setAttribute("content", d ? "#0B1420" : "#0E2A47");
+  }
+  const reduce = () => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return true; } };
+  function fade() { if (reduce()) return; root.classList.add("th-anim"); clearTimeout(fade.t); fade.t = setTimeout(() => root.classList.remove("th-anim"), 450); }
+  const prev = btn.onclick;
+  btn.onclick = function (ev) { fade(); if (typeof prev === "function") prev.call(this, ev); sync(); };
+  /* Suivre le réglage du système tant que le visiteur n'a pas choisi lui-même */
+  try {
+    const mq = matchMedia("(prefers-color-scheme: dark)");
+    const onSys = (e) => { let saved = null; try { saved = localStorage.getItem("lse-theme"); } catch (x) {} if (saved) return;
+      fade(); root.dataset.theme = e.matches ? "dark" : ""; sync();
+      if (location.hash.startsWith("#observatoire") && typeof route === "function") route(true); };
+    if (mq.addEventListener) mq.addEventListener("change", onSys); else if (mq.addListener) mq.addListener(onSys);
+  } catch (e) {}
+  sync();
+})();

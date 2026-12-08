@@ -657,3 +657,13 @@ section.dist .ds-src a{display:inline!important}
 .hal-note{margin:0 0 18px;font-size:.9rem}
 [data-theme="dark"] .btn .pdf-src{background:rgba(255,255,255,.16)}
 @media (max-width:560px){.btn .pdf-src{margin-left:4px;padding:0 6px}}
+
+/* ===== Agent Interface 08/12/2026 — mode sombre : contrôles natifs, transition douce du thème, état du bouton ===== */
+:root{color-scheme:light}
+[data-theme="dark"]{color-scheme:dark}
+html.th-anim body,html.th-anim header.top,html.th-anim .card,html.th-anim footer,html.th-anim .ticker{transition:background-color .35s ease,color .35s ease,border-color .35s ease}
+#btnTheme[aria-pressed="true"]{color:#FFB66B}
+#btnTheme svg{transition:transform .35s ease}
+#btnTheme:hover svg{transform:rotate(18deg)}
+[data-theme="dark"] ::selection{background:#2E6DA4;color:#fff}
+@media (prefers-reduced-motion:reduce){html.th-anim *{transition:none!important}#btnTheme svg{transition:none}#btnTheme:hover svg{transform:none}}
