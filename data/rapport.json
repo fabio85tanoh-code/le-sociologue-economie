@@ -57,6 +57,11 @@
       "nom": "index.html",
       "ok": true,
       "detail": "Document intérieur de l'artifact identique à celui de la veille (sha256 218110e0…) et au index.html du dépôt hors ajouts du site public ; index.html du dépôt non modifié."
+    },
+    {
+      "nom": "Site public après synchronisation",
+      "ok": true,
+      "detail": "Accueil 200 ; /api/debats renvoie {items:[1]} ; /api/chat renvoie un texte ; data/recherche.json (324 articles), épisode 8 du podcast et rapport du 08/12 servis."
     }
   ],
   "taches": [
@@ -93,7 +98,7 @@
     {
       "agent": "synchronisation",
       "statut": "ok",
-      "resume": "À compléter après la poussée."
+      "resume": "Commit 66f1b9e poussé sur main (blog.js, styles.css, podcast.xml, épisode 8 en MP3, actualités, auteur, content, courses, formations, podcast, promotion, recherche, 2 PowerPoint, journal, rapport) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats JSON (1 débat), /api/chat répond, catalogue de 324 articles, MP3 de l'épisode 8 et rapport du jour servis."
     }
   ],
   "optimisations": [
