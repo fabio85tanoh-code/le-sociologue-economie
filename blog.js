@@ -877,3 +877,46 @@ AFTER.podcast = (arg) => {
   } catch (e) {}
   sync();
 })();
+
+/* ===== Agent Interface 09/12/2026 — version imprimable / PDF des cours, articles, fiches, études de cas et actualités =====
+   Bouton « Imprimer / PDF » dans l'en-tête de page + mention de la source (adresse et date) imprimée en pied de document. */
+(() => {
+  const BR = "SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH";
+  const KEYS = ["article", "fiche", "cas", "cours", "actualites", "parcours", "publication"];
+  const addPrint = (k, arg) => {
+    try {
+      if (k === "cours" && !arg) return;               // pas sur le catalogue des cours
+      const ph = document.querySelector("#main .ph .wrap");
+      if (!ph || ph.querySelector(".pr-btn")) return;
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn btn-g btn-s pr-btn";
+      b.setAttribute("aria-label", "Imprimer cette page ou l'enregistrer en PDF");
+      b.title = "Imprimer ou enregistrer en PDF (version allégée, sans menus ni publicités)";
+      b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>Imprimer / PDF</span>';
+      b.addEventListener("click", () => window.print());
+      ph.appendChild(b);
+      const m = document.getElementById("main");
+      let s = m.querySelector(".pr-src");
+      if (!s) { s = document.createElement("p"); s.className = "pr-src"; m.appendChild(s); }
+      const d = new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+      const url = (location.protocol === "http:" || location.protocol === "https:") ? location.href : "";
+      s.textContent = `Source : ${BR}${url ? " — " + url : ""} — imprimé le ${d}. Contenu sous licence CC BY-NC 4.0 sauf mention contraire.`;
+    } catch (e) { /* bouton facultatif : aucune erreur bloquante */ }
+  };
+  /* formations.js réserve l'impression aux attestations (body * masqué, A4 paysage sans marge) :
+     hors attestation affichée, on rétablit une impression normale, en A4 portrait avec marges. */
+  const FIX = "pr-fix";
+  window.addEventListener("beforeprint", () => {
+    try {
+      if (document.querySelector(".fm-cw") || document.getElementById(FIX)) return;
+      const st = document.createElement("style"); st.id = FIX;
+      st.textContent = "@media print{body *{visibility:visible!important}}@page{size:A4 portrait;margin:16mm 14mm}";
+      document.head.appendChild(st);
+    } catch (e) {}
+  });
+  window.addEventListener("afterprint", () => { const st = document.getElementById(FIX); if (st) st.remove(); });
+  KEYS.forEach(k => {
+    const prev = AFTER[k];
+    AFTER[k] = arg => { const r = prev ? prev(arg) : undefined; addPrint(k, arg); return r; };
+  });
+})();

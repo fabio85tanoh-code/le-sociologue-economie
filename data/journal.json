@@ -2505,6 +2505,115 @@
     "Lecture directe des pages KOACI/AIP indisponible pour ce passage : chiffres vérifiés via d'autres médias.",
     "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "agent": "Promotion Facebook",
+   "actions": [
+    "Publié aussitôt (08:43 UTC, photo de couverture du podcast) : épisode 8 du podcast « Orpaillage clandestin : un désordre bien gouverné ? », texte repris de publications_reseaux (statut passé à « publié sur Facebook le 2026-12-08 »), lien /podcast/ep08-orpaillage/, post 1497944830062628_122112334755560327",
+    "Programmé le 08/12 à 12:00 UTC (photo de couverture) : cours enrichi « Sociologie et anthropologie économique » (Côte d'Ivoire 2024 : 39,0 % des adultes ont emprunté à des proches, 26,7 % ont épargné via un groupe d'épargne ou une personne hors famille — Global Findex 2025), lien /cours/sociologie-et-anthropologie-economique/, post 1497944830062628_122112335127560327",
+    "Programmé le 08/12 à 18:00 UTC : article « Les prêts d'argent via les applications mobiles : phénomène des usuriers du net à Abidjan » (Akadjé & Azi, Criminologie, Forensique et Sécurité 2025), lien /recherche/numerique/, post 1497944830062628_122112335181560327",
+    "Liens et images vérifiés en 200 sur le site public (synchronisé par le Superviseur ce matin) ; aucun post programmé auparavant",
+    "Écartés : article des kiosques à café d'Adjamé (déjà publié sur Facebook le 27/11) ; actualité hebdomadaire déjà faite le 05/12 ; concepts « Capital humain » et « Segmentation du marché du travail » gardés pour un prochain passage"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-08",
+   "agent": "Promotion",
+   "actions": [
+    "3 nouvelles cibles avec adresse institutionnelle publiée sur le site officiel : Université Senghor (info@usenghor.org), CAMES (cames@lecames.org, brochure officielle 2026), AUF Afrique de l'Ouest (afrique-ouest@auf.org, plaquette Afrique 2024)",
+    "3 brouillons Gmail créés (non envoyés) : cours « Socio-anthropologie du développement » pour l'Université Senghor ; catalogue Recherche (324 articles) pour le CAMES ; formations certifiantes gratuites pour l'AUF Afrique de l'Ouest",
+    "2 textes réseaux ajoutés (à publier par Fabrice) : article IJEF 2026 sur la certification du cacao et le revenu des planteurs (/recherche/agriculture/) ; formation « Méthodes d'enquête de terrain » (/formations/) ; 30 textes conservés",
+    "Podcast : pas d'épisode (mardi ; épisode 8 paru le 07/12)",
+    "Indicateurs : {\"cibles\": 55, \"brouillons_prets\": 49, \"contacts_envoyes\": 0, \"episodes_podcast\": 8} ; aucune occurrence de l'ancien nom dans les fichiers de l'agent"
+   ],
+   "problemes": [
+    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact",
+    "data/formations.json (hors périmètre de l'agent) : le champ attestation.plateforme porte encore « Sociologie de l'Économie », à harmoniser par l'agent concerné"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "agent": "Agent Cours",
+   "actions": [
+    "Rotation densification : theorie-du-capital-humain-et-social et theories-de-l-economie-sociale (maj_densification la plus ancienne, 2026-11-28) ; 18 cours dans le fichier.",
+    "Vérification API Banque mondiale (mise à jour WDI du 11/11/2026, consultée le 08/12/2026) : SE.SEC.ENRR, SE.TER.ENRR, SL.UEM.BASC/INTM/ADVN.ZS déjà à jour (2024 / 2022) ; ILOSTAT SDG_0131 (2022) et UNE_DEAP_SEX_EDU_RT (2022) sans donnée plus récente ; Global Findex fin17c, fin22b, fin22c inchangés (mise à jour 06/10/2025) ; champs maj passés à 2026-12.",
+    "Capital humain et social : la citation de Bourdieu (définition déjà présente dans les notes de la frise des auteurs) est remplacée par le graphique « La santé, autre face du capital humain » (SP.DYN.LE00.IN, 2000-2024, Côte d'Ivoire / Ghana / Sénégal / Afrique subsaharienne).",
+    "Théories de l'économie sociale : ajout du schéma « L'hybridation des ressources de l'ESS » (marché, redistribution, réciprocité selon Polanyi et Laville) avant l'exercice.",
+    "Chiffre CMU (> 26 millions d'enrôlés, août 2026) conservé : aucune donnée CNAM plus récente trouvée.",
+    "maj_densification = 2026-12-08 sur les deux cours (14 diapositives chacun) ; PowerPoint régénérés (21 diapositives, animations) et encodés dans data/ppt/."
+   ],
+   "problemes": [
+    "Outils mcp__claude-artifacts absents : lecture et publication via l'outil Artifact (repli).",
+    "Taux d'informalité ENE 2019 (89,2 %) conservé : aucune publication ANSTAT plus récente comparable vérifiée."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "agent": "Agent Recherche",
+   "actions": [
+    "11 articles réels en libre accès ajoutés (OpenAlex, métadonnées et résumés contrôlés), en priorité sur les thèmes à 21 : environnement (exploitation minière et déforestation en Côte d'Ivoire — Environmental Research Letters ; orpaillage, moyens de subsistance et eau au Ghana — Mineral Economics), marchés (coordination des marchés de gros au Nigéria — Journal of International Development ; intégration spatiale des marchés de la banane plantain au Ghana — Cogent Business & Management), genre (AVEC et autonomisation des femmes à Kaklokaha — RASS-PGPA ; transfert monétaire, autonomisation des femmes et travail des enfants dans les communautés cacaoyères — IJAFAME, article de F. Tanoh), politiques (qualité institutionnelle et politiques agricoles en Afrique — AfJARE ; diversification des recettes fiscales en Afrique — Africa Development/CODESRIA), inégalités (inégalités horizontales en Afrique — Review of Income and Wealth ; attractivité territoriale des districts ivoiriens — African Scientific Journal), entrepreneuriat (informalité et agentivité entrepreneuriale au Nigéria — IJBM) ; 4 portent sur la Côte d'Ivoire",
+    "Nouveaux liens : 7 PDF vérifiés par téléchargement (signature %PDF), 4 confirmés via Firecrawl (Springer, Wiley ×2, EconStor : application/pdf, anti-robot sur accès direct)",
+    "Rotation : 82 liens PDF existants (les plus anciennement vérifiés) contrôlés : 55 valides par téléchargement direct, 8 dépôts HAL confirmés via l'API HAL, 3 confirmés via Firecrawl (AJOL, FUP, BMC) ; aucun lien supprimé, aucun article retiré",
+    "Catalogue porté à 335 articles (22 à 23 par thème) ; date de mise à jour fixée au 2026-12-09"
+   ],
+   "problemes": [
+    "Revue d'élevage et de médecine vétérinaire des pays tropicaux (revues.cirad.fr) : la page de l'article et le PDF « Pastoralisme et frugalité numérique » renvoient une page « Rien à voir ici » (accès direct, Firecrawl et WebFetch) ; premier contrôle négatif noté (liens_morts: 1), article conservé en attendant le prochain contrôle",
+    "Non recontrôlés ce jour (anti-robot ou tunnel défaillant, date pdf_verifie inchangée pour un nouvel essai) : 9 PDF OpenEdition, 4 Springer, 1 AJOL (IJEP), 1 IJHSSI (connexion proxy interrompue ; seule une copie en cache confirme le document)",
+    "Écartés : articles diffusés uniquement sur Zenodo sans revue identifiable (igname à Dabakala, mareyage féminin à Diéviéssou, politique environnementale et extractivisme, Facebook et entrepreneuriat des jeunes, e-commerce à Abidjan) ; segmentation du marché du silure (REMASAV : PDF Zenodo en 403, page de la revue non trouvée) ; entrepreneurs informels au Niger (Marché et organisations, Cairn : licence non établie et PDF en 403) ; Journal of Industrial Relations sur le travail décent au Ghana (statut libre accès non confirmé)"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "agent": "Agent Débats",
+   "actions": [
+    "Envois examinés : 0 (collection submissions vide) ; publiés : 0 ; refusés : 0 ; à revoir : 0",
+    "Contrôle hebdomadaire des répliques publiées non effectué (réservé au lundi)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-09",
+   "agent": "Profil",
+   "actions": [
+    "Sources consultées : Google Scholar (lecture directe, tri par date, 44 travaux, inchangé), ORCID 0000-0002-6944-8829 (API, 36 travaux, inchangé), OpenAlex A5090688882 (35 travaux, inchangé), API HAL (thèse tel-03207934 sous « Fabrice Oswald Tanoh », seul dépôt), Unpaywall",
+    "Aucune nouvelle publication attribuable ; article IJAFAME 2026 rétracté et homonymes (santé publique 2012-2013, BioCatalogue 2010) toujours exclus",
+    "Métriques Google Scholar relues : 494 citations (465 depuis 2021), h-index 12, i10-index 15 (inchangées) ; date des métriques mise à jour",
+    "maj = 2026-12-09"
+   ],
+   "problemes": [
+    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+    "Africa Research Connects et africanscientificindex.com non relus (pages rendues en JavaScript)"
+   ]
+  },
+  {
+   "date": "2026-12-09T06:58:00Z",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 (publiée à 06:25 UTC, avant toute amélioration de code et avant la synchronisation de 08:00) : data/actualites.json mis à jour (maj 2026-12-09T06:40:00Z) — 6 nouveautés du 8 déc. 2026 : ligne de 7,87 Mds FCFA COFINA–OeEB pour les MPME dont 30 % pour les femmes (KOACI), Projet Soja et 4 576 producteurs du Nord (KOACI), transitaires du port d'Abidjan face aux armateurs (KOACI), visite de Kaja Kallas et 500 M€ de l'UE dans le cacao depuis 2021 (KOACI), lancement de la BRVM Academy (AIP), convention FIRCA–Deloitte sur l'IA agricole (AIP) ; 6 items les plus anciens retirés (2-3 déc.) ; 25 items du 03/12 au 08/12/2026.",
+    "Indicateurs inchangés : aucune donnée plus récente vérifiée (inflation d'octobre 2026 non trouvée en source officielle).",
+    "Étape 2 — Amélioration du jour (lisibilité : version imprimable / PDF) dans blog.js et styles.css, blocs « Agent Interface 09/12/2026 ». Correctif de fond : la feuille de style des attestations (formations.js) masquait tout le site à l'impression (body * invisible, A4 paysage sans marge) — imprimer un cours ou un article donnait une page blanche. Désormais, hors attestation affichée, l'impression est rétablie en A4 portrait avec marges (règle CSS :has + style temporaire au moment de l'impression) ; les attestations s'impriment comme avant.",
+    "Nouveau bouton « Imprimer / PDF » (icône imprimante, libellé accessible) dans l'en-tête des articles de fond, fiches, études de cas, parcours, publications, de chaque cours et de la page Actualités. Feuille d'impression : menus, bandeau, pied de page, publicités, assistant, bouton d'écoute et formulaires masqués ; texte noir sur blanc en 11 pt même en mode sombre ; titres non orphelins ; cartes et tableaux non coupés ; adresse des liens externes imprimée dans les articles ; mention de la source (nom du blog, adresse de la page, date d'impression, licence CC BY-NC 4.0) en bas du document.",
+    "Où la voir : ouvrir #article-a01, #fiche-f01, #cas-ec01, #cours-economie-du-savoir ou #actualites, bouton « Imprimer / PDF » sous le titre (ou Ctrl+P). Rendu vérifié : article a01 = 3 pages A4 lisibles, cours = 2 pages, actualités = 7 pages.",
+    "Tests : node --check blog.js OK ; #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire, #actualites et 4 pages de contenu ouvertes en 1280 px et 390 px avec Playwright : aucune erreur JavaScript, aucun débordement horizontal ; captures et PDF d'impression (mode sombre forcé) contrôlés."
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-09",
+   "agent": "Superviseur",
+   "actions": [
+    "Contrôle des agents : Recherche, Débats, Profil et Interface réussis cette nuit ; Cours, Promotion et Promotion Facebook réussis le 08/12 ; Savoirs ABANDONNÉ le 08/12 sans journal ni publication (alerte).",
+    "Contrôles techniques au vert : JSON et podcast.xml, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 54 graphiques / 18 PowerPoint, aucune mention interdite, actualités du jour (25 items < 90 jours), liens (blocages éditeurs Wiley/T&F seulement), Playwright 9 pages × 2 largeurs sans erreur.",
+    "Qualité éditoriale : IDH 0,590 confirmé ; COFINA/OeEB (7,87 Mds FCFA) et BRVM Academy non vérifiables (pages inaccessibles).",
+    "Rapport data/rapport.json réécrit ; data/agents.json inchangé (horaire du Superviseur bien à 08:00) ; synchronisation du site public lancée après publication."
+   ],
+   "problemes": [
+    "Agent Savoirs : passage du 08/12 abandonné (3e abandon en une semaine).",
+    "Lecture directe des pages KOACI/AIP indisponible : 2 chiffres sur 3 non vérifiés.",
+    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
+   ]
   }
  ]
 }

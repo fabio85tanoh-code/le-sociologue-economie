@@ -1418,11 +1418,74 @@
     "notes": "Trois études classiques pour élargir. À Madagascar, Marcel Fafchamps et Bart Minten montrent en 2002 que les commerçants agricoles disposant de plus de relations avec d'autres commerçants réalisent de meilleures performances : le réseau réduit les coûts de transaction. En Italie, Putnam observe en 1993 que les régions à forte tradition associative ont des institutions régionales plus efficaces. Aux États-Unis, Granovetter montre en 1973 la force des liens faibles. Ces résultats sont stimulants mais discutés : le capital social est difficile à mesurer, et la causalité peut aller dans les deux sens."
    },
    {
-    "type": "citation",
-    "titre": "Le capital social selon Bourdieu",
-    "texte": "Idée : le capital social est l'ensemble des ressources liées à la possession d'un réseau durable de relations plus ou moins institutionnalisées.",
-    "auteur": "Pierre Bourdieu, « Le capital social. Notes provisoires », 1980",
-    "notes": "Arrêtons-nous sur la définition de Bourdieu, ici paraphrasée. Trois éléments comptent. D'abord, il s'agit de ressources : le réseau sert à obtenir quelque chose, une information, un appui, un prêt. Ensuite, le réseau est durable : il doit être entretenu par des visites, des cadeaux, des participations aux cérémonies. Enfin, il est plus ou moins institutionnalisé : une association d'anciens élèves ou une mutuelle de ressortissants d'un village sont des formes très institutionnalisées. Pensez à la manière dont, en Côte d'Ivoire, les associations de ressortissants jouent ce rôle de relais entre ville et village."
+    "type": "graphique",
+    "titre": "La santé, autre face du capital humain",
+    "kind": "line",
+    "labels": [
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2019",
+     "2022",
+     "2024"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       51.39,
+       52.43,
+       55.28,
+       58.28,
+       60.27,
+       61.56,
+       62.11
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       58.14,
+       59.64,
+       61.3,
+       63.17,
+       64.45,
+       65.25,
+       65.69
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       57.62,
+       60.98,
+       64.22,
+       66.45,
+       67.67,
+       67.79,
+       68.92
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       51.64,
+       53.89,
+       57.11,
+       59.4,
+       61.13,
+       61.86,
+       62.8
+      ]
+     }
+    ],
+    "unite": "années (espérance de vie à la naissance)",
+    "source": "Banque mondiale, WDI (estimations ONU, World Population Prospects), indicateur SP.DYN.LE00.IN, mise à jour du 11/11/2026, consultée le 08/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SP.DYN.LE00.IN?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "L'espérance de vie ivoirienne passe de 51,4 ans en 2000 à 62,1 ans en 2024, soit près de onze ans gagnés, mais reste inférieure à celles du Ghana (65,7) et du Sénégal (68,9), proche de la moyenne subsaharienne.",
+    "notes": "Becker et Schultz incluent la santé dans le capital humain : vivre plus longtemps et en meilleure santé allonge la période pendant laquelle les investissements éducatifs rapportent. En Côte d'Ivoire, l'espérance de vie à la naissance gagne près de onze ans entre 2000 et 2024, de 51,4 à 62,1 ans, après une stagnation au début des années 2000, période de crise politico-militaire. L'écart avec le Ghana et le Sénégal demeure toutefois de trois à sept ans. Prudence : ce sont des estimations modélisées de l'ONU, et une moyenne nationale masque les écarts entre milieux sociaux et régions. Question pour la séance : qui, dans la société ivoirienne, peut réellement rentabiliser un long investissement scolaire ?"
    },
    {
     "type": "graphique",
@@ -1461,9 +1524,9 @@
      }
     ],
     "unite": "% (taux brut de scolarisation)",
-    "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR (scolarisation dans le secondaire, % brut), mise à jour du 11/11/2026 ; valeurs revérifiées le 28/11/2026 (inchangées)",
+    "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR (scolarisation dans le secondaire, % brut), mise à jour du 11/11/2026 ; valeurs revérifiées le 08/12/2026 (inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SE.SEC.ENRR?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Le taux brut de scolarisation secondaire ivoirien passe de 40,5 % en 2014 à 65,3 % en 2024 et dépasse nettement la moyenne subsaharienne. L'accès progresse ; la qualité et les débouchés restent à interroger.",
     "notes": "Ce graphique illustre l'investissement en capital humain au sens de Becker : la scolarisation secondaire. En dix ans, la Côte d'Ivoire passe de 40,5 % à 65,3 %, alors que la moyenne subsaharienne stagne autour de 45 %. La politique de scolarisation obligatoire, adoptée en 2015, éclaire une partie de cette progression. Mais attention : un taux brut compte aussi les redoublants et les élèves plus âgés, et il ne dit rien des apprentissages réels. Posez la question du cours : que vaut ce capital humain sur un marché du travail où l'emploi salarié reste rare et où l'accès à un poste passe souvent par les relations ?"
    },
@@ -1515,9 +1578,9 @@
      }
     ],
     "unite": "% (taux brut de scolarisation dans le supérieur)",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR, mise à jour du 11/11/2026, consultée le 28/11/2026",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR, mise à jour du 11/11/2026, consultée le 28/11/2026, revérifiée le 08/12/2026 (inchangée)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SE.TER.ENRR?format=json&per_page=200",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 8,5 % en 2015 à 12,3 % en 2024, mais reste inférieur à ceux du Ghana (21,3 %) et du Sénégal (15,3 %). Le diplôme supérieur demeure un bien rare et socialement sélectif.",
     "notes": "Ce graphique complète celui du secondaire. Dans le supérieur, la Côte d'Ivoire progresse aussi, de 8,5 % en 2015 à 12,3 % en 2024, mais elle reste derrière le Ghana, à 21,3 %, et le Sénégal, à 15,3 %. Le taux brut rapporte les inscrits à la population en âge d'étudier, sans tenir compte de la réussite. Pour la théorie du capital humain, c'est un stock d'investissement encore limité. Pour Bourdieu, la rareté rend le diplôme distinctif : qui accède au supérieur ? Les enfants d'Abidjan, de familles diplômées ? Rapprochez ce graphique du chômage des diplômés : rareté du titre et rareté des emplois qualifiés coexistent."
    },
@@ -1561,9 +1624,9 @@
      }
     ],
     "unite": "% de la population active de chaque niveau d'instruction",
-    "source": "Banque mondiale, WDI (données OIT, ILOSTAT), indicateurs SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS, mise à jour du 11/11/2026 ; valeurs revérifiées le 28/11/2026 (inchangées)",
+    "source": "Banque mondiale, WDI (données OIT, ILOSTAT), indicateurs SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS, mise à jour du 11/11/2026 ; valeurs revérifiées le 08/12/2026 (inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.UEM.ADVN.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En Côte d'Ivoire, le chômage au sens strict touche davantage les diplômés du supérieur (10,5 % en 2022) que les actifs peu instruits (2,2 %). Le diplôme ne se convertit pas automatiquement en emploi.",
     "notes": "Ce graphique met à l'épreuve la théorie du capital humain. Chaque barre donne le taux de chômage parmi les actifs d'un niveau d'instruction donné. En 2022, 10,5 % des actifs diplômés du supérieur sont au chômage, contre 2,2 % des actifs de niveau de base. Prudence : ces points proviennent d'enquêtes différentes, et le chômage strict est faible là où les moins instruits, faute de protection, acceptent n'importe quel travail informel. Les diplômés, eux, peuvent attendre un emploi conforme à leurs études, s'ils ont un soutien familial. Lecture sociologique : le rendement du diplôme dépend du nombre d'emplois qualifiés disponibles et du capital social pour y accéder."
    },
@@ -1795,7 +1858,7 @@
    ]
   },
   "id": "theorie-du-capital-humain-et-social",
-  "maj_densification": "2026-11-28"
+  "maj_densification": "2026-12-08"
  },
  {
   "titre": "Théories de l'économie sociale",
@@ -1987,9 +2050,9 @@
      }
     ],
     "unite": "% de la population cible couverte",
-    "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A : population couverte par au moins une prestation de protection sociale, par risque), données 2022, consultées le 21/11/2026 (pas de mise à jour plus récente) ; valeurs revérifiées le 28/11/2026 (inchangées)",
+    "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A : population couverte par au moins une prestation de protection sociale, par risque), données 2022, consultées le 21/11/2026 (pas de mise à jour plus récente) ; valeurs revérifiées le 08/12/2026 (inchangées)",
     "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0131_SEX_SOC_RT_A&ref_area=CIV&format=.csv",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2022, seuls 12,1 % des Ivoiriens bénéficient d'au moins une prestation de protection sociale ; environ un pauvre sur quinze reçoit une assistance. Ce vide explique la place des mutuelles et solidarités.",
     "notes": "Ces données de l'OIT mesurent la couverture effective de la protection sociale en 2022, risque par risque. Chaque barre se lit par rapport à sa population cible : par exemple, 16,2 % des personnes ayant dépassé l'âge de la retraite touchent une pension, et 6,7 % des personnes pauvres reçoivent une assistance sociale. Aucun chômeur n'est indemnisé. Lecture sociologique : là où l'État et le marché couvrent peu, l'économie sociale et solidaire occupe l'espace, par les mutuelles de santé, les caisses de solidarité et les tontines. La Couverture maladie universelle, montée en charge après 2019, devrait modifier ces chiffres : invitez les étudiants à suivre les prochaines mises à jour."
    },
@@ -2033,9 +2096,9 @@
      }
     ],
     "unite": "% des 15 ans et plus",
-    "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille), mise à jour du 06/10/2025 ; valeurs revérifiées le 28/11/2026 (inchangées)",
+    "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille), mise à jour du 06/10/2025 ; valeurs revérifiées le 08/12/2026 (inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/fin17c?source=28&format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2024, 26,7 % des Ivoiriens adultes épargnent via une tontine ou une personne hors de la famille, contre 17,3 % en 2021. Le Mobile Money n'a pas fait disparaître l'épargne solidaire.",
     "notes": "Le Global Findex mesure ici l'épargne confiée à un groupe d'épargne, comme une tontine, ou à une personne extérieure à la famille. En Côte d'Ivoire, la part passe de 17,3 % en 2021 à 26,7 % en 2024 ; elle atteint 31,5 % chez les femmes contre 22,0 % chez les hommes. Le Sénégal monte à 43,5 %. Prudence : l'enquête 2021 a été menée pendant la pandémie, ce qui peut expliquer le creux. Lecture sociologique : les tontines ne reculent pas devant la monnaie électronique ; elles s'y combinent. Elles relèvent de l'économie solidaire : réciprocité, confiance, contrôle mutuel et sociabilité, surtout féminine."
    },
@@ -2070,9 +2133,9 @@
      }
     ],
     "unite": "% des 15 ans et plus, 2024",
-    "source": "Banque mondiale, Global Findex 2025, indicateurs fin22b (a emprunté à la famille ou à des amis) et fin22c (a emprunté à un groupe d'épargne), mise à jour du 06/10/2025, consultée le 28/11/2026",
+    "source": "Banque mondiale, Global Findex 2025, indicateurs fin22b (a emprunté à la famille ou à des amis) et fin22c (a emprunté à un groupe d'épargne), mise à jour du 06/10/2025, consultée le 28/11/2026, revérifiée le 08/12/2026 (inchangée)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA;BFA/indicator/fin22c?source=28&format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2024, 39,0 % des adultes ivoiriens ont emprunté à des proches et 12,7 % à un groupe d'épargne, contre 4,3 % en 2021. Le crédit solidaire reste un pilier de la finance populaire, au côté des banques.",
     "notes": "Le Global Findex 2025 permet de mesurer le crédit de solidarité. En 2024, 39,0 % des adultes ivoiriens déclarent avoir emprunté à la famille ou à des amis au cours de l'année, et 12,7 % à un groupe d'épargne de type tontine, contre 4,3 % en 2021. Le Sénégal atteint 55,0 % et 20,3 %. Prudence : l'enquête 2021 a eu lieu pendant la pandémie, et un emprunt peut être très modeste. Lecture sociologique : ces prêts reposent sur la réciprocité, la confiance et le contrôle social, chers à Mauss et Polanyi. Ils protègent, mais créent aussi des obligations et des dettes morales, parfois lourdes."
    },
@@ -2104,6 +2167,35 @@
     ],
     "lecture": "La mutuelle combine solidarité et gouvernance démocratique : deux principes qui distinguent l'économie sociale de l'entreprise lucrative.",
     "notes": "Ce cycle illustre concrètement les principes de l'économie sociale. L'adhésion est libre, la cotisation est collective, et le risque maladie est mutualisé : les bien-portants paient pour ceux qui tombent malades, en sachant que leur tour peut venir. Le dernier maillon est essentiel : l'assemblée générale où chaque membre dispose d'une voix, quel que soit le montant cotisé. Faites le lien avec le graphique précédent : la mutuelle comble partiellement une protection publique étroite. Discutez enfin des fragilités : petits effectifs, cotisations irrégulières, risque de faillite après quelques gros sinistres, et articulation encore à construire avec la Couverture maladie universelle."
+   },
+   {
+    "type": "schema",
+    "titre": "L'hybridation des ressources de l'ESS",
+    "kind": "flux",
+    "noeuds": [
+     {
+      "label": "Marché",
+      "texte": "Ventes de produits ou services : récolte collectée, soins tarifés, ristournes"
+     },
+     {
+      "label": "Redistribution",
+      "texte": "Subventions, programmes publics, appuis de bailleurs ou de la CMU"
+     },
+     {
+      "label": "Réciprocité",
+      "texte": "Bénévolat, entraide, cotisations solidaires, dons entre membres"
+     },
+     {
+      "label": "Hybridation",
+      "texte": "L'organisation combine les trois ressources selon son projet"
+     },
+     {
+      "label": "Autonomie",
+      "texte": "Ne dépendre ni d'un seul acheteur, ni d'un seul financeur"
+     }
+    ],
+    "lecture": "Selon Laville, prolongeant Polanyi, l'organisation solidaire tient en combinant marché, redistribution et réciprocité ; la dépendance à une seule ressource menace son projet.",
+    "notes": "Ce schéma traduit la thèse de l'économie solidaire. Jean-Louis Laville reprend les trois principes économiques de Polanyi : le marché, la redistribution par une autorité centrale et la réciprocité entre membres. Une organisation de l'ESS les combine. Prenons une coopérative de cacao : elle vend les fèves, ce qui relève du marché ; elle reçoit des appuis publics ou des primes de programmes de durabilité, ce qui relève de la redistribution ; elle repose sur l'entraide et le travail bénévole des membres, ce qui relève de la réciprocité. Le risque apparaît quand une seule ressource domine : l'acheteur unique impose ses règles, le bailleur impose ses priorités. Demandez aux étudiants de répartir les ressources d'une organisation qu'ils connaissent."
    },
    {
     "type": "exercice",
@@ -2307,7 +2399,7 @@
    ]
   },
   "id": "theories-de-l-economie-sociale",
-  "maj_densification": "2026-11-28"
+  "maj_densification": "2026-12-08"
  },
  {
   "titre": "Culture entrepreneuriale et développement personnel",

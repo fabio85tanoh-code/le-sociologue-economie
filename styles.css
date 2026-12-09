@@ -667,3 +667,28 @@ html.th-anim body,html.th-anim header.top,html.th-anim .card,html.th-anim footer
 #btnTheme:hover svg{transform:rotate(18deg)}
 [data-theme="dark"] ::selection{background:#2E6DA4;color:#fff}
 @media (prefers-reduced-motion:reduce){html.th-anim *{transition:none!important}#btnTheme svg{transition:none}#btnTheme:hover svg{transform:none}}
+
+/* ===== Agent Interface 09/12/2026 — bouton « Imprimer / PDF » et feuille d'impression lisible ===== */
+.pr-btn{display:inline-flex;align-items:center;gap:7px;margin-top:14px;min-height:40px}
+.pr-btn svg{flex:none}
+.pr-src{display:none}
+@media print{
+  body:not(:has(.fm-cw)) *{visibility:visible}
+  :root,[data-theme="dark"]{--bg:#fff;--bg-2:#fff;--card:#fff;--text:#111;--muted:#444;--line:#bbb;--ice:#fff;--mint:#fff;--sand:#fff;--anth:#111;--shadow:none;color-scheme:light}
+  html,body{background:#fff!important;color:#111!important;font-size:11pt;line-height:1.5}
+  header.top,.ticker,footer,.cb-btn,.cb,.so,.tip,.toast,.sr,.skip-link,.pr-btn,.ad,.rd-bar,.to-top,[data-speak],#cmForm,#nlForm,.burger,nav.nav{display:none!important}
+  main{display:block}
+  .ph{padding:0 0 10px!important;border-bottom:2px solid #0E2A47!important;background:#fff!important}
+  .ph h1{font-size:20pt;color:#0E2A47!important}
+  .s{padding:12px 0!important}
+  .wrap{max-width:none!important;padding:0!important}
+  .layout-2{display:block!important}
+  .card,.aside-box,.notice,figure,table,img,svg,.cite,blockquote,li{break-inside:avoid;page-break-inside:avoid}
+  .card{box-shadow:none!important;border:1px solid #bbb!important}
+  h1,h2,h3,h4{break-after:avoid;page-break-after:avoid;color:#0E2A47!important}
+  p{orphans:3;widows:3}
+  a{color:#0E2A47!important;text-decoration:underline}
+  .article a[href^="http"]::after,.prose a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt;color:#444;word-break:break-all}
+  .anim,.rv,.pulse-c,.trend-c{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+  .pr-src{display:block!important;margin-top:18px;padding-top:8px;border-top:1px solid #bbb;font-size:8.5pt;color:#444!important}
+}

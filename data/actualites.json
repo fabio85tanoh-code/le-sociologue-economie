@@ -1,277 +1,277 @@
 {
-  "maj": "2026-12-08T06:35:00Z",
-  "items": [
-    {
-      "date": "2026-12-07",
-      "theme": "politiques",
-      "titre": "Budget 2027 : 18 466 milliards FCFA présentés au Sénat, croissance visée à 6,6 %",
-      "texte": "Présentation du 7 déc. 2026 à Yamoussoukro : enveloppe en hausse de 6,4 %, déficit ramené de 3,8 % à 3,5 % du PIB ; 25,1 % du budget pour l'investissement.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-budget-2027-adama-coulibaly-annonce-aux-senateurs-une-enveloppe-de-18-466-milliards-fcfa-et-mise-sur-66-de-croissance_203430.html"
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "politiques",
-      "titre": "Sénat : lois de règlement 2025 et de finances rectificative 2026 adoptées",
-      "texte": "Vote unanime en commission le 7 déc. 2026 : budget 2026 révisé à 17 372,7 Mds FCFA ; 250 Mds mobilisés pour les subventions (carburant, gaz, agriculteurs).",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-le-senat-adopte-a-lunanimite-les-lois-de-reglement-du-budget-2025-et-de-finances-rectificative-2026/"
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "finance",
-      "titre": "BRVM : l'introduction en bourse de Coris Bank CI sursouscrite à 237,64 %",
-      "texte": "Offre ouverte le 30 nov. 2026, close en avance : 149,1 Mds FCFA demandés par 27 641 investisseurs pour une offre de 62,74 Mds FCFA.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-marche-financier-une-offre-publique-de-vente-sursouscrite-a-23764-par-les-investisseurs-communique/"
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "agriculture",
-      "titre": "Stocks résiduels de cacao : producteurs et coopératives se concertent le 14 décembre",
-      "texte": "Annonce du 7 déc. 2026 après le rapport du Conseil Café-Cacao sur la campagne 2025-2026 : traçabilité et critères de prise en charge des stocks au menu.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-crise-du-cacao-ce-que-des-producteurs-et-cooperatives-preparent-pour-faire-entendre-leur-voix_203426.html"
-    },
-    {
-      "date": "2026-12-07",
-      "theme": "inclusion financière",
-      "titre": "Bagoué : budget 2027 de 10,87 milliards FCFA et 62 AVEC appuyées",
-      "texte": "Session du 4 déc. 2026 à Papara : budget en hausse de 22,56 %, 81,75 % pour l'investissement ; 124 M FCFA remis à 62 associations villageoises d'épargne et de crédit.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/politique/cote-divoire-region-de-la-bagoue-1087-milliards-fcfa-adoptes-pour-2027-124-millions-destines-aux-associations-villageoises_203396.html"
-    },
-    {
-      "date": "2026-12-06",
-      "theme": "agriculture",
-      "titre": "Stocks résiduels de cacao : un collectif réclame plus de 10 milliards FCFA pour les exclus",
-      "texte": "Conférence du 5 déc. 2026 : le collectif demande d'affecter un reliquat de plus de 10 Mds FCFA aux producteurs et coopératives écartés du déchargement 2025-2026.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-un-collectif-reclame-laffectation-de-plus-de-10-milliards-de-fcfa-aux-producteurs-de-cacao-exclus-du-dechargement-des-stocks-residuels/"
-    },
-    {
-      "date": "2026-12-06",
-      "theme": "entrepreneuriat",
-      "titre": "PAES : dix startups ivoiriennes face à douze investisseurs à Casablanca",
-      "texte": "Mission du 30 nov. au 4 déc. 2026 (CDC-CI Capital, AEJ) ; édition 2026 : 157 startups accompagnées sur 359 candidatures et 9 024 jeunes sensibilisés.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-dix-startups-ivoiriennes-en-quete-de-financements-internationaux-aupres-dinvestisseurs-au-maroc/"
-    },
-    {
-      "date": "2026-12-06",
-      "theme": "entrepreneuriat",
-      "titre": "BTP : le GIBTP publie un ouvrage sur 90 ans de contribution au développement",
-      "texte": "Gala du 4 déc. 2026 à Marcory : ouvrage « 1934-2024 » ; son président évoque 114 838,5 Mds FCFA cumulés pour illustrer le poids économique du secteur.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-le-gibtp-retrace-90-ans-de-contribution-du-secteur-du-btp-au-developpement-national/"
-    },
-    {
-      "date": "2026-12-05",
-      "theme": "agriculture",
-      "titre": "Cacao : les sages de l'ONPPC appellent à l'apaisement sur les stocks résiduels",
-      "texte": "Appel du 3 déc. 2026 à Gagnoa : des producteurs signalent des stocks invendus dégradés et des pertes ; le dialogue avec le Conseil Café-Cacao est prôné.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-gestion-des-stocks-residuels-cacao-le-president-du-conseil-national-des-sages-de-lonppc-appelle-a-lapaisement/"
-    },
-    {
-      "date": "2026-12-05",
-      "theme": "politiques",
-      "titre": "Région de la Mé : budget 2027 de 9,34 milliards FCFA, en hausse de 44,7 %",
-      "texte": "Budget primitif 2027 présenté le 5 déc. 2026 à Akoupé : 82,23 % consacrés à l'investissement, 171 opérations dont 74 nouvelles pour réduire les disparités.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-region-de-la-me-un-budget-2027-de-934-milliards-fcfa-pour-reduire-les-disparites-entre-les-localites/"
-    },
-    {
-      "date": "2026-12-05",
-      "theme": "genre",
-      "titre": "Women's Investment Club : plaidoyer pour financer les entreprises de femmes",
-      "texte": "4e Women's Investment Day, 4 déc. 2026 à Abidjan : le club de 80 membres revendique plus d'un million d'euros d'épargne collective investie.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/aip-le-womens-investment-club-cote-divoire-plaide-pour-un-meilleur-acces-des-femmes-aux-financements/"
-    },
-    {
-      "date": "2026-12-05",
-      "theme": "finance",
-      "titre": "Notation financière : Bouaké confirme sa note « 3B stable »",
-      "texte": "Annonce du 5 déc. 2026 : deuxième confirmation par Bloomfield Investment ; hausse des recettes et baisse des charges de fonctionnement.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/05/cote-divoire/economie/cote-divoire-notation-financiere-bouake-confirme-ses-performances-et-prepare-un-nouveau-cap_203362.html"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "agriculture",
-      "titre": "Économie bleue : la FAO appuie 21 actions prioritaires de la Côte d'Ivoire",
-      "texte": "Annonce du 4 déc. 2026 (projet TCP/IVC/4003) : 21 actions prioritaires ciblant l'aquaculture, les déchets plastiques en milieu aquatique et la qualité de l'eau.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/aip-la-fao-accompagne-la-cote-divoire-dans-la-mise-en-oeuvre-de-21-actions-prioritaires-de-leconomie-bleue/"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "programmes sociaux",
-      "titre": "Odienné : 4 999 producteurs de maïs couverts par la protection sociale (PIPS)",
-      "texte": "Récolte lancée début déc. 2026 sur 700 ha mécanisés : variétés hybrides de plus de 5 t/ha ; les revenus doivent financer les cotisations CMU et retraite des producteurs.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/societe/cote-divoire-agriculture-mecanisee-cmu-retraite-le-pari-audacieux-dadama-kamara-pour-assurer-la-protection-sociale-de-4-999-producteurs-a-odienne_203359.html"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "emploi",
-      "titre": "Denguélé : six lignes industrielles de couture pour des emplois durables",
-      "texte": "Annonce du 3 déc. 2026 à Odienné : une coopérative de 130 membres issus de 13 communes, 108 machines à coudre, financement de l'Agence Emploi Jeunes.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-ronde-du-social-le-ministre-adama-kamara-annonce-six-lignes-industrielles-pour-creer-des-emplois-durables-dans-le-denguele/"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "programmes sociaux",
-      "titre": "IDH 2026 : la Côte d'Ivoire gagne sept places et prend la tête de l'UEMOA",
-      "texte": "Rapport mondial du PNUD (4 déc. 2026) : IDH de 0,590, meilleur niveau depuis 1990 ; 158e rang sur 193 pays, soit sept places gagnées depuis 2020.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
-    },
-    {
-      "date": "2026-12-04",
-      "theme": "politiques",
-      "titre": "Budget 2025 : la Cour des comptes relève dix insuffisances d'exécution",
-      "texte": "Rapport présenté le 3 déc. 2026 : taux de réalisation de 85,89 % des programmes ministériels ; 62 des 92 recommandations antérieures mises en œuvre.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-la-cour-des-comptes-releve-dix-insuffisances-dans-lexecution-du-budget-de-letat-en-2025/"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "politiques",
-      "titre": "Électricité : 80 % de production renouvelable pour la CIE sur cinq ans",
-      "texte": "Panel SIREXE (21 nov. 2026, publié le 3 déc.) : réseau de 7 875 km de lignes haute tension et 67 postes ; le 400 kV est en exploitation depuis 2023.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/societe/cote-divoire-equilibre-du-systeme-electrique-la-cie-devoile-les-rouages-de-la-production-du-transport-et-du-dispatching-durant-le-sirexe-2026_203319.html"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "finance",
-      "titre": "BCEAO : le principal taux directeur maintenu à 3,00 %",
-      "texte": "Dernier Comité de politique monétaire de 2026, le 2 déc. : taux inchangé ; inflation de 1,5 % au 3e trimestre 2026 dans l'Union et croissance attendue autour de 6 %.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "politiques",
-      "titre": "AFD : 60 milliards FCFA pour la mobilité à Bouaké et l'alerte climatique",
-      "texte": "Accords signés le 3 déc. 2026 : 90 M€ (env. 60 Mds FCFA) pour le projet MAMBO à Bouaké et VIGICLIMM 2 ; plus de 700 000 habitants de zones vulnérables visés.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-60-milliards-fcfa-de-lafd-pour-accelerer-la-mobilite-urbaine-et-renforcer-la-securite-climatique_203298.html"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "genre",
-      "titre": "Numérique et entrepreneuriat : 20 femmes financées à Abidjan",
-      "texte": "Cérémonie du 2 déc. 2026 (programme « Coup de Cœur Ô Féminin ») : depuis 2016, plus de 10 000 femmes formées et 246 projets financés via les Maisons Digitales.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-numerique-20-femmes-beneficient-de-financements-pour-lancer-leurs-activites-entrepreneuriales/"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "finance",
-      "titre": "Microfinance : les députés adoptent une loi de 173 articles pour mieux encadrer le secteur",
-      "texte": "Vote en commission du 2 déc. 2026 : gouvernance et protection des clients renforcées ; taux d'usure de 24 % pour les SFD contre 14 % pour les banques.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-microfinance-les-deputes-adoptent-une-reforme-pour-renforcer-la-reglementation-du-secteur/"
-    },
-    {
-      "date": "2026-12-03",
-      "theme": "regional",
-      "titre": "CILSS : experts ouest-africains réunis à Abidjan sur les récoltes 2026-2027",
-      "texte": "Concertation du 2 au 4 déc. 2026 : la production céréalière régionale varierait de -3 % à +2 % sur un an, restant de 11 % à 31 % au-dessus de la moyenne quinquennale.",
-      "source": "AIP",
-      "url": "https://www.aip.ci/cote-divoire-aip-securite-alimentaire-le-cilss-reunit-les-experts-regionaux-a-abidjan-pour-affiner-les-previsions-agricoles-2026-2027/"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "numerique",
-      "titre": "Paiement instantané : la BCEAO presse les microfinances d'adopter le PI-SPI",
-      "texte": "Visioconférence du 2 déc. 2026 avec plus de 280 participants : plateforme lancée en sept. 2025 dans les 8 pays de l'UMOA, intégration attendue d'ici mi-2027.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-microfinances-le-gouverneur-de-la-bceao-invite-les-acteurs-a-sapproprier-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi_203246.html"
-    },
-    {
-      "date": "2026-12-02",
-      "theme": "politiques",
-      "titre": "Fonds souverain FSD-CI : la ratification adoptée à l'unanimité en commission",
-      "texte": "Vote du 2 déc. 2026 (42 votants sur 43) : fonds à trois compartiments dont 50 % des ressources pour les infrastructures, adossé à l'or, au pétrole et au gaz.",
-      "source": "KOACI",
-      "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-or-petrole-gaz-le-gouvernement-mise-sur-un-fonds-souverain-pour-transformer-ses-richesses_203285.html"
-    }
-  ],
-  "indicateurs": [
-    {
-      "label": "Croissance du PIB (prévision)",
-      "valeur": "6,2 %",
-      "periode": "2026",
-      "source": "Ministère des Finances (via KOACI)",
-      "url": "https://www.koaci.com/article/2026/11/05/cote-divoire/politique/cote-divoire-finances-publiques-adama-coulibaly-defend-le-bilan-2025-et-les-nouvelles-orientations-budgetaires-de-2026_202316.html"
-    },
-    {
-      "label": "Inflation sur un an",
-      "valeur": "1,6 %",
-      "periode": "Septembre 2026",
-      "source": "BCEAO, note de conjoncture d'oct. 2026",
-      "url": "https://www.bceao.int/sites/default/files/2026-11/Note_de_conjoncture_economique_des_pays_de_l-UEMOA_Octobre_2026.pdf"
-    },
-    {
-      "label": "Population (RGPH)",
-      "valeur": "29 389 150 hab.",
-      "periode": "2021",
-      "source": "RGPH 2021 (via Abidjan.net)",
-      "url": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
-    },
-    {
-      "label": "Taux d'informalité (ANStat)",
-      "valeur": "82,4 %",
-      "periode": "2025",
-      "source": "ANStat (via KOACI)",
-      "url": "https://www.koaci.com/article/2026/11/11/cote-divoire/culture/cote-divoire-824-dinformalite-le-gouvernement-veut-accelerer-la-formalisation-de-leconomie_202509.html"
-    },
-    {
-      "label": "Taux de pauvreté (estimation)",
-      "valeur": "37,5 %",
-      "periode": "2021",
-      "source": "Primature (via Le360 Afrique)",
-      "url": "https://afrique.le360.ma/societe/la-cote-divoire-vise-un-taux-de-pauvrete-inferieur-a-20-dici-2030_BDDP3NTEB5DOPPJ4OF7BQMBFUI/"
-    },
-    {
-      "label": "Taux de bancarisation strict",
-      "valeur": "37,09 %",
-      "periode": "Fin 2025",
-      "source": "BCEAO",
-      "url": "https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf"
-    },
-    {
-      "label": "Usage services financiers (corrigé)",
-      "valeur": "88,7 %",
-      "periode": "Fin 2025",
-      "source": "BCEAO",
-      "url": "https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf"
-    },
-    {
-      "label": "Récolte de cacao",
-      "valeur": "> 2 millions de t",
-      "periode": "2025-2026",
-      "source": "Exportateurs cités par Reuters",
-      "url": "https://connectionivoirienne.net/2026/11/12/cacao-ivoirien-el-nino-pourrait-faire-chuter-la-production-jusqua-25/"
-    },
-    {
-      "label": "Taux directeur BCEAO",
-      "valeur": "3,00 %",
-      "periode": "Déc. 2026",
-      "source": "BCEAO, CPM du 2 déc. 2026 (via KOACI)",
-      "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
-    },
-    {
-      "label": "Indice de développement humain",
-      "valeur": "0,590 (158e/193)",
-      "periode": "Rapport 2026",
-      "source": "PNUD (via KOACI)",
-      "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
-    }
-  ]
+ "maj": "2026-12-09T06:40:00Z",
+ "items": [
+  {
+   "date": "2026-12-08",
+   "theme": "entrepreneuriat",
+   "titre": "PME : COFINA et la banque autrichienne OeEB signent une ligne de 7,87 milliards FCFA",
+   "texte": "Signée le 30 nov. 2026 à Vienne, la facilité de 12 M€ vise le « chaînon manquant » des MPME ; au moins 30 % (≈ 2,36 Mds FCFA) pour l'entrepreneuriat féminin.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/08/cote-divoire/economie/cote-divoire-financement-des-pme-un-partenariat-de-787-milliards-fcfa-ouvre-de-nouvelles-perspectives-aux-entrepreneurs-ivoiriens_203471.html"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "agriculture",
+   "titre": "Projet Soja : 4 576 producteurs du Nord accompagnés lors de la campagne 2026",
+   "texte": "Lancé en 2021 (Bafing, Kabadougou), étendu en 2025 au Poro, Tchologo et Bagoué : plus de 300 t de semences améliorées fournies ; soja vendu 250 à 350 FCFA/kg.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/08/cote-divoire/economie/cote-divoire-projet-soja-dans-le-nord-ivoirien-une-nouvelle-culture-change-la-vie-de-milliers-de-producteurs_203472.html"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "politiques",
+   "titre": "Port d'Abidjan : les transitaires demandent l'arbitrage de l'État face aux armateurs",
+   "texte": "Franchise réduite de 16 à 8 jours chez un armateur, frais de nettoyage de conteneur passés de 2 500 à 70 800 FCFA : les transitaires craignent une hausse des prix.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/08/cote-divoire/economie/cote-divoire-port-dabidjan-surestaries-cautions-exorbitantes-blocages-etrangles-par-les-compagnies-maritimes-les-transitaires-reclament-un-arbitrage-de-letat_203480.html"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "agriculture",
+   "titre": "Transformation du cacao : visite de la cheffe de la diplomatie de l'UE à Yopougon",
+   "texte": "Kaja Kallas a visité une chocolaterie à Abidjan le 8 déc. 2026 ; l'UE indique avoir investi plus de 500 M€ (≈ 328 Mds FCFA) dans le cacao ivoirien depuis 2021.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/08/cote-divoire/economie/cote-divoire-la-haute-representante-de-lue-pour-les-affaires-etrangeres-kaja-kallas-simpregne-de-la-transformation-du-cacao-ivoirien_203454.html"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "finance",
+   "titre": "La BRVM lance sa « BRVM Academy » pour diffuser la culture boursière dans l'UEMOA",
+   "texte": "Lancée le 8 déc. 2026 à Abidjan, l'académie vise les 8 pays de l'UEMOA : cours publics sans prérequis, parcours spécialisés sur 2 niveaux et formations sur mesure.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-la-brvm-lance-son-academie-pour-democratiser-la-bourse-et-former-les-professionnels-du-marche-financier-regional/"
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "numerique",
+   "titre": "Intelligence artificielle : le FIRCA et Deloitte s'associent pour l'agriculture",
+   "texte": "Convention signée le 8 déc. 2026 à Abidjan pour un usage responsable de l'IA dans les filières agricoles (productivité, compétitivité, résilience).",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-firca-et-deloitte-signent-une-convention-de-partenariat-pour-lutilisation-responsable-de-lia-dans-lagriculture/"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "politiques",
+   "titre": "Budget 2027 : 18 466 milliards FCFA présentés au Sénat, croissance visée à 6,6 %",
+   "texte": "Présentation du 7 déc. 2026 à Yamoussoukro : enveloppe en hausse de 6,4 %, déficit ramené de 3,8 % à 3,5 % du PIB ; 25,1 % du budget pour l'investissement.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-budget-2027-adama-coulibaly-annonce-aux-senateurs-une-enveloppe-de-18-466-milliards-fcfa-et-mise-sur-66-de-croissance_203430.html"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "politiques",
+   "titre": "Sénat : lois de règlement 2025 et de finances rectificative 2026 adoptées",
+   "texte": "Vote unanime en commission le 7 déc. 2026 : budget 2026 révisé à 17 372,7 Mds FCFA ; 250 Mds mobilisés pour les subventions (carburant, gaz, agriculteurs).",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-senat-adopte-a-lunanimite-les-lois-de-reglement-du-budget-2025-et-de-finances-rectificative-2026/"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "finance",
+   "titre": "BRVM : l'introduction en bourse de Coris Bank CI sursouscrite à 237,64 %",
+   "texte": "Offre ouverte le 30 nov. 2026, close en avance : 149,1 Mds FCFA demandés par 27 641 investisseurs pour une offre de 62,74 Mds FCFA.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-marche-financier-une-offre-publique-de-vente-sursouscrite-a-23764-par-les-investisseurs-communique/"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "agriculture",
+   "titre": "Stocks résiduels de cacao : producteurs et coopératives se concertent le 14 décembre",
+   "texte": "Annonce du 7 déc. 2026 après le rapport du Conseil Café-Cacao sur la campagne 2025-2026 : traçabilité et critères de prise en charge des stocks au menu.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-crise-du-cacao-ce-que-des-producteurs-et-cooperatives-preparent-pour-faire-entendre-leur-voix_203426.html"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "inclusion financière",
+   "titre": "Bagoué : budget 2027 de 10,87 milliards FCFA et 62 AVEC appuyées",
+   "texte": "Session du 4 déc. 2026 à Papara : budget en hausse de 22,56 %, 81,75 % pour l'investissement ; 124 M FCFA remis à 62 associations villageoises d'épargne et de crédit.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/politique/cote-divoire-region-de-la-bagoue-1087-milliards-fcfa-adoptes-pour-2027-124-millions-destines-aux-associations-villageoises_203396.html"
+  },
+  {
+   "date": "2026-12-06",
+   "theme": "agriculture",
+   "titre": "Stocks résiduels de cacao : un collectif réclame plus de 10 milliards FCFA pour les exclus",
+   "texte": "Conférence du 5 déc. 2026 : le collectif demande d'affecter un reliquat de plus de 10 Mds FCFA aux producteurs et coopératives écartés du déchargement 2025-2026.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-un-collectif-reclame-laffectation-de-plus-de-10-milliards-de-fcfa-aux-producteurs-de-cacao-exclus-du-dechargement-des-stocks-residuels/"
+  },
+  {
+   "date": "2026-12-06",
+   "theme": "entrepreneuriat",
+   "titre": "PAES : dix startups ivoiriennes face à douze investisseurs à Casablanca",
+   "texte": "Mission du 30 nov. au 4 déc. 2026 (CDC-CI Capital, AEJ) ; édition 2026 : 157 startups accompagnées sur 359 candidatures et 9 024 jeunes sensibilisés.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-dix-startups-ivoiriennes-en-quete-de-financements-internationaux-aupres-dinvestisseurs-au-maroc/"
+  },
+  {
+   "date": "2026-12-06",
+   "theme": "entrepreneuriat",
+   "titre": "BTP : le GIBTP publie un ouvrage sur 90 ans de contribution au développement",
+   "texte": "Gala du 4 déc. 2026 à Marcory : ouvrage « 1934-2024 » ; son président évoque 114 838,5 Mds FCFA cumulés pour illustrer le poids économique du secteur.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-gibtp-retrace-90-ans-de-contribution-du-secteur-du-btp-au-developpement-national/"
+  },
+  {
+   "date": "2026-12-05",
+   "theme": "agriculture",
+   "titre": "Cacao : les sages de l'ONPPC appellent à l'apaisement sur les stocks résiduels",
+   "texte": "Appel du 3 déc. 2026 à Gagnoa : des producteurs signalent des stocks invendus dégradés et des pertes ; le dialogue avec le Conseil Café-Cacao est prôné.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-gestion-des-stocks-residuels-cacao-le-president-du-conseil-national-des-sages-de-lonppc-appelle-a-lapaisement/"
+  },
+  {
+   "date": "2026-12-05",
+   "theme": "politiques",
+   "titre": "Région de la Mé : budget 2027 de 9,34 milliards FCFA, en hausse de 44,7 %",
+   "texte": "Budget primitif 2027 présenté le 5 déc. 2026 à Akoupé : 82,23 % consacrés à l'investissement, 171 opérations dont 74 nouvelles pour réduire les disparités.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-region-de-la-me-un-budget-2027-de-934-milliards-fcfa-pour-reduire-les-disparites-entre-les-localites/"
+  },
+  {
+   "date": "2026-12-05",
+   "theme": "genre",
+   "titre": "Women's Investment Club : plaidoyer pour financer les entreprises de femmes",
+   "texte": "4e Women's Investment Day, 4 déc. 2026 à Abidjan : le club de 80 membres revendique plus d'un million d'euros d'épargne collective investie.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/aip-le-womens-investment-club-cote-divoire-plaide-pour-un-meilleur-acces-des-femmes-aux-financements/"
+  },
+  {
+   "date": "2026-12-05",
+   "theme": "finance",
+   "titre": "Notation financière : Bouaké confirme sa note « 3B stable »",
+   "texte": "Annonce du 5 déc. 2026 : deuxième confirmation par Bloomfield Investment ; hausse des recettes et baisse des charges de fonctionnement.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/05/cote-divoire/economie/cote-divoire-notation-financiere-bouake-confirme-ses-performances-et-prepare-un-nouveau-cap_203362.html"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "agriculture",
+   "titre": "Économie bleue : la FAO appuie 21 actions prioritaires de la Côte d'Ivoire",
+   "texte": "Annonce du 4 déc. 2026 (projet TCP/IVC/4003) : 21 actions prioritaires ciblant l'aquaculture, les déchets plastiques en milieu aquatique et la qualité de l'eau.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/aip-la-fao-accompagne-la-cote-divoire-dans-la-mise-en-oeuvre-de-21-actions-prioritaires-de-leconomie-bleue/"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "programmes sociaux",
+   "titre": "Odienné : 4 999 producteurs de maïs couverts par la protection sociale (PIPS)",
+   "texte": "Récolte lancée début déc. 2026 sur 700 ha mécanisés : variétés hybrides de plus de 5 t/ha ; les revenus doivent financer les cotisations CMU et retraite des producteurs.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/societe/cote-divoire-agriculture-mecanisee-cmu-retraite-le-pari-audacieux-dadama-kamara-pour-assurer-la-protection-sociale-de-4-999-producteurs-a-odienne_203359.html"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "emploi",
+   "titre": "Denguélé : six lignes industrielles de couture pour des emplois durables",
+   "texte": "Annonce du 3 déc. 2026 à Odienné : une coopérative de 130 membres issus de 13 communes, 108 machines à coudre, financement de l'Agence Emploi Jeunes.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-ronde-du-social-le-ministre-adama-kamara-annonce-six-lignes-industrielles-pour-creer-des-emplois-durables-dans-le-denguele/"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "programmes sociaux",
+   "titre": "IDH 2026 : la Côte d'Ivoire gagne sept places et prend la tête de l'UEMOA",
+   "texte": "Rapport mondial du PNUD (4 déc. 2026) : IDH de 0,590, meilleur niveau depuis 1990 ; 158e rang sur 193 pays, soit sept places gagnées depuis 2020.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "politiques",
+   "titre": "Budget 2025 : la Cour des comptes relève dix insuffisances d'exécution",
+   "texte": "Rapport présenté le 3 déc. 2026 : taux de réalisation de 85,89 % des programmes ministériels ; 62 des 92 recommandations antérieures mises en œuvre.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-la-cour-des-comptes-releve-dix-insuffisances-dans-lexecution-du-budget-de-letat-en-2025/"
+  },
+  {
+   "date": "2026-12-03",
+   "theme": "finance",
+   "titre": "BCEAO : le principal taux directeur maintenu à 3,00 %",
+   "texte": "Dernier Comité de politique monétaire de 2026, le 2 déc. : taux inchangé ; inflation de 1,5 % au 3e trimestre 2026 dans l'Union et croissance attendue autour de 6 %.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
+  },
+  {
+   "date": "2026-12-03",
+   "theme": "finance",
+   "titre": "Microfinance : les députés adoptent une loi de 173 articles pour mieux encadrer le secteur",
+   "texte": "Vote en commission du 2 déc. 2026 : gouvernance et protection des clients renforcées ; taux d'usure de 24 % pour les SFD contre 14 % pour les banques.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-microfinance-les-deputes-adoptent-une-reforme-pour-renforcer-la-reglementation-du-secteur/"
+  }
+ ],
+ "indicateurs": [
+  {
+   "label": "Croissance du PIB (prévision)",
+   "valeur": "6,2 %",
+   "periode": "2026",
+   "source": "Ministère des Finances (via KOACI)",
+   "url": "https://www.koaci.com/article/2026/11/05/cote-divoire/politique/cote-divoire-finances-publiques-adama-coulibaly-defend-le-bilan-2025-et-les-nouvelles-orientations-budgetaires-de-2026_202316.html"
+  },
+  {
+   "label": "Inflation sur un an",
+   "valeur": "1,6 %",
+   "periode": "Septembre 2026",
+   "source": "BCEAO, note de conjoncture d'oct. 2026",
+   "url": "https://www.bceao.int/sites/default/files/2026-11/Note_de_conjoncture_economique_des_pays_de_l-UEMOA_Octobre_2026.pdf"
+  },
+  {
+   "label": "Population (RGPH)",
+   "valeur": "29 389 150 hab.",
+   "periode": "2021",
+   "source": "RGPH 2021 (via Abidjan.net)",
+   "url": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+  },
+  {
+   "label": "Taux d'informalité (ANStat)",
+   "valeur": "82,4 %",
+   "periode": "2025",
+   "source": "ANStat (via KOACI)",
+   "url": "https://www.koaci.com/article/2026/11/11/cote-divoire/culture/cote-divoire-824-dinformalite-le-gouvernement-veut-accelerer-la-formalisation-de-leconomie_202509.html"
+  },
+  {
+   "label": "Taux de pauvreté (estimation)",
+   "valeur": "37,5 %",
+   "periode": "2021",
+   "source": "Primature (via Le360 Afrique)",
+   "url": "https://afrique.le360.ma/societe/la-cote-divoire-vise-un-taux-de-pauvrete-inferieur-a-20-dici-2030_BDDP3NTEB5DOPPJ4OF7BQMBFUI/"
+  },
+  {
+   "label": "Taux de bancarisation strict",
+   "valeur": "37,09 %",
+   "periode": "Fin 2025",
+   "source": "BCEAO",
+   "url": "https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf"
+  },
+  {
+   "label": "Usage services financiers (corrigé)",
+   "valeur": "88,7 %",
+   "periode": "Fin 2025",
+   "source": "BCEAO",
+   "url": "https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf"
+  },
+  {
+   "label": "Récolte de cacao",
+   "valeur": "> 2 millions de t",
+   "periode": "2025-2026",
+   "source": "Exportateurs cités par Reuters",
+   "url": "https://connectionivoirienne.net/2026/11/12/cacao-ivoirien-el-nino-pourrait-faire-chuter-la-production-jusqua-25/"
+  },
+  {
+   "label": "Taux directeur BCEAO",
+   "valeur": "3,00 %",
+   "periode": "Déc. 2026",
+   "source": "BCEAO, CPM du 2 déc. 2026 (via KOACI)",
+   "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
+  },
+  {
+   "label": "Indice de développement humain",
+   "valeur": "0,590 (158e/193)",
+   "periode": "Rapport 2026",
+   "source": "PNUD (via KOACI)",
+   "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
+  }
+ ]
 }

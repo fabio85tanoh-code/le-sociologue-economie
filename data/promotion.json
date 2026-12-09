@@ -1,1334 +1,1405 @@
 {
-  "maj": "2026-12-07",
-  "lien_public": "https://le-sociologue-economie.pages.dev",
-  "principes": [
-    "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
-    "Uniquement des contacts institutionnels publics (secrétariats, départements, laboratoires, réseaux, associations) ; jamais d'adresse personnelle collectée.",
-    "Un seul premier message par institution, une relance au plus après 30 jours, arrêt immédiat en cas de demande.",
-    "Messages courts, utiles et adaptés : un cours, un épisode ou une ressource précise pour le public visé."
-  ],
-  "cibles": [
-    {
-      "nom": "Institut d'Ethno-Sociologie (IES), Université Félix Houphouët-Boigny",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants et enseignants de sociologie",
-      "angle": "Cours libres par niveau et PowerPoint animés",
-      "url_contact": "https://ufhb-ies.org/contacts.php",
-      "statut": "contact introuvable",
-      "date": "2026-11-20",
-      "note": "La page Contacts officielle ne publie que des adresses et numéros personnels d'enseignants ; aucune adresse institutionnelle"
-    },
-    {
-      "nom": "Département de sociologie, Université Alassane Ouattara (Bouaké)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants et enseignants",
-      "angle": "Cours libres et podcast Socio-Éco",
-      "url_contact": "https://univ-ao.edu.ci/contact/",
-      "statut": "brouillon prêt",
-      "email_public": "infoline@uao.edu.ci",
-      "date": "2026-11-20",
-      "note": "Adresse générale de l'université (aucune adresse propre au département ou à l'UFR CMS publiée) ; message adressé à l'attention du Département de sociologie"
-    },
-    {
-      "nom": "Département de sociologie, Université Jean Lorougnon Guédé (Daloa)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants et enseignants",
-      "angle": "Cours débutant « Sociologie et anthropologie économique »",
-      "url_contact": "https://ujlog.edu.ci/ufr-efc/ufr/science-sociales-et-humaines/",
-      "statut": "brouillon prêt",
-      "email_public": "info@ujlg.edu.ci",
-      "date": "2026-11-21",
-      "note": "Adresse générale de l'université publiée sur son site officiel (aucune adresse propre au département) ; message adressé à l'attention du Département de sociologie"
-    },
-    {
-      "nom": "ENSEA Abidjan",
-      "type": "école / institut",
-      "pays": "Côte d'Ivoire",
-      "public": "statisticiens, économistes",
-      "angle": "Observatoire et données ouvertes",
-      "url_contact": "https://ensea.ed.ci/contact/",
-      "statut": "brouillon prêt",
-      "email_public": "ensea@ensea.ed.ci",
-      "date": "2026-11-19"
-    },
-    {
-      "nom": "CIRES / CAPEC (Cellule d'analyse de politiques économiques du CIRES)",
-      "type": "institut de recherche",
-      "pays": "Côte d'Ivoire",
-      "public": "chercheurs",
-      "angle": "Catalogue d'articles en libre accès",
-      "url_contact": "https://www.capec-ci.org/",
-      "statut": "brouillon prêt",
-      "email_public": "assistanat@capec-ci.org",
-      "date": "2026-11-21",
-      "note": "Adresse de l'assistanat publiée en pied de page du site officiel de la CAPEC ; le domaine cires-ci.org n'est pas un site officiel"
-    },
-    {
-      "nom": "Centre Suisse de Recherches Scientifiques en Côte d'Ivoire (CSRS)",
-      "type": "institut de recherche",
-      "pays": "Côte d'Ivoire",
-      "public": "chercheurs",
-      "angle": "Débats scientifiques et podcast",
-      "url_contact": "https://www.csrs.ch/forevus",
-      "statut": "brouillon prêt",
-      "email_public": "secretariat@csrs.ci",
-      "date": "2026-11-19"
-    },
-    {
-      "nom": "CODESRIA",
-      "type": "réseau de recherche",
-      "pays": "Sénégal (panafricain)",
-      "public": "chercheurs en sciences sociales",
-      "angle": "Valorisation de la recherche ivoirienne en sociologie économique",
-      "url_contact": "https://codesria.org/contact-us/",
-      "statut": "brouillon prêt",
-      "email_public": "codesria@codesria.org",
-      "date": "2026-11-19"
-    },
-    {
-      "nom": "APAD (Association pour l'anthropologie du changement social et du développement)",
-      "type": "association scientifique",
-      "pays": "international",
-      "public": "chercheurs",
-      "angle": "Débats scientifiques",
-      "url_contact": "https://apad-association.org/fr/contact/",
-      "statut": "brouillon prêt",
-      "email_public": "contact@apad-association.org",
-      "date": "2026-11-20"
-    },
-    {
-      "nom": "LASDEL (Laboratoire d'études et de recherche sur les dynamiques sociales et le développement local)",
-      "type": "institut de recherche",
-      "pays": "Niger (Bénin, réseau ouest-africain)",
-      "public": "chercheurs et doctorants en socio-anthropologie",
-      "angle": "Catalogue d'articles en libre accès",
-      "url_contact": "https://lasdel.net/",
-      "email_public": "lasdel@lasdel.net",
-      "statut": "brouillon prêt",
-      "date": "2026-11-20"
-    },
-    {
-      "nom": "LARTES-IFAN (Laboratoire de recherche sur les transformations économiques et sociales, IFAN, UCAD)",
-      "type": "institut de recherche",
-      "pays": "Sénégal",
-      "public": "chercheurs et doctorants",
-      "angle": "Rubrique Économie informelle du catalogue Recherche",
-      "url_contact": "https://lartes-ifan.org/fr",
-      "email_public": "infos@lartes-ifan.org",
-      "statut": "brouillon prêt",
-      "date": "2026-11-21"
-    },
-    {
-      "nom": "CRES (Consortium pour la recherche économique et sociale)",
-      "type": "institut de recherche",
-      "pays": "Sénégal",
-      "public": "chercheurs en économie et politiques publiques",
-      "angle": "Rubrique Politiques publiques du catalogue Recherche",
-      "url_contact": "https://cres-sn.org/contact",
-      "email_public": "contact@cres-sn.org",
-      "statut": "brouillon prêt",
-      "date": "2026-11-22",
-      "note": "Adresse vérifiée sur la page Contact officielle ; brouillon préparé le 22/11/2026"
-    },
-    {
-      "nom": "Représentation de l'IRD en Côte d'Ivoire (Institut de recherche pour le développement)",
-      "type": "institut de recherche",
-      "pays": "Côte d'Ivoire",
-      "public": "chercheurs, doctorants et partenaires",
-      "angle": "Rubrique Développement du catalogue Recherche",
-      "url_contact": "https://www.ird.fr/cote-ivoire/presentation",
-      "email_public": "cote-ivoire@ird.fr",
-      "statut": "brouillon prêt",
-      "date": "2026-11-22",
-      "note": "Courriel de la représentation publié sur la page officielle de l'IRD en Côte d'Ivoire"
-    },
-    {
-      "nom": "Département de sociologie, Université Peleforo Gon Coulibaly (Korhogo)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants de licence et de master",
-      "angle": "Formation certifiante gratuite « Comprendre l'informel »",
-      "url_contact": "https://www.univ-pgc.edu.ci/upgc/forms/contact.php",
-      "email_public": "info@upgc.edu.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-11-22",
-      "note": "Adresse générale de l'université (aucune adresse propre au département publiée) ; message à transmettre au Département de sociologie"
-    },
-    {
-      "nom": "CERAP – Université Jésuite d'Abidjan (Centre de recherche et d'action pour la paix)",
-      "type": "université / centre de recherche",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants de master et enseignants",
-      "angle": "Cours avancé « Organisations, pauvreté et conflits »",
-      "url_contact": "https://cerap-inades.org/index.php/nous-contacter-uj",
-      "email_public": "secretariat.universitaire@cerap-inades.org",
-      "statut": "brouillon prêt",
-      "date": "2026-11-23",
-      "note": "Adresse du secrétariat universitaire publiée sur la page « Nous contacter » du site officiel"
-    },
-    {
-      "nom": "Section de sociologie, UFR Lettres et Sciences Humaines, Université Gaston Berger (Saint-Louis)",
-      "type": "université",
-      "pays": "Sénégal",
-      "public": "étudiants de licence et enseignants",
-      "angle": "Cours débutant « Sociologie et anthropologie économique »",
-      "url_contact": "https://www.ugb.sn/fr/contact-0",
-      "email_public": "dcm@ugb.edu.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-11-23",
-      "note": "Adresse générale de l'université (direction de la communication) ; aucune adresse propre à la section publiée. À la relecture : retirer « capital social » de la liste des notions, cette notion n'étant pas traitée dans ce cours"
-    },
-    {
-      "nom": "IFRA-Nigeria (Institut français de recherche en Afrique, Ibadan)",
-      "type": "institut de recherche",
-      "pays": "Nigeria",
-      "public": "chercheurs et doctorants en sciences sociales",
-      "angle": "Catalogue Recherche en libre accès",
-      "url_contact": "https://ifra-nigeria.org/",
-      "email_public": "info@ifra-nigeria.org",
-      "statut": "brouillon prêt",
-      "date": "2026-11-23",
-      "note": "Adresse publiée sur le site officiel de l'institut"
-    },
-    {
-      "nom": "Département de sociologie, Faculté des Sciences de l'Homme et de la Société (FSHS), Université de Lomé",
-      "type": "université",
-      "pays": "Togo",
-      "public": "étudiants de licence et enseignants de sociologie",
-      "angle": "Cours intermédiaire « Sociologie du travail »",
-      "url_contact": "https://univ-lome.tg/faculte-des-sciences-de-lhomme-et-de-la-societe-fshs/",
-      "email_public": "fshs_ul@univ-lome.tg",
-      "statut": "brouillon prêt",
-      "date": "2026-11-24",
-      "note": "Adresse du secrétariat principal de la FSHS publiée sur la page officielle de la faculté (seule l'adresse institutionnelle est utilisée, pas les adresses personnelles des chefs de département) ; message à l'attention du Département de sociologie"
-    },
-    {
-      "nom": "Licence de sociologie, Faculté des Lettres et des Sciences Humaines (FLESH), Université de Kara",
-      "type": "université",
-      "pays": "Togo",
-      "public": "étudiants de licence de sociologie",
-      "angle": "Formation certifiante gratuite « Méthodes d'enquête de terrain »",
-      "url_contact": "https://univkara.tg/contactez-nous/",
-      "email_public": "contact@univkara.tg",
-      "statut": "brouillon prêt",
-      "date": "2026-11-24",
-      "note": "Adresse générale de l'université publiée sur la page Contact officielle (aucune adresse propre à la FLESH publiée) ; message à l'attention de la FLESH"
-    },
-    {
-      "nom": "Département de sociologie, Faculté des Lettres et Sciences Humaines (FLSH), Université Cheikh Anta Diop de Dakar",
-      "type": "université",
-      "pays": "Sénégal",
-      "public": "étudiants de licence et de master, enseignants de sociologie",
-      "angle": "Formation certifiante gratuite « Lire les inégalités »",
-      "url_contact": "https://fad.flsh.ucad.sn/course/index.php?categoryid=59",
-      "email_public": "flsh@ucad.edu.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-11-25",
-      "note": "Adresse générale de la FLSH (plateforme de cours officielle), message adressé à l'attention du Département de sociologie"
-    },
-    {
-      "nom": "Département de sociologie, Faculté des Lettres et Sciences Humaines (FLSH), Université Abdou Moumouni de Niamey",
-      "type": "université",
-      "pays": "Niger",
-      "public": "étudiants et enseignants de sociologie",
-      "angle": "Cours débutant « Sociologie et anthropologie économique »",
-      "url_contact": "https://www.uam.edu.ne/opportunite.php?id=28",
-      "email_public": "flsh@uam.edu.ne",
-      "statut": "brouillon prêt",
-      "date": "2026-11-25",
-      "note": "Adresse de la FLSH publiée par l'université sur un avis du Département de sociologie"
-    },
-    {
-      "nom": "Département de sociologie-anthropologie, FASHS, Université d'Abomey-Calavi",
-      "type": "université",
-      "pays": "Bénin",
-      "public": "étudiants et enseignants",
-      "angle": "Cours libres et catalogue Recherche",
-      "url_contact": "https://uac.bj/",
-      "email_public": null,
-      "statut": "contact introuvable",
-      "date": "2026-11-25",
-      "note": "Aucune adresse institutionnelle trouvée sur le site officiel (seules des adresses personnelles dans des PDF, non retenues)"
-    },
-    {
-      "nom": "Cahiers d'études africaines (revue, Éditions de l'EHESS / IMAF)",
-      "type": "revue",
-      "pays": "France",
-      "public": "chercheurs africanistes, lecteurs et auteurs de la revue",
-      "angle": "Catalogue Recherche en libre accès",
-      "url_contact": "https://editions.ehess.fr/revues/cahiers-detudes-africaines/lequipe/index.html",
-      "email_public": "Cahiers-Afr@ehess.fr",
-      "statut": "brouillon prêt",
-      "date": "2026-11-27",
-      "note": "Adresse « Correspondance Rédaction » publiée sur la page de l'équipe de la revue (Éditions de l'EHESS)"
-    },
-    {
-      "nom": "AISLF (Association internationale des sociologues de langue française)",
-      "type": "réseau scientifique",
-      "pays": "International (siège : Toulouse)",
-      "public": "sociologues francophones membres",
-      "angle": "Espace Débats scientifiques",
-      "url_contact": "https://www.aislf.org/mentions-legales",
-      "email_public": "aislf@aislf.org",
-      "statut": "brouillon prêt",
-      "date": "2026-11-27",
-      "note": "Adresse de contact générale publiée dans les mentions légales du site officiel"
-    },
-    {
-      "nom": "Revue internationale des études du développement (RIED, IEDES, Université Paris 1 Panthéon-Sorbonne)",
-      "type": "revue",
-      "pays": "France",
-      "public": "chercheurs, lecteurs et auteurs en études du développement",
-      "angle": "Rubrique Développement du catalogue Recherche",
-      "url_contact": "https://journals.openedition.org/ried/270",
-      "email_public": "revdev@univ-paris1.fr",
-      "statut": "brouillon prêt",
-      "date": "2026-11-28"
-    },
-    {
-      "nom": "Politique africaine (revue, Association des chercheurs de Politique africaine / CERI)",
-      "type": "revue",
-      "pays": "France",
-      "public": "chercheurs africanistes",
-      "angle": "Catalogue Recherche en libre accès",
-      "url_contact": "https://www.sciencespo.fr/ceri/fr/content/politique-africaine",
-      "email_public": null,
-      "statut": "contact introuvable",
-      "date": "2026-11-28",
-      "note": "Seules des adresses nominatives figurent sur la page officielle : non retenues."
-    },
-    {
-      "nom": "Afrique contemporaine (revue)",
-      "type": "revue",
-      "pays": "France",
-      "public": "chercheurs et lecteurs africanistes",
-      "angle": "Catalogue Recherche en libre accès",
-      "url_contact": "https://afrique-contemporaine.cairn.info/la-revue/",
-      "email_public": null,
-      "statut": "contact introuvable",
-      "date": "2026-11-28",
-      "note": "Aucune adresse sur le site officiel de la revue (adresse visible seulement sur un annuaire tiers)."
-    },
-    {
-      "nom": "École doctorale Espaces, Sociétés et Humanités (ED-ESH), Université Assane Seck de Ziguinchor",
-      "type": "école doctorale",
-      "pays": "Sénégal",
-      "public": "doctorants en sciences sociales et humaines",
-      "angle": "Cours intermédiaire « Éthique de la recherche »",
-      "url_contact": "https://edesh.uasz.sn/contact/",
-      "email_public": "ed-esh@univ-zig.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-11-29"
-    },
-    {
-      "nom": "Akofena (revue scientifique ivoirienne des sciences du langage, lettres et sciences sociales)",
-      "type": "revue",
-      "pays": "Côte d'Ivoire",
-      "public": "auteurs et lecteurs de la revue",
-      "angle": "Catalogue Recherche en libre accès (6 articles d'Akofena référencés)",
-      "url_contact": "https://www.revue-akofena.com/contact/",
-      "email_public": "infos@revue-akofena.com",
-      "statut": "brouillon prêt",
-      "date": "2026-11-29"
-    },
-    {
-      "nom": "CNRST (Centre national de la recherche scientifique et technologique), Burkina Faso",
-      "type": "institut de recherche",
-      "pays": "Burkina Faso",
-      "public": "chercheurs et doctorants, notamment en sciences des sociétés",
-      "angle": "Catalogue Recherche en libre accès (articles sur le Burkina Faso)",
-      "url_contact": "https://cnrst.bf/contact",
-      "email_public": "contact@cnrst.bf",
-      "statut": "brouillon prêt",
-      "date": "2026-11-29"
-    },
-    {
-      "nom": "UFR Sciences humaines (UFR-SH), Université Joseph Ki-Zerbo (Ouagadougou)",
-      "type": "université",
-      "pays": "Burkina Faso",
-      "public": "étudiants de licence et enseignants de sociologie",
-      "angle": "Cours débutant « Construction d'un échantillon quantitatif »",
-      "url_contact": "https://www.ujkz.bf/contact",
-      "email_public": "contact@ujkz.bf",
-      "statut": "brouillon prêt",
-      "date": "2026-11-30",
-      "note": "Adresse générale officielle de l'université (aucune adresse propre à l'UFR-SH publiée) ; message adressé à l'attention des enseignants de sociologie de l'UFR-SH."
-    },
-    {
-      "nom": "Faculté des Lettres, Arts et Sciences Humaines (FLASH), Université de Parakou",
-      "type": "université",
-      "pays": "Bénin",
-      "public": "étudiants de master et enseignants de sociologie et d'anthropologie",
-      "angle": "Cours avancé « Socio-anthropologie du développement »",
-      "url_contact": "https://univ-parakou.bj/contact",
-      "email_public": "contact.up@gouv.bj",
-      "statut": "brouillon prêt",
-      "date": "2026-11-30",
-      "note": "Adresse institutionnelle officielle de l'université (l'adresse Gmail également affichée n'a pas été retenue) ; message à l'attention des enseignants de sociologie et d'anthropologie de la FLASH."
-    },
-    {
-      "nom": "IFAN Cheikh Anta Diop (Institut fondamental d'Afrique noire), Université Cheikh Anta Diop de Dakar",
-      "type": "institut de recherche",
-      "pays": "Sénégal",
-      "public": "chercheurs et doctorants en sciences sociales et humaines",
-      "angle": "Catalogue Recherche en libre accès (254 articles, 15 rubriques)",
-      "url_contact": "https://ifan.ucad.sn/contact/",
-      "email_public": "ifan@ucad.edu.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-12-01",
-      "note": "Adresse indiquée comme « Mail institutionnel » sur la page Contact officielle."
-    },
-    {
-      "nom": "Département de sociologie, Université Général Lansana Conté de Sonfonia (Conakry)",
-      "type": "université",
-      "pays": "Guinée",
-      "public": "étudiants de licence de sociologie et enseignants",
-      "angle": "Cours débutant « Sociologie et anthropologie économique »",
-      "url_contact": "https://uglcs.org/sociologie-responsables/",
-      "email_public": "contact@uglcs.org",
-      "statut": "brouillon prêt",
-      "date": "2026-12-01",
-      "note": "Adresse générale officielle de l'université (les adresses nominatives des responsables n'ont pas été retenues) ; message à transmettre au département de sociologie (licence de sociologie : https://uglcs.org/sociologie/)."
-    },
-    {
-      "nom": "Université Norbert Zongo (Koudougou)",
-      "type": "université",
-      "pays": "Burkina Faso",
-      "public": "enseignants et étudiants en sciences humaines et sociales",
-      "angle": "Formation certifiante gratuite « Méthodes d'enquête de terrain »",
-      "url_contact": "https://site.unz.bf/presentation-de-luniversite/adresse/",
-      "email_public": "info@unz.bf",
-      "statut": "brouillon prêt",
-      "date": "2026-12-01",
-      "note": "Adresse générale officielle de l'université (l'adresse Gmail figurant sur un annuaire tiers n'a pas été retenue) ; message à transmettre aux enseignants et étudiants en sciences humaines et sociales."
-    },
-    {
-      "nom": "Université de Man",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants et enseignants des licences et masters professionnels en tourisme durable et territoires ruraux",
-      "angle": "Cours avancé « Approche socioéconomique du monde rural »",
-      "url_contact": "http://www.univ-man.edu.ci/contacts/contacts.php",
-      "email_public": "info@univ-man.edu.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-02",
-      "note": "L'université (à dominante polytechnique) propose avec l'IDDM une Licence et un Master professionnels « Tourisme durable et territoires ruraux » intégrant des outils sociologiques (page d'accueil du site officiel)."
-    },
-    {
-      "nom": "UFR Sciences économiques et de gestion (UFR/SEG), Université Thomas Sankara (Ouagadougou)",
-      "type": "université",
-      "pays": "Burkina Faso",
-      "public": "étudiants et enseignants en économie et gestion",
-      "angle": "Cours intermédiaire « Théorie du capital humain et social »",
-      "url_contact": "https://www.uts.bf/contact",
-      "email_public": "contact@uts.bf",
-      "statut": "brouillon prêt",
-      "date": "2026-12-02",
-      "note": "Adresse générale de l'université (pas d'adresse propre à l'UFR publiée) ; message adressé à l'UFR/SEG via le contact officiel."
-    },
-    {
-      "nom": "UFR Économie, Management et Ingénierie juridique (ECOMIJ), Université Alioune Diop de Bambey",
-      "type": "université",
-      "pays": "Sénégal",
-      "public": "étudiants de master et enseignants en économie et management",
-      "angle": "Cours avancé « Paradigmes de l'entrepreneuriat et des PME »",
-      "url_contact": "https://www.uadb.edu.sn/ufr-instituts/ufr-economie-management-et-ingenierie-juridique",
-      "email_public": "rectorat@uadb.edu.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-12-02",
-      "note": "Seule adresse publiée sur le site officiel (rectorat) ; message demandant la transmission à l'UFR ECOMIJ."
-    },
-    {
-      "nom": "IPAR (Initiative Prospective Agricole et Rurale), Dakar",
-      "type": "think tank / centre de recherche",
-      "pays": "Sénégal",
-      "public": "chercheurs et analystes des politiques agricoles et rurales",
-      "angle": "Catalogue Recherche, rubrique Agriculture (articles en libre accès)",
-      "url_contact": "https://ipar.sn/",
-      "email_public": "ipar@ipar.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-12-03",
-      "note": "Adresse publiée sur le site officiel de l'IPAR."
-    },
-    {
-      "nom": "Institut des Sciences Humaines (ISH), Bamako",
-      "type": "institut de recherche",
-      "pays": "Mali",
-      "public": "chercheurs et doctorants affiliés en sciences humaines et sociales",
-      "angle": "Cours intermédiaire « Éthique de la recherche »",
-      "url_contact": "https://ish.edu.ml/contact/",
-      "email_public": "secretariat@ish.edu.ml",
-      "statut": "brouillon prêt",
-      "date": "2026-12-03",
-      "note": "Secrétariat publié sur la page Contact officielle ; l'ISH dispose d'un Comité d'éthique et de déontologie."
-    },
-    {
-      "nom": "Université Polytechnique de San Pedro (USP)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants et enseignants des filières Agriculture & Agro-industries",
-      "angle": "Cours avancé « Défis globaux en agroéconomie »",
-      "url_contact": "https://usp.edu.ci/",
-      "email_public": "informations@usp.edu.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-03",
-      "note": "Adresse générale publiée sur le site officiel ; message adressé aux filières Agriculture et Agro-industries."
-    },
-    {
-      "nom": "Université Virtuelle de Côte d'Ivoire (UVCI)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants et enseignants en formation à distance",
-      "angle": "Formations certifiantes gratuites (5 parcours)",
-      "url_contact": "https://uvci.online/portail/Main/index/fr",
-      "email_public": "courrier@uvci.edu.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-04",
-      "note": "Adresse « Coordonnées » publiée sur le portail officiel de l'UVCI."
-    },
-    {
-      "nom": "IDEP (Institut africain de développement économique et de planification, Nations unies / CEA), Dakar",
-      "type": "institut de formation et de recherche",
-      "pays": "Sénégal",
-      "public": "cadres de l'administration en planification du développement, chercheurs",
-      "angle": "Catalogue Recherche, rubrique Politiques publiques (18 articles en libre accès)",
-      "url_contact": "https://knowledge.uneca.org/idep/faq",
-      "email_public": "idep@un.org",
-      "statut": "brouillon prêt",
-      "date": "2026-12-04",
-      "note": "Adresse publiée dans le pied de page « Contact info » du site officiel de l'IDEP (écrite idep[at]un.org)."
-    },
-    {
-      "nom": "Université des Lettres et des Sciences Humaines de Bamako (ULSHB)",
-      "type": "université",
-      "pays": "Mali",
-      "public": "étudiants en sociologie et anthropologie",
-      "angle": "Cours débutant",
-      "url_contact": "https://www.ulshb.edu.ml/",
-      "email_public": null,
-      "statut": "contact introuvable",
-      "date": "2026-12-04",
-      "note": "Site officiel inaccessible (erreur de certificat) ; aucune adresse vérifiable sur une page officielle."
-    },
-    {
-      "nom": "Institut national polytechnique Félix Houphouët-Boigny (INP-HB), Yamoussoukro",
-      "type": "grande école / institut",
-      "pays": "Côte d'Ivoire",
-      "public": "élèves ingénieurs agronomes et étudiants en agroéconomie",
-      "angle": "Cours « Organisation coopérative et OPA »",
-      "url_contact": "https://inphb.edu.ci/",
-      "email_public": "secretariatdg@inphb.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-05",
-      "note": "Adresse du secrétariat de la Direction générale publiée en pied de page du site officiel."
-    },
-    {
-      "nom": "Université Nazi Boni (Bobo-Dioulasso) : Institut du développement rural (IDR) et UFR SH-LAM",
-      "type": "université",
-      "pays": "Burkina Faso",
-      "public": "étudiants en développement rural et en sciences humaines",
-      "angle": "Cours « Approche socioéconomique du monde rural »",
-      "url_contact": "https://www.univ-bobo.gov.bf/",
-      "email_public": "info@univ-bobo.gov.bf",
-      "statut": "brouillon prêt",
-      "date": "2026-12-05",
-      "note": "Adresse générale publiée sur le site officiel de l'université (pas d'adresse propre à l'IDR ou à l'UFR SH-LAM)."
-    },
-    {
-      "nom": "UFR Sciences et Gestion de l'Environnement, Université Nangui Abrogoua (Abidjan)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants en sciences et gestion de l'environnement",
-      "angle": "Cours « Économie de l'environnement »",
-      "url_contact": "https://www.univ-na.ci/contact.html",
-      "email_public": "info@univ-na.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-05",
-      "note": "Adresse générale publiée sur la page Contact du site officiel de l'université."
-    },
-    {
-      "nom": "UFR Sciences économiques et de gestion (UFR SEG), Université Félix Houphouët-Boigny (Abidjan)",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants de licence et enseignants en économie et gestion",
-      "angle": "Cours débutant « Économie du savoir »",
-      "url_contact": "https://www.ufr-seg.ci/",
-      "email_public": "servicecommunication-ufrseg@ufhb.edu.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-06",
-      "note": "Adresse du service communication de l'UFR publiée en pied de page du site officiel."
-    },
-    {
-      "nom": "ENSAE Pierre Ndiaye (École nationale de la statistique et de l'analyse économique), Dakar",
-      "type": "école / institut",
-      "pays": "Sénégal",
-      "public": "élèves statisticiens et économistes, enseignants",
-      "angle": "Cours avancé « Étude de marché »",
-      "url_contact": "https://www.ensae.sn/contact/",
-      "email_public": "scolarite.ensae@ansd.sn",
-      "statut": "brouillon prêt",
-      "date": "2026-12-06",
-      "note": "Adresse de la scolarité affichée dans le bloc Contact du site officiel (le lien mailto du site pointe vers une autre adresse ; l'adresse affichée, reprise dans les brochures officielles de concours, a été retenue)."
-    },
-    {
-      "nom": "École normale supérieure (ENS) d'Abidjan",
-      "type": "école / institut",
-      "pays": "Côte d'Ivoire",
-      "public": "élèves-professeurs et formateurs",
-      "angle": "Glossaire de 29 concepts de sociologie économique",
-      "url_contact": "https://ens-abidjan.ci/",
-      "email_public": "infos@ens-abidjan.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-06",
-      "note": "Adresse générale publiée sur le site officiel de l'ENS."
-    },
-    {
-      "nom": "AFRISTAT (Observatoire économique et statistique d'Afrique subsaharienne), Bamako",
-      "type": "institut / observatoire",
-      "pays": "Mali (organisation régionale)",
-      "public": "statisticiens, économistes et partenaires des instituts nationaux de statistique",
-      "angle": "Rubrique « Informel » du catalogue de recherche (21 articles en libre accès)",
-      "url_contact": "https://www.afristat.org/nous-contacter/",
-      "email_public": "afristat@afristat.org",
-      "statut": "brouillon prêt",
-      "date": "2026-12-07",
-      "note": "Adresse générale publiée sur la page « Nous contacter » du site officiel."
-    },
-    {
-      "nom": "PASRES (Programme d'appui stratégique à la recherche scientifique), Abidjan",
-      "type": "programme de recherche",
-      "pays": "Côte d'Ivoire",
-      "public": "jeunes chercheurs et doctorants boursiers, équipes de recherche financées",
-      "angle": "Catalogue de recherche (311 articles en libre accès, 15 thèmes)",
-      "url_contact": "https://www.csrs.ch/pasres/contact.php",
-      "email_public": "pasres@csrs.ci",
-      "statut": "brouillon prêt",
-      "date": "2026-12-07",
-      "note": "Adresse publiée dans le bloc Contact du site officiel du PASRES (hébergé par le CSRS)."
-    },
-    {
-      "nom": "Université de Bondoukou",
-      "type": "université",
-      "pays": "Côte d'Ivoire",
-      "public": "étudiants en sciences humaines et sociales",
-      "angle": "Cours débutant « Sociologie et anthropologie économique »",
-      "url_contact": "https://ubondoukou.edu.ci/",
-      "email_public": null,
-      "statut": "contact introuvable",
-      "date": "2026-12-07",
-      "note": "Site officiel (ubondoukou.edu.ci) en construction au 2026-12-07 : aucune adresse institutionnelle publiée. À revoir quand le site ouvrira."
-    }
-  ],
-  "publications_reseaux": [
-    {
-      "date": "2026-12-07",
-      "reseau": "Facebook / LinkedIn / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Nouvel épisode du podcast Socio-Éco ! L'orpaillage clandestin dans le nord de la Côte d'Ivoire n'est-il qu'un désordre ? Trois articles en libre accès montrent l'inverse : à Kalamon, Gôgô et Zanikahan, l'accès à la terre, le partage de la production et la gestion des sites obéissent à des règles, en marge des normes officielles (Konan, EchoGéo, 2022). Mais la répression peine à contrôler l'activité (Ouattara et Kambire, 2023) et les dégâts sociaux et environnementaux persistent (Badou et Atse, 2025). Épisode 8, environ 4 minutes, avec transcription et sources, sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/podcast/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #Orpaillage #CôteDIvoire #Podcast"
-    },
-    {
-      "date": "2026-12-07",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi tant de kiosques à café d'Adjamé sont-ils tenus par des immigrés guinéens ? À partir de 27 entretiens semi-directifs menés en 2024 auprès de gérants et de propriétaires, Diarra Krikou (Revue Panafricaine de la Jeunesse, 2025, vol. 4, n° 3) montre que cette présence repose sur des réseaux de parentèle, des stratégies collectives ou individuelles, la transmission du savoir-faire et des représentations sociales qui la légitiment. Un article en libre accès, récemment ajouté à la rubrique Migrations du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur les migrations et l'économie en Côte d'Ivoire : https://le-sociologue-economie.pages.dev/recherche/migrations/ #SociologieÉconomique #Migrations #ÉconomieInformelle #CôteDIvoire"
-    },
-    {
-      "date": "2026-12-06",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi la commerçante d'Adjamé fait-elle crédit à certains clients et pas à d'autres ? C'est la question d'entrée du cours « Sociologie et anthropologie économique » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». De Mauss à Granovetter, en passant par Polanyi et Keith Hart, le cours montre que les échanges, les prix et le crédit sont encastrés dans des relations sociales, puis applique ces outils au don, aux marchés, à l'informel et à la finance mobile en Côte d'Ivoire. Diaporama, courte vidéo, quiz et une question de débat : faut-il formaliser l'économie informelle ou reconnaître ses propres institutions ? Idéal pour démarrer en licence : https://le-sociologue-economie.pages.dev/cours/sociologie-et-anthropologie-economique/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #ÉconomieInformelle #CôteDIvoire #Étudiants"
-    },
-    {
-      "date": "2026-12-06",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "La loi foncière de 1998 a-t-elle ouvert la terre aux femmes rurales ivoiriennes ? Le texte ne fixe aucune condition d'âge ni de sexe pour accéder à la propriété foncière. Pourtant, l'article d'Eric Pete (revue Pensées Genre, Penser Autrement, 2024, vol. 4, n° 1, p. 95-112) constate la persistance d'un faible accès des femmes à la terre, malgré l'espoir suscité par la loi. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur le genre, le foncier et l'économie : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #Foncier #CôteDIvoire #SociologieÉconomique"
-    },
-    {
-      "date": "2026-12-05",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Qui doit payer pour la forêt ivoirienne disparue : le planteur, le chocolatier ou le consommateur ? Le cours « Économie de l'environnement » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les notions d'externalité et de bien commun, compare les solutions de Pigou, de Coase et d'Ostrom, puis les applique à la déforestation liée au cacao, à l'orpaillage et aux politiques de reboisement en Côte d'Ivoire. Diaporama, courte vidéo, quiz et une question de débat : faut-il taxer, payer, interdire ou confier la gestion de la forêt aux communautés locales ? https://le-sociologue-economie.pages.dev/cours/economie-de-l-environnement/ #ÉconomieDeLEnvironnement #SociologieÉconomique #CôteDIvoire"
-    },
-    {
-      "date": "2026-12-05",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Le commerce informel transfrontalier rend-il les femmes plus autonomes ? À partir d'entretiens avec 52 commerçantes de Dakola, à la frontière entre le Burkina Faso et le Ghana, Zalissa Wanga et Bowendsom Claudine Valérie Rouamba/Ouedraogo (revue Pensées Genre, Penser Autrement, 2025) montrent la contribution de ce commerce à l'autonomisation socio-économique des femmes, sans en cacher les contraintes. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres lectures pour vos exposés et mémoires : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #ÉconomieInformelle #AfriqueDeLOuest #SociologieÉconomique"
-    },
-    {
-      "date": "2026-12-04",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Tout le monde ou presque a un compte de monnaie électronique : pourquoi épargne-t-on moins ? C'est le paradoxe exploré par l'épisode 7 de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». En moins de quatre minutes, l'épisode s'appuie sur un chapitre de Dr Fabrice TANOH (2026) consacré à l'intelligence artificielle et à l'inclusion financière numérique en Côte d'Ivoire, et relit avec Weber, Bourdieu et Granovetter les décalages entre accès aux services financiers, usage et accumulation d'épargne. Transcription et sources sur la page de l'épisode : https://le-sociologue-economie.pages.dev/podcast/ep07-finance-numerique/ #SociologieÉconomique #InclusionFinancière #MobileMoney #CôteDIvoire"
-    },
-    {
-      "date": "2026-12-04",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Travail des enfants et travail domestique : deux lectures en libre accès pour vos exposés et mémoires, recensées dans la rubrique Travail du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». « Petites nièces » et « petites bonnes » à Abidjan (Mélanie Jacquemin, Travail, genre et sociétés, 2009) analyse la mise au travail domestique de fillettes dans les ménages abidjanais, entre circulation des enfants dans la parenté et salariat déguisé. Un article de 2026 (Nawan Issouf Ouattara et Issiaka Kone, revue AKIRI) étudie, à partir de questionnaires, d'entretiens et d'observations, le travail des enfants dans le transport par minibus à Daloa. Résumés et liens vers les textes intégraux : https://le-sociologue-economie.pages.dev/recherche/travail/ #SociologieDuTravail #CôteDIvoire #SociologieÉconomique"
-    },
-    {
-      "date": "2026-12-03",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi les femmes du Bounkani sont-elles plus exposées à l'insécurité alimentaire ? Un article en libre accès de Kouamé Abdoulaye Kouakou, Hodan Kady Yeo et Souleymane Zana Ouattara (RASS – Pensées Genre, 2026), recensé dans le catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », s'appuie sur une approche mixte (recherche documentaire, entretiens, questionnaire). Il montre que cette vulnérabilité s'enracine dans l'accès inégal à la terre, le manque de formation agricole, des outils inadaptés et des normes défavorables dans la gestion des revenus et le partage des repas. Résumé en français et texte intégral, avec les autres travaux sur les inégalités : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #Genre #SécuritéAlimentaire #SociologieÉconomique #CôteDIvoire"
-    },
-    {
-      "date": "2026-12-03",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Transformer le cacao sur place ou d'abord nourrir le pays ? C'est la question de débat du cours « Défis globaux en agroéconomie » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». Le cours analyse les filières cacao, anacarde et coton face à la volatilité des prix, aux normes de durabilité (dont le règlement européen sur la déforestation), au changement climatique et à la souveraineté alimentaire, en s'appuyant sur Bates, Sen, Friedmann et McMichael. Diaporama, vidéo et quiz en accès libre, idéal pour les étudiants de master en sociologie, économie ou agronomie : https://le-sociologue-economie.pages.dev/cours/defis-globaux-en-agroeconomie/ Suivez aussi la page Facebook du blog. #Agroéconomie #Cacao #SociologieÉconomique #CôteDIvoire"
-    },
-    {
-      "date": "2026-12-02",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi un planteur de Soubré ou un cotonculteur du Poro ne « maximise »-t-il pas toujours son revenu ? Le cours « Approche socioéconomique du monde rural » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » analyse le monde rural ivoirien comme un espace social où se combinent économie paysanne, économie de plantation, règles foncières et stratégies familiales. Il mobilise Chayanov, Scott, Popkin, Mendras, Ellis et Chauveau, du cacao du Sud-Ouest au coton et à l'anacarde du Nord, et met en débat une question vive : la certification foncière issue de la loi de 1998 sécurise-t-elle les ruraux ou accroît-elle les exclusions ? Diaporama, vidéo et quiz en accès libre, pour étudiants de master, enseignants et chercheurs : https://le-sociologue-economie.pages.dev/cours/approche-socioeconomique-du-monde-rural/ #SociologieRurale #SociologieÉconomique #CôteDIvoire #Foncier"
-    },
-    {
-      "date": "2026-12-02",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "L'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau travaillent-ils dans le même monde ? Le cours « Sociologie du travail » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les grands courants de la discipline, de la division du travail au taylorisme et aux relations humaines, et les met à l'épreuve d'un marché du travail ivoirien massivement informel, où salariat protégé, apprentissage, travail familial et auto-emploi coexistent et se hiérarchisent. Quatre parties : travail et emploi, organisation du travail et rapports de pouvoir, l'informalité au cœur du travail ivoirien, précarité et nouvelles formes d'emploi. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/sociologie-du-travail/ Suivez aussi la page Facebook du blog. #SociologieDuTravail #SociologieÉconomique #CôteDIvoire #Étudiants"
-    },
-    {
-      "date": "2026-12-01",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Qui profite vraiment de la réforme de la filière anacarde de 2013 ? Dans un article de 2026 (European Journal of Development Research), Moussa Kone, Thomas J. Bassett et William A. Munro analysent la « gouvernance distributive » du Conseil du coton et de l'anacarde : fixation d'un prix producteur et promotion de la transformation locale. Ils montrent qu'un biais étatique croissant en faveur des transformateurs nationaux conduit les producteurs à subventionner l'essor de l'industrie de transformation. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Organisations du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/organisations/ #SociologieÉconomique #CôteDIvoire #Anacarde #ChaînesDeValeur"
-    },
-    {
-      "date": "2026-12-01",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Pauvreté monétaire, indice de Gini, IDH : savez-vous lire une statistique d'inégalités ? La formation certifiante gratuite « Lire les inégalités » (niveau intermédiaire, environ 7 heures) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » propose quatre modules : comprendre les indicateurs, la fracture rurale-urbaine, les inégalités de genre, reproduction sociale et réseaux. Un quiz par module, un examen final, et une attestation de suivi en cas de réussite à 80 %. Ouvert aux étudiants, enseignants, journalistes et analystes d'ONG : https://le-sociologue-economie.pages.dev/formations/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Inégalités #Étudiants"
-    },
-    {
-      "date": "2026-11-30",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "En 2024, la Côte d'Ivoire comptait 99,6 millions de comptes de monnaie électronique et 98,8 % des adultes utilisaient des services financiers. Pourtant, le taux d'épargne intérieure brute est passé de 25,5 % du PIB en 2016 à 21,7 % en 2024. Pourquoi l'inclusion financière numérique ne fait-elle pas épargner davantage ? Dans un chapitre de l'ouvrage collectif « Intelligence artificielle et métiers d'avenir » (2026), Dr Fabrice TANOH relit ce paradoxe avec Weber, Bourdieu et Granovetter, met en évidence trois décalages entre accès, usage et accumulation d'épargne, et propose une stratégie nationale de mobilisation de l'épargne augmentée par l'intelligence artificielle. Chapitre disponible sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/publications/ #SociologieÉconomique #CôteDIvoire #InclusionFinancière #IntelligenceArtificielle"
-    },
-    {
-      "date": "2026-11-30",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Comment 13 693 ménages suffisent-ils pour parler des conditions de vie de 29 millions d'Ivoiriens ? Le cours de travaux dirigés « Construction d'un échantillon quantitatif » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » explique pas à pas : population cible et accessible, base de sondage, méthodes probabilistes (aléatoire simple, systématique, stratifiée, en grappes) et non probabilistes (accidentelle, par quotas, intentionnelle, boule de neige), biais et calcul de la taille de l'échantillon, à partir du RGPH 2021 et de l'EHCVM 2021-2022. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/construction-d-un-echantillon-quantitatif/ Suivez aussi la page Facebook du blog. #MéthodesDEnquête #SociologieÉconomique #CôteDIvoire #Étudiants"
-    },
-    {
-      "date": "2026-11-29",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi les politiques de réduction des pesticides peinent-elles à changer les pratiques dans les plantations de cacao ? À partir d'une ethnographie menée dans deux bassins cacaoyers, Nastassia Reyes, Stéphanie Owoadé, Constant Yves Adou Yao et Loreleï Guéry (Cahiers Agricultures, 2026) analysent les décalages entre normes d'usage et pratiques des producteurs, en mobilisant l'anthropologie de l'action publique, la sociologie de l'ignorance et la justice environnementale. L'article est en libre accès dans la rubrique Environnement du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/environnement/ #SociologieÉconomique #CôteDIvoire #Cacao #Environnement"
-    },
-    {
-      "date": "2026-11-29",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Une entreprise qui finance une école tout en polluant un quartier est-elle socialement responsable ? Le cours « Responsabilité sociale des entreprises » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » aborde la RSE sous l'angle de la sociologie économique : de Bowen à l'ISO 26000, théories des parties prenantes et néo-institutionnelles, cas ivoiriens (travail des enfants dans le cacao, déchets toxiques de 2006, mines, sites industriels) et nouvelles obligations de vigilance. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/responsabilite-sociale-des-entreprises/ #SociologieÉconomique #CôteDIvoire #RSE"
-    },
-    {
-      "date": "2026-11-28",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi la certification « cacao biologique » reste-t-elle marginale en Côte d'Ivoire ? Dans un article de 2026 (Cahiers Agricultures), François Ruf, Josué Kiendré et Hadrien Di Roberto s'appuient sur des enquêtes auprès de 245 planteurs de deux coopératives pour expliquer notamment la faible adhésion des planteurs d'origine burkinabè, désormais majoritaires dans la filière. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Agriculture du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/agriculture/ #SociologieÉconomique #CôteDIvoire #Cacao #Agriculture"
-    },
-    {
-      "date": "2026-11-28",
-      "reseau": "Facebook / groupes d'étudiants / X",
-      "statut": "à publier par Fabrice",
-      "texte": "Comment les Abidjanaises se déplacent-elles la nuit ? À partir d'une trentaine d'entretiens, Ayité Mawussi et Vakaramoko Bamba (EchoGéo, 2025) montrent que le recours aux VTC (e-hailing) est une adaptation stratégique à la congestion et à l'insécurité des transports. À lire en libre accès dans la rubrique Numérique du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/numerique/ #SociologieÉconomique #CôteDIvoire #Numérique #Genre"
-    },
-    {
-      "date": "2026-11-27",
-      "reseau": "LinkedIn / WhatsApp / groupes d'étudiants (déjà publié sur la page Facebook le 27/11)",
-      "statut": "à publier par Fabrice",
-      "texte": "Peut-on interroger une vendeuse d'Adjamé sur ses revenus sans lui demander vraiment son accord ? Le nouveau cours « Éthique de la recherche » (niveau intermédiaire) présente les trois principes du Rapport Belmont (respect des personnes, bienfaisance, justice) et leurs traductions sur le terrain : consentement éclairé, confidentialité, protection des populations vulnérables et réduction des risques, avec le cadre ivoirien (comité national d'éthique, loi sur les données personnelles). Diaporama, quiz, courte vidéo et question de débat sur l'observation dissimulée. Indispensable avant une enquête de mémoire ou de thèse, en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/ethique-de-la-recherche/ #SociologieÉconomique #ÉthiqueDeLaRecherche #CôteDIvoire #MéthodesDEnquête"
-    },
-    {
-      "date": "2026-11-27",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "En milieu rural, le diplôme ouvre-t-il les portes du crédit ? Dans un article de 2026 (revue Akofena), Souhena Marie Antoinette Degoua et Kouassi Kra Joseph Adjei mobilisent la théorie des capitaux de Bourdieu pour examiner comment le capital humain influe sur l'accès au crédit dans la sous-préfecture de Divo, à partir d'une enquête auprès de 238 acteurs des métiers ruraux et d'entretiens semi-directifs. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Finance du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/finance/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #InclusionFinancière #MondeRural"
-    },
-    {
-      "date": "2026-11-25",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Comment les commerçants de Bouaké accèdent-ils au crédit quand les banques sont loin ? Dans un article de 2026 (revue Akofena), Sogo Jacques Ble analyse, à partir d'une enquête qualitative auprès de commerçants du marché de Kôkô et du Grand Marché, les marchés urbains comme des espaces d'innovation sociale : confiance, crédit informel, tontines et entraide y pallient l'insuffisance des dispositifs institutionnels. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Marchés du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Bouaké #ÉconomieInformelle"
-    },
-    {
-      "date": "2026-11-25",
-      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-      "statut": "à publier par Fabrice",
-      "texte": "Un diplôme suffit-il pour trouver un emploi à Abidjan, ou faut-il aussi « connaître quelqu'un » ? Le cours « Théorie du capital humain et social » (niveau intermédiaire) confronte le capital humain (Schultz, Becker, Mincer) et le capital social (Bourdieu, Coleman, Putnam, Granovetter), appliqués à l'école, à l'emploi des jeunes et aux inégalités en Côte d'Ivoire. Diaporama, quiz et question de débat inclus, en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/theorie-du-capital-humain-et-social/ #SociologieÉconomique #CôteDIvoire #CapitalSocial #EmploiDesJeunes"
-    },
-    {
-      "date": "2026-11-24",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Que devient une jeune fille déscolarisée qui entre en apprentissage à Abidjan ? Dans un article de 2026 (European Scientific Journal), Safié Roseline N'Da analyse, à partir d'entretiens et de groupes de discussion menés auprès de 150 acteurs de centres de formation informelle d'Abobo et de Yopougon, les obstacles à l'insertion socio-professionnelle de ces apprenties, et se demande si l'apprentissage favorise une insertion durable ou reproduit la vulnérabilité. Résumé et lien vers le texte intégral dans la rubrique Inégalités du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #SociologieÉconomique #CôteDIvoire #Genre #Apprentissage"
-    },
-    {
-      "date": "2026-11-24",
-      "reseau": "Facebook / groupes d'étudiants",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi un pays premier producteur mondial de cacao investit-il si peu dans la recherche ? Le cours « Économie du savoir » (niveau débutant) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : le savoir comme bien non rival, de Machlup et Arrow à Romer, savoirs tacites et endogènes (Polanyi, Hountondji), apprentissages informels, avec diaporama animé, quiz et courte vidéo. https://le-sociologue-economie.pages.dev/cours/economie-du-savoir/ #SociologieÉconomique #CôteDIvoire #ÉconomieDuSavoir"
-    },
-    {
-      "date": "2026-11-23",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "programmé sur Facebook le 2026-11-27",
-      "texte": "Nouvel épisode de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : « Coopératives agricoles : qui détient vraiment le pouvoir ? ». Un membre, une voix : la coopérative promet la démocratie économique. De la définition de l'Alliance coopérative internationale (1995) à l'Acte uniforme OHADA de 2010, avec Olson, Desroche et Ostrom, l'épisode interroge la gouvernance réelle des coopératives de cacao et d'anacarde. Il s'appuie sur le cours « Organisation coopérative et OPA », en accès libre avec diaporama et exercice de diagnostic d'une coopérative : https://le-sociologue-economie.pages.dev/cours/organisation-cooperative-et-opa/ (épisode à écouter sur https://le-sociologue-economie.pages.dev/podcast/ep06-cooperatives/ ) #SocioÉco #Coopératives #SociologieÉconomique #CôteDIvoire"
-    },
-    {
-      "date": "2026-11-23",
-      "reseau": "WhatsApp / groupes d'étudiants",
-      "statut": "programmé sur Facebook le 2026-11-29",
-      "texte": "Qui nourrit Korhogo ? Dans un article de 2026 (African Scientific Journal), Fanta Sylla étudie le Lôgôdougou, marché vivrier mobile porté par des femmes, à partir d'une enquête auprès de 200 commerçantes : circuits de collecte, minibus, tricycles et motos, approvisionnement direct auprès des producteurs pour les trois quarts d'entre elles, parfois par délégation via le mobile money. En libre accès dans la rubrique Marchés du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ #SociologieÉconomique #Marchés #Korhogo #CôteDIvoire"
-    },
-    {
-      "date": "2026-11-22",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi tant de projets de développement réussis sur le papier échouent-ils au village ? Le cours « Socio-anthropologie du développement » (niveau avancé) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : Olivier de Sardan, Long, Hirschman, Ferguson, Escobar et les travaux de l'APAD sur les courtiers, appliqués à des cas ivoiriens (migrations, économie de plantation, certification foncière). Notions d'arène, de courtier et de normes pratiques, et une démarche d'enquête de terrain pour analyser un projet. Pour les étudiants de master, doctorants et praticiens du développement : https://le-sociologue-economie.pages.dev/cours/socio-anthropologie-du-developpement/ #SociologieÉconomique #Développement #CôteDIvoire"
-    },
-    {
-      "date": "2026-11-22",
-      "reseau": "WhatsApp / groupes d'étudiants",
-      "statut": "à publier par Fabrice",
-      "texte": "Sans hypothèque ni garantie bancaire, comment une tontine de vendeuses tient-elle ? L'épisode 3 du podcast Socio-Éco du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » explique la pression sociale, la discipline d'épargne, la protection de l'argent face aux sollicitations et l'arrivée du mobile money, en s'appuyant sur les travaux de Michel Lelart et Jean-Michel Servet. 2 min 22 s, transcription en ligne : https://le-sociologue-economie.pages.dev/podcast/ep03-tontines/ #SocioÉco #Tontines #FinancePopulaire #CôteDIvoire"
-    }
-  ],
-  "brouillons_email": [
-    {
-      "date": "2026-11-29",
-      "cible": "École doctorale Espaces, Sociétés et Humanités (ED-ESH), Université Assane Seck de Ziguinchor",
-      "objet": "Pour les doctorants de l'ED-ESH : un cours libre sur l'éthique de la recherche de terrain"
-    },
-    {
-      "date": "2026-11-29",
-      "cible": "Akofena (revue scientifique ivoirienne des sciences du langage, lettres et sciences sociales)",
-      "objet": "Des articles d'Akofena référencés dans un catalogue en libre accès de sociologie économique"
-    },
-    {
-      "date": "2026-11-29",
-      "cible": "CNRST (Centre national de la recherche scientifique et technologique), Burkina Faso",
-      "objet": "Ressource en libre accès : un catalogue de recherches en sciences sociales sur les économies ouest-africaines"
-    },
-    {
-      "date": "2026-11-28",
-      "cible": "Revue internationale des études du développement (RIED)",
-      "objet": "Ressource en libre accès : articles de sciences sociales sur le développement en Afrique de l'Ouest"
-    },
-    {
-      "date": "2026-11-27",
-      "cible": "Cahiers d'études africaines (EHESS)",
-      "objet": "Ressource en libre accès : 197 articles récents sur les économies ivoirienne et ouest-africaines"
-    },
-    {
-      "date": "2026-11-27",
-      "cible": "AISLF",
-      "objet": "Invitation à l'espace Débats scientifiques en sociologie économique (Côte d'Ivoire, Afrique de l'Ouest)"
-    },
-    {
-      "date": "2026-11-25",
-      "cible": "Département de sociologie, FLSH, Université Cheikh Anta Diop de Dakar",
-      "objet": "À l'attention du Département de sociologie : formation gratuite « Lire les inégalités » pour vos étudiants"
-    },
-    {
-      "date": "2026-11-25",
-      "cible": "Département de sociologie, FLSH, Université Abdou Moumouni de Niamey",
-      "objet": "À l'attention du Département de sociologie : un cours libre de sociologie et anthropologie économique"
-    },
-    {
-      "date": "2026-11-24",
-      "cible": "Département de sociologie, FSHS, Université de Lomé",
-      "objet": "Cours libre de sociologie du travail pour les étudiants du Département de sociologie"
-    },
-    {
-      "date": "2026-11-24",
-      "cible": "FLESH, Université de Kara",
-      "objet": "Formation gratuite en ligne « Méthodes d'enquête de terrain » pour les étudiants en sociologie"
-    },
-    {
-      "date": "2026-11-23",
-      "cible": "CERAP – Université Jésuite d'Abidjan",
-      "objet": "Un cours libre sur les organisations, la pauvreté et les conflits pour les étudiants de l'Université Jésuite"
-    },
-    {
-      "date": "2026-11-23",
-      "cible": "Section de sociologie, Université Gaston Berger",
-      "objet": "À l'attention de la section de sociologie (UFR LSH) : un cours libre de sociologie économique pour vos étudiants"
-    },
-    {
-      "date": "2026-11-23",
-      "cible": "IFRA-Nigeria",
-      "objet": "Ressource en libre accès : un catalogue de recherches en sciences sociales sur les économies ouest-africaines"
-    },
-    {
-      "date": "2026-11-22",
-      "cible": "CRES (Consortium pour la recherche économique et sociale)",
-      "objet": "Ressource en libre accès : articles scientifiques sur les politiques publiques en Afrique de l'Ouest"
-    },
-    {
-      "date": "2026-11-22",
-      "cible": "Représentation de l'IRD en Côte d'Ivoire",
-      "objet": "Ressource en libre accès : recherches en sciences sociales sur le développement en Côte d'Ivoire"
-    },
-    {
-      "date": "2026-11-22",
-      "cible": "Département de sociologie, Université Peleforo Gon Coulibaly",
-      "objet": "À l'attention du Département de sociologie : une formation certifiante gratuite pour les étudiants"
-    },
-    {
-      "date": "2026-11-21",
-      "cible": "Département de sociologie, Université Jean Lorougnon Guédé (Daloa)",
-      "objet": "À l'attention du Département de sociologie : un cours libre de sociologie économique pour vos étudiants"
-    },
-    {
-      "date": "2026-11-21",
-      "cible": "CIRES / CAPEC",
-      "objet": "Ressource en libre accès : catalogue de recherches sur les économies ivoirienne et ouest-africaines"
-    },
-    {
-      "date": "2026-11-21",
-      "cible": "LARTES-IFAN",
-      "objet": "Ressource en libre accès : recherches sur l'économie informelle en Côte d'Ivoire et en Afrique de l'Ouest"
-    },
-    {
-      "date": "2026-11-20",
-      "cible": "Département de sociologie, Université Alassane Ouattara (Bouaké)",
-      "objet": "À l'attention du Département de sociologie : un cours libre de sociologie économique pour vos étudiants"
-    },
-    {
-      "date": "2026-11-20",
-      "cible": "APAD (Association pour l'anthropologie du changement social et du développement)",
-      "objet": "Invitation à l'espace Débats scientifiques du blog « SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH »"
-    },
-    {
-      "date": "2026-11-20",
-      "cible": "LASDEL",
-      "objet": "Ressource en libre accès : catalogue de recherches en sciences sociales sur les économies ouest-africaines"
-    },
-    {
-      "date": "2026-11-19",
-      "cible": "ENSEA Abidjan",
-      "objet": "Observatoire et données ouvertes sur l'économie ivoirienne : une ressource pour vos élèves"
-    },
-    {
-      "date": "2026-11-19",
-      "cible": "Centre Suisse de Recherches Scientifiques en Côte d'Ivoire (CSRS)",
-      "objet": "Invitation à l'espace Débats scientifiques du blog « SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH »"
-    },
-    {
-      "date": "2026-11-19",
-      "cible": "CODESRIA",
-      "objet": "Ressource en libre accès : catalogue de recherches en sociologie économique de la Côte d'Ivoire"
-    },
-    {
-      "date": "2026-11-30",
-      "cible": "UFR Sciences humaines (UFR-SH), Université Joseph Ki-Zerbo (Ouagadougou)",
-      "objet": "À l'attention de l'UFR Sciences humaines : un cours libre sur l'échantillonnage pour vos étudiants en sociologie"
-    },
-    {
-      "date": "2026-11-30",
-      "cible": "Faculté des Lettres, Arts et Sciences Humaines (FLASH), Université de Parakou",
-      "objet": "À l'attention des enseignants de sociologie et d'anthropologie de la FLASH : un cours libre de socio-anthropologie du développement"
-    },
-    {
-      "date": "2026-12-01",
-      "cible": "IFAN Cheikh Anta Diop",
-      "objet": "Ressource en libre accès : 254 articles de sciences sociales sur les économies ouest-africaines"
-    },
-    {
-      "date": "2026-12-01",
-      "cible": "Département de sociologie, Université Général Lansana Conté de Sonfonia (Conakry)",
-      "objet": "À l'attention du département de sociologie : un cours libre de sociologie économique pour vos étudiants de licence"
-    },
-    {
-      "date": "2026-12-01",
-      "cible": "Université Norbert Zongo (Koudougou)",
-      "objet": "Formation en ligne gratuite « Méthodes d'enquête de terrain » pour vos étudiants en sciences humaines et sociales"
-    },
-    {
-      "date": "2026-12-02",
-      "cible": "Université de Man",
-      "objet": "À l'attention des filières Tourisme durable et territoires ruraux : un cours libre sur l'économie du monde rural"
-    },
-    {
-      "date": "2026-12-02",
-      "cible": "UFR Sciences économiques et de gestion (UFR/SEG), Université Thomas Sankara (Ouagadougou)",
-      "objet": "À l'attention de l'UFR Sciences économiques et de gestion : un cours libre sur le capital humain et le capital social"
-    },
-    {
-      "date": "2026-12-02",
-      "cible": "UFR ECOMIJ, Université Alioune Diop de Bambey",
-      "objet": "À l'attention de l'UFR ECOMIJ : un cours libre sur les paradigmes de l'entrepreneuriat et des PME"
-    },
-    {
-      "date": "2026-12-03",
-      "cible": "IPAR, Dakar",
-      "objet": "À l'attention de l'IPAR : une vingtaine d'articles en libre accès sur l'agriculture ouest-africaine"
-    },
-    {
-      "date": "2026-12-03",
-      "cible": "Institut des Sciences Humaines (ISH), Bamako",
-      "objet": "À l'attention de l'Institut des Sciences Humaines : un cours libre sur l'éthique de la recherche de terrain"
-    },
-    {
-      "date": "2026-12-03",
-      "cible": "Université Polytechnique de San Pedro (USP)",
-      "objet": "À l'attention des filières Agriculture et Agro-industries : un cours libre sur les défis globaux de l'agroéconomie"
-    },
-    {
-      "date": "2026-12-04",
-      "cible": "Université Virtuelle de Côte d'Ivoire (UVCI)",
-      "objet": "À l'attention de l'UVCI : cinq formations certifiantes gratuites en sociologie économique"
-    },
-    {
-      "date": "2026-12-04",
-      "cible": "IDEP, Dakar",
-      "objet": "À l'attention de l'IDEP : 18 articles en libre accès sur les politiques publiques en Côte d'Ivoire et en Afrique de l'Ouest"
-    },
-    {
-      "date": "2026-12-05",
-      "cible": "INP-HB, Yamoussoukro",
-      "objet": "À l'attention de l'INP-HB : un cours libre sur les coopératives agricoles et les OPA en Côte d'Ivoire"
-    },
-    {
-      "date": "2026-12-05",
-      "cible": "Université Nazi Boni (IDR et UFR SH-LAM)",
-      "objet": "À l'attention de l'IDR et de l'UFR SH-LAM : un cours libre sur l'approche socioéconomique du monde rural"
-    },
-    {
-      "date": "2026-12-05",
-      "cible": "UFR SGE, Université Nangui Abrogoua",
-      "objet": "À l'attention de l'UFR Sciences et Gestion de l'Environnement : un cours libre d'économie de l'environnement"
-    },
-    {
-      "date": "2026-12-06",
-      "cible": "UFR SEG, Université Félix Houphouët-Boigny",
-      "objet": "À l'attention de l'UFR SEG : un cours libre d'économie du savoir appliqué à la Côte d'Ivoire"
-    },
-    {
-      "date": "2026-12-06",
-      "cible": "ENSAE, Dakar",
-      "objet": "À l'attention de l'ENSAE : un TD libre sur l'étude de marché en contexte d'économie informelle"
-    },
-    {
-      "date": "2026-12-06",
-      "cible": "ENS d'Abidjan",
-      "objet": "À l'attention de l'ENS d'Abidjan : un glossaire libre de 29 concepts de sociologie économique"
-    },
-    {
-      "date": "2026-12-07",
-      "cible": "AFRISTAT, Bamako",
-      "objet": "À l'attention d'AFRISTAT : 21 articles en libre accès sur l'économie informelle en Afrique"
-    },
-    {
-      "date": "2026-12-07",
-      "cible": "PASRES, Abidjan",
-      "objet": "À l'attention du PASRES : un catalogue de 311 articles en libre accès pour les jeunes chercheurs"
-    }
-  ],
-  "indicateurs": {
-    "cibles": 52,
-    "brouillons_prets": 46,
-    "contacts_envoyes": 0,
-    "episodes_podcast": 8
+ "maj": "2026-12-08",
+ "lien_public": "https://le-sociologue-economie.pages.dev",
+ "principes": [
+  "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
+  "Uniquement des contacts institutionnels publics (secrétariats, départements, laboratoires, réseaux, associations) ; jamais d'adresse personnelle collectée.",
+  "Un seul premier message par institution, une relance au plus après 30 jours, arrêt immédiat en cas de demande.",
+  "Messages courts, utiles et adaptés : un cours, un épisode ou une ressource précise pour le public visé."
+ ],
+ "cibles": [
+  {
+   "nom": "Institut d'Ethno-Sociologie (IES), Université Félix Houphouët-Boigny",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants de sociologie",
+   "angle": "Cours libres par niveau et PowerPoint animés",
+   "url_contact": "https://ufhb-ies.org/contacts.php",
+   "statut": "contact introuvable",
+   "date": "2026-11-20",
+   "note": "La page Contacts officielle ne publie que des adresses et numéros personnels d'enseignants ; aucune adresse institutionnelle"
   },
-  "nom_reseaux": "Blog de Sociologie de l'économie - Dr Fabrice TANOH",
-  "comptes_reseaux": {
-    "facebook": "https://www.facebook.com/profile.php?id=61596809823657"
+  {
+   "nom": "Département de sociologie, Université Alassane Ouattara (Bouaké)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants",
+   "angle": "Cours libres et podcast Socio-Éco",
+   "url_contact": "https://univ-ao.edu.ci/contact/",
+   "statut": "brouillon prêt",
+   "email_public": "infoline@uao.edu.ci",
+   "date": "2026-11-20",
+   "note": "Adresse générale de l'université (aucune adresse propre au département ou à l'UFR CMS publiée) ; message adressé à l'attention du Département de sociologie"
   },
-  "facebook": {
-    "publiees": [
-      {
-        "date": "2026-11-23",
-        "cle": "lancement-blog",
-        "sujet": "Publication de lancement de la page (photo)",
-        "post_id": "",
-        "programme_pour": "2026-11-23"
-      },
-      {
-        "date": "2026-11-23",
-        "cle": "formation-p01",
-        "sujet": "Formation « Comprendre l'informel »",
-        "post_id": "",
-        "programme_pour": "2026-11-25T12:00:00Z"
-      },
-      {
-        "date": "2026-11-23",
-        "cle": "podcast-ep06",
-        "sujet": "Podcast épisode 6 : coopératives agricoles",
-        "post_id": "",
-        "programme_pour": "2026-11-27T12:00:00Z"
-      },
-      {
-        "date": "2026-11-23",
-        "cle": "recherche-logodougou-korhogo",
-        "sujet": "Article sur le Lôgôdougou de Korhogo (Fanta Sylla, 2026)",
-        "post_id": "",
-        "programme_pour": "2026-11-29T12:00:00Z"
-      },
-      {
-        "date": "2026-11-24",
-        "cle": "formation-p05-ouvert",
-        "sujet": "Parcours p05 « Méthodes d'enquête de terrain » ouvert",
-        "post_id": "1497944830062628_122099727639560327",
-        "programme_pour": "publié le 2026-11-24T07:53Z"
-      },
-      {
-        "date": "2026-11-24",
-        "cle": "10.19044/esj.2025.v21n19p241",
-        "sujet": "Article : économie informelle à Bouaké (Adou & Fofana, ESJ 2025)",
-        "post_id": "1497944830062628_122099727753560327",
-        "programme_pour": "2026-11-24T12:00:00Z"
-      },
-      {
-        "date": "2026-11-24",
-        "cle": "approche-socioeconomique-du-monde-rural@2026-11-23",
-        "sujet": "Cours enrichi « Approche socioéconomique du monde rural » (population rurale, emploi agricole, Banque mondiale)",
-        "post_id": "photo 122099727801560327",
-        "programme_pour": "2026-11-24T18:00:00Z"
-      },
-      {
-        "date": "2026-11-25",
-        "cle": "deb-2026-11-21-68237c",
-        "sujet": "Débat « Pourquoi l'épargne ivoirienne reste-t-elle si courte ? » (Dr Fabrice TANOH)",
-        "post_id": "1497944830062628_122100654003560327",
-        "programme_pour": "publié le 2026-11-25T07:55Z"
-      },
-      {
-        "date": "2026-11-25",
-        "cle": "paradigmes-de-l-entrepreneuriat-et-des-pme@2026-11-24",
-        "sujet": "Cours enrichi « Paradigmes de l'entrepreneuriat et des PME » (densité de création d'entreprises, crédit au secteur privé, Banque mondiale)",
-        "post_id": "photo 122100654063560327",
-        "programme_pour": "2026-11-25T18:00:00Z"
-      },
-      {
-        "date": "2026-11-25",
-        "cle": "10.34874/prsm.jsic-vol3iss1.7686",
-        "sujet": "Article : réseaux sociaux numériques et entreprises informelles à Korhogo (Koffi, Kouassi & Kouakou, JSIC 2026)",
-        "post_id": "1497944830062628_122100654117560327",
-        "programme_pour": "2026-11-26T12:00:00Z"
-      },
-      {
-        "date": "2026-11-27",
-        "cle": "ethique-de-la-recherche",
-        "sujet": "Nouveau cours « Éthique de la recherche » (niveau intermédiaire ; Rapport Belmont, consentement éclairé, cadre ivoirien)",
-        "post_id": "1497944830062628_122102949471560327",
-        "programme_pour": "publié le 2026-11-27T14:37Z"
-      },
-      {
-        "date": "2026-11-27",
-        "cle": "10.58610/elc.3849605caf46c11d",
-        "sujet": "Article : immigrés guinéens et kiosques à café d'Adjamé (Diarra Krikou, Revue Panafricaine de la Jeunesse 2025)",
-        "post_id": "1497944830062628_122102949573560327",
-        "programme_pour": "2026-11-27T18:00:00Z"
-      },
-      {
-        "date": "2026-11-27",
-        "cle": "etude-de-marche@2026-11-25",
-        "sujet": "Cours enrichi « Étude de marché » (comptes Global Findex 2014-2024 ; Mobile Money, tableau de bord BCEAO 2025)",
-        "post_id": "photo 122102949621560327",
-        "programme_pour": "2026-11-28T12:00:00Z"
-      },
-      {
-        "date": "2026-11-28",
-        "cle": "construction-d-un-echantillon-quantitatif",
-        "sujet": "Nouveau cours « Construction d'un échantillon quantitatif » (niveau débutant ; RGPH 2021, plan de sondage EHCVM 2021-2022)",
-        "post_id": "1497944830062628_122103613467560327",
-        "programme_pour": "publié le 2026-11-28T08:45Z"
-      },
-      {
-        "date": "2026-11-28",
-        "cle": "10.5281/zenodo.17949771",
-        "sujet": "Article : croyances liées à la mort et résistance à l'assurance vie chez les Akan d'Assouba (Kouakou & Koffi, Revue-IRS 2025)",
-        "post_id": "1497944830062628_122103613533560327",
-        "programme_pour": "2026-11-28T18:00:00Z"
-      },
-      {
-        "date": "2026-11-28",
-        "cle": "glossaire-communs",
-        "sujet": "Concept du glossaire « Communs » (Hardin 1968 ; Ostrom 1990 ; forêts sacrées villageoises)",
-        "post_id": "1497944830062628_122103613749560327",
-        "programme_pour": "2026-11-29T18:00:00Z"
-      },
-      {
-        "date": "2026-11-29",
-        "cle": "10.5281/zenodo.17986143",
-        "sujet": "Article : entrepreneuriat féminin et obstacles socio-culturels en Côte d'Ivoire (Soro, Yapi & Bassa, Revue Internationale du Chercheur 2025)",
-        "post_id": "1497944830062628_122104579275560327",
-        "programme_pour": "publié le 2026-11-29T08:42Z"
-      },
-      {
-        "date": "2026-11-29",
-        "cle": "theories-de-l-economie-sociale@2026-11-28",
-        "sujet": "Cours enrichi « Théories de l'économie sociale » (emprunts aux proches et aux tontines, Global Findex 2025 fin22b/fin22c)",
-        "post_id": "photo 122104579353560327",
-        "programme_pour": "2026-11-30T12:00:00Z"
-      },
-      {
-        "date": "2026-11-30",
-        "cle": "10.47814/ijssrr.v8i12.3064",
-        "sujet": "Article : confiance, réciprocité et argent au marché Gouro d'Abidjan (Kra Valérie Koffi, IJSSRR 2025)",
-        "post_id": "1497944830062628_122105507931560327",
-        "programme_pour": "publié le 2026-11-30T08:44Z"
-      },
-      {
-        "date": "2026-11-30",
-        "cle": "10.4314/akiri.v4i3.69",
-        "sujet": "Article : savoirs endogènes et maladies du cacao à Téapleu (Siaky Motihé Kamara, AKIRI 2026)",
-        "post_id": "1497944830062628_122105507991560327",
-        "programme_pour": "2026-11-30T18:00:00Z"
-      },
-      {
-        "date": "2026-12-01",
-        "cle": "podcast-ep07-finance-numerique",
-        "sujet": "Podcast épisode 7 : argent mobile et épargne (chapitre de Dr Fabrice TANOH, 2026)",
-        "post_id": "1497944830062628_122106482019560327",
-        "programme_pour": "publié le 2026-12-01T08:43Z"
-      },
-      {
-        "date": "2026-12-01",
-        "cle": "10.5281/zenodo.20178986",
-        "sujet": "Article : analyse genrée de la commercialisation de l'attiéké à Toumodi (Seri-Yapi & Yao, African Scientific Journal 2026)",
-        "post_id": "1497944830062628_122106482163560327",
-        "programme_pour": "2026-12-01T12:00:00Z"
-      },
-      {
-        "date": "2026-12-01",
-        "cle": "sociologie-du-travail@2026-11-30",
-        "sujet": "Cours enrichi « Sociologie du travail » (emploi par secteur 2000-2025, WDI/OIT)",
-        "post_id": "1497944830062628_122106482577560327",
-        "programme_pour": "2026-12-01T18:00:00Z"
-      },
-      {
-        "date": "2026-12-02",
-        "cle": "10.4314/akiri.v4i3.65",
-        "sujet": "Article : travail des enfants dans le transport par minibus à Daloa (Ouattara & Kone, AKIRI 2026)",
-        "post_id": "1497944830062628_122107469961560327",
-        "programme_pour": "publié le 2026-12-02T08:44Z"
-      },
-      {
-        "date": "2026-12-02",
-        "cle": "defis-globaux-en-agroeconomie@2026-12-01",
-        "sujet": "Cours enrichi « Défis globaux en agroéconomie » (rendements céréaliers 2000-2024, FAO via WDI)",
-        "post_id": "1497944830062628_122107470105560327",
-        "programme_pour": "2026-12-02T12:00:00Z"
-      },
-      {
-        "date": "2026-12-02",
-        "cle": "glossaire-liens-forts-et-liens-faibles",
-        "sujet": "Concept du glossaire « Liens forts et liens faibles » (Granovetter 1973 ; Burt ; Lin)",
-        "post_id": "1497944830062628_122107470351560327",
-        "programme_pour": "2026-12-02T18:00:00Z"
-      },
-      {
-        "date": "2026-12-03",
-        "cle": "10.18535/sshj.v9i09.2026",
-        "sujet": "Article : micro-parcellisation du maraîchage féminin à Korhogo (Adiko, Social Science and Humanities Journal 2025)",
-        "post_id": "1497944830062628_122108585547560327",
-        "programme_pour": "publié le 2026-12-03T08:44Z"
-      },
-      {
-        "date": "2026-12-03",
-        "cle": "socio-anthropologie-du-developpement@2026-12-02",
-        "sujet": "Cours enrichi « Socio-anthropologie du développement » (transferts des migrants, WDI 2000-2023)",
-        "post_id": "1497944830062628_122108585589560327",
-        "programme_pour": "2026-12-03T12:00:00Z"
-      },
-      {
-        "date": "2026-12-03",
-        "cle": "glossaire-habitus",
-        "sujet": "Concept du glossaire « Habitus » (Bourdieu 1972, 1977, 1980)",
-        "post_id": "1497944830062628_122108585661560327",
-        "programme_pour": "2026-12-03T18:00:00Z"
-      },
-      {
-        "date": "2026-12-04",
-        "cle": "10.1038/s41598-026-42681-y",
-        "sujet": "Article : déterminants socioéconomiques et biophysiques des rendements cacaoyers (Yéo, Zon & Tondoh, Scientific Reports 2026)",
-        "post_id": "1497944830062628_122110034979560327",
-        "programme_pour": "publié le 2026-12-04T16:58Z"
-      },
-      {
-        "date": "2026-12-04",
-        "cle": "glossaire-financiarisation",
-        "sujet": "Concept du glossaire « Financiarisation » (Krippner 2005 ; van der Zwan 2014 ; Global Findex 2014-2024)",
-        "post_id": "1497944830062628_122110035027560327",
-        "programme_pour": "2026-12-04T21:00:00Z"
-      },
-      {
-        "date": "2026-12-05",
-        "cle": "organisations-pauvrete-et-conflits@2026-12-04",
-        "sujet": "Cours enrichi « Organisations, pauvreté et conflits » (Gini Côte d'Ivoire/Sénégal EHCVM 2018-2021 ; emploi vulnérable 2001-2025, WDI/OIT)",
-        "post_id": "1497944830062628_122110426809560327",
-        "programme_pour": "publié le 2026-12-05T08:44Z"
-      },
-      {
-        "date": "2026-12-05",
-        "cle": "economie-de-l-environnement@2026-12-04",
-        "sujet": "Cours enrichi « Économie de l'environnement » (émissions de CO2 par habitant 2024, WDI/EDGAR)",
-        "post_id": "1497944830062628_122110426857560327",
-        "programme_pour": "2026-12-05T12:00:00Z"
-      },
-      {
-        "date": "2026-12-05",
-        "cle": "actu-2026-12-03-loi-microfinance",
-        "sujet": "Actualité : loi de 173 articles sur la microfinance adoptée en commission (AIP, 03/12/2026)",
-        "post_id": "1497944830062628_122110426929560327",
-        "programme_pour": "2026-12-05T18:00:00Z"
-      },
-      {
-        "date": "2026-12-06",
-        "cle": "10.4000/16ceq",
-        "sujet": "Article : « René Caillié », identité légale et économie morale de l'âge en Côte d'Ivoire (Cutolo, Archivio antropologico mediterraneo 2026)",
-        "post_id": "1497944830062628_122110967529560327",
-        "programme_pour": "publié le 2026-12-06T08:44Z"
-      },
-      {
-        "date": "2026-12-06",
-        "cle": "equite-vulnerabilite-et-developpement@2026-12-05",
-        "sujet": "Cours enrichi « Équité, vulnérabilité et développement » (dépenses de santé à la charge des ménages 2000-2023, WDI/OMS ; CMU ≈ 25,5 millions d'enrôlés en juin 2026)",
-        "post_id": "1497944830062628_122110967583560327",
-        "programme_pour": "2026-12-06T12:00:00Z"
-      },
-      {
-        "date": "2026-12-06",
-        "cle": "10.64149/edm.v36i3.1317",
-        "sujet": "Article : facteurs de croissance des entreprises formelles ivoiriennes (Traoré & Kouadio, Enterprise Development and Microfinance 2026)",
-        "post_id": "1497944830062628_122110967649560327",
-        "programme_pour": "2026-12-06T18:00:00Z"
-      },
-      {
-        "date": "2026-12-07",
-        "cle": "10.60659/geotrope.2.2025.1",
-        "sujet": "Article : approvisionnement des supermarchés SOCOFRAIS en produits vivriers locaux dans le district d'Abidjan (Kone & Koffi-Didia, GEOTROPE 2025)",
-        "post_id": "1497944830062628_122111613225560327",
-        "programme_pour": "publié le 2026-12-07T08:44Z"
-      },
-      {
-        "date": "2026-12-07",
-        "cle": "economie-du-savoir@2026-12-06",
-        "sujet": "Cours enrichi « Économie du savoir » (alphabétisation des adultes et des 15-24 ans en 2021, WDI/UNESCO-ISU)",
-        "post_id": "photo 122111613309560327",
-        "programme_pour": "2026-12-07T12:00:00Z"
-      },
-      {
-        "date": "2026-12-07",
-        "cle": "10.1051/cagri/2024027",
-        "sujet": "Article : leviers de substitution aux pesticides dans les systèmes cacaopiscicoles intégrés en Côte d'Ivoire (Kouadio et al., Cahiers Agricultures 2024)",
-        "post_id": "1497944830062628_122111613519560327",
-        "programme_pour": "2026-12-07T18:00:00Z"
-      }
-    ],
-    "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."
+  {
+   "nom": "Département de sociologie, Université Jean Lorougnon Guédé (Daloa)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants",
+   "angle": "Cours débutant « Sociologie et anthropologie économique »",
+   "url_contact": "https://ujlog.edu.ci/ufr-efc/ufr/science-sociales-et-humaines/",
+   "statut": "brouillon prêt",
+   "email_public": "info@ujlg.edu.ci",
+   "date": "2026-11-21",
+   "note": "Adresse générale de l'université publiée sur son site officiel (aucune adresse propre au département) ; message adressé à l'attention du Département de sociologie"
+  },
+  {
+   "nom": "ENSEA Abidjan",
+   "type": "école / institut",
+   "pays": "Côte d'Ivoire",
+   "public": "statisticiens, économistes",
+   "angle": "Observatoire et données ouvertes",
+   "url_contact": "https://ensea.ed.ci/contact/",
+   "statut": "brouillon prêt",
+   "email_public": "ensea@ensea.ed.ci",
+   "date": "2026-11-19"
+  },
+  {
+   "nom": "CIRES / CAPEC (Cellule d'analyse de politiques économiques du CIRES)",
+   "type": "institut de recherche",
+   "pays": "Côte d'Ivoire",
+   "public": "chercheurs",
+   "angle": "Catalogue d'articles en libre accès",
+   "url_contact": "https://www.capec-ci.org/",
+   "statut": "brouillon prêt",
+   "email_public": "assistanat@capec-ci.org",
+   "date": "2026-11-21",
+   "note": "Adresse de l'assistanat publiée en pied de page du site officiel de la CAPEC ; le domaine cires-ci.org n'est pas un site officiel"
+  },
+  {
+   "nom": "Centre Suisse de Recherches Scientifiques en Côte d'Ivoire (CSRS)",
+   "type": "institut de recherche",
+   "pays": "Côte d'Ivoire",
+   "public": "chercheurs",
+   "angle": "Débats scientifiques et podcast",
+   "url_contact": "https://www.csrs.ch/forevus",
+   "statut": "brouillon prêt",
+   "email_public": "secretariat@csrs.ci",
+   "date": "2026-11-19"
+  },
+  {
+   "nom": "CODESRIA",
+   "type": "réseau de recherche",
+   "pays": "Sénégal (panafricain)",
+   "public": "chercheurs en sciences sociales",
+   "angle": "Valorisation de la recherche ivoirienne en sociologie économique",
+   "url_contact": "https://codesria.org/contact-us/",
+   "statut": "brouillon prêt",
+   "email_public": "codesria@codesria.org",
+   "date": "2026-11-19"
+  },
+  {
+   "nom": "APAD (Association pour l'anthropologie du changement social et du développement)",
+   "type": "association scientifique",
+   "pays": "international",
+   "public": "chercheurs",
+   "angle": "Débats scientifiques",
+   "url_contact": "https://apad-association.org/fr/contact/",
+   "statut": "brouillon prêt",
+   "email_public": "contact@apad-association.org",
+   "date": "2026-11-20"
+  },
+  {
+   "nom": "LASDEL (Laboratoire d'études et de recherche sur les dynamiques sociales et le développement local)",
+   "type": "institut de recherche",
+   "pays": "Niger (Bénin, réseau ouest-africain)",
+   "public": "chercheurs et doctorants en socio-anthropologie",
+   "angle": "Catalogue d'articles en libre accès",
+   "url_contact": "https://lasdel.net/",
+   "email_public": "lasdel@lasdel.net",
+   "statut": "brouillon prêt",
+   "date": "2026-11-20"
+  },
+  {
+   "nom": "LARTES-IFAN (Laboratoire de recherche sur les transformations économiques et sociales, IFAN, UCAD)",
+   "type": "institut de recherche",
+   "pays": "Sénégal",
+   "public": "chercheurs et doctorants",
+   "angle": "Rubrique Économie informelle du catalogue Recherche",
+   "url_contact": "https://lartes-ifan.org/fr",
+   "email_public": "infos@lartes-ifan.org",
+   "statut": "brouillon prêt",
+   "date": "2026-11-21"
+  },
+  {
+   "nom": "CRES (Consortium pour la recherche économique et sociale)",
+   "type": "institut de recherche",
+   "pays": "Sénégal",
+   "public": "chercheurs en économie et politiques publiques",
+   "angle": "Rubrique Politiques publiques du catalogue Recherche",
+   "url_contact": "https://cres-sn.org/contact",
+   "email_public": "contact@cres-sn.org",
+   "statut": "brouillon prêt",
+   "date": "2026-11-22",
+   "note": "Adresse vérifiée sur la page Contact officielle ; brouillon préparé le 22/11/2026"
+  },
+  {
+   "nom": "Représentation de l'IRD en Côte d'Ivoire (Institut de recherche pour le développement)",
+   "type": "institut de recherche",
+   "pays": "Côte d'Ivoire",
+   "public": "chercheurs, doctorants et partenaires",
+   "angle": "Rubrique Développement du catalogue Recherche",
+   "url_contact": "https://www.ird.fr/cote-ivoire/presentation",
+   "email_public": "cote-ivoire@ird.fr",
+   "statut": "brouillon prêt",
+   "date": "2026-11-22",
+   "note": "Courriel de la représentation publié sur la page officielle de l'IRD en Côte d'Ivoire"
+  },
+  {
+   "nom": "Département de sociologie, Université Peleforo Gon Coulibaly (Korhogo)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants de licence et de master",
+   "angle": "Formation certifiante gratuite « Comprendre l'informel »",
+   "url_contact": "https://www.univ-pgc.edu.ci/upgc/forms/contact.php",
+   "email_public": "info@upgc.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-11-22",
+   "note": "Adresse générale de l'université (aucune adresse propre au département publiée) ; message à transmettre au Département de sociologie"
+  },
+  {
+   "nom": "CERAP – Université Jésuite d'Abidjan (Centre de recherche et d'action pour la paix)",
+   "type": "université / centre de recherche",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants de master et enseignants",
+   "angle": "Cours avancé « Organisations, pauvreté et conflits »",
+   "url_contact": "https://cerap-inades.org/index.php/nous-contacter-uj",
+   "email_public": "secretariat.universitaire@cerap-inades.org",
+   "statut": "brouillon prêt",
+   "date": "2026-11-23",
+   "note": "Adresse du secrétariat universitaire publiée sur la page « Nous contacter » du site officiel"
+  },
+  {
+   "nom": "Section de sociologie, UFR Lettres et Sciences Humaines, Université Gaston Berger (Saint-Louis)",
+   "type": "université",
+   "pays": "Sénégal",
+   "public": "étudiants de licence et enseignants",
+   "angle": "Cours débutant « Sociologie et anthropologie économique »",
+   "url_contact": "https://www.ugb.sn/fr/contact-0",
+   "email_public": "dcm@ugb.edu.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-11-23",
+   "note": "Adresse générale de l'université (direction de la communication) ; aucune adresse propre à la section publiée. À la relecture : retirer « capital social » de la liste des notions, cette notion n'étant pas traitée dans ce cours"
+  },
+  {
+   "nom": "IFRA-Nigeria (Institut français de recherche en Afrique, Ibadan)",
+   "type": "institut de recherche",
+   "pays": "Nigeria",
+   "public": "chercheurs et doctorants en sciences sociales",
+   "angle": "Catalogue Recherche en libre accès",
+   "url_contact": "https://ifra-nigeria.org/",
+   "email_public": "info@ifra-nigeria.org",
+   "statut": "brouillon prêt",
+   "date": "2026-11-23",
+   "note": "Adresse publiée sur le site officiel de l'institut"
+  },
+  {
+   "nom": "Département de sociologie, Faculté des Sciences de l'Homme et de la Société (FSHS), Université de Lomé",
+   "type": "université",
+   "pays": "Togo",
+   "public": "étudiants de licence et enseignants de sociologie",
+   "angle": "Cours intermédiaire « Sociologie du travail »",
+   "url_contact": "https://univ-lome.tg/faculte-des-sciences-de-lhomme-et-de-la-societe-fshs/",
+   "email_public": "fshs_ul@univ-lome.tg",
+   "statut": "brouillon prêt",
+   "date": "2026-11-24",
+   "note": "Adresse du secrétariat principal de la FSHS publiée sur la page officielle de la faculté (seule l'adresse institutionnelle est utilisée, pas les adresses personnelles des chefs de département) ; message à l'attention du Département de sociologie"
+  },
+  {
+   "nom": "Licence de sociologie, Faculté des Lettres et des Sciences Humaines (FLESH), Université de Kara",
+   "type": "université",
+   "pays": "Togo",
+   "public": "étudiants de licence de sociologie",
+   "angle": "Formation certifiante gratuite « Méthodes d'enquête de terrain »",
+   "url_contact": "https://univkara.tg/contactez-nous/",
+   "email_public": "contact@univkara.tg",
+   "statut": "brouillon prêt",
+   "date": "2026-11-24",
+   "note": "Adresse générale de l'université publiée sur la page Contact officielle (aucune adresse propre à la FLESH publiée) ; message à l'attention de la FLESH"
+  },
+  {
+   "nom": "Département de sociologie, Faculté des Lettres et Sciences Humaines (FLSH), Université Cheikh Anta Diop de Dakar",
+   "type": "université",
+   "pays": "Sénégal",
+   "public": "étudiants de licence et de master, enseignants de sociologie",
+   "angle": "Formation certifiante gratuite « Lire les inégalités »",
+   "url_contact": "https://fad.flsh.ucad.sn/course/index.php?categoryid=59",
+   "email_public": "flsh@ucad.edu.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-11-25",
+   "note": "Adresse générale de la FLSH (plateforme de cours officielle), message adressé à l'attention du Département de sociologie"
+  },
+  {
+   "nom": "Département de sociologie, Faculté des Lettres et Sciences Humaines (FLSH), Université Abdou Moumouni de Niamey",
+   "type": "université",
+   "pays": "Niger",
+   "public": "étudiants et enseignants de sociologie",
+   "angle": "Cours débutant « Sociologie et anthropologie économique »",
+   "url_contact": "https://www.uam.edu.ne/opportunite.php?id=28",
+   "email_public": "flsh@uam.edu.ne",
+   "statut": "brouillon prêt",
+   "date": "2026-11-25",
+   "note": "Adresse de la FLSH publiée par l'université sur un avis du Département de sociologie"
+  },
+  {
+   "nom": "Département de sociologie-anthropologie, FASHS, Université d'Abomey-Calavi",
+   "type": "université",
+   "pays": "Bénin",
+   "public": "étudiants et enseignants",
+   "angle": "Cours libres et catalogue Recherche",
+   "url_contact": "https://uac.bj/",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-11-25",
+   "note": "Aucune adresse institutionnelle trouvée sur le site officiel (seules des adresses personnelles dans des PDF, non retenues)"
+  },
+  {
+   "nom": "Cahiers d'études africaines (revue, Éditions de l'EHESS / IMAF)",
+   "type": "revue",
+   "pays": "France",
+   "public": "chercheurs africanistes, lecteurs et auteurs de la revue",
+   "angle": "Catalogue Recherche en libre accès",
+   "url_contact": "https://editions.ehess.fr/revues/cahiers-detudes-africaines/lequipe/index.html",
+   "email_public": "Cahiers-Afr@ehess.fr",
+   "statut": "brouillon prêt",
+   "date": "2026-11-27",
+   "note": "Adresse « Correspondance Rédaction » publiée sur la page de l'équipe de la revue (Éditions de l'EHESS)"
+  },
+  {
+   "nom": "AISLF (Association internationale des sociologues de langue française)",
+   "type": "réseau scientifique",
+   "pays": "International (siège : Toulouse)",
+   "public": "sociologues francophones membres",
+   "angle": "Espace Débats scientifiques",
+   "url_contact": "https://www.aislf.org/mentions-legales",
+   "email_public": "aislf@aislf.org",
+   "statut": "brouillon prêt",
+   "date": "2026-11-27",
+   "note": "Adresse de contact générale publiée dans les mentions légales du site officiel"
+  },
+  {
+   "nom": "Revue internationale des études du développement (RIED, IEDES, Université Paris 1 Panthéon-Sorbonne)",
+   "type": "revue",
+   "pays": "France",
+   "public": "chercheurs, lecteurs et auteurs en études du développement",
+   "angle": "Rubrique Développement du catalogue Recherche",
+   "url_contact": "https://journals.openedition.org/ried/270",
+   "email_public": "revdev@univ-paris1.fr",
+   "statut": "brouillon prêt",
+   "date": "2026-11-28"
+  },
+  {
+   "nom": "Politique africaine (revue, Association des chercheurs de Politique africaine / CERI)",
+   "type": "revue",
+   "pays": "France",
+   "public": "chercheurs africanistes",
+   "angle": "Catalogue Recherche en libre accès",
+   "url_contact": "https://www.sciencespo.fr/ceri/fr/content/politique-africaine",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-11-28",
+   "note": "Seules des adresses nominatives figurent sur la page officielle : non retenues."
+  },
+  {
+   "nom": "Afrique contemporaine (revue)",
+   "type": "revue",
+   "pays": "France",
+   "public": "chercheurs et lecteurs africanistes",
+   "angle": "Catalogue Recherche en libre accès",
+   "url_contact": "https://afrique-contemporaine.cairn.info/la-revue/",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-11-28",
+   "note": "Aucune adresse sur le site officiel de la revue (adresse visible seulement sur un annuaire tiers)."
+  },
+  {
+   "nom": "École doctorale Espaces, Sociétés et Humanités (ED-ESH), Université Assane Seck de Ziguinchor",
+   "type": "école doctorale",
+   "pays": "Sénégal",
+   "public": "doctorants en sciences sociales et humaines",
+   "angle": "Cours intermédiaire « Éthique de la recherche »",
+   "url_contact": "https://edesh.uasz.sn/contact/",
+   "email_public": "ed-esh@univ-zig.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-11-29"
+  },
+  {
+   "nom": "Akofena (revue scientifique ivoirienne des sciences du langage, lettres et sciences sociales)",
+   "type": "revue",
+   "pays": "Côte d'Ivoire",
+   "public": "auteurs et lecteurs de la revue",
+   "angle": "Catalogue Recherche en libre accès (6 articles d'Akofena référencés)",
+   "url_contact": "https://www.revue-akofena.com/contact/",
+   "email_public": "infos@revue-akofena.com",
+   "statut": "brouillon prêt",
+   "date": "2026-11-29"
+  },
+  {
+   "nom": "CNRST (Centre national de la recherche scientifique et technologique), Burkina Faso",
+   "type": "institut de recherche",
+   "pays": "Burkina Faso",
+   "public": "chercheurs et doctorants, notamment en sciences des sociétés",
+   "angle": "Catalogue Recherche en libre accès (articles sur le Burkina Faso)",
+   "url_contact": "https://cnrst.bf/contact",
+   "email_public": "contact@cnrst.bf",
+   "statut": "brouillon prêt",
+   "date": "2026-11-29"
+  },
+  {
+   "nom": "UFR Sciences humaines (UFR-SH), Université Joseph Ki-Zerbo (Ouagadougou)",
+   "type": "université",
+   "pays": "Burkina Faso",
+   "public": "étudiants de licence et enseignants de sociologie",
+   "angle": "Cours débutant « Construction d'un échantillon quantitatif »",
+   "url_contact": "https://www.ujkz.bf/contact",
+   "email_public": "contact@ujkz.bf",
+   "statut": "brouillon prêt",
+   "date": "2026-11-30",
+   "note": "Adresse générale officielle de l'université (aucune adresse propre à l'UFR-SH publiée) ; message adressé à l'attention des enseignants de sociologie de l'UFR-SH."
+  },
+  {
+   "nom": "Faculté des Lettres, Arts et Sciences Humaines (FLASH), Université de Parakou",
+   "type": "université",
+   "pays": "Bénin",
+   "public": "étudiants de master et enseignants de sociologie et d'anthropologie",
+   "angle": "Cours avancé « Socio-anthropologie du développement »",
+   "url_contact": "https://univ-parakou.bj/contact",
+   "email_public": "contact.up@gouv.bj",
+   "statut": "brouillon prêt",
+   "date": "2026-11-30",
+   "note": "Adresse institutionnelle officielle de l'université (l'adresse Gmail également affichée n'a pas été retenue) ; message à l'attention des enseignants de sociologie et d'anthropologie de la FLASH."
+  },
+  {
+   "nom": "IFAN Cheikh Anta Diop (Institut fondamental d'Afrique noire), Université Cheikh Anta Diop de Dakar",
+   "type": "institut de recherche",
+   "pays": "Sénégal",
+   "public": "chercheurs et doctorants en sciences sociales et humaines",
+   "angle": "Catalogue Recherche en libre accès (254 articles, 15 rubriques)",
+   "url_contact": "https://ifan.ucad.sn/contact/",
+   "email_public": "ifan@ucad.edu.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-01",
+   "note": "Adresse indiquée comme « Mail institutionnel » sur la page Contact officielle."
+  },
+  {
+   "nom": "Département de sociologie, Université Général Lansana Conté de Sonfonia (Conakry)",
+   "type": "université",
+   "pays": "Guinée",
+   "public": "étudiants de licence de sociologie et enseignants",
+   "angle": "Cours débutant « Sociologie et anthropologie économique »",
+   "url_contact": "https://uglcs.org/sociologie-responsables/",
+   "email_public": "contact@uglcs.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-01",
+   "note": "Adresse générale officielle de l'université (les adresses nominatives des responsables n'ont pas été retenues) ; message à transmettre au département de sociologie (licence de sociologie : https://uglcs.org/sociologie/)."
+  },
+  {
+   "nom": "Université Norbert Zongo (Koudougou)",
+   "type": "université",
+   "pays": "Burkina Faso",
+   "public": "enseignants et étudiants en sciences humaines et sociales",
+   "angle": "Formation certifiante gratuite « Méthodes d'enquête de terrain »",
+   "url_contact": "https://site.unz.bf/presentation-de-luniversite/adresse/",
+   "email_public": "info@unz.bf",
+   "statut": "brouillon prêt",
+   "date": "2026-12-01",
+   "note": "Adresse générale officielle de l'université (l'adresse Gmail figurant sur un annuaire tiers n'a pas été retenue) ; message à transmettre aux enseignants et étudiants en sciences humaines et sociales."
+  },
+  {
+   "nom": "Université de Man",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants des licences et masters professionnels en tourisme durable et territoires ruraux",
+   "angle": "Cours avancé « Approche socioéconomique du monde rural »",
+   "url_contact": "http://www.univ-man.edu.ci/contacts/contacts.php",
+   "email_public": "info@univ-man.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-02",
+   "note": "L'université (à dominante polytechnique) propose avec l'IDDM une Licence et un Master professionnels « Tourisme durable et territoires ruraux » intégrant des outils sociologiques (page d'accueil du site officiel)."
+  },
+  {
+   "nom": "UFR Sciences économiques et de gestion (UFR/SEG), Université Thomas Sankara (Ouagadougou)",
+   "type": "université",
+   "pays": "Burkina Faso",
+   "public": "étudiants et enseignants en économie et gestion",
+   "angle": "Cours intermédiaire « Théorie du capital humain et social »",
+   "url_contact": "https://www.uts.bf/contact",
+   "email_public": "contact@uts.bf",
+   "statut": "brouillon prêt",
+   "date": "2026-12-02",
+   "note": "Adresse générale de l'université (pas d'adresse propre à l'UFR publiée) ; message adressé à l'UFR/SEG via le contact officiel."
+  },
+  {
+   "nom": "UFR Économie, Management et Ingénierie juridique (ECOMIJ), Université Alioune Diop de Bambey",
+   "type": "université",
+   "pays": "Sénégal",
+   "public": "étudiants de master et enseignants en économie et management",
+   "angle": "Cours avancé « Paradigmes de l'entrepreneuriat et des PME »",
+   "url_contact": "https://www.uadb.edu.sn/ufr-instituts/ufr-economie-management-et-ingenierie-juridique",
+   "email_public": "rectorat@uadb.edu.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-02",
+   "note": "Seule adresse publiée sur le site officiel (rectorat) ; message demandant la transmission à l'UFR ECOMIJ."
+  },
+  {
+   "nom": "IPAR (Initiative Prospective Agricole et Rurale), Dakar",
+   "type": "think tank / centre de recherche",
+   "pays": "Sénégal",
+   "public": "chercheurs et analystes des politiques agricoles et rurales",
+   "angle": "Catalogue Recherche, rubrique Agriculture (articles en libre accès)",
+   "url_contact": "https://ipar.sn/",
+   "email_public": "ipar@ipar.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-03",
+   "note": "Adresse publiée sur le site officiel de l'IPAR."
+  },
+  {
+   "nom": "Institut des Sciences Humaines (ISH), Bamako",
+   "type": "institut de recherche",
+   "pays": "Mali",
+   "public": "chercheurs et doctorants affiliés en sciences humaines et sociales",
+   "angle": "Cours intermédiaire « Éthique de la recherche »",
+   "url_contact": "https://ish.edu.ml/contact/",
+   "email_public": "secretariat@ish.edu.ml",
+   "statut": "brouillon prêt",
+   "date": "2026-12-03",
+   "note": "Secrétariat publié sur la page Contact officielle ; l'ISH dispose d'un Comité d'éthique et de déontologie."
+  },
+  {
+   "nom": "Université Polytechnique de San Pedro (USP)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants des filières Agriculture & Agro-industries",
+   "angle": "Cours avancé « Défis globaux en agroéconomie »",
+   "url_contact": "https://usp.edu.ci/",
+   "email_public": "informations@usp.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-03",
+   "note": "Adresse générale publiée sur le site officiel ; message adressé aux filières Agriculture et Agro-industries."
+  },
+  {
+   "nom": "Université Virtuelle de Côte d'Ivoire (UVCI)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants en formation à distance",
+   "angle": "Formations certifiantes gratuites (5 parcours)",
+   "url_contact": "https://uvci.online/portail/Main/index/fr",
+   "email_public": "courrier@uvci.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-04",
+   "note": "Adresse « Coordonnées » publiée sur le portail officiel de l'UVCI."
+  },
+  {
+   "nom": "IDEP (Institut africain de développement économique et de planification, Nations unies / CEA), Dakar",
+   "type": "institut de formation et de recherche",
+   "pays": "Sénégal",
+   "public": "cadres de l'administration en planification du développement, chercheurs",
+   "angle": "Catalogue Recherche, rubrique Politiques publiques (18 articles en libre accès)",
+   "url_contact": "https://knowledge.uneca.org/idep/faq",
+   "email_public": "idep@un.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-04",
+   "note": "Adresse publiée dans le pied de page « Contact info » du site officiel de l'IDEP (écrite idep[at]un.org)."
+  },
+  {
+   "nom": "Université des Lettres et des Sciences Humaines de Bamako (ULSHB)",
+   "type": "université",
+   "pays": "Mali",
+   "public": "étudiants en sociologie et anthropologie",
+   "angle": "Cours débutant",
+   "url_contact": "https://www.ulshb.edu.ml/",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-12-04",
+   "note": "Site officiel inaccessible (erreur de certificat) ; aucune adresse vérifiable sur une page officielle."
+  },
+  {
+   "nom": "Institut national polytechnique Félix Houphouët-Boigny (INP-HB), Yamoussoukro",
+   "type": "grande école / institut",
+   "pays": "Côte d'Ivoire",
+   "public": "élèves ingénieurs agronomes et étudiants en agroéconomie",
+   "angle": "Cours « Organisation coopérative et OPA »",
+   "url_contact": "https://inphb.edu.ci/",
+   "email_public": "secretariatdg@inphb.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-05",
+   "note": "Adresse du secrétariat de la Direction générale publiée en pied de page du site officiel."
+  },
+  {
+   "nom": "Université Nazi Boni (Bobo-Dioulasso) : Institut du développement rural (IDR) et UFR SH-LAM",
+   "type": "université",
+   "pays": "Burkina Faso",
+   "public": "étudiants en développement rural et en sciences humaines",
+   "angle": "Cours « Approche socioéconomique du monde rural »",
+   "url_contact": "https://www.univ-bobo.gov.bf/",
+   "email_public": "info@univ-bobo.gov.bf",
+   "statut": "brouillon prêt",
+   "date": "2026-12-05",
+   "note": "Adresse générale publiée sur le site officiel de l'université (pas d'adresse propre à l'IDR ou à l'UFR SH-LAM)."
+  },
+  {
+   "nom": "UFR Sciences et Gestion de l'Environnement, Université Nangui Abrogoua (Abidjan)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants en sciences et gestion de l'environnement",
+   "angle": "Cours « Économie de l'environnement »",
+   "url_contact": "https://www.univ-na.ci/contact.html",
+   "email_public": "info@univ-na.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-05",
+   "note": "Adresse générale publiée sur la page Contact du site officiel de l'université."
+  },
+  {
+   "nom": "UFR Sciences économiques et de gestion (UFR SEG), Université Félix Houphouët-Boigny (Abidjan)",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants de licence et enseignants en économie et gestion",
+   "angle": "Cours débutant « Économie du savoir »",
+   "url_contact": "https://www.ufr-seg.ci/",
+   "email_public": "servicecommunication-ufrseg@ufhb.edu.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-06",
+   "note": "Adresse du service communication de l'UFR publiée en pied de page du site officiel."
+  },
+  {
+   "nom": "ENSAE Pierre Ndiaye (École nationale de la statistique et de l'analyse économique), Dakar",
+   "type": "école / institut",
+   "pays": "Sénégal",
+   "public": "élèves statisticiens et économistes, enseignants",
+   "angle": "Cours avancé « Étude de marché »",
+   "url_contact": "https://www.ensae.sn/contact/",
+   "email_public": "scolarite.ensae@ansd.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-06",
+   "note": "Adresse de la scolarité affichée dans le bloc Contact du site officiel (le lien mailto du site pointe vers une autre adresse ; l'adresse affichée, reprise dans les brochures officielles de concours, a été retenue)."
+  },
+  {
+   "nom": "École normale supérieure (ENS) d'Abidjan",
+   "type": "école / institut",
+   "pays": "Côte d'Ivoire",
+   "public": "élèves-professeurs et formateurs",
+   "angle": "Glossaire de 29 concepts de sociologie économique",
+   "url_contact": "https://ens-abidjan.ci/",
+   "email_public": "infos@ens-abidjan.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-06",
+   "note": "Adresse générale publiée sur le site officiel de l'ENS."
+  },
+  {
+   "nom": "AFRISTAT (Observatoire économique et statistique d'Afrique subsaharienne), Bamako",
+   "type": "institut / observatoire",
+   "pays": "Mali (organisation régionale)",
+   "public": "statisticiens, économistes et partenaires des instituts nationaux de statistique",
+   "angle": "Rubrique « Informel » du catalogue de recherche (21 articles en libre accès)",
+   "url_contact": "https://www.afristat.org/nous-contacter/",
+   "email_public": "afristat@afristat.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-07",
+   "note": "Adresse générale publiée sur la page « Nous contacter » du site officiel."
+  },
+  {
+   "nom": "PASRES (Programme d'appui stratégique à la recherche scientifique), Abidjan",
+   "type": "programme de recherche",
+   "pays": "Côte d'Ivoire",
+   "public": "jeunes chercheurs et doctorants boursiers, équipes de recherche financées",
+   "angle": "Catalogue de recherche (311 articles en libre accès, 15 thèmes)",
+   "url_contact": "https://www.csrs.ch/pasres/contact.php",
+   "email_public": "pasres@csrs.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-07",
+   "note": "Adresse publiée dans le bloc Contact du site officiel du PASRES (hébergé par le CSRS)."
+  },
+  {
+   "nom": "Université de Bondoukou",
+   "type": "université",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants en sciences humaines et sociales",
+   "angle": "Cours débutant « Sociologie et anthropologie économique »",
+   "url_contact": "https://ubondoukou.edu.ci/",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-12-07",
+   "note": "Site officiel (ubondoukou.edu.ci) en construction au 2026-12-07 : aucune adresse institutionnelle publiée. À revoir quand le site ouvrira."
+  },
+  {
+   "nom": "Université Senghor (Alexandrie), université internationale de langue française au service du développement africain",
+   "type": "université",
+   "pays": "Égypte (réseau francophone africain)",
+   "public": "auditeurs de master en développement, enseignants",
+   "angle": "Cours avancé « Socio-anthropologie du développement »",
+   "url_contact": "https://usenghor-francophonie.org/en/siege",
+   "email_public": "info@usenghor.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-08"
+  },
+  {
+   "nom": "CAMES (Conseil africain et malgache pour l'enseignement supérieur), Ouagadougou",
+   "type": "organisation régionale d'enseignement supérieur",
+   "pays": "Burkina Faso (19 États membres)",
+   "public": "enseignants-chercheurs et doctorants des institutions membres",
+   "angle": "Catalogue Recherche de 324 articles en libre accès",
+   "url_contact": "https://www.lecames.org/wp-content/uploads/2026/07/Brochure_CAMES_V12.pdf",
+   "email_public": "cames@lecames.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-08",
+   "note": "Adresse générique imprimée au dos de la brochure officielle 2026 du CAMES."
+  },
+  {
+   "nom": "AUF, Direction régionale Afrique de l'Ouest (Dakar)",
+   "type": "réseau universitaire",
+   "pays": "Sénégal (Afrique de l'Ouest)",
+   "public": "étudiants et jeunes chercheurs des établissements membres",
+   "angle": "Formations certifiantes gratuites",
+   "url_contact": "https://www.auf.org/wp-content/uploads/2023/03/2024_AUF_PlaqAfrique_French_web.pdf",
+   "email_public": "afrique-ouest@auf.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-08",
+   "note": "Adresse régionale figurant dans le tableau « Contacts AUF » de la plaquette Afrique 2024."
   }
+ ],
+ "publications_reseaux": [
+  {
+   "date": "2026-12-08",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "La certification du cacao augmente-t-elle vraiment le revenu des planteurs ivoiriens ? À partir d'une enquête auprès de 150 cacaoculteurs de Bonon, Soubré et Biankouma, Yaya Ouattara et N'Golo Konaté (International Journal of Economics and Finance, 2026, vol. 18, n° 10) comparent producteurs certifiés et non certifiés par appariement sur score de propension. Résultat : un revenu brut supérieur de 77,9 % et un revenu net supérieur de 112,7 % chez les certifiés. L'étude montre aussi que l'alphabétisation, les dépenses en intrants et les actifs du ménage favorisent l'entrée dans ces programmes : qui en profite d'abord ? Un article en libre accès, recensé dans le catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » (thème Agriculture), à lire et à discuter en séminaire.\n\n👉 https://le-sociologue-economie.pages.dev/recherche/agriculture/\n\nSuivez aussi la page Facebook du blog : https://www.facebook.com/profile.php?id=61596809823657\n\n#SociologieÉconomique #CôteDIvoire #Cacao #LibreAccès"
+  },
+  {
+   "date": "2026-12-08",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Mémoire en préparation ? Comment construire une question de recherche, enquêter sur l'argent et le crédit sans brusquer les enquêtés, lire une statistique et restituer ses résultats ? La formation en ligne « Méthodes d'enquête de terrain » du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » est libre et gratuite : 4 modules d'environ 2 heures chacun (8 heures au total), un quiz par module et un examen final. Avec 80 % de bonnes réponses, vous obtenez le badge « Enquêteur de terrain » et une attestation de suivi et de réussite vérifiable en ligne (ce n'est ni un diplôme ni des crédits universitaires). Pour les étudiants de licence, master et doctorat, les chargés d'études et les ONG.\n\n👉 https://le-sociologue-economie.pages.dev/formations/\n\n#SociologieÉconomique #CôteDIvoire #MéthodesDEnquête #Étudiants"
+  },
+  {
+   "date": "2026-12-07",
+   "reseau": "Facebook / LinkedIn / WhatsApp",
+   "statut": "publié sur Facebook le 2026-12-08",
+   "texte": "Nouvel épisode du podcast Socio-Éco ! L'orpaillage clandestin dans le nord de la Côte d'Ivoire n'est-il qu'un désordre ? Trois articles en libre accès montrent l'inverse : à Kalamon, Gôgô et Zanikahan, l'accès à la terre, le partage de la production et la gestion des sites obéissent à des règles, en marge des normes officielles (Konan, EchoGéo, 2022). Mais la répression peine à contrôler l'activité (Ouattara et Kambire, 2023) et les dégâts sociaux et environnementaux persistent (Badou et Atse, 2025). Épisode 8, environ 4 minutes, avec transcription et sources, sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/podcast/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #Orpaillage #CôteDIvoire #Podcast"
+  },
+  {
+   "date": "2026-12-07",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi tant de kiosques à café d'Adjamé sont-ils tenus par des immigrés guinéens ? À partir de 27 entretiens semi-directifs menés en 2024 auprès de gérants et de propriétaires, Diarra Krikou (Revue Panafricaine de la Jeunesse, 2025, vol. 4, n° 3) montre que cette présence repose sur des réseaux de parentèle, des stratégies collectives ou individuelles, la transmission du savoir-faire et des représentations sociales qui la légitiment. Un article en libre accès, récemment ajouté à la rubrique Migrations du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur les migrations et l'économie en Côte d'Ivoire : https://le-sociologue-economie.pages.dev/recherche/migrations/ #SociologieÉconomique #Migrations #ÉconomieInformelle #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-06",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi la commerçante d'Adjamé fait-elle crédit à certains clients et pas à d'autres ? C'est la question d'entrée du cours « Sociologie et anthropologie économique » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». De Mauss à Granovetter, en passant par Polanyi et Keith Hart, le cours montre que les échanges, les prix et le crédit sont encastrés dans des relations sociales, puis applique ces outils au don, aux marchés, à l'informel et à la finance mobile en Côte d'Ivoire. Diaporama, courte vidéo, quiz et une question de débat : faut-il formaliser l'économie informelle ou reconnaître ses propres institutions ? Idéal pour démarrer en licence : https://le-sociologue-economie.pages.dev/cours/sociologie-et-anthropologie-economique/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #ÉconomieInformelle #CôteDIvoire #Étudiants"
+  },
+  {
+   "date": "2026-12-06",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "La loi foncière de 1998 a-t-elle ouvert la terre aux femmes rurales ivoiriennes ? Le texte ne fixe aucune condition d'âge ni de sexe pour accéder à la propriété foncière. Pourtant, l'article d'Eric Pete (revue Pensées Genre, Penser Autrement, 2024, vol. 4, n° 1, p. 95-112) constate la persistance d'un faible accès des femmes à la terre, malgré l'espoir suscité par la loi. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur le genre, le foncier et l'économie : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #Foncier #CôteDIvoire #SociologieÉconomique"
+  },
+  {
+   "date": "2026-12-05",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Qui doit payer pour la forêt ivoirienne disparue : le planteur, le chocolatier ou le consommateur ? Le cours « Économie de l'environnement » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les notions d'externalité et de bien commun, compare les solutions de Pigou, de Coase et d'Ostrom, puis les applique à la déforestation liée au cacao, à l'orpaillage et aux politiques de reboisement en Côte d'Ivoire. Diaporama, courte vidéo, quiz et une question de débat : faut-il taxer, payer, interdire ou confier la gestion de la forêt aux communautés locales ? https://le-sociologue-economie.pages.dev/cours/economie-de-l-environnement/ #ÉconomieDeLEnvironnement #SociologieÉconomique #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-05",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Le commerce informel transfrontalier rend-il les femmes plus autonomes ? À partir d'entretiens avec 52 commerçantes de Dakola, à la frontière entre le Burkina Faso et le Ghana, Zalissa Wanga et Bowendsom Claudine Valérie Rouamba/Ouedraogo (revue Pensées Genre, Penser Autrement, 2025) montrent la contribution de ce commerce à l'autonomisation socio-économique des femmes, sans en cacher les contraintes. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres lectures pour vos exposés et mémoires : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #ÉconomieInformelle #AfriqueDeLOuest #SociologieÉconomique"
+  },
+  {
+   "date": "2026-12-04",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Tout le monde ou presque a un compte de monnaie électronique : pourquoi épargne-t-on moins ? C'est le paradoxe exploré par l'épisode 7 de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». En moins de quatre minutes, l'épisode s'appuie sur un chapitre de Dr Fabrice TANOH (2026) consacré à l'intelligence artificielle et à l'inclusion financière numérique en Côte d'Ivoire, et relit avec Weber, Bourdieu et Granovetter les décalages entre accès aux services financiers, usage et accumulation d'épargne. Transcription et sources sur la page de l'épisode : https://le-sociologue-economie.pages.dev/podcast/ep07-finance-numerique/ #SociologieÉconomique #InclusionFinancière #MobileMoney #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-04",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Travail des enfants et travail domestique : deux lectures en libre accès pour vos exposés et mémoires, recensées dans la rubrique Travail du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». « Petites nièces » et « petites bonnes » à Abidjan (Mélanie Jacquemin, Travail, genre et sociétés, 2009) analyse la mise au travail domestique de fillettes dans les ménages abidjanais, entre circulation des enfants dans la parenté et salariat déguisé. Un article de 2026 (Nawan Issouf Ouattara et Issiaka Kone, revue AKIRI) étudie, à partir de questionnaires, d'entretiens et d'observations, le travail des enfants dans le transport par minibus à Daloa. Résumés et liens vers les textes intégraux : https://le-sociologue-economie.pages.dev/recherche/travail/ #SociologieDuTravail #CôteDIvoire #SociologieÉconomique"
+  },
+  {
+   "date": "2026-12-03",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi les femmes du Bounkani sont-elles plus exposées à l'insécurité alimentaire ? Un article en libre accès de Kouamé Abdoulaye Kouakou, Hodan Kady Yeo et Souleymane Zana Ouattara (RASS – Pensées Genre, 2026), recensé dans le catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », s'appuie sur une approche mixte (recherche documentaire, entretiens, questionnaire). Il montre que cette vulnérabilité s'enracine dans l'accès inégal à la terre, le manque de formation agricole, des outils inadaptés et des normes défavorables dans la gestion des revenus et le partage des repas. Résumé en français et texte intégral, avec les autres travaux sur les inégalités : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #Genre #SécuritéAlimentaire #SociologieÉconomique #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-03",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Transformer le cacao sur place ou d'abord nourrir le pays ? C'est la question de débat du cours « Défis globaux en agroéconomie » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». Le cours analyse les filières cacao, anacarde et coton face à la volatilité des prix, aux normes de durabilité (dont le règlement européen sur la déforestation), au changement climatique et à la souveraineté alimentaire, en s'appuyant sur Bates, Sen, Friedmann et McMichael. Diaporama, vidéo et quiz en accès libre, idéal pour les étudiants de master en sociologie, économie ou agronomie : https://le-sociologue-economie.pages.dev/cours/defis-globaux-en-agroeconomie/ Suivez aussi la page Facebook du blog. #Agroéconomie #Cacao #SociologieÉconomique #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-02",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi un planteur de Soubré ou un cotonculteur du Poro ne « maximise »-t-il pas toujours son revenu ? Le cours « Approche socioéconomique du monde rural » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » analyse le monde rural ivoirien comme un espace social où se combinent économie paysanne, économie de plantation, règles foncières et stratégies familiales. Il mobilise Chayanov, Scott, Popkin, Mendras, Ellis et Chauveau, du cacao du Sud-Ouest au coton et à l'anacarde du Nord, et met en débat une question vive : la certification foncière issue de la loi de 1998 sécurise-t-elle les ruraux ou accroît-elle les exclusions ? Diaporama, vidéo et quiz en accès libre, pour étudiants de master, enseignants et chercheurs : https://le-sociologue-economie.pages.dev/cours/approche-socioeconomique-du-monde-rural/ #SociologieRurale #SociologieÉconomique #CôteDIvoire #Foncier"
+  },
+  {
+   "date": "2026-12-02",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "L'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau travaillent-ils dans le même monde ? Le cours « Sociologie du travail » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les grands courants de la discipline, de la division du travail au taylorisme et aux relations humaines, et les met à l'épreuve d'un marché du travail ivoirien massivement informel, où salariat protégé, apprentissage, travail familial et auto-emploi coexistent et se hiérarchisent. Quatre parties : travail et emploi, organisation du travail et rapports de pouvoir, l'informalité au cœur du travail ivoirien, précarité et nouvelles formes d'emploi. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/sociologie-du-travail/ Suivez aussi la page Facebook du blog. #SociologieDuTravail #SociologieÉconomique #CôteDIvoire #Étudiants"
+  },
+  {
+   "date": "2026-12-01",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Qui profite vraiment de la réforme de la filière anacarde de 2013 ? Dans un article de 2026 (European Journal of Development Research), Moussa Kone, Thomas J. Bassett et William A. Munro analysent la « gouvernance distributive » du Conseil du coton et de l'anacarde : fixation d'un prix producteur et promotion de la transformation locale. Ils montrent qu'un biais étatique croissant en faveur des transformateurs nationaux conduit les producteurs à subventionner l'essor de l'industrie de transformation. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Organisations du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/organisations/ #SociologieÉconomique #CôteDIvoire #Anacarde #ChaînesDeValeur"
+  },
+  {
+   "date": "2026-12-01",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Pauvreté monétaire, indice de Gini, IDH : savez-vous lire une statistique d'inégalités ? La formation certifiante gratuite « Lire les inégalités » (niveau intermédiaire, environ 7 heures) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » propose quatre modules : comprendre les indicateurs, la fracture rurale-urbaine, les inégalités de genre, reproduction sociale et réseaux. Un quiz par module, un examen final, et une attestation de suivi en cas de réussite à 80 %. Ouvert aux étudiants, enseignants, journalistes et analystes d'ONG : https://le-sociologue-economie.pages.dev/formations/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Inégalités #Étudiants"
+  },
+  {
+   "date": "2026-11-30",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "En 2024, la Côte d'Ivoire comptait 99,6 millions de comptes de monnaie électronique et 98,8 % des adultes utilisaient des services financiers. Pourtant, le taux d'épargne intérieure brute est passé de 25,5 % du PIB en 2016 à 21,7 % en 2024. Pourquoi l'inclusion financière numérique ne fait-elle pas épargner davantage ? Dans un chapitre de l'ouvrage collectif « Intelligence artificielle et métiers d'avenir » (2026), Dr Fabrice TANOH relit ce paradoxe avec Weber, Bourdieu et Granovetter, met en évidence trois décalages entre accès, usage et accumulation d'épargne, et propose une stratégie nationale de mobilisation de l'épargne augmentée par l'intelligence artificielle. Chapitre disponible sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/publications/ #SociologieÉconomique #CôteDIvoire #InclusionFinancière #IntelligenceArtificielle"
+  },
+  {
+   "date": "2026-11-30",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Comment 13 693 ménages suffisent-ils pour parler des conditions de vie de 29 millions d'Ivoiriens ? Le cours de travaux dirigés « Construction d'un échantillon quantitatif » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » explique pas à pas : population cible et accessible, base de sondage, méthodes probabilistes (aléatoire simple, systématique, stratifiée, en grappes) et non probabilistes (accidentelle, par quotas, intentionnelle, boule de neige), biais et calcul de la taille de l'échantillon, à partir du RGPH 2021 et de l'EHCVM 2021-2022. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/construction-d-un-echantillon-quantitatif/ Suivez aussi la page Facebook du blog. #MéthodesDEnquête #SociologieÉconomique #CôteDIvoire #Étudiants"
+  },
+  {
+   "date": "2026-11-29",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi les politiques de réduction des pesticides peinent-elles à changer les pratiques dans les plantations de cacao ? À partir d'une ethnographie menée dans deux bassins cacaoyers, Nastassia Reyes, Stéphanie Owoadé, Constant Yves Adou Yao et Loreleï Guéry (Cahiers Agricultures, 2026) analysent les décalages entre normes d'usage et pratiques des producteurs, en mobilisant l'anthropologie de l'action publique, la sociologie de l'ignorance et la justice environnementale. L'article est en libre accès dans la rubrique Environnement du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/environnement/ #SociologieÉconomique #CôteDIvoire #Cacao #Environnement"
+  },
+  {
+   "date": "2026-11-29",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Une entreprise qui finance une école tout en polluant un quartier est-elle socialement responsable ? Le cours « Responsabilité sociale des entreprises » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » aborde la RSE sous l'angle de la sociologie économique : de Bowen à l'ISO 26000, théories des parties prenantes et néo-institutionnelles, cas ivoiriens (travail des enfants dans le cacao, déchets toxiques de 2006, mines, sites industriels) et nouvelles obligations de vigilance. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/responsabilite-sociale-des-entreprises/ #SociologieÉconomique #CôteDIvoire #RSE"
+  },
+  {
+   "date": "2026-11-28",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi la certification « cacao biologique » reste-t-elle marginale en Côte d'Ivoire ? Dans un article de 2026 (Cahiers Agricultures), François Ruf, Josué Kiendré et Hadrien Di Roberto s'appuient sur des enquêtes auprès de 245 planteurs de deux coopératives pour expliquer notamment la faible adhésion des planteurs d'origine burkinabè, désormais majoritaires dans la filière. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Agriculture du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/agriculture/ #SociologieÉconomique #CôteDIvoire #Cacao #Agriculture"
+  },
+  {
+   "date": "2026-11-28",
+   "reseau": "Facebook / groupes d'étudiants / X",
+   "statut": "à publier par Fabrice",
+   "texte": "Comment les Abidjanaises se déplacent-elles la nuit ? À partir d'une trentaine d'entretiens, Ayité Mawussi et Vakaramoko Bamba (EchoGéo, 2025) montrent que le recours aux VTC (e-hailing) est une adaptation stratégique à la congestion et à l'insécurité des transports. À lire en libre accès dans la rubrique Numérique du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/numerique/ #SociologieÉconomique #CôteDIvoire #Numérique #Genre"
+  },
+  {
+   "date": "2026-11-27",
+   "reseau": "LinkedIn / WhatsApp / groupes d'étudiants (déjà publié sur la page Facebook le 27/11)",
+   "statut": "à publier par Fabrice",
+   "texte": "Peut-on interroger une vendeuse d'Adjamé sur ses revenus sans lui demander vraiment son accord ? Le nouveau cours « Éthique de la recherche » (niveau intermédiaire) présente les trois principes du Rapport Belmont (respect des personnes, bienfaisance, justice) et leurs traductions sur le terrain : consentement éclairé, confidentialité, protection des populations vulnérables et réduction des risques, avec le cadre ivoirien (comité national d'éthique, loi sur les données personnelles). Diaporama, quiz, courte vidéo et question de débat sur l'observation dissimulée. Indispensable avant une enquête de mémoire ou de thèse, en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/ethique-de-la-recherche/ #SociologieÉconomique #ÉthiqueDeLaRecherche #CôteDIvoire #MéthodesDEnquête"
+  },
+  {
+   "date": "2026-11-27",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "En milieu rural, le diplôme ouvre-t-il les portes du crédit ? Dans un article de 2026 (revue Akofena), Souhena Marie Antoinette Degoua et Kouassi Kra Joseph Adjei mobilisent la théorie des capitaux de Bourdieu pour examiner comment le capital humain influe sur l'accès au crédit dans la sous-préfecture de Divo, à partir d'une enquête auprès de 238 acteurs des métiers ruraux et d'entretiens semi-directifs. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Finance du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/finance/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #InclusionFinancière #MondeRural"
+  },
+  {
+   "date": "2026-11-25",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Comment les commerçants de Bouaké accèdent-ils au crédit quand les banques sont loin ? Dans un article de 2026 (revue Akofena), Sogo Jacques Ble analyse, à partir d'une enquête qualitative auprès de commerçants du marché de Kôkô et du Grand Marché, les marchés urbains comme des espaces d'innovation sociale : confiance, crédit informel, tontines et entraide y pallient l'insuffisance des dispositifs institutionnels. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Marchés du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Bouaké #ÉconomieInformelle"
+  },
+  {
+   "date": "2026-11-25",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Un diplôme suffit-il pour trouver un emploi à Abidjan, ou faut-il aussi « connaître quelqu'un » ? Le cours « Théorie du capital humain et social » (niveau intermédiaire) confronte le capital humain (Schultz, Becker, Mincer) et le capital social (Bourdieu, Coleman, Putnam, Granovetter), appliqués à l'école, à l'emploi des jeunes et aux inégalités en Côte d'Ivoire. Diaporama, quiz et question de débat inclus, en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/theorie-du-capital-humain-et-social/ #SociologieÉconomique #CôteDIvoire #CapitalSocial #EmploiDesJeunes"
+  },
+  {
+   "date": "2026-11-24",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Que devient une jeune fille déscolarisée qui entre en apprentissage à Abidjan ? Dans un article de 2026 (European Scientific Journal), Safié Roseline N'Da analyse, à partir d'entretiens et de groupes de discussion menés auprès de 150 acteurs de centres de formation informelle d'Abobo et de Yopougon, les obstacles à l'insertion socio-professionnelle de ces apprenties, et se demande si l'apprentissage favorise une insertion durable ou reproduit la vulnérabilité. Résumé et lien vers le texte intégral dans la rubrique Inégalités du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #SociologieÉconomique #CôteDIvoire #Genre #Apprentissage"
+  },
+  {
+   "date": "2026-11-24",
+   "reseau": "Facebook / groupes d'étudiants",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi un pays premier producteur mondial de cacao investit-il si peu dans la recherche ? Le cours « Économie du savoir » (niveau débutant) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : le savoir comme bien non rival, de Machlup et Arrow à Romer, savoirs tacites et endogènes (Polanyi, Hountondji), apprentissages informels, avec diaporama animé, quiz et courte vidéo. https://le-sociologue-economie.pages.dev/cours/economie-du-savoir/ #SociologieÉconomique #CôteDIvoire #ÉconomieDuSavoir"
+  },
+  {
+   "date": "2026-11-23",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "programmé sur Facebook le 2026-11-27",
+   "texte": "Nouvel épisode de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : « Coopératives agricoles : qui détient vraiment le pouvoir ? ». Un membre, une voix : la coopérative promet la démocratie économique. De la définition de l'Alliance coopérative internationale (1995) à l'Acte uniforme OHADA de 2010, avec Olson, Desroche et Ostrom, l'épisode interroge la gouvernance réelle des coopératives de cacao et d'anacarde. Il s'appuie sur le cours « Organisation coopérative et OPA », en accès libre avec diaporama et exercice de diagnostic d'une coopérative : https://le-sociologue-economie.pages.dev/cours/organisation-cooperative-et-opa/ (épisode à écouter sur https://le-sociologue-economie.pages.dev/podcast/ep06-cooperatives/ ) #SocioÉco #Coopératives #SociologieÉconomique #CôteDIvoire"
+  },
+  {
+   "date": "2026-11-23",
+   "reseau": "WhatsApp / groupes d'étudiants",
+   "statut": "programmé sur Facebook le 2026-11-29",
+   "texte": "Qui nourrit Korhogo ? Dans un article de 2026 (African Scientific Journal), Fanta Sylla étudie le Lôgôdougou, marché vivrier mobile porté par des femmes, à partir d'une enquête auprès de 200 commerçantes : circuits de collecte, minibus, tricycles et motos, approvisionnement direct auprès des producteurs pour les trois quarts d'entre elles, parfois par délégation via le mobile money. En libre accès dans la rubrique Marchés du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ #SociologieÉconomique #Marchés #Korhogo #CôteDIvoire"
+  }
+ ],
+ "brouillons_email": [
+  {
+   "date": "2026-11-29",
+   "cible": "École doctorale Espaces, Sociétés et Humanités (ED-ESH), Université Assane Seck de Ziguinchor",
+   "objet": "Pour les doctorants de l'ED-ESH : un cours libre sur l'éthique de la recherche de terrain"
+  },
+  {
+   "date": "2026-11-29",
+   "cible": "Akofena (revue scientifique ivoirienne des sciences du langage, lettres et sciences sociales)",
+   "objet": "Des articles d'Akofena référencés dans un catalogue en libre accès de sociologie économique"
+  },
+  {
+   "date": "2026-11-29",
+   "cible": "CNRST (Centre national de la recherche scientifique et technologique), Burkina Faso",
+   "objet": "Ressource en libre accès : un catalogue de recherches en sciences sociales sur les économies ouest-africaines"
+  },
+  {
+   "date": "2026-11-28",
+   "cible": "Revue internationale des études du développement (RIED)",
+   "objet": "Ressource en libre accès : articles de sciences sociales sur le développement en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-11-27",
+   "cible": "Cahiers d'études africaines (EHESS)",
+   "objet": "Ressource en libre accès : 197 articles récents sur les économies ivoirienne et ouest-africaines"
+  },
+  {
+   "date": "2026-11-27",
+   "cible": "AISLF",
+   "objet": "Invitation à l'espace Débats scientifiques en sociologie économique (Côte d'Ivoire, Afrique de l'Ouest)"
+  },
+  {
+   "date": "2026-11-25",
+   "cible": "Département de sociologie, FLSH, Université Cheikh Anta Diop de Dakar",
+   "objet": "À l'attention du Département de sociologie : formation gratuite « Lire les inégalités » pour vos étudiants"
+  },
+  {
+   "date": "2026-11-25",
+   "cible": "Département de sociologie, FLSH, Université Abdou Moumouni de Niamey",
+   "objet": "À l'attention du Département de sociologie : un cours libre de sociologie et anthropologie économique"
+  },
+  {
+   "date": "2026-11-24",
+   "cible": "Département de sociologie, FSHS, Université de Lomé",
+   "objet": "Cours libre de sociologie du travail pour les étudiants du Département de sociologie"
+  },
+  {
+   "date": "2026-11-24",
+   "cible": "FLESH, Université de Kara",
+   "objet": "Formation gratuite en ligne « Méthodes d'enquête de terrain » pour les étudiants en sociologie"
+  },
+  {
+   "date": "2026-11-23",
+   "cible": "CERAP – Université Jésuite d'Abidjan",
+   "objet": "Un cours libre sur les organisations, la pauvreté et les conflits pour les étudiants de l'Université Jésuite"
+  },
+  {
+   "date": "2026-11-23",
+   "cible": "Section de sociologie, Université Gaston Berger",
+   "objet": "À l'attention de la section de sociologie (UFR LSH) : un cours libre de sociologie économique pour vos étudiants"
+  },
+  {
+   "date": "2026-11-23",
+   "cible": "IFRA-Nigeria",
+   "objet": "Ressource en libre accès : un catalogue de recherches en sciences sociales sur les économies ouest-africaines"
+  },
+  {
+   "date": "2026-11-22",
+   "cible": "CRES (Consortium pour la recherche économique et sociale)",
+   "objet": "Ressource en libre accès : articles scientifiques sur les politiques publiques en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-11-22",
+   "cible": "Représentation de l'IRD en Côte d'Ivoire",
+   "objet": "Ressource en libre accès : recherches en sciences sociales sur le développement en Côte d'Ivoire"
+  },
+  {
+   "date": "2026-11-22",
+   "cible": "Département de sociologie, Université Peleforo Gon Coulibaly",
+   "objet": "À l'attention du Département de sociologie : une formation certifiante gratuite pour les étudiants"
+  },
+  {
+   "date": "2026-11-21",
+   "cible": "Département de sociologie, Université Jean Lorougnon Guédé (Daloa)",
+   "objet": "À l'attention du Département de sociologie : un cours libre de sociologie économique pour vos étudiants"
+  },
+  {
+   "date": "2026-11-21",
+   "cible": "CIRES / CAPEC",
+   "objet": "Ressource en libre accès : catalogue de recherches sur les économies ivoirienne et ouest-africaines"
+  },
+  {
+   "date": "2026-11-21",
+   "cible": "LARTES-IFAN",
+   "objet": "Ressource en libre accès : recherches sur l'économie informelle en Côte d'Ivoire et en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-11-20",
+   "cible": "Département de sociologie, Université Alassane Ouattara (Bouaké)",
+   "objet": "À l'attention du Département de sociologie : un cours libre de sociologie économique pour vos étudiants"
+  },
+  {
+   "date": "2026-11-20",
+   "cible": "APAD (Association pour l'anthropologie du changement social et du développement)",
+   "objet": "Invitation à l'espace Débats scientifiques du blog « SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH »"
+  },
+  {
+   "date": "2026-11-20",
+   "cible": "LASDEL",
+   "objet": "Ressource en libre accès : catalogue de recherches en sciences sociales sur les économies ouest-africaines"
+  },
+  {
+   "date": "2026-11-19",
+   "cible": "ENSEA Abidjan",
+   "objet": "Observatoire et données ouvertes sur l'économie ivoirienne : une ressource pour vos élèves"
+  },
+  {
+   "date": "2026-11-19",
+   "cible": "Centre Suisse de Recherches Scientifiques en Côte d'Ivoire (CSRS)",
+   "objet": "Invitation à l'espace Débats scientifiques du blog « SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH »"
+  },
+  {
+   "date": "2026-11-19",
+   "cible": "CODESRIA",
+   "objet": "Ressource en libre accès : catalogue de recherches en sociologie économique de la Côte d'Ivoire"
+  },
+  {
+   "date": "2026-11-30",
+   "cible": "UFR Sciences humaines (UFR-SH), Université Joseph Ki-Zerbo (Ouagadougou)",
+   "objet": "À l'attention de l'UFR Sciences humaines : un cours libre sur l'échantillonnage pour vos étudiants en sociologie"
+  },
+  {
+   "date": "2026-11-30",
+   "cible": "Faculté des Lettres, Arts et Sciences Humaines (FLASH), Université de Parakou",
+   "objet": "À l'attention des enseignants de sociologie et d'anthropologie de la FLASH : un cours libre de socio-anthropologie du développement"
+  },
+  {
+   "date": "2026-12-01",
+   "cible": "IFAN Cheikh Anta Diop",
+   "objet": "Ressource en libre accès : 254 articles de sciences sociales sur les économies ouest-africaines"
+  },
+  {
+   "date": "2026-12-01",
+   "cible": "Département de sociologie, Université Général Lansana Conté de Sonfonia (Conakry)",
+   "objet": "À l'attention du département de sociologie : un cours libre de sociologie économique pour vos étudiants de licence"
+  },
+  {
+   "date": "2026-12-01",
+   "cible": "Université Norbert Zongo (Koudougou)",
+   "objet": "Formation en ligne gratuite « Méthodes d'enquête de terrain » pour vos étudiants en sciences humaines et sociales"
+  },
+  {
+   "date": "2026-12-02",
+   "cible": "Université de Man",
+   "objet": "À l'attention des filières Tourisme durable et territoires ruraux : un cours libre sur l'économie du monde rural"
+  },
+  {
+   "date": "2026-12-02",
+   "cible": "UFR Sciences économiques et de gestion (UFR/SEG), Université Thomas Sankara (Ouagadougou)",
+   "objet": "À l'attention de l'UFR Sciences économiques et de gestion : un cours libre sur le capital humain et le capital social"
+  },
+  {
+   "date": "2026-12-02",
+   "cible": "UFR ECOMIJ, Université Alioune Diop de Bambey",
+   "objet": "À l'attention de l'UFR ECOMIJ : un cours libre sur les paradigmes de l'entrepreneuriat et des PME"
+  },
+  {
+   "date": "2026-12-03",
+   "cible": "IPAR, Dakar",
+   "objet": "À l'attention de l'IPAR : une vingtaine d'articles en libre accès sur l'agriculture ouest-africaine"
+  },
+  {
+   "date": "2026-12-03",
+   "cible": "Institut des Sciences Humaines (ISH), Bamako",
+   "objet": "À l'attention de l'Institut des Sciences Humaines : un cours libre sur l'éthique de la recherche de terrain"
+  },
+  {
+   "date": "2026-12-03",
+   "cible": "Université Polytechnique de San Pedro (USP)",
+   "objet": "À l'attention des filières Agriculture et Agro-industries : un cours libre sur les défis globaux de l'agroéconomie"
+  },
+  {
+   "date": "2026-12-04",
+   "cible": "Université Virtuelle de Côte d'Ivoire (UVCI)",
+   "objet": "À l'attention de l'UVCI : cinq formations certifiantes gratuites en sociologie économique"
+  },
+  {
+   "date": "2026-12-04",
+   "cible": "IDEP, Dakar",
+   "objet": "À l'attention de l'IDEP : 18 articles en libre accès sur les politiques publiques en Côte d'Ivoire et en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-12-05",
+   "cible": "INP-HB, Yamoussoukro",
+   "objet": "À l'attention de l'INP-HB : un cours libre sur les coopératives agricoles et les OPA en Côte d'Ivoire"
+  },
+  {
+   "date": "2026-12-05",
+   "cible": "Université Nazi Boni (IDR et UFR SH-LAM)",
+   "objet": "À l'attention de l'IDR et de l'UFR SH-LAM : un cours libre sur l'approche socioéconomique du monde rural"
+  },
+  {
+   "date": "2026-12-05",
+   "cible": "UFR SGE, Université Nangui Abrogoua",
+   "objet": "À l'attention de l'UFR Sciences et Gestion de l'Environnement : un cours libre d'économie de l'environnement"
+  },
+  {
+   "date": "2026-12-06",
+   "cible": "UFR SEG, Université Félix Houphouët-Boigny",
+   "objet": "À l'attention de l'UFR SEG : un cours libre d'économie du savoir appliqué à la Côte d'Ivoire"
+  },
+  {
+   "date": "2026-12-06",
+   "cible": "ENSAE, Dakar",
+   "objet": "À l'attention de l'ENSAE : un TD libre sur l'étude de marché en contexte d'économie informelle"
+  },
+  {
+   "date": "2026-12-06",
+   "cible": "ENS d'Abidjan",
+   "objet": "À l'attention de l'ENS d'Abidjan : un glossaire libre de 29 concepts de sociologie économique"
+  },
+  {
+   "date": "2026-12-07",
+   "cible": "AFRISTAT, Bamako",
+   "objet": "À l'attention d'AFRISTAT : 21 articles en libre accès sur l'économie informelle en Afrique"
+  },
+  {
+   "date": "2026-12-07",
+   "cible": "PASRES, Abidjan",
+   "objet": "À l'attention du PASRES : un catalogue de 311 articles en libre accès pour les jeunes chercheurs"
+  },
+  {
+   "date": "2026-12-08",
+   "cible": "Université Senghor, Alexandrie",
+   "objet": "À l'attention de l'Université Senghor : un cours libre de socio-anthropologie du développement"
+  },
+  {
+   "date": "2026-12-08",
+   "cible": "CAMES, Ouagadougou",
+   "objet": "À l'attention du CAMES : un catalogue de 324 articles en libre accès en sociologie économique"
+  },
+  {
+   "date": "2026-12-08",
+   "cible": "AUF Afrique de l'Ouest, Dakar",
+   "objet": "À l'attention de l'AUF Afrique de l'Ouest : cinq formations en ligne gratuites en sociologie économique"
+  }
+ ],
+ "indicateurs": {
+  "cibles": 55,
+  "brouillons_prets": 49,
+  "contacts_envoyes": 0,
+  "episodes_podcast": 8
+ },
+ "nom_reseaux": "Blog de Sociologie de l'économie - Dr Fabrice TANOH",
+ "comptes_reseaux": {
+  "facebook": "https://www.facebook.com/profile.php?id=61596809823657"
+ },
+ "facebook": {
+  "publiees": [
+   {
+    "date": "2026-11-23",
+    "cle": "lancement-blog",
+    "sujet": "Publication de lancement de la page (photo)",
+    "post_id": "",
+    "programme_pour": "2026-11-23"
+   },
+   {
+    "date": "2026-11-23",
+    "cle": "formation-p01",
+    "sujet": "Formation « Comprendre l'informel »",
+    "post_id": "",
+    "programme_pour": "2026-11-25T12:00:00Z"
+   },
+   {
+    "date": "2026-11-23",
+    "cle": "podcast-ep06",
+    "sujet": "Podcast épisode 6 : coopératives agricoles",
+    "post_id": "",
+    "programme_pour": "2026-11-27T12:00:00Z"
+   },
+   {
+    "date": "2026-11-23",
+    "cle": "recherche-logodougou-korhogo",
+    "sujet": "Article sur le Lôgôdougou de Korhogo (Fanta Sylla, 2026)",
+    "post_id": "",
+    "programme_pour": "2026-11-29T12:00:00Z"
+   },
+   {
+    "date": "2026-11-24",
+    "cle": "formation-p05-ouvert",
+    "sujet": "Parcours p05 « Méthodes d'enquête de terrain » ouvert",
+    "post_id": "1497944830062628_122099727639560327",
+    "programme_pour": "publié le 2026-11-24T07:53Z"
+   },
+   {
+    "date": "2026-11-24",
+    "cle": "10.19044/esj.2025.v21n19p241",
+    "sujet": "Article : économie informelle à Bouaké (Adou & Fofana, ESJ 2025)",
+    "post_id": "1497944830062628_122099727753560327",
+    "programme_pour": "2026-11-24T12:00:00Z"
+   },
+   {
+    "date": "2026-11-24",
+    "cle": "approche-socioeconomique-du-monde-rural@2026-11-23",
+    "sujet": "Cours enrichi « Approche socioéconomique du monde rural » (population rurale, emploi agricole, Banque mondiale)",
+    "post_id": "photo 122099727801560327",
+    "programme_pour": "2026-11-24T18:00:00Z"
+   },
+   {
+    "date": "2026-11-25",
+    "cle": "deb-2026-11-21-68237c",
+    "sujet": "Débat « Pourquoi l'épargne ivoirienne reste-t-elle si courte ? » (Dr Fabrice TANOH)",
+    "post_id": "1497944830062628_122100654003560327",
+    "programme_pour": "publié le 2026-11-25T07:55Z"
+   },
+   {
+    "date": "2026-11-25",
+    "cle": "paradigmes-de-l-entrepreneuriat-et-des-pme@2026-11-24",
+    "sujet": "Cours enrichi « Paradigmes de l'entrepreneuriat et des PME » (densité de création d'entreprises, crédit au secteur privé, Banque mondiale)",
+    "post_id": "photo 122100654063560327",
+    "programme_pour": "2026-11-25T18:00:00Z"
+   },
+   {
+    "date": "2026-11-25",
+    "cle": "10.34874/prsm.jsic-vol3iss1.7686",
+    "sujet": "Article : réseaux sociaux numériques et entreprises informelles à Korhogo (Koffi, Kouassi & Kouakou, JSIC 2026)",
+    "post_id": "1497944830062628_122100654117560327",
+    "programme_pour": "2026-11-26T12:00:00Z"
+   },
+   {
+    "date": "2026-11-27",
+    "cle": "ethique-de-la-recherche",
+    "sujet": "Nouveau cours « Éthique de la recherche » (niveau intermédiaire ; Rapport Belmont, consentement éclairé, cadre ivoirien)",
+    "post_id": "1497944830062628_122102949471560327",
+    "programme_pour": "publié le 2026-11-27T14:37Z"
+   },
+   {
+    "date": "2026-11-27",
+    "cle": "10.58610/elc.3849605caf46c11d",
+    "sujet": "Article : immigrés guinéens et kiosques à café d'Adjamé (Diarra Krikou, Revue Panafricaine de la Jeunesse 2025)",
+    "post_id": "1497944830062628_122102949573560327",
+    "programme_pour": "2026-11-27T18:00:00Z"
+   },
+   {
+    "date": "2026-11-27",
+    "cle": "etude-de-marche@2026-11-25",
+    "sujet": "Cours enrichi « Étude de marché » (comptes Global Findex 2014-2024 ; Mobile Money, tableau de bord BCEAO 2025)",
+    "post_id": "photo 122102949621560327",
+    "programme_pour": "2026-11-28T12:00:00Z"
+   },
+   {
+    "date": "2026-11-28",
+    "cle": "construction-d-un-echantillon-quantitatif",
+    "sujet": "Nouveau cours « Construction d'un échantillon quantitatif » (niveau débutant ; RGPH 2021, plan de sondage EHCVM 2021-2022)",
+    "post_id": "1497944830062628_122103613467560327",
+    "programme_pour": "publié le 2026-11-28T08:45Z"
+   },
+   {
+    "date": "2026-11-28",
+    "cle": "10.5281/zenodo.17949771",
+    "sujet": "Article : croyances liées à la mort et résistance à l'assurance vie chez les Akan d'Assouba (Kouakou & Koffi, Revue-IRS 2025)",
+    "post_id": "1497944830062628_122103613533560327",
+    "programme_pour": "2026-11-28T18:00:00Z"
+   },
+   {
+    "date": "2026-11-28",
+    "cle": "glossaire-communs",
+    "sujet": "Concept du glossaire « Communs » (Hardin 1968 ; Ostrom 1990 ; forêts sacrées villageoises)",
+    "post_id": "1497944830062628_122103613749560327",
+    "programme_pour": "2026-11-29T18:00:00Z"
+   },
+   {
+    "date": "2026-11-29",
+    "cle": "10.5281/zenodo.17986143",
+    "sujet": "Article : entrepreneuriat féminin et obstacles socio-culturels en Côte d'Ivoire (Soro, Yapi & Bassa, Revue Internationale du Chercheur 2025)",
+    "post_id": "1497944830062628_122104579275560327",
+    "programme_pour": "publié le 2026-11-29T08:42Z"
+   },
+   {
+    "date": "2026-11-29",
+    "cle": "theories-de-l-economie-sociale@2026-11-28",
+    "sujet": "Cours enrichi « Théories de l'économie sociale » (emprunts aux proches et aux tontines, Global Findex 2025 fin22b/fin22c)",
+    "post_id": "photo 122104579353560327",
+    "programme_pour": "2026-11-30T12:00:00Z"
+   },
+   {
+    "date": "2026-11-30",
+    "cle": "10.47814/ijssrr.v8i12.3064",
+    "sujet": "Article : confiance, réciprocité et argent au marché Gouro d'Abidjan (Kra Valérie Koffi, IJSSRR 2025)",
+    "post_id": "1497944830062628_122105507931560327",
+    "programme_pour": "publié le 2026-11-30T08:44Z"
+   },
+   {
+    "date": "2026-11-30",
+    "cle": "10.4314/akiri.v4i3.69",
+    "sujet": "Article : savoirs endogènes et maladies du cacao à Téapleu (Siaky Motihé Kamara, AKIRI 2026)",
+    "post_id": "1497944830062628_122105507991560327",
+    "programme_pour": "2026-11-30T18:00:00Z"
+   },
+   {
+    "date": "2026-12-01",
+    "cle": "podcast-ep07-finance-numerique",
+    "sujet": "Podcast épisode 7 : argent mobile et épargne (chapitre de Dr Fabrice TANOH, 2026)",
+    "post_id": "1497944830062628_122106482019560327",
+    "programme_pour": "publié le 2026-12-01T08:43Z"
+   },
+   {
+    "date": "2026-12-01",
+    "cle": "10.5281/zenodo.20178986",
+    "sujet": "Article : analyse genrée de la commercialisation de l'attiéké à Toumodi (Seri-Yapi & Yao, African Scientific Journal 2026)",
+    "post_id": "1497944830062628_122106482163560327",
+    "programme_pour": "2026-12-01T12:00:00Z"
+   },
+   {
+    "date": "2026-12-01",
+    "cle": "sociologie-du-travail@2026-11-30",
+    "sujet": "Cours enrichi « Sociologie du travail » (emploi par secteur 2000-2025, WDI/OIT)",
+    "post_id": "1497944830062628_122106482577560327",
+    "programme_pour": "2026-12-01T18:00:00Z"
+   },
+   {
+    "date": "2026-12-02",
+    "cle": "10.4314/akiri.v4i3.65",
+    "sujet": "Article : travail des enfants dans le transport par minibus à Daloa (Ouattara & Kone, AKIRI 2026)",
+    "post_id": "1497944830062628_122107469961560327",
+    "programme_pour": "publié le 2026-12-02T08:44Z"
+   },
+   {
+    "date": "2026-12-02",
+    "cle": "defis-globaux-en-agroeconomie@2026-12-01",
+    "sujet": "Cours enrichi « Défis globaux en agroéconomie » (rendements céréaliers 2000-2024, FAO via WDI)",
+    "post_id": "1497944830062628_122107470105560327",
+    "programme_pour": "2026-12-02T12:00:00Z"
+   },
+   {
+    "date": "2026-12-02",
+    "cle": "glossaire-liens-forts-et-liens-faibles",
+    "sujet": "Concept du glossaire « Liens forts et liens faibles » (Granovetter 1973 ; Burt ; Lin)",
+    "post_id": "1497944830062628_122107470351560327",
+    "programme_pour": "2026-12-02T18:00:00Z"
+   },
+   {
+    "date": "2026-12-03",
+    "cle": "10.18535/sshj.v9i09.2026",
+    "sujet": "Article : micro-parcellisation du maraîchage féminin à Korhogo (Adiko, Social Science and Humanities Journal 2025)",
+    "post_id": "1497944830062628_122108585547560327",
+    "programme_pour": "publié le 2026-12-03T08:44Z"
+   },
+   {
+    "date": "2026-12-03",
+    "cle": "socio-anthropologie-du-developpement@2026-12-02",
+    "sujet": "Cours enrichi « Socio-anthropologie du développement » (transferts des migrants, WDI 2000-2023)",
+    "post_id": "1497944830062628_122108585589560327",
+    "programme_pour": "2026-12-03T12:00:00Z"
+   },
+   {
+    "date": "2026-12-03",
+    "cle": "glossaire-habitus",
+    "sujet": "Concept du glossaire « Habitus » (Bourdieu 1972, 1977, 1980)",
+    "post_id": "1497944830062628_122108585661560327",
+    "programme_pour": "2026-12-03T18:00:00Z"
+   },
+   {
+    "date": "2026-12-04",
+    "cle": "10.1038/s41598-026-42681-y",
+    "sujet": "Article : déterminants socioéconomiques et biophysiques des rendements cacaoyers (Yéo, Zon & Tondoh, Scientific Reports 2026)",
+    "post_id": "1497944830062628_122110034979560327",
+    "programme_pour": "publié le 2026-12-04T16:58Z"
+   },
+   {
+    "date": "2026-12-04",
+    "cle": "glossaire-financiarisation",
+    "sujet": "Concept du glossaire « Financiarisation » (Krippner 2005 ; van der Zwan 2014 ; Global Findex 2014-2024)",
+    "post_id": "1497944830062628_122110035027560327",
+    "programme_pour": "2026-12-04T21:00:00Z"
+   },
+   {
+    "date": "2026-12-05",
+    "cle": "organisations-pauvrete-et-conflits@2026-12-04",
+    "sujet": "Cours enrichi « Organisations, pauvreté et conflits » (Gini Côte d'Ivoire/Sénégal EHCVM 2018-2021 ; emploi vulnérable 2001-2025, WDI/OIT)",
+    "post_id": "1497944830062628_122110426809560327",
+    "programme_pour": "publié le 2026-12-05T08:44Z"
+   },
+   {
+    "date": "2026-12-05",
+    "cle": "economie-de-l-environnement@2026-12-04",
+    "sujet": "Cours enrichi « Économie de l'environnement » (émissions de CO2 par habitant 2024, WDI/EDGAR)",
+    "post_id": "1497944830062628_122110426857560327",
+    "programme_pour": "2026-12-05T12:00:00Z"
+   },
+   {
+    "date": "2026-12-05",
+    "cle": "actu-2026-12-03-loi-microfinance",
+    "sujet": "Actualité : loi de 173 articles sur la microfinance adoptée en commission (AIP, 03/12/2026)",
+    "post_id": "1497944830062628_122110426929560327",
+    "programme_pour": "2026-12-05T18:00:00Z"
+   },
+   {
+    "date": "2026-12-06",
+    "cle": "10.4000/16ceq",
+    "sujet": "Article : « René Caillié », identité légale et économie morale de l'âge en Côte d'Ivoire (Cutolo, Archivio antropologico mediterraneo 2026)",
+    "post_id": "1497944830062628_122110967529560327",
+    "programme_pour": "publié le 2026-12-06T08:44Z"
+   },
+   {
+    "date": "2026-12-06",
+    "cle": "equite-vulnerabilite-et-developpement@2026-12-05",
+    "sujet": "Cours enrichi « Équité, vulnérabilité et développement » (dépenses de santé à la charge des ménages 2000-2023, WDI/OMS ; CMU ≈ 25,5 millions d'enrôlés en juin 2026)",
+    "post_id": "1497944830062628_122110967583560327",
+    "programme_pour": "2026-12-06T12:00:00Z"
+   },
+   {
+    "date": "2026-12-06",
+    "cle": "10.64149/edm.v36i3.1317",
+    "sujet": "Article : facteurs de croissance des entreprises formelles ivoiriennes (Traoré & Kouadio, Enterprise Development and Microfinance 2026)",
+    "post_id": "1497944830062628_122110967649560327",
+    "programme_pour": "2026-12-06T18:00:00Z"
+   },
+   {
+    "date": "2026-12-07",
+    "cle": "10.60659/geotrope.2.2025.1",
+    "sujet": "Article : approvisionnement des supermarchés SOCOFRAIS en produits vivriers locaux dans le district d'Abidjan (Kone & Koffi-Didia, GEOTROPE 2025)",
+    "post_id": "1497944830062628_122111613225560327",
+    "programme_pour": "publié le 2026-12-07T08:44Z"
+   },
+   {
+    "date": "2026-12-07",
+    "cle": "economie-du-savoir@2026-12-06",
+    "sujet": "Cours enrichi « Économie du savoir » (alphabétisation des adultes et des 15-24 ans en 2021, WDI/UNESCO-ISU)",
+    "post_id": "photo 122111613309560327",
+    "programme_pour": "2026-12-07T12:00:00Z"
+   },
+   {
+    "date": "2026-12-07",
+    "cle": "10.1051/cagri/2024027",
+    "sujet": "Article : leviers de substitution aux pesticides dans les systèmes cacaopiscicoles intégrés en Côte d'Ivoire (Kouadio et al., Cahiers Agricultures 2024)",
+    "post_id": "1497944830062628_122111613519560327",
+    "programme_pour": "2026-12-07T18:00:00Z"
+   },
+   {
+    "date": "2026-12-08",
+    "cle": "podcast-ep08-orpaillage",
+    "sujet": "Podcast épisode 8 : « Orpaillage clandestin : un désordre bien gouverné ? » (Konan 2022 ; Ouattara et Kambire 2023 ; Badou et Atse 2025)",
+    "post_id": "1497944830062628_122112334755560327",
+    "programme_pour": "publié le 2026-12-08T08:43Z"
+   },
+   {
+    "date": "2026-12-08",
+    "cle": "sociologie-et-anthropologie-economique@2026-12-07",
+    "sujet": "Cours enrichi « Sociologie et anthropologie économique » (tontines et emprunts aux proches, Global Findex 2025 fin17c/fin22b, 2014-2024)",
+    "post_id": "1497944830062628_122112335127560327",
+    "programme_pour": "2026-12-08T12:00:00Z"
+   },
+   {
+    "date": "2026-12-08",
+    "cle": "10.26034/la.cfs.2025.7051",
+    "sujet": "Article : prêts par applications mobiles et « usuriers du net » à Abidjan (Akadjé & Azi, Criminologie, Forensique et Sécurité 2025)",
+    "post_id": "1497944830062628_122112335181560327",
+    "programme_pour": "2026-12-08T18:00:00Z"
+   }
+  ],
+  "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."
+ }
 }
