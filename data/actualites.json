@@ -1,6 +1,62 @@
 {
- "maj": "2026-12-09T06:40:00Z",
+ "maj": "2026-12-10T06:40:00Z",
  "items": [
+  {
+   "date": "2026-12-09",
+   "theme": "finance",
+   "titre": "Blanchiment : l'UE retire la Côte d'Ivoire de sa liste des pays tiers à haut risque",
+   "texte": "Décision signée le 7 déc. 2026 par la Commission européenne, après la sortie du pays de la « liste grise » du GAFI le 30 oct. 2026 à Paris.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/09/cote-divoire/economie/cote-divoire-la-commission-de-lue-prend-acte-de-la-decision-du-gafi-et-retire-la-cote-divoire-de-la-liste-des-pays-tiers-a-haut-risque_203503.html"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "politiques",
+   "titre": "Sommet économique États-Unis-Afrique : Abidjan accueillera l'édition 2027",
+   "texte": "La 18e édition (Maurice, 6-9 déc. 2026) s'achève sur 5,9 Mds $ d'accords annoncés ; un comité national prépare la 19e édition à Abidjan.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-pm-beugre-mambe-promet-une-organisation-de-premier-rang-du-sommet-economique-etats-unis-afrique-2027-a-abidjan/"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "emploi",
+   "titre": "Budget 2027 : 82,7 milliards FCFA pour la jeunesse et l'insertion validés au Sénat",
+   "texte": "Crédits de 82,69 Mds FCFA adoptés à l'unanimité en commission le 9 déc. 2026 ; le ministère annonce 97,9 % de ses indicateurs 2026 réalisés.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/09/cote-divoire/politique/cote-divoire-budget-2027-le-senat-donne-son-feu-vert-a-une-enveloppe-de-plus-de-826-milliards-fcfa-pour-la-jeunesse_203510.html"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "emploi",
+   "titre": "Handicap et emploi : seulement 0,7 % des effectifs du privé formel",
+   "texte": "Job dating inclusif (Invest for Jobs, Orange CI) : 250 candidatures reçues, 123 jeunes diplômés présélectionnés pour rencontrer dix entreprises.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-dix-entreprises-mobilisees-pour-favoriser-le-recrutement-des-jeunes-diplomes-en-situation-de-handicap/"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "numerique",
+   "titre": "Commerce en ligne : des achats sur Amazon payables en francs CFA",
+   "texte": "Annonce du 9 déc. 2026 : la solution Cart'In inclut transport, douane, TVA et livraison dans un prix unique ; délai annoncé d'environ 15 jours.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "entrepreneuriat",
+   "titre": "Jouets non étiquetés en français : les commerçants demandent un sursis",
+   "texte": "Communiqué du 7 déc. 2026 (SYCAOPAO, UCEAO) : moratoire demandé jusqu'au 31 janv. 2027 pour écouler les stocks importés avant les fêtes.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/09/cote-divoire/societe/cote-divoire-jouets-non-etiquetes-en-francais-les-commercants-craignent-une-vague-de-saisies-et-reclament-un-sursis-jusquau-31-janvier-2027_203498.html"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "politiques",
+   "titre": "Guitry : budget communal 2027 de 1,8 milliard FCFA, dont 1,4 milliard d'investissement",
+   "texte": "Session du 8 déc. 2026 : crédits d'investissement en hausse de plus de 28 % ; la commune disposait de moins de 150 M FCFA de budget avant 2018.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-la-municipalite-de-guitry-prevoit-un-budget-de-plus-de-18-milliard-fcfa-pour-2027-avec-une-priorite-aux-investissements/"
+  },
   {
    "date": "2026-12-08",
    "theme": "entrepreneuriat",
@@ -144,62 +200,6 @@
    "texte": "Annonce du 5 déc. 2026 : deuxième confirmation par Bloomfield Investment ; hausse des recettes et baisse des charges de fonctionnement.",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/05/cote-divoire/economie/cote-divoire-notation-financiere-bouake-confirme-ses-performances-et-prepare-un-nouveau-cap_203362.html"
-  },
-  {
-   "date": "2026-12-04",
-   "theme": "agriculture",
-   "titre": "Économie bleue : la FAO appuie 21 actions prioritaires de la Côte d'Ivoire",
-   "texte": "Annonce du 4 déc. 2026 (projet TCP/IVC/4003) : 21 actions prioritaires ciblant l'aquaculture, les déchets plastiques en milieu aquatique et la qualité de l'eau.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/aip-la-fao-accompagne-la-cote-divoire-dans-la-mise-en-oeuvre-de-21-actions-prioritaires-de-leconomie-bleue/"
-  },
-  {
-   "date": "2026-12-04",
-   "theme": "programmes sociaux",
-   "titre": "Odienné : 4 999 producteurs de maïs couverts par la protection sociale (PIPS)",
-   "texte": "Récolte lancée début déc. 2026 sur 700 ha mécanisés : variétés hybrides de plus de 5 t/ha ; les revenus doivent financer les cotisations CMU et retraite des producteurs.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/societe/cote-divoire-agriculture-mecanisee-cmu-retraite-le-pari-audacieux-dadama-kamara-pour-assurer-la-protection-sociale-de-4-999-producteurs-a-odienne_203359.html"
-  },
-  {
-   "date": "2026-12-04",
-   "theme": "emploi",
-   "titre": "Denguélé : six lignes industrielles de couture pour des emplois durables",
-   "texte": "Annonce du 3 déc. 2026 à Odienné : une coopérative de 130 membres issus de 13 communes, 108 machines à coudre, financement de l'Agence Emploi Jeunes.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-ronde-du-social-le-ministre-adama-kamara-annonce-six-lignes-industrielles-pour-creer-des-emplois-durables-dans-le-denguele/"
-  },
-  {
-   "date": "2026-12-04",
-   "theme": "programmes sociaux",
-   "titre": "IDH 2026 : la Côte d'Ivoire gagne sept places et prend la tête de l'UEMOA",
-   "texte": "Rapport mondial du PNUD (4 déc. 2026) : IDH de 0,590, meilleur niveau depuis 1990 ; 158e rang sur 193 pays, soit sept places gagnées depuis 2020.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/04/cote-divoire/economie/cote-divoire-developpement-humain-le-pays-atteint-son-meilleur-niveau-depuis-1990-et-gagne-sept-places-au-classement-mondial-et-se-positionne-en-tete-de-luemoa_203353.html"
-  },
-  {
-   "date": "2026-12-04",
-   "theme": "politiques",
-   "titre": "Budget 2025 : la Cour des comptes relève dix insuffisances d'exécution",
-   "texte": "Rapport présenté le 3 déc. 2026 : taux de réalisation de 85,89 % des programmes ministériels ; 62 des 92 recommandations antérieures mises en œuvre.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-la-cour-des-comptes-releve-dix-insuffisances-dans-lexecution-du-budget-de-letat-en-2025/"
-  },
-  {
-   "date": "2026-12-03",
-   "theme": "finance",
-   "titre": "BCEAO : le principal taux directeur maintenu à 3,00 %",
-   "texte": "Dernier Comité de politique monétaire de 2026, le 2 déc. : taux inchangé ; inflation de 1,5 % au 3e trimestre 2026 dans l'Union et croissance attendue autour de 6 %.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-le-comite-de-politique-monetaire-cpm-de-la-bceao-maintient-le-principal-taux-directeur-prete-aux-banques-a-300_203288.html"
-  },
-  {
-   "date": "2026-12-03",
-   "theme": "finance",
-   "titre": "Microfinance : les députés adoptent une loi de 173 articles pour mieux encadrer le secteur",
-   "texte": "Vote en commission du 2 déc. 2026 : gouvernance et protection des clients renforcées ; taux d'usure de 24 % pour les SFD contre 14 % pour les banques.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-microfinance-les-deputes-adoptent-une-reforme-pour-renforcer-la-reglementation-du-secteur/"
   }
  ],
  "indicateurs": [

@@ -2571,7 +2571,7 @@
     "unite": "nouvelles sociétés enregistrées pour 1 000 personnes de 15-64 ans",
     "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de création d'entreprises, Entrepreneurship Database), mise à jour du 11/11/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/IC.BUS.NDNS.ZS?format=json&per_page=300&date=2016:2024",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Les immatriculations de sociétés pour 1 000 adultes passent de 3,1 à 8,3 entre 2016 et 2024, bien au-dessus du Sénégal et du Ghana. Une formalisation en hausse, qui reste toutefois marginale face à l'auto-emploi informel.",
     "notes": "Ce graphique mesure la densité de création d'entreprises formelles : le nombre de sociétés à responsabilité limitée nouvellement enregistrées pour 1 000 personnes âgées de 15 à 64 ans. La Côte d'Ivoire passe de 3,1 en 2016 à 8,3 en 2024, avec un saut en 2022. Le guichet unique et la simplification des formalités y ont sans doute contribué, mais la comparaison entre pays reste délicate, car les registres et les formes juridiques comptées diffèrent. Lecture sociologique prudente : la formalisation progresse, mais elle concerne une minorité diplômée et urbaine. Demandez aux étudiants qui, dans leur entourage, a immatriculé son activité, et pourquoi les autres ne l'ont pas fait."
    },
@@ -2643,13 +2643,6 @@
     "notes": "Comparer permet de voir ce qui est universel et ce qui est spécifique. Au Cameroun, Warnier montre que l'esprit d'entreprise s'appuie sur des institutions familiales et communautaires, comme les tontines que vous connaissez bien ici. Au Bangladesh, la Grameen Bank de Muhammad Yunus a fondé le microcrédit sur le groupe solidaire : c'est le capital social qui sert de garantie. En France, le statut d'auto-entrepreneur a facilité la création d'activité mais a aussi produit des travailleurs indépendants fragiles, notamment sur les plateformes. Partout, l'entrepreneuriat est encadré par des institutions et des réseaux. La Côte d'Ivoire n'est pas une exception : elle a ses propres institutions, formelles et informelles."
    },
    {
-    "type": "citation",
-    "titre": "Une lecture critique du développement personnel",
-    "texte": "Idée : le nouvel esprit du capitalisme valorise l'autonomie, la mobilité et le projet, et fait de chacun l'entrepreneur de sa propre vie.",
-    "auteur": "Boltanski et Chiapello, 1999",
-    "notes": "Il faut aussi garder un regard critique. Luc Boltanski et Ève Chiapello ont montré que le capitalisme contemporain a intégré les valeurs d'autonomie, de créativité et de projet. Le discours du développement personnel, très présent sur les réseaux sociaux ivoiriens, peut ainsi transformer des problèmes collectifs, comme le manque d'emplois salariés, en problèmes individuels de motivation. Être sociologue, c'est tenir ensemble deux idées : le travail sur soi est utile, mais il ne remplace ni les politiques d'emploi, ni l'accès au crédit, ni la protection sociale. Quand un coach promet la richesse par le seul mental, demandez-vous qui a intérêt à ce discours."
-   },
-   {
     "type": "graphique",
     "titre": "Travailler à son compte : femmes et hommes",
     "kind": "line",
@@ -2691,7 +2684,7 @@
     "unite": "% de l'emploi de chaque sexe",
     "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateurs SL.EMP.SELF.FE.ZS et SL.EMP.SELF.MA.ZS (travailleurs indépendants, % de l'emploi féminin et masculin, estimations modélisées OIT)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.SELF.FE.ZS;SL.EMP.SELF.MA.ZS?format=json&per_page=100&source=2",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2025, selon les estimations de l'OIT, 80,9 % des femmes en emploi travaillent à leur compte, contre 63,4 % des hommes. L'indépendance recule lentement mais reste la norme, surtout pour les femmes.",
     "notes": "Ce graphique montre la part des travailleurs indépendants, c'est-à-dire à leur compte ou aidant familial, dans l'emploi de chaque sexe. En Côte d'Ivoire, cette part baisse depuis 2000, mais reste très élevée : 80,9 % des femmes et 63,4 % des hommes en 2025 (81,2 % et 63,8 % en 2024). Il s'agit d'estimations modélisées par l'OIT, la valeur 2025 étant la plus récente publiée le 11 novembre 2026, à lire comme des ordres de grandeur. Le point clé pour notre cours : beaucoup d'« entrepreneurs » le sont par nécessité, faute d'emploi salarié. Demandez aux étudiants si une vendeuse de vivriers relève de la culture entrepreneuriale au même titre qu'un créateur de start-up, et ce que l'écart femmes-hommes révèle des contraintes d'accès au salariat."
    },
@@ -2753,9 +2746,51 @@
     "unite": "% du PIB",
     "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB, données FMI)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=300&date=2005:2025",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Le crédit au secteur privé passe de 8,9 % à 22,7 % du PIB ivoirien entre 2005 et 2025, sous le niveau sénégalais (30,9 %). Un financement bancaire rare, qui renvoie les créateurs vers l'épargne, la famille et les tontines.",
     "notes": "Ce graphique mesure le volume total des crédits accordés par les banques et institutions financières aux entreprises et aux ménages, rapporté au PIB. En Côte d'Ivoire, il a plus que doublé en vingt ans, pour atteindre 22,7 % du PIB en 2025, mais reste inférieur au Sénégal, tandis que le Ghana recule fortement depuis sa crise de la dette. C'est un indicateur macroéconomique : il ne dit pas qui obtient ces crédits, et l'on sait qu'ils vont surtout aux grandes entreprises. Lecture prudente : pour la plupart des créateurs, le capital de départ vient d'abord de l'épargne personnelle, des proches et des tontines. Demandez aux étudiants comment ils financeraient leur propre projet."
+   },
+   {
+    "type": "graphique",
+    "titre": "Emprunter pour entreprendre : un essor récent",
+    "kind": "bar",
+    "labels": [
+     "2014",
+     "2017",
+     "2024"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       9.55,
+       6.6,
+       18.85
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       10.16,
+       12.87,
+       15.46
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne (hors revenu élevé)",
+      "valeurs": [
+       12.7,
+       11.53,
+       15.81
+      ]
+     }
+    ],
+    "unite": "% des personnes de 15 ans et plus",
+    "source": "Banque mondiale, Global Findex 2025 (base mise à jour le 06/10/2025), indicateur fin22e : a emprunté pour créer ou faire fonctionner une entreprise, consulté le 09/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SSA/indicator/fin22e?source=28&format=json&per_page=300",
+    "maj": "2026-12",
+    "lecture": "En 2024, 18,8 % des adultes ivoiriens déclarent avoir emprunté pour créer ou faire tourner une activité, contre 6,6 % en 2017, au-dessus du Ghana et de la moyenne régionale. L'emprunt peut venir des proches comme des institutions.",
+    "notes": "Ce graphique complète le précédent : il ne mesure plus le volume du crédit bancaire, mais la part des adultes qui déclarent avoir emprunté pour créer ou faire fonctionner une entreprise, quelle que soit la source du prêt. En Côte d'Ivoire, cette part passe de 6,6 % en 2017 à 18,8 % en 2024, et elle est presque identique pour les femmes (18,7 %) et les hommes (19,0 %). Il s'agit d'une enquête par sondage : les écarts de quelques points restent fragiles. Lecture sociologique prudente : emprunter pour entreprendre se banalise, mais l'indicateur ne dit ni le montant, ni le prêteur, ni l'issue du projet. Demandez aux étudiants auprès de qui ils emprunteraient en premier."
    },
    {
     "type": "schema",
@@ -2784,7 +2819,7 @@
      }
     ],
     "lecture": "Entreprendre résulte d'une combinaison de ressources sociales et de croyances personnelles ; l'expérience vécue modifie ensuite ces deux dimensions.",
-    "notes": "Ce schéma articule les deux volets du cours : la culture entrepreneuriale et le développement personnel. Au départ, des capitaux inégalement répartis : argent, savoir-faire, relations. Ensuite, le sentiment d'auto-efficacité décrit par Bandura : croire que l'on peut réussir une tâche précise. Ces deux éléments nourrissent une intention, qui ne devient action que lorsque l'occasion se présente. Enfin, l'expérience, réussie ou non, modifie les compétences et la confiance. Insistez sur la critique sociologique : le discours du développement personnel tend à tout expliquer par la motivation individuelle, en oubliant l'inégale distribution des capitaux. Demandez aux étudiants d'illustrer chaque étape par un cas observé."
+    "notes": "Ce schéma articule les deux volets du cours : la culture entrepreneuriale et le développement personnel. Au départ, des capitaux inégalement répartis : argent, savoir-faire, relations. Ensuite, le sentiment d'auto-efficacité décrit par Bandura. Ces deux éléments nourrissent une intention, qui ne devient action que lorsque l'occasion se présente ; l'expérience modifie ensuite compétences et confiance. Gardez un regard critique : Boltanski et Chiapello ont montré que le nouvel esprit du capitalisme fait de chacun l'entrepreneur de sa propre vie. Le discours du développement personnel risque ainsi de transformer le manque d'emplois salariés en simple problème de motivation. Demandez aux étudiants d'illustrer chaque étape par un cas observé."
    },
    {
     "type": "exercice",
@@ -2988,7 +3023,7 @@
    ]
   },
   "id": "culture-entrepreneuriale-et-developpement-personnel",
-  "maj_densification": "2026-11-29"
+  "maj_densification": "2026-12-09"
  },
  {
   "titre": "Organisation coopérative et OPA",
@@ -3123,6 +3158,34 @@
    },
    {
     "type": "cas_ci",
+    "titre": "Prix du cacao : les OPA montent au créneau",
+    "contexte": "Après le record de 2 800 FCFA/kg d'octobre 2025, la chute des cours mondiaux ramène le prix bord-champ à 1 200 FCFA en mars 2026, prix reconduit pour la campagne principale 2026-2027.",
+    "chiffres": [
+     {
+      "valeur": "– 57 %",
+      "label": "prix bord-champ : de 2 800 à 1 200 FCFA/kg",
+      "source": "Le360 Afrique, 02/09/2026 ; Fraternité Matin, 01/09/2026"
+     },
+     {
+      "valeur": "7",
+      "label": "organisations agricoles signataires d'une déclaration commune",
+      "source": "Koaci, 03/09/2026"
+     },
+     {
+      "valeur": "≈ 23 000 t",
+      "label": "de fèves 2025-2026 encore chez les producteurs",
+      "source": "Déclaration des sept organisations, citée par Koaci, 03/09/2026"
+     }
+    ],
+    "analyse": [
+     "Le prix administré protège, mais transmet aussi les chocs du marché mondial",
+     "Les OPA exercent leur fonction politique : déclarer, négocier, réclamer un comité paritaire",
+     "Les stocks accumulés éprouvent la trésorerie et la crédibilité des coopératives"
+    ],
+    "notes": "Ce cas récent illustre la fonction politique des OPA : En octobre 2025, le prix bord-champ du cacao atteint le niveau record de 2 800 FCFA le kilo. Avec la chute des cours mondiaux, il revient à 1 200 FCFA pour la campagne intermédiaire de mars 2026, puis est maintenu à ce niveau le 1er septembre 2026 pour la campagne principale 2026-2027, soit environ 57 % de baisse. Le 3 septembre, sept organisations professionnelles agricoles publient une déclaration commune : elles demandent l'enlèvement des stocks restés chez les producteurs, un comité paritaire avec l'État et une subvention. Prudence : les chiffres de stocks sont ceux des organisations. Demandez aux étudiants qui parle au nom des planteurs, et avec quelle légitimité."
+   },
+   {
+    "type": "cas_ci",
     "titre": "Anacarde : le Nord face au défi",
     "contexte": "Dans le Poro, le Tchologo ou le Hambol, l'anacarde est devenue une culture de rente majeure. Les coopératives y organisent collecte et stockage, mais la transformation locale reste limitée.",
     "chiffres": [
@@ -3203,18 +3266,9 @@
     "unite": "milliers de tonnes",
     "source": "FAO, FAOSTAT, Production : cultures (produits 661 cacao en fèves et 217 noix de cajou en coque), via Our World in Data (mise à jour du 23/11/2026)",
     "url": "https://ourworldindata.org/grapher/cocoa-bean-production ; https://ourworldindata.org/grapher/cashew-nut-production",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Le cacao culmine à 2,36 Mt en 2022 puis chute à 1,82 Mt en 2023 ; le cajou passe de 0,55 à 1,23 Mt entre 2014 et 2023. Des revenus paysans très variables, que les coopératives doivent amortir.",
     "notes": "Ce graphique compare, en années civiles, les deux grandes filières où les coopératives sont centrales. Le cacao, après un sommet de 2,36 millions de tonnes en 2022, recule nettement en 2023 sous l'effet de la météo, des maladies comme le swollen shoot et du vieillissement des vergers. Le cajou a plus que doublé en dix ans, malgré une baisse en 2024. Attention : FAOSTAT compte par année civile, alors que l'ICCO et les conseils de filière comptent par campagne ; les chiffres ne coïncident donc pas exactement. Sociologiquement, ces fluctuations rappellent qu'une coopérative sert aussi d'amortisseur : avances, stockage, primes. Demandez aux étudiants comment une mauvaise récolte affecte la confiance des membres."
-   },
-   {
-    "type": "stat",
-    "titre": "Un paysage coopératif surtout agricole",
-    "valeur": "> 4 000",
-    "label": "coopératives estimées en Côte d'Ivoire, dont plus de 3 600 agricoles",
-    "source": "ACI Afrique, analyse du cadre juridique ivoirien, vers 2020",
-    "commentaire": "Le nombre élevé ne garantit ni la vitalité démocratique ni la viabilité : beaucoup de structures existent surtout pour accéder aux marchés ou aux primes.",
-    "notes": "L'Alliance coopérative internationale estimait, dans son analyse du cadre juridique ivoirien, qu'il existait plus de 4 000 coopératives en Côte d'Ivoire, dont plus de 3 600 dans le secteur agricole. Ce chiffre est une estimation et il faut le manier avec prudence, car les registres sont incomplets. Surtout, le nombre ne dit rien de la qualité. Certaines coopératives sont créées à l'initiative d'un acheteur ou d'un notable pour capter des marchés, des subventions ou des primes de certification. Le sociologue distingue donc la coopérative de droit et la coopérative de fait : celle où les membres participent réellement aux assemblées et contrôlent les comptes."
    },
    {
     "type": "concept",
@@ -3226,7 +3280,7 @@
      "Fonction politique : représenter les producteurs dans la fixation des règles",
      "Risque : capture par les élites ou instrumentalisation par l'État"
     ],
-    "notes": "Le terme OPA désigne l'ensemble des organisations par lesquelles les agriculteurs agissent collectivement. La coopérative de base en est la cellule ; elle peut se regrouper en unions et fédérations, et participer à des interprofessions de filière. Les OPA ont deux fonctions. Une fonction économique : acheter des intrants, stocker, vendre, parfois transformer. Une fonction politique : porter la voix des producteurs dans les instances qui fixent les prix ou les règles de qualité. En Côte d'Ivoire, l'histoire des OPA montre une oscillation entre encadrement par l'État et autonomie. Analyser une OPA, c'est toujours demander : qui représente qui, et avec quels moyens de contrôle ?"
+    "notes": "Le terme OPA désigne l'ensemble des organisations par lesquelles les agriculteurs agissent collectivement : coopératives de base, unions, fédérations, interprofessions. Les OPA ont deux fonctions. Une fonction économique : acheter des intrants, stocker, vendre, parfois transformer. Une fonction politique : porter la voix des producteurs là où se fixent les prix et les règles. L'Alliance coopérative internationale estimait vers 2020 à plus de 4 000 le nombre de coopératives ivoiriennes, dont plus de 3 600 agricoles, chiffre à manier avec prudence : le nombre ne garantit ni la vitalité démocratique ni la viabilité. Analyser une OPA, c'est toujours demander : qui représente qui, et avec quels moyens de contrôle ?"
    },
    {
     "type": "monde",
@@ -3301,7 +3355,7 @@
     "unite": "% de l'emploi total",
     "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur SL.AGR.EMPL.ZS (emploi dans l'agriculture, % de l'emploi total, estimations modélisées OIT)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SL.AGR.EMPL.ZS?format=json&per_page=100",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Près d'un actif ivoirien sur deux travaille dans l'agriculture (45,4 % en 2025, estimation OIT), une part stable depuis 2000, quand le Ghana passe de 64,0 % à 34,6 %. Les organisations paysannes concernent une population immense.",
     "notes": "Ce graphique situe l'enjeu des coopératives : en Côte d'Ivoire, l'agriculture occupe 45,4 % des actifs en 2025 selon les dernières estimations de l'OIT, une part remarquablement stable depuis vingt ans. La moyenne subsaharienne baisse régulièrement, et le Ghana connaît une transformation beaucoup plus rapide, de 64,0 % à 34,6 %. Ce sont des estimations modélisées par l'OIT : retenez les tendances plutôt que chaque point. Pour notre cours, le message est clair : coopératives et organisations professionnelles agricoles touchent directement près de la moitié des travailleurs. Leur qualité de gouvernance pèse donc sur les revenus de millions de ménages. Demandez aux étudiants quelles filières dominent dans leur région."
    },
@@ -3376,7 +3430,7 @@
     "unite": "% du PIB",
     "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur NV.AGR.TOTL.ZS (agriculture, sylviculture et pêche, valeur ajoutée, % du PIB)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;SEN/indicator/NV.AGR.TOTL.ZS?format=json&per_page=300&date=2000:2025",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "L'agriculture produit 16,8 % du PIB ivoirien en 2025, alors qu'elle occupe environ 45 % des actifs. Ce décalage signale une faible valeur captée par actif agricole, enjeu central pour les coopératives.",
     "notes": "Mettez ce graphique en regard du précédent. L'agriculture ivoirienne pèse environ 16 à 18 % du PIB depuis 2000, soit 16,8 % en 2025, alors qu'elle emploie près de la moitié des actifs selon les estimations de l'OIT. Les deux indicateurs viennent de sources différentes : la comparaison donne un ordre de grandeur, pas une mesure exacte de la productivité. Elle suggère néanmoins qu'une grande partie de la valeur des filières se forme en aval, dans le négoce, la transformation et l'exportation. C'est précisément là que se joue l'utilité des coopératives : regrouper l'offre, négocier, transformer. Demandez aux étudiants quels maillons une coopérative de leur région pourrait reconquérir."
    },
@@ -3611,7 +3665,7 @@
    ]
   },
   "id": "organisation-cooperative-et-opa",
-  "maj_densification": "2026-11-29"
+  "maj_densification": "2026-12-09"
  },
  {
   "titre": "Sociologie du travail",

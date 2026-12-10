@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08",
+ "maj": "2026-12-09",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -655,9 +655,57 @@
    "statut": "brouillon prêt",
    "date": "2026-12-08",
    "note": "Adresse régionale figurant dans le tableau « Contacts AUF » de la plaquette Afrique 2024."
+  },
+  {
+   "nom": "CIRAD, Direction régionale Afrique de l'Ouest – Forêt et savane humide (Abidjan)",
+   "type": "institut de recherche",
+   "pays": "Côte d'Ivoire",
+   "public": "chercheurs, doctorants et partenaires de la recherche agronomique",
+   "angle": "Catalogue Recherche, rubrique Agriculture",
+   "url_contact": "https://www.cirad.fr/en/who-are-we/cirad-worldwide/west-africa-forest-and-humid-savannah",
+   "email_public": "ciradci@aviso.ci",
+   "statut": "brouillon prêt",
+   "date": "2026-12-09",
+   "note": "Adresse « E-mail » du bloc Contact de la page officielle du bureau régional (domaine aviso.ci, publié par le CIRAD)."
+  },
+  {
+   "nom": "Université des Sciences Sociales et de Gestion de Bamako (USSGB)",
+   "type": "université",
+   "pays": "Mali",
+   "public": "étudiants en sciences sociales et en gestion",
+   "angle": "Cours de niveau débutant",
+   "url_contact": "https://whed.net/institutions/IAU-019687",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-12-09",
+   "note": "Aucun site officiel ni adresse électronique trouvés (la fiche WHED ne donne qu'une adresse postale)."
+  },
+  {
+   "nom": "CRDI, Bureau régional de l'Afrique centrale et de l'Ouest (Dakar)",
+   "type": "organisme de financement de la recherche",
+   "pays": "Sénégal (Afrique de l'Ouest)",
+   "public": "chercheurs et réseaux soutenus par le CRDI",
+   "angle": "Catalogue Recherche en libre accès",
+   "url_contact": "https://idrc-crdi.ca/en/contact-us",
+   "email_public": null,
+   "statut": "contact introuvable",
+   "date": "2026-12-09",
+   "note": "La page Contact officielle ne donne qu'une adresse postale pour le bureau de Dakar ; seule l'adresse générale du siège (Canada) est publiée, non retenue."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-09",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Une coopérative de cacao est-elle une entreprise, une association ou un outil politique ? Le cours « Théories de l'économie sociale » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente l'économie sociale et solidaire : coopératives, mutuelles, associations et entreprises sociales, des pionniers de Rochdale (1844) à Polanyi, Ostrom et Hansmann. Il relit les coopératives agricoles, les mutuelles de santé et les tontines ivoiriennes, et propose d'évaluer le nouveau cadre juridique ivoirien de l'ESS. Diaporama de 14 diapositives, vidéo courte, quiz et débat : l'ESS peut-elle être une voie de sortie de l'informel ? En accès libre : https://le-sociologue-economie.pages.dev/cours/theories-de-l-economie-sociale/ #SociologieÉconomique #ESS #Coopératives #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-09",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Travailler dans la nouvelle zone industrielle d'Akoupé-Zeudji quand on habite Abidjan : à quel prix en temps et en déplacements ? L'article de Gué Pierre Guele, Kouamé Armand Kouassi et Bouadi Ferrand Arnaud Koffi (revue Ziglôbitha, 2025, n° 13) étudie la mobilité quotidienne domicile-travail créée par ce nouveau site industriel en périphérie de la métropole. Texte intégral en libre accès, avec résumé en français, dans la rubrique Travail du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/travail/ #SociologieDuTravail #Abidjan #Mobilité #CôteDIvoire"
+  },
   {
    "date": "2026-12-08",
    "reseau": "LinkedIn / Facebook",
@@ -825,18 +873,6 @@
    "reseau": "Facebook / groupes d'étudiants",
    "statut": "à publier par Fabrice",
    "texte": "Pourquoi un pays premier producteur mondial de cacao investit-il si peu dans la recherche ? Le cours « Économie du savoir » (niveau débutant) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : le savoir comme bien non rival, de Machlup et Arrow à Romer, savoirs tacites et endogènes (Polanyi, Hountondji), apprentissages informels, avec diaporama animé, quiz et courte vidéo. https://le-sociologue-economie.pages.dev/cours/economie-du-savoir/ #SociologieÉconomique #CôteDIvoire #ÉconomieDuSavoir"
-  },
-  {
-   "date": "2026-11-23",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "programmé sur Facebook le 2026-11-27",
-   "texte": "Nouvel épisode de Socio-Éco, le podcast du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : « Coopératives agricoles : qui détient vraiment le pouvoir ? ». Un membre, une voix : la coopérative promet la démocratie économique. De la définition de l'Alliance coopérative internationale (1995) à l'Acte uniforme OHADA de 2010, avec Olson, Desroche et Ostrom, l'épisode interroge la gouvernance réelle des coopératives de cacao et d'anacarde. Il s'appuie sur le cours « Organisation coopérative et OPA », en accès libre avec diaporama et exercice de diagnostic d'une coopérative : https://le-sociologue-economie.pages.dev/cours/organisation-cooperative-et-opa/ (épisode à écouter sur https://le-sociologue-economie.pages.dev/podcast/ep06-cooperatives/ ) #SocioÉco #Coopératives #SociologieÉconomique #CôteDIvoire"
-  },
-  {
-   "date": "2026-11-23",
-   "reseau": "WhatsApp / groupes d'étudiants",
-   "statut": "programmé sur Facebook le 2026-11-29",
-   "texte": "Qui nourrit Korhogo ? Dans un article de 2026 (African Scientific Journal), Fanta Sylla étudie le Lôgôdougou, marché vivrier mobile porté par des femmes, à partir d'une enquête auprès de 200 commerçantes : circuits de collecte, minibus, tricycles et motos, approvisionnement direct auprès des producteurs pour les trois quarts d'entre elles, parfois par délégation via le mobile money. En libre accès dans la rubrique Marchés du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ #SociologieÉconomique #Marchés #Korhogo #CôteDIvoire"
   }
  ],
  "brouillons_email": [
@@ -1084,11 +1120,16 @@
    "date": "2026-12-08",
    "cible": "AUF Afrique de l'Ouest, Dakar",
    "objet": "À l'attention de l'AUF Afrique de l'Ouest : cinq formations en ligne gratuites en sociologie économique"
+  },
+  {
+   "date": "2026-12-09",
+   "cible": "CIRAD, Direction régionale Afrique de l'Ouest (Abidjan)",
+   "objet": "À l'attention de la Direction régionale du CIRAD (Abidjan) : 22 articles en libre accès sur les filières agricoles ivoiriennes"
   }
  ],
  "indicateurs": {
-  "cibles": 55,
-  "brouillons_prets": 49,
+  "cibles": 58,
+  "brouillons_prets": 50,
   "contacts_envoyes": 0,
   "episodes_podcast": 8
  },
@@ -1398,6 +1439,27 @@
     "sujet": "Article : prêts par applications mobiles et « usuriers du net » à Abidjan (Akadjé & Azi, Criminologie, Forensique et Sécurité 2025)",
     "post_id": "1497944830062628_122112335181560327",
     "programme_pour": "2026-12-08T18:00:00Z"
+   },
+   {
+    "date": "2026-12-09",
+    "cle": "10.1088/1748-9326/ae23e6",
+    "sujet": "Article : expansion minière et déforestation en Côte d'Ivoire (Vale et al., Environmental Research Letters 2025)",
+    "post_id": "1497944830062628_122112990819560327",
+    "programme_pour": "publié le 2026-12-09T08:43Z"
+   },
+   {
+    "date": "2026-12-09",
+    "cle": "theorie-du-capital-humain-et-social@2026-12-08",
+    "sujet": "Cours enrichi « Théorie du capital humain et social » (espérance de vie à la naissance 2000-2024, WDI SP.DYN.LE00.IN)",
+    "post_id": "1497944830062628_122112991269560327",
+    "programme_pour": "2026-12-09T12:00:00Z"
+   },
+   {
+    "date": "2026-12-09",
+    "cle": "10.60842/rass-pgpa.09.vol.6.n1.2026",
+    "sujet": "Article : AVEC et autonomisation des femmes à Kaklokaha (Adaman Sinan, RASS-PGPA 2026)",
+    "post_id": "1497944830062628_122112991329560327",
+    "programme_pour": "2026-12-09T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

@@ -692,3 +692,17 @@ html.th-anim body,html.th-anim header.top,html.th-anim .card,html.th-anim footer
   .anim,.rv,.pulse-c,.trend-c{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
   .pr-src{display:block!important;margin-top:18px;padding-top:8px;border-top:1px solid #bbb;font-size:8.5pt;color:#444!important}
 }
+
+/* === Agent Interface 10/12/2026 : zones tactiles confortables sur mobile (≥ 44 px) === */
+.tk-l{position:relative}
+.tk-la::after{content:"";position:absolute;inset:0}
+a,button,[role="button"],input,select,textarea,label,summary{touch-action:manipulation}
+a,button,[role="button"],summary{-webkit-tap-highlight-color:rgba(232,119,34,.22)}
+@media (pointer:coarse),(max-width:760px){
+  footer .grid.g4 a{display:flex;align-items:center;min-height:44px;padding:0}
+  footer .bottom a{padding-block:10px}
+  .crumb a{display:inline-block;padding-block:12px;margin-block:-12px}
+  #nlForm > label{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+  #nlForm > label input[type="checkbox"]{width:24px;height:24px;flex:none;margin:0}
+  .pod-teaser > a{display:inline-flex;align-items:center;min-height:44px}
+}
