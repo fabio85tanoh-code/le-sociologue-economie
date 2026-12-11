@@ -1,6 +1,62 @@
 {
- "maj": "2026-12-10T06:40:00Z",
+ "maj": "2026-12-11T06:40:00Z",
  "items": [
+  {
+   "date": "2026-12-10",
+   "theme": "politiques",
+   "titre": "Budget 2027 : 1 127,4 milliards FCFA pour les Infrastructures et l'Entretien routier",
+   "texte": "Le Sénat a adopté le 10 déc. 2026 ce budget 2027, qui prévoit notamment la poursuite du bitumage de 1 088 km de routes.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-budget-2027-du-ministere-de-lentretien-routier-arrete-a-1-1274-milliards-fcfa-par-le-senat/"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "politiques",
+   "titre": "Énergie et mines : le Sénat adopte un budget 2027 de 738,8 milliards FCFA",
+   "texte": "Le budget 2027 du ministère du Pétrole, de l'Énergie et des Mines est arrêté à 738,8 Mds FCFA, adopté par le Sénat le 10 déc. 2026.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-senat-adopte-un-budget-de-7388-milliards-fcfa-pour-le-ministere-du-petrole-de-lenergie-et-des-mines-en-2027/"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "politiques",
+   "titre": "Électricité : Abidjan rassure malgré la baisse des livraisons du Ghana",
+   "texte": "Début déc. 2026, le Ghana a ramené ses livraisons de pointe vers la Côte d'Ivoire de 90 à 40 MW (-56 %) ; le ministre juge les capacités nationales suffisantes.",
+   "source": "Sika Finance ; AIP",
+   "url": "https://www.sikafinance.com/marches/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-et-suspend-ses-exportations-vers-3-pays-voisins_66187"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "foncier",
+   "titre": "Logement social et foncier : l'État veut renforcer son rôle",
+   "texte": "Annonce du 10 déc. 2026 ; le ministère de l'Urbanisme et du Logement dispose d'un budget 2027 de 198 Mds FCFA (adopté en commission en nov. 2026).",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-gouvernement-veut-renforcer-son-role-dans-la-realisation-des-logements-sociaux-et-la-securisation-fonciere/"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "education",
+   "titre": "Man : le Japon finance la construction de neuf salles de classe",
+   "texte": "Neuf salles de classe financées par le Japon dans le Tonkpi, annoncées le 10 déc. 2026 en marge du festival Tonkpi Nihidaley 2026.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-tonkpi-nihidaley-2026-le-japon-finance-la-construction-de-neuf-salles-de-classe-a-man/"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "agriculture",
+   "titre": "Cacao : les arrivages aux ports reculent, la sécheresse liée à El Niño en cause",
+   "texte": "Les exportateurs attendent 250 000 à 300 000 t de cacao aux ports en décembre 2026, soit 25 à 37,5 % de moins qu'en décembre 2025.",
+   "source": "Daba Finance",
+   "url": "https://dabafinance.com/fr/nouvelles/Les-livraisons-de-cacao-en-Cte-dIvoire-chutent-de-48--en-raison-de-la-scheresse-lie-au-phnomne-El-Nio"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "regional",
+   "titre": "Ghana : 500 millions USD pour moderniser le réseau électrique d'ici 2030",
+   "texte": "Annoncée le 8 déc. 2026 avec le budget 2027 du Ghana, l'enveloppe couvre 2027-2030 et doit réduire le recours aux centrales d'urgence.",
+   "source": "Capmad",
+   "url": "https://www.capmad.com/article/ghana-500-millions-usd-pour-moderniser-le-reseau-electrique-entre-2027-et-2030"
+  },
   {
    "date": "2026-12-09",
    "theme": "finance",
@@ -144,62 +200,6 @@
    "texte": "Session du 4 déc. 2026 à Papara : budget en hausse de 22,56 %, 81,75 % pour l'investissement ; 124 M FCFA remis à 62 associations villageoises d'épargne et de crédit.",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/politique/cote-divoire-region-de-la-bagoue-1087-milliards-fcfa-adoptes-pour-2027-124-millions-destines-aux-associations-villageoises_203396.html"
-  },
-  {
-   "date": "2026-12-06",
-   "theme": "agriculture",
-   "titre": "Stocks résiduels de cacao : un collectif réclame plus de 10 milliards FCFA pour les exclus",
-   "texte": "Conférence du 5 déc. 2026 : le collectif demande d'affecter un reliquat de plus de 10 Mds FCFA aux producteurs et coopératives écartés du déchargement 2025-2026.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-un-collectif-reclame-laffectation-de-plus-de-10-milliards-de-fcfa-aux-producteurs-de-cacao-exclus-du-dechargement-des-stocks-residuels/"
-  },
-  {
-   "date": "2026-12-06",
-   "theme": "entrepreneuriat",
-   "titre": "PAES : dix startups ivoiriennes face à douze investisseurs à Casablanca",
-   "texte": "Mission du 30 nov. au 4 déc. 2026 (CDC-CI Capital, AEJ) ; édition 2026 : 157 startups accompagnées sur 359 candidatures et 9 024 jeunes sensibilisés.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-dix-startups-ivoiriennes-en-quete-de-financements-internationaux-aupres-dinvestisseurs-au-maroc/"
-  },
-  {
-   "date": "2026-12-06",
-   "theme": "entrepreneuriat",
-   "titre": "BTP : le GIBTP publie un ouvrage sur 90 ans de contribution au développement",
-   "texte": "Gala du 4 déc. 2026 à Marcory : ouvrage « 1934-2024 » ; son président évoque 114 838,5 Mds FCFA cumulés pour illustrer le poids économique du secteur.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-le-gibtp-retrace-90-ans-de-contribution-du-secteur-du-btp-au-developpement-national/"
-  },
-  {
-   "date": "2026-12-05",
-   "theme": "agriculture",
-   "titre": "Cacao : les sages de l'ONPPC appellent à l'apaisement sur les stocks résiduels",
-   "texte": "Appel du 3 déc. 2026 à Gagnoa : des producteurs signalent des stocks invendus dégradés et des pertes ; le dialogue avec le Conseil Café-Cacao est prôné.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-gestion-des-stocks-residuels-cacao-le-president-du-conseil-national-des-sages-de-lonppc-appelle-a-lapaisement/"
-  },
-  {
-   "date": "2026-12-05",
-   "theme": "politiques",
-   "titre": "Région de la Mé : budget 2027 de 9,34 milliards FCFA, en hausse de 44,7 %",
-   "texte": "Budget primitif 2027 présenté le 5 déc. 2026 à Akoupé : 82,23 % consacrés à l'investissement, 171 opérations dont 74 nouvelles pour réduire les disparités.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-region-de-la-me-un-budget-2027-de-934-milliards-fcfa-pour-reduire-les-disparites-entre-les-localites/"
-  },
-  {
-   "date": "2026-12-05",
-   "theme": "genre",
-   "titre": "Women's Investment Club : plaidoyer pour financer les entreprises de femmes",
-   "texte": "4e Women's Investment Day, 4 déc. 2026 à Abidjan : le club de 80 membres revendique plus d'un million d'euros d'épargne collective investie.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/aip-le-womens-investment-club-cote-divoire-plaide-pour-un-meilleur-acces-des-femmes-aux-financements/"
-  },
-  {
-   "date": "2026-12-05",
-   "theme": "finance",
-   "titre": "Notation financière : Bouaké confirme sa note « 3B stable »",
-   "texte": "Annonce du 5 déc. 2026 : deuxième confirmation par Bloomfield Investment ; hausse des recettes et baisse des charges de fonctionnement.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/05/cote-divoire/economie/cote-divoire-notation-financiere-bouake-confirme-ses-performances-et-prepare-un-nouveau-cap_203362.html"
   }
  ],
  "indicateurs": [

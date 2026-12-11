@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-11",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -691,9 +691,93 @@
    "statut": "contact introuvable",
    "date": "2026-12-09",
    "note": "La page Contact officielle ne donne qu'une adresse postale pour le bureau de Dakar ; seule l'adresse générale du siège (Canada) est publiée, non retenue."
+  },
+  {
+   "nom": "WATHI (West Africa Think Tank), Dakar",
+   "type": "think tank citoyen / réseau de recherche",
+   "pays": "Sénégal (Afrique de l'Ouest)",
+   "public": "chercheurs, contributeurs et citoyens engagés sur les politiques publiques ouest-africaines",
+   "angle": "Catalogue Recherche, rubrique Politiques publiques",
+   "url_contact": "https://www.wathi.org/introduction-to-wathi/",
+   "email_public": "infowathi@wathi.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-10",
+   "note": "Adresse générique de la section « Contacts » de la page officielle de présentation de WATHI."
+  },
+  {
+   "nom": "Inades-Formation (Institut africain pour le développement économique et social), Secrétariat général, Abidjan",
+   "type": "organisation de formation et de développement rural",
+   "pays": "Côte d'Ivoire",
+   "public": "animateurs, organisations paysannes et partenaires du développement rural",
+   "angle": "Cours « Organisation coopérative et OPA »",
+   "url_contact": "https://www.inadesformation.net/contacts/",
+   "email_public": "inadesformation.sg@inadesfo.net",
+   "statut": "brouillon prêt",
+   "date": "2026-12-10",
+   "note": "Adresse « Email » du Secrétariat général sur la page Contacts officielle. La page Inades-Formation Côte d'Ivoire affiche inadesformation.cotedivoire@inadesfo.net mais son lien pointe vers l'adresse du Kenya : non retenue."
+  },
+  {
+   "nom": "African School of Economics (ASE), campus du Bénin (Abomey-Calavi)",
+   "type": "établissement d'enseignement supérieur et de recherche (abrite l'IREEP)",
+   "pays": "Bénin",
+   "public": "étudiants en économie et en sciences sociales",
+   "angle": "Cours de niveau débutant",
+   "url_contact": "https://africanschoolofeconomics.com/contact/",
+   "email_public": "info@africanschoolofeconomics.com",
+   "statut": "brouillon prêt",
+   "date": "2026-12-10",
+   "note": "Adresse « Email » du campus du Bénin sur la page Contact officielle ; aucune adresse propre à l'IREEP n'est publiée."
+  },
+  {
+   "nom": "Club du Sahel et de l'Afrique de l'Ouest (CSAO/OCDE), Secrétariat",
+   "type": "plateforme internationale de recherche et de politiques régionales",
+   "pays": "Afrique de l'Ouest / OCDE (Paris)",
+   "public": "chercheurs et analystes des politiques régionales",
+   "angle": "Catalogue Recherche – rubrique Migrations (24 articles en libre accès)",
+   "url_contact": "https://www.oecd.org/fr/about/directorates/sahel-and-west-africa-club.html",
+   "email_public": "swac.contact@oecd.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-11",
+   "note": "Adresse du lien « Nous contacter » de la page officielle du CSAO (le lien est mal formé sur la page : https://swac.contact@oecd.org) ; à vérifier par Fabrice avant envoi."
+  },
+  {
+   "nom": "African Economic Research Consortium (AERC), Nairobi",
+   "type": "réseau africain de recherche économique",
+   "pays": "Kenya (réseau panafricain)",
+   "public": "chercheurs et doctorants en économie",
+   "angle": "Catalogue Recherche – rubrique Finance (24 articles en libre accès)",
+   "url_contact": "https://aercafrica.org/contact-us/",
+   "email_public": "communications@aercafrica.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-11",
+   "note": "Adresse « Email Us » de la page Contact officielle (masquée par la protection anti-spam du site, décodée). Site en anglais : message rédigé en français, à adapter si Fabrice le souhaite."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-11",
+   "reseau": "LinkedIn / Facebook / groupes d'étudiants",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi tant de projets de développement réussis sur le papier échouent-ils au village ? Le cours « Socio-anthropologie du développement » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » étudie les interactions entre « développeurs » et « développés » avec Olivier de Sardan, Hirschman, Ferguson, Escobar, Long et les travaux de l'APAD sur les courtiers. Arènes locales, normes pratiques, cas ivoiriens (migrations, économie de plantation, certification foncière) : diaporama, vidéo, quiz et une question de débat : faut-il déconstruire le développement ou l'améliorer de l'intérieur par l'enquête ? https://le-sociologue-economie.pages.dev/cours/socio-anthropologie-du-developpement/ #SociologieÉconomique #CôteDIvoire #Développement #Anthropologie"
+  },
+  {
+   "date": "2026-12-11",
+   "reseau": "Facebook / WhatsApp / X",
+   "statut": "à publier par Fabrice",
+   "texte": "Vente de vivriers, restauration, artisanat, électronique d'occasion : comment s'organise l'économie de la précarité à Bouaké ? Par observations directes et entretiens, Adou Paul Venance et Valoua Fofana (European Scientific Journal, 2025) montrent qu'elle repose sur des réseaux sociaux et ethniques, la diversification des activités, le crédit informel et les solidarités professionnelles, tout en restant marquée par la précarité du travail. Résumé et texte intégral en libre accès dans la rubrique Informel du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/informel/ #SociologieÉconomique #CôteDIvoire #ÉconomieInformelle"
+  },
+  {
+   "date": "2026-12-10",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "programmé sur Facebook le 2026-12-12 (18:00 UTC)",
+   "texte": "Pourquoi est-il si difficile, pour un jeune Ivoirien, d'obtenir un emploi formel ? À partir des données d'enquête de l'Institut national de la statistique (2019) et d'un modèle probit multinomial, Kouame Romaric Kouakou et Assandé Pierre Kadjo (African Scientific Journal, 2024) montrent qu'être une jeune femme, célibataire, vivre en milieu rural ou être sans expérience professionnelle réduit les chances d'occuper un emploi formel. Résumé et lien vers le texte intégral en libre accès dans la rubrique Travail du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/travail/ #SociologieÉconomique #CôteDIvoire #EmploiDesJeunes"
+  },
+  {
+   "date": "2026-12-10",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Comment étudier un marché où presque personne n'a de facture, de registre ni de compte bancaire ? Le TD « Étude de marché » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » croise les outils classiques du marketing et la sociologie du marché (White, Callon, Cochoy, Karpik), combine méthodes qualitatives et quantitatives et les applique aux terrains ivoiriens : informel, Mobile Money, grands marchés comme Adjamé. Diaporama, quiz et question de débat : une étude de marché décrit-elle un marché ou contribue-t-elle à le fabriquer ? https://le-sociologue-economie.pages.dev/cours/etude-de-marche/ #SociologieÉconomique #CôteDIvoire #ÉtudeDeMarché"
+  },
   {
    "date": "2026-12-09",
    "reseau": "LinkedIn / Facebook",
@@ -849,30 +933,6 @@
    "reseau": "LinkedIn / Facebook",
    "statut": "à publier par Fabrice",
    "texte": "En milieu rural, le diplôme ouvre-t-il les portes du crédit ? Dans un article de 2026 (revue Akofena), Souhena Marie Antoinette Degoua et Kouassi Kra Joseph Adjei mobilisent la théorie des capitaux de Bourdieu pour examiner comment le capital humain influe sur l'accès au crédit dans la sous-préfecture de Divo, à partir d'une enquête auprès de 238 acteurs des métiers ruraux et d'entretiens semi-directifs. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Finance du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/finance/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #InclusionFinancière #MondeRural"
-  },
-  {
-   "date": "2026-11-25",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "Comment les commerçants de Bouaké accèdent-ils au crédit quand les banques sont loin ? Dans un article de 2026 (revue Akofena), Sogo Jacques Ble analyse, à partir d'une enquête qualitative auprès de commerçants du marché de Kôkô et du Grand Marché, les marchés urbains comme des espaces d'innovation sociale : confiance, crédit informel, tontines et entraide y pallient l'insuffisance des dispositifs institutionnels. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Marchés du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Bouaké #ÉconomieInformelle"
-  },
-  {
-   "date": "2026-11-25",
-   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-   "statut": "à publier par Fabrice",
-   "texte": "Un diplôme suffit-il pour trouver un emploi à Abidjan, ou faut-il aussi « connaître quelqu'un » ? Le cours « Théorie du capital humain et social » (niveau intermédiaire) confronte le capital humain (Schultz, Becker, Mincer) et le capital social (Bourdieu, Coleman, Putnam, Granovetter), appliqués à l'école, à l'emploi des jeunes et aux inégalités en Côte d'Ivoire. Diaporama, quiz et question de débat inclus, en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/theorie-du-capital-humain-et-social/ #SociologieÉconomique #CôteDIvoire #CapitalSocial #EmploiDesJeunes"
-  },
-  {
-   "date": "2026-11-24",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "Que devient une jeune fille déscolarisée qui entre en apprentissage à Abidjan ? Dans un article de 2026 (European Scientific Journal), Safié Roseline N'Da analyse, à partir d'entretiens et de groupes de discussion menés auprès de 150 acteurs de centres de formation informelle d'Abobo et de Yopougon, les obstacles à l'insertion socio-professionnelle de ces apprenties, et se demande si l'apprentissage favorise une insertion durable ou reproduit la vulnérabilité. Résumé et lien vers le texte intégral dans la rubrique Inégalités du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #SociologieÉconomique #CôteDIvoire #Genre #Apprentissage"
-  },
-  {
-   "date": "2026-11-24",
-   "reseau": "Facebook / groupes d'étudiants",
-   "statut": "à publier par Fabrice",
-   "texte": "Pourquoi un pays premier producteur mondial de cacao investit-il si peu dans la recherche ? Le cours « Économie du savoir » (niveau débutant) est en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : le savoir comme bien non rival, de Machlup et Arrow à Romer, savoirs tacites et endogènes (Polanyi, Hountondji), apprentissages informels, avec diaporama animé, quiz et courte vidéo. https://le-sociologue-economie.pages.dev/cours/economie-du-savoir/ #SociologieÉconomique #CôteDIvoire #ÉconomieDuSavoir"
   }
  ],
  "brouillons_email": [
@@ -1125,11 +1185,36 @@
    "date": "2026-12-09",
    "cible": "CIRAD, Direction régionale Afrique de l'Ouest (Abidjan)",
    "objet": "À l'attention de la Direction régionale du CIRAD (Abidjan) : 22 articles en libre accès sur les filières agricoles ivoiriennes"
+  },
+  {
+   "date": "2026-12-10",
+   "cible": "WATHI, Dakar",
+   "objet": "À l'attention de WATHI : 23 articles en libre accès sur les politiques publiques en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-12-10",
+   "cible": "Inades-Formation, Secrétariat général (Abidjan)",
+   "objet": "À l'attention d'Inades-Formation : un cours gratuit sur les coopératives et les OPA en Côte d'Ivoire"
+  },
+  {
+   "date": "2026-12-10",
+   "cible": "African School of Economics, Bénin",
+   "objet": "À l'attention de l'African School of Economics : un cours d'initiation gratuit à la sociologie économique"
+  },
+  {
+   "date": "2026-12-11",
+   "cible": "CSAO / OCDE, Secrétariat",
+   "objet": "À l'attention du Secrétariat du CSAO : 24 articles en libre accès sur les migrations en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-12-11",
+   "cible": "AERC, Nairobi",
+   "objet": "À l'attention de l'AERC : 24 articles en libre accès sur l'inclusion financière et la finance populaire en Afrique"
   }
  ],
  "indicateurs": {
-  "cibles": 58,
-  "brouillons_prets": 50,
+  "cibles": 63,
+  "brouillons_prets": 55,
   "contacts_envoyes": 0,
   "episodes_podcast": 8
  },
@@ -1460,6 +1545,48 @@
     "sujet": "Article : AVEC et autonomisation des femmes à Kaklokaha (Adaman Sinan, RASS-PGPA 2026)",
     "post_id": "1497944830062628_122112991329560327",
     "programme_pour": "2026-12-09T18:00:00Z"
+   },
+   {
+    "date": "2026-12-10",
+    "cle": "10.19044/esj.2026.v22n11p121",
+    "sujet": "Article : addiction au pari sportif en ligne et territoire à Yamoussoukro (Djomo & Kone, European Scientific Journal 2026)",
+    "post_id": "1497944830062628_122113504599560327",
+    "programme_pour": "publié le 2026-12-10T08:44Z"
+   },
+   {
+    "date": "2026-12-10",
+    "cle": "culture-entrepreneuriale-et-developpement-personnel@2026-12-09",
+    "sujet": "Cours enrichi « Culture entrepreneuriale et développement personnel » (emprunter pour entreprendre 2014-2024, Global Findex 2025 fin22e)",
+    "post_id": "1497944830062628_122113504737560327",
+    "programme_pour": "2026-12-10T12:00:00Z"
+   },
+   {
+    "date": "2026-12-10",
+    "cle": "glossaire-economie-des-conventions",
+    "sujet": "Concept du glossaire « Économie des conventions » (Revue économique 1989 ; Boltanski & Thévenot 1991 ; exemple du cacao)",
+    "post_id": "1497944830062628_122113504797560327",
+    "programme_pour": "2026-12-10T18:00:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "cle": "10.1016/j.appdev.2024.101654",
+    "sujet": "Article coécrit par Dr Fabrice TANOH : facteurs de risque et de résilience du décrochage scolaire au primaire en Côte d'Ivoire rurale (Wortsman et al., Journal of Applied Developmental Psychology 2024)",
+    "post_id": "1497944830062628_122114239887560327",
+    "programme_pour": "publié le 2026-12-11T20:56Z"
+   },
+   {
+    "date": "2026-12-11",
+    "cle": "organisation-cooperative-et-opa@2026-12-09",
+    "sujet": "Cours enrichi « Organisation coopérative et OPA » (cas « Prix du cacao : les OPA montent au créneau » : 2 800 → 1 200 FCFA/kg, déclaration de sept OPA, Koaci 03/09/2026)",
+    "post_id": "1497944830062628_122114240037560327",
+    "programme_pour": "2026-12-12T12:00:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "cle": "ajs:957",
+    "sujet": "Article : déterminants de l'accès des jeunes à l'emploi formel en Côte d'Ivoire (Kouakou & Kadjo, African Scientific Journal 2024 ; aussi au catalogue sous 10.5281/zenodo.14208601) — texte « publications_reseaux » du 10/12 repris",
+    "post_id": "1497944830062628_122114240091560327",
+    "programme_pour": "2026-12-12T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

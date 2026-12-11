@@ -3839,11 +3839,44 @@
     "notes": "Élargissons le regard. Selon l'Organisation internationale du travail, environ deux milliards de personnes, soit plus de 61 % des actifs occupés du monde, travaillent dans l'informel ; en Afrique, la proportion atteint 85,8 %. La Côte d'Ivoire n'est donc pas une anomalie, c'est la majorité du monde qui vit ainsi. Au Bangladesh, l'effondrement du Rana Plaza en 2013, qui a fait plus d'un millier de morts, a montré les effets de la sous-traitance mondiale. En Europe, l'essor des plateformes comme les applications de livraison a conduit à une directive sur le travail de plateforme. On retrouve à Abidjan des livreurs à moto travaillant pour des applications : même question, autre contexte."
    },
    {
-    "type": "citation",
-    "titre": "Le salariat, une conquête fragile",
-    "texte": "Idée : la société salariale a lié le travail à des protections collectives ; leur effritement fait revenir la vulnérabilité de masse.",
-    "auteur": "Castel, 1995",
-    "notes": "Cette idée résume la thèse des Métamorphoses de la question sociale. En Europe, le salariat a longtemps été méprisé, avant de devenir, au vingtième siècle, le support de droits : retraite, assurance maladie, congés. Castel montre que l'affaiblissement de ces protections, avec la multiplication des contrats précaires, fait réapparaître une vulnérabilité que l'on croyait disparue. Pour la Côte d'Ivoire, la question se pose autrement : la société salariale n'a jamais concerné qu'une minorité, surtout dans la fonction publique et les grandes entreprises. Le défi est donc d'étendre des protections à des travailleurs qui n'ont jamais été salariés. C'est l'enjeu de la CMU et des régimes sociaux des indépendants."
+    "type": "graphique",
+    "titre": "Informalité selon le sexe en Afrique de l'Ouest",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire (2022)",
+     "Ghana (2025)",
+     "Sénégal (2025)",
+     "Mali (2024)",
+     "Burkina Faso (2025)"
+    ],
+    "series": [
+     {
+      "nom": "Femmes",
+      "valeurs": [
+       95.4,
+       92.6,
+       93.4,
+       96.6,
+       96.7
+      ]
+     },
+     {
+      "nom": "Hommes",
+      "valeurs": [
+       89.2,
+       86.7,
+       89.0,
+       90.4,
+       92.8
+      ]
+     }
+    ],
+    "unite": "% de l'emploi de chaque sexe",
+    "source": "OIT, ILOSTAT, indicateur EMP_NIFL_SEX_RT (taux d'emploi informel, ODD 8.3.1, données d'enquêtes nationales harmonisées, dernière année disponible par pays), consulté le 10/12/2026",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_NIFL_SEX_RT_A&ref_area=CIV+GHA+SEN+BFA+MLI&format=.csv",
+    "maj": "2026-12",
+    "lecture": "Partout, plus de neuf emplois féminins sur dix sont informels, et l'écart avec les hommes atteint 4 à 6 points. L'informalité est la norme régionale, mais elle pèse davantage sur les femmes.",
+    "notes": "Ce graphique s'appuie sur les données d'enquêtes harmonisées par l'OIT, et non sur des modélisations. En Côte d'Ivoire, la dernière année disponible est 2022 : 95,4 % des femmes occupées et 89,2 % des hommes occupés ont un emploi informel. Le profil est proche chez les voisins. Deux précautions : les années diffèrent d'un pays à l'autre, et la mesure harmonisée de l'OIT ne coïncide pas exactement avec le taux national de l'ENE 2019 (89,2 % au total). Lecture sociologique : l'écart entre les sexes renvoie à l'accès inégal au salariat, au capital et aux réseaux d'embauche. Demandez aux étudiants de relier ce graphique au cas de la vendeuse d'Adjamé."
    },
    {
     "type": "graphique",
@@ -3885,11 +3918,11 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateur SL.EMP.WORK.ZS et SL.EMP.VULN.ZS (salariés ; emploi vulnérable : indépendants et aides familiaux, % de l'emploi total, estimations modélisées OIT)",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.WORK.ZS et SL.EMP.VULN.ZS (salariés ; emploi vulnérable : indépendants et aides familiaux, % de l'emploi total, estimations modélisées OIT, vérifiées le 10/12/2026, base mise à jour le 11/11/2026)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.WORK.ZS;SL.EMP.VULN.ZS?format=json&per_page=100&source=2",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "Le salariat progresse de 18,9 % à 29,0 % de l'emploi entre 2000 et 2025, mais l'emploi vulnérable concerne encore 69,4 % des travailleurs. Le salariat reste minoritaire.",
-    "notes": "Ce graphique met en regard deux formes d'emploi. Les salariés, qui reçoivent une rémunération d'un employeur, passent de 18,9 % à 29,0 % de l'emploi en Côte d'Ivoire entre 2000 et 2025. L'emploi vulnérable, qui regroupe les travailleurs à leur compte et les aides familiaux, recule de 80,1 % à 69,4 %. Précisez que ce sont des estimations modélisées par l'OIT et que salariat ne signifie pas forcément contrat ou protection sociale. Faites le lien avec Castel : la société salariale reste ici une expérience minoritaire. Demandez aux étudiants où se situeraient l'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau sur ce graphique."
+    "notes": "Ce graphique met en regard deux formes d'emploi. Les salariés, qui reçoivent une rémunération d'un employeur, passent de 18,9 % à 29,0 % de l'emploi en Côte d'Ivoire entre 2000 et 2025. L'emploi vulnérable, qui regroupe les travailleurs à leur compte et les aides familiaux, recule de 80,1 % à 69,4 %. Précisez que ce sont des estimations modélisées par l'OIT et que salariat ne signifie pas forcément contrat ou protection sociale. Faites le lien avec Castel (1995) : la société salariale, qui a lié le travail à des protections collectives, reste ici une expérience minoritaire. Demandez aux étudiants où se situeraient l'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau sur ce graphique."
    },
    {
     "type": "graphique",
@@ -3925,9 +3958,9 @@
      }
     ],
     "unite": "% de l'emploi de chaque sexe",
-    "source": "Banque mondiale, WDI, indicateurs SL.EMP.WORK.FE.ZS et SL.EMP.WORK.MA.ZS (salariés, % de l'emploi féminin et masculin, estimations modélisées OIT, 2025)",
+    "source": "Banque mondiale, WDI, indicateurs SL.EMP.WORK.FE.ZS et SL.EMP.WORK.MA.ZS (salariés, % de l'emploi féminin et masculin, estimations modélisées OIT, 2025, vérifiées le 10/12/2026)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;SEN;BFA/indicator/SL.EMP.WORK.FE.ZS?format=json&date=2025",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En Côte d'Ivoire, 36,6 % des hommes occupés sont salariés contre 19,1 % des femmes. Partout, l'accès au salariat est genré : les femmes restent cantonnées au travail indépendant et familial.",
     "notes": "Ce graphique compare la part des salariés dans l'emploi des femmes et des hommes en 2025, d'après les estimations modélisées de l'OIT publiées par la Banque mondiale. La Côte d'Ivoire se situe au-dessus de la moyenne de l'Afrique subsaharienne mais en dessous du Ghana et du Sénégal. Surtout, l'écart entre les sexes y est d'environ 17 points. Faites le lien avec l'ENE 2019 : les femmes sont plus exposées à l'informalité. Lecture prudente : ces chiffres sont des modélisations, utiles pour les ordres de grandeur, et le salariat n'est pas toujours synonyme d'emploi protégé. Demandez aux étudiants quels mécanismes sociaux expliquent cet écart : scolarisation, charges domestiques, réseaux d'embauche."
    },
@@ -3979,9 +4012,9 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateurs SL.AGR.EMPL.ZS, SL.IND.EMPL.ZS et SL.SRV.EMPL.ZS (emploi par secteur, % de l'emploi total, estimations modélisées OIT, consultées le 30/11/2026)",
+    "source": "Banque mondiale, WDI, indicateurs SL.AGR.EMPL.ZS, SL.IND.EMPL.ZS et SL.SRV.EMPL.ZS (emploi par secteur, % de l'emploi total, estimations modélisées OIT, vérifiées le 10/12/2026, sans changement)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.AGR.EMPL.ZS;SL.IND.EMPL.ZS;SL.SRV.EMPL.ZS?format=json&source=2&date=2000:2025",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2025, l'agriculture occupe encore 45,4 % des travailleurs, les services 40,3 % et l'industrie 14,3 %. En vingt-cinq ans, la structure de l'emploi a peu bougé : pas d'exode massif vers l'usine.",
     "notes": "Ce graphique répartit l'emploi ivoirien entre agriculture, industrie et services, d'après les estimations modélisées de l'OIT diffusées par la Banque mondiale. Entre 2000 et 2025, l'agriculture reste le premier employeur, autour de 45 à 50 % des actifs occupés ; les services oscillent autour de 40 % ; l'industrie ne dépasse pas 15 %. Lecture sociologique prudente : le modèle européen du passage des champs à l'usine, qui a fondé la sociologie du travail industriel, ne se retrouve pas ici. Les services regroupent surtout du petit commerce et des activités informelles. Ces séries sont modélisées : retenez les ordres de grandeur. Demandez aux étudiants ce que cela implique pour transposer Taylor ou Friedmann à Abidjan et à Soubré."
    },
@@ -4216,7 +4249,7 @@
    ]
   },
   "id": "sociologie-du-travail",
-  "maj_densification": "2026-11-30"
+  "maj_densification": "2026-12-10"
  },
  {
   "titre": "Responsabilité sociale des entreprises",
@@ -4450,37 +4483,45 @@
      }
     ],
     "unite": "% de la superficie terrestre",
-    "source": "Banque mondiale, WDI, indicateur AG.LND.FRST.ZS (superficie forestière, % du territoire, d'après FAO, Évaluation des ressources forestières mondiales)",
+    "source": "Banque mondiale, WDI, indicateur AG.LND.FRST.ZS (superficie forestière, % du territoire, d'après FAO, Évaluation des ressources forestières mondiales, vérifiée le 10/12/2026, base mise à jour le 11/11/2026)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA/indicator/AG.LND.FRST.ZS?format=json&per_page=500",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "La part du territoire ivoirien couverte de forêts passe de 26,1 % en 1990 à 12,1 % en 2024. Le Ghana affiche une hausse, mais la définition FAO inclut les plantations : prudence.",
     "notes": "Ce graphique donne un ordre de grandeur de l'enjeu de déforestation qui fonde le règlement européen de 2023. En Côte d'Ivoire, la superficie forestière recensée par la FAO a été divisée par plus de deux depuis 1990, période d'expansion du verger cacaoyer. Restez prudents : la déforestation a plusieurs causes, et la définition de la forêt utilisée par la FAO inclut les plantations d'arbres, ce qui explique en partie la courbe ghanéenne. Question pour la classe : qui doit porter le coût de la traçabilité exigée par les importateurs, les multinationales, l'État ou les planteurs ? C'est là que la RSE rencontre les rapports de force de la filière."
    },
    {
     "type": "graphique",
-    "titre": "Enfants de 7 à 14 ans au travail",
+    "titre": "Prix garanti du cacao au producteur",
     "kind": "bar",
     "labels": [
-     "2000",
-     "2006",
-     "2012"
+     "2020-21",
+     "2021-22",
+     "2022-23",
+     "2023-24",
+     "2024-25",
+     "2025-26",
+     "2026-27"
     ],
     "series": [
      {
-      "nom": "Côte d'Ivoire",
+      "nom": "Prix bord champ, campagne principale",
       "valeurs": [
-       40.7,
-       45.7,
-       36.5
+       1000,
+       825,
+       900,
+       1000,
+       1800,
+       2800,
+       1200
       ]
      }
     ],
-    "unite": "% des enfants de 7 à 14 ans",
-    "source": "Banque mondiale, WDI, indicateur SL.TLF.0714.ZS (enfants de 7 à 14 ans en emploi, % du groupe d'âge)",
-    "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.TLF.0714.ZS?format=json&per_page=100",
-    "maj": "2026-11",
-    "lecture": "Selon les enquêtes disponibles, 36,5 % des enfants de 7 à 14 ans exerçaient une activité économique en 2012, contre 45,7 % en 2006. Toute activité n'est pas travail dangereux, mais l'ampleur interpelle la filière.",
-    "notes": "Ce graphique reprend les seules années d'enquête disponibles dans la base de la Banque mondiale : 2000, 2006 et 2012. La part des enfants de 7 à 14 ans exerçant une activité économique passe de 45,7 % en 2006 à 36,5 % en 2012. Précisez deux limites. D'abord, l'indicateur compte toute activité économique, y compris l'aide ponctuelle à la famille : ce n'est pas l'équivalent strict du travail des enfants au sens de l'OIT. Ensuite, les enquêtes plus récentes, notamment celles menées dans les zones cacaoyères, utilisent d'autres méthodes. Demandez aux étudiants quelle responsabilité incombe aux chocolatiers, aux exportateurs et à l'État."
+    "unite": "FCFA par kilogramme",
+    "source": "Conseil du Café-Cacao et Gouvernement de Côte d'Ivoire, annonces officielles rapportées par Financial Afrik (01/10/2021), KOACI (30/09/2022, 30/09/2023, 30/09/2024), APA (01/10/2025) et Le360 Afrique (02/09/2026), consultés le 10/12/2026",
+    "url": "https://afrique.le360.ma/economie/cacao-ivoirien-le-prix-bord-champ-divise-par-23-en-un-an_754XBMN2BNE3ZHRSBGC4TVPFBI/",
+    "maj": "2026-12",
+    "lecture": "Le prix garanti passe de 1 000 à 2 800 FCFA/kg entre 2023-24 et 2025-26, puis retombe à 1 200 FCFA en 2026-27. Le revenu des planteurs reste suspendu aux cours mondiaux.",
+    "notes": "Ce graphique retrace le prix minimum garanti au producteur lors des campagnes principales. Après des années autour de 1 000 FCFA, la flambée des cours mondiaux a porté le prix à 1 800 FCFA en 2024-25, puis à un record de 2 800 FCFA en 2025-26. Le repli des cours a ensuite conduit à 1 200 FCFA dès la campagne intermédiaire de mars 2026, prix reconduit pour 2026-27. Précisez que les campagnes intermédiaires ont connu d'autres niveaux et que le prix annoncé n'est pas toujours celui effectivement payé. Lecture RSE prudente : les programmes de remédiation du travail des enfants dépendent aussi du revenu des ménages. Qui doit amortir la volatilité : l'État, les chocolatiers ou les planteurs ?"
    },
    {
     "type": "graphique",
@@ -4525,9 +4566,9 @@
      }
     ],
     "unite": "milliers de tonnes de fèves",
-    "source": "FAO, FAOSTAT (production de fèves de cacao, élément 5510), via Our World in Data, série « Cocoa bean production », mise à jour du 23/11/2026, consultée le 30/11/2026",
+    "source": "FAO, FAOSTAT (production de fèves de cacao, élément 5510), via Our World in Data, série « Cocoa bean production », mise à jour du 23/11/2026, vérifiée le 10/12/2026, sans changement",
     "url": "https://ourworldindata.org/grapher/cocoa-bean-production",
-    "maj": "2026-11",
+    "maj": "2026-12",
     "lecture": "En 2024, la Côte d'Ivoire produit environ 1,89 million de tonnes de fèves, soit près de 36 % de la production mondiale (5,23 millions). Ghana compris, près de la moitié du cacao mondial vient de deux pays.",
     "notes": "Ce graphique rappelle pourquoi le cacao concentre les débats sur la responsabilité sociale. D'après la FAO, la Côte d'Ivoire produit environ 1,89 million de tonnes en 2024, soit près de 36 % de la production mondiale ; avec le Ghana, on approche la moitié. Les baisses de 2023 et 2024 rappellent la vulnérabilité de la filière aux aléas climatiques et sanitaires. Lecture prudente : ces chiffres ne disent rien des revenus des planteurs ni des conditions de travail. Mais ils montrent qu'une poignée d'exportateurs et de chocolatiers dépendent de centaines de milliers d'exploitations familiales. Demandez aux étudiants ce que cette concentration change pour la traçabilité, le prix payé au producteur et l'imputation des responsabilités."
    },
@@ -4762,7 +4803,7 @@
    ]
   },
   "id": "responsabilite-sociale-des-entreprises",
-  "maj_densification": "2026-11-30"
+  "maj_densification": "2026-12-10"
  },
  {
   "titre": "Approche socioéconomique du monde rural",

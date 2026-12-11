@@ -706,3 +706,9 @@ a,button,[role="button"],summary{-webkit-tap-highlight-color:rgba(232,119,34,.22
   #nlForm > label input[type="checkbox"]{width:24px;height:24px;flex:none;margin:0}
   .pod-teaser > a{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* === Agent Interface 11/12/2026 : pastille « Nouveau » des brèves du jour (#actualites) === */
+.ac-new{display:inline-flex;align-items:center;margin:0 0 6px 6px;padding:3px 9px;border-radius:999px;background:var(--orange);color:#1D2026;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}
+@media (prefers-reduced-motion:no-preference){.ac-new{animation:acNew .5s ease-out both}}
+@keyframes acNew{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@media print{.ac-new{background:none;color:#000;border:1px solid #000}}

@@ -920,3 +920,47 @@ AFTER.podcast = (arg) => {
     AFTER[k] = arg => { const r = prev ? prev(arg) : undefined; addPrint(k, arg); return r; };
   });
 })();
+
+/* ---------- Agent Interface 11/12/2026 : référencement de la page #actualites (données structurées JSON-LD) et pastille « Nouveau » ----------
+   À l'ouverture de #actualites, un bloc <script type="application/ld+json" id="ld-actu"> décrit la page (CollectionPage)
+   et la liste des brèves (ItemList de CreativeWork : titre, résumé, date, source, lien d'origine). Retiré dès qu'on quitte la page.
+   Les brèves du jour le plus récent (≤ 3 jours) reçoivent une pastille « Nouveau » visible et lisible par les lecteurs d'écran. */
+(function () {
+  const ID = "ld-actu";
+  const DESC = "Actualités économiques et sociales de la Côte d'Ivoire et de l'UEMOA, résumées et sourcées chaque jour : prix, emploi, agriculture, finance, politiques publiques, et indicateurs clés.";
+  const clear = () => { const s = document.getElementById(ID); if (s) s.remove(); };
+  function siteBase() {
+    try { const s = document.querySelector('script[type="application/ld+json"]:not(#' + ID + ')'); const g = JSON.parse(s.textContent)["@graph"] || [];
+      const w = g.find(x => x["@type"] === "WebSite"); if (w && w.url) return String(w.url).replace(/\/?$/, "/"); } catch (e) {}
+    return location.origin + location.pathname.replace(/[^/]*$/, "");
+  }
+  function build() {
+    clear();
+    const A = ACTU || {}; const items = (A.items || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    if (!items.length) return;
+    const base = siteBase();
+    const data = { "@context": "https://schema.org", "@type": "CollectionPage", "@id": base + "actualites/#page", url: base + "actualites/",
+      name: "Actualités socio-économiques de la Côte d'Ivoire — SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH",
+      description: DESC, inLanguage: "fr", isPartOf: { "@id": base + "#site" }, dateModified: A.maj || items[0].date,
+      author: { "@type": "Person", name: "Dr Fabrice TANOH" },
+      about: ["Économie de la Côte d'Ivoire", "Sociologie économique", "UEMOA"],
+      mainEntity: { "@type": "ItemList", numberOfItems: items.length, itemListOrder: "https://schema.org/ItemListOrderDescending",
+        itemListElement: items.map((i, k) => ({ "@type": "ListItem", position: k + 1, url: i.url,
+          item: { "@type": "CreativeWork", headline: i.titre, abstract: i.texte, datePublished: i.date, url: i.url, inLanguage: "fr",
+            keywords: i.theme || "", sourceOrganization: { "@type": "Organization", name: i.source || "" } } })) } };
+    const s = document.createElement("script"); s.type = "application/ld+json"; s.id = ID;
+    s.textContent = JSON.stringify(data).replace(/</g, "\\u003c");
+    document.head.appendChild(s);
+  }
+  function markNew() {
+    const days = $$(".ac-day"); if (!days.length) return;
+    const t = days[0].querySelector("time"); const d = t && Date.parse(t.getAttribute("datetime") + "T12:00:00Z");
+    if (!d || Date.now() - d > 3.5 * 864e5) return;
+    days[0].querySelectorAll(".ac-it").forEach(li => { if (li.querySelector(".ac-new")) return;
+      const c = li.querySelector(".chip"); const b = document.createElement("span"); b.className = "ac-new"; b.textContent = "Nouveau";
+      if (c) c.after(b); else li.prepend(b); });
+  }
+  const prev = AFTER.actualites;
+  AFTER.actualites = (a) => { if (prev) prev(a); try { build(); markNew(); } catch (e) { clear(); } };
+  window.addEventListener("hashchange", () => { if (!/^#actualites\b/.test(location.hash)) clear(); });
+})();
