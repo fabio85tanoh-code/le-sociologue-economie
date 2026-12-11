@@ -83,7 +83,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Résultat de la synchronisation et du contrôle du site public : voir l'entrée de journal du superviseur."
+   "resume": "Commit 7a826e0 poussé sur main (11 fichiers : blog.js, styles.css, actualites, auteur, courses, recherche, promotion, journal, rapport, 2 PowerPoint) ; index.html inchangé hors ajouts du site public. Contrôle à J+2 min : accueil 200, /api/debats renvoie 1 débat, /api/chat répond (texte non vide), rapport et catalogue (358 articles) à jour en ligne."
   }
  ],
  "optimisations": [
