@@ -53,7 +53,7 @@
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "14 articles réels ajoutés (358 au total) ; une entrée Cairn (« Tontines d'aujourd'hui… ») à reconfirmer en libre accès. L'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) est toujours au catalogue."
+   "resume": "14 articles réels ajoutés (358 au total) ; une entrée Cairn (« Tontines d'aujourd'hui… ») à reconfirmer en libre accès. L'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) est toujours au catalogue. Retiré le 11/12 au soir sur demande de Fabrice (357 articles)."
   },
   {
    "agent": "debats",
@@ -88,14 +88,14 @@
  ],
  "optimisations": [
   "Priorité 1 — Quota : 6 tâches sur 10 ont échoué ce matin pour USAGE_LIMIT_REACHED (déjà fin novembre). Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine) ou vérifier le quota d'utilisation, comme prévu dans le rappel du 19/12.",
-  "Priorité 2 — Recherche : retirer l'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) et ajouter cette exclusion à la consigne de l'Agent Recherche (décision de Fabrice attendue depuis le 10/12).",
+  "Priorité 2 — Recherche : article IJAFAME 2026 rétracté retiré le 11/12 sur demande de Fabrice ; ajouter cette exclusion à la consigne de l'Agent Recherche pour qu'il ne le réintroduise pas.",
   "Priorité 3 — Consigne du superviseur : le site compte 18 cours et non 16 ; mettre la consigne à jour.",
   "Priorité 4 — Débats : un seul débat publié depuis le 21/11 et aucun envoi ; un appel à contributions ciblé (étudiants de master, page Facebook) ferait vivre l'espace.",
   "Priorité 5 — Interface : en cas de quota limité, se contenter de l'étape 1 (actualités), l'amélioration de code pouvant attendre le lendemain."
  ],
  "indicateurs": {
   "cours": 18,
-  "articles_recherche": 358,
+  "articles_recherche": 357,
   "publications_auteur": 30,
   "debats_publies": "1 (artifact : 1)",
   "actualites": 25,

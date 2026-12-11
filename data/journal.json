@@ -2,21 +2,6 @@
  "entrees": [
   {
    "date": "2026-11-20",
-   "agent": "Interface",
-   "actions": [
-    "Bandeau d'actualités : 5 nouveautés ajoutées (SIREXE 2026 : 54 rendez-vous d'affaires mines-énergie ; PND 2026-2030 : 314 837 Mds FCFA et 14 millions d'emplois visés ; budget 2027 Jeunesse 82,7 Mds FCFA dont 63,5 % pour l'emploi ; budget 2027 enseignement supérieur, formation et culture 592 Mds FCFA ; gratuité des transferts instantanés UEMOA jusqu'à 8 000 FCFA/jour depuis le 2 nov.), 4 items de septembre retirés (rentrée scolaire, taux BCEAO, inflation d'août, croissance UEMOA T2) : 25 items, tous de moins de 90 jours ; maj fixée au 20/11/2026",
-    "Indicateurs clés : 10 indicateurs inchangés, aucune donnée plus récente publiée",
-    "Amélioration du jour (accessibilité) : bouton pause/lecture rond ajouté à gauche du bandeau défilant, juste après l'étiquette « Actualités », sur toutes les pages (critère WCAG 2.2.2). Il est utilisable au clavier, annonce son état aux lecteurs d'écran (aria-pressed) et le choix est mémorisé dans le navigateur. La copie dupliquée du bandeau (servant à la boucle) est désormais inerte : on ne la parcourt plus à la touche Tab",
-    "Correctif signalé par l'agent Profil : le type « prepublication » s'affiche désormais « Prépublication » sur #publications (étiquette et filtre)",
-    "Tests : node --check OK ; 7 pages en 1280 et 390 px avec Playwright, aucune erreur JavaScript, aucun débordement horizontal ; bouton pause testé (animation suspendue puis relancée) ; captures vérifiées"
-   ],
-   "problemes": [
-    "Inflation ivoirienne d'octobre 2026 (ANSTAT) toujours introuvable : l'indicateur reste à 1,6 % (septembre 2026)",
-    "Outils mcp__claude-artifacts indisponibles : publication via l'outil Artifact"
-   ]
-  },
-  {
-   "date": "2026-11-20",
    "agent": "Promotion",
    "actions": [
     "Contacts institutionnels officiels trouvés : APAD (contact@apad-association.org), Université Alassane Ouattara (infoline@uao.edu.ci, adresse générale, message à l'attention du Département de sociologie), LASDEL (lasdel@lasdel.net, nouvelle cible)",
@@ -2740,6 +2725,14 @@
     "Article IJAFAME 2026 rétracté toujours dans data/recherche.json (décision de Fabrice attendue).",
     "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)."
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "agent": "Superviseur",
+   "actions": [
+    "Sur demande de Fabrice : article IJAFAME 2026 « Programme de transfert monétaire : entre autonomisation des femmes, qualité de l'éducation et réduction du travail des enfants vivant dans les communautés cacaoyères en Côte d'Ivoire » (DOI 10.5281/zenodo.21895366), rétracté à la demande de l'auteur, retiré de data/recherche.json (357 articles)."
+   ],
+   "problemes": []
   }
  ]
 }

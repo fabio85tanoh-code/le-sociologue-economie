@@ -7567,28 +7567,6 @@
    "source_verification": "openalex+doaj (PDF vérifié : signature %PDF)"
   },
   {
-   "id": "10.5281/zenodo.21895366",
-   "pages": "",
-   "volume": "7",
-   "numero": "10",
-   "pdf_verifie": "2026-12-09",
-   "titre": "Programme de transfert monétaire : entre autonomisation des femmes, qualité de l'éducation et réduction du travail des enfants vivant dans les communautés cacaoyères en Côte d'Ivoire",
-   "auteurs": [
-    "Fabrice Tanoh"
-   ],
-   "annee": 2026,
-   "revue": "International Journal of Accounting, Finance, Auditing, Management and Economics (IJAFAME)",
-   "doi": "10.5281/zenodo.21895366",
-   "langue": "fr",
-   "theme": "genre",
-   "region": "Côte d'Ivoire",
-   "resume": "Fondée sur un essai contrôlé randomisé à quatre groupes à Bouaflé et Daloa (2 451 élèves au départ, 3 808 à l'évaluation finale) complété par des entretiens avec 30 femmes et 27 enseignants, cette étude mixte examine l'effet combiné d'un transfert monétaire passant par des AVEC et d'une intervention pédagogique (TaRL/PEC) sur l'autonomisation des femmes, les apprentissages et le travail des enfants. Elle montre un impact marqué sur l'autonomisation économique et sociale des femmes, des effets modestes et différenciés sur la lecture et le calcul, et un effet seulement indirect du transfert sur le travail des enfants.",
-   "url": "https://ijafame.org/index.php/ijafame/article/view/2579",
-   "pdf": "https://ijafame.org/index.php/ijafame/article/download/2579/2731",
-   "licence": "cc-by-nc-nd",
-   "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)"
-  },
-  {
    "id": "10.53936/afjare.2025.20(4).22",
    "pages": "382-397",
    "volume": "20",
