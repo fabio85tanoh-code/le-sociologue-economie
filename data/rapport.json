@@ -52,6 +52,11 @@
    "nom": "index.html",
    "ok": true,
    "detail": "Document intérieur de l'artifact identique à celui du site public, hormis les trois ajouts propres au site public (bloc SEO, contenu seo-static, cloud.js)."
+  },
+  {
+   "nom": "Site public",
+   "ok": true,
+   "detail": "Après synchronisation : page d'accueil 200, /api/debats renvoie {\"items\":[1 débat]}, /api/chat renvoie un champ text non vide."
   }
  ],
  "taches": [
@@ -88,7 +93,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Synchronisation en cours (voir journal) ; avant synchronisation, site public 200 et /api/debats = 1 débat."
+   "resume": "Commit 5e12079 poussé sur main (blog.js, styles.css, actualites, auteur, recherche, journal, rapport) ; index.html inchangé. Contrôle à +2 min : site public 200, actualités du 12/12 en ligne, /api/debats = 1 débat (1 dans l'artifact), /api/chat répond (définition de l'encastrement non vide)."
   }
  ],
  "optimisations": [
