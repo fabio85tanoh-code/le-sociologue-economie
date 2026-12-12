@@ -1,6 +1,46 @@
 {
- "maj": "2026-12-11T06:40:00Z",
+ "maj": "2026-12-12T07:00:00Z",
  "items": [
+  {
+   "date": "2026-12-11",
+   "theme": "agriculture",
+   "titre": "Cacao : le ministre promet des sanctions en cas d'irrégularités sur le stock résiduel",
+   "texte": "Le retrait de 100 000 t de cacao invendu de la campagne 2025-2026 visait les seules coopératives agréées et des stocks inventoriés, selon Bruno Koné (11 déc. 2026).",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/11/cote-divoire/economie/cote-divoire-stock-residuel-des-100-000-tonnes-du-cacao-bruno-kone-si-des-irregularites-sont-etablies-des-sanctions-seront-prises_203565.html"
+  },
+  {
+   "date": "2026-12-11",
+   "theme": "emploi",
+   "titre": "Orange Corners : l'État veut démultiplier le financement des jeunes entrepreneurs",
+   "texte": "En 2026, 12 des 20 start-up visées ont reçu 280 millions FCFA ; depuis 2019, plus de 350 entrepreneurs appuyés et plus de 3 000 emplois créés.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/11/cote-divoire/economie/cote-divoire-entrepreneuriat-des-jeunes-mamadou-toure-veut-quadrupler-les-capacites-de-financement-du-programme-orange-corners_203570.html"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "finance",
+   "titre": "BAD : 119,75 millions d'euros pour la gouvernance des finances publiques",
+   "texte": "Approuvé le 10 déc. 2026, ce prêt PATEGI-II (environ 78,5 Mds FCFA) vise la mobilisation fiscale, la gestion des finances publiques, le transport et l'énergie.",
+   "source": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/cote-divoire-groupe-banque-africaine-developpement-99334"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "agriculture",
+   "titre": "Cajou : 57 % de la production ivoirienne transformée localement en 2026",
+   "texte": "Environ 770 000 t de noix transformées sur une production de 1,36 million de t en 2026 ; l'expérience ivoirienne a été partagée à Bissau le 9 déc.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/aip-filiere-cajou-la-cote-divoire-partage-son-expertise-avec-la-guinee-bissau/"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "entrepreneuriat",
+   "titre": "BRVM : Bernabé Côte d'Ivoire renoue avec les bénéfices à fin septembre 2026",
+   "texte": "Le distributeur de quincaillerie affiche 139 millions FCFA de bénéfice à fin sept. 2026, contre une perte de 157 millions FCFA un an plus tôt.",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/10/brvm-le-benefice-de-la-societe-bernabe-cote-divoire-fait-un-bond-de-189/"
+  },
   {
    "date": "2026-12-10",
    "theme": "politiques",
@@ -40,6 +80,14 @@
    "texte": "Neuf salles de classe financées par le Japon dans le Tonkpi, annoncées le 10 déc. 2026 en marge du festival Tonkpi Nihidaley 2026.",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-tonkpi-nihidaley-2026-le-japon-finance-la-construction-de-neuf-salles-de-classe-a-man/"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "regional",
+   "titre": "UEMOA : l'inflation remonte à 2,4 % sur un an en octobre 2026",
+   "texte": "Alimentation (+3,3 %) et transport (+6,1 %) tirent les prix en oct. 2026, après 0 % en moyenne en 2025 ; la BCEAO prévoit 1,1 % sur l'année 2026.",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/09/uemoa-1-dinflation-en-moyenne-et-pourtant-tout-augmente/"
   },
   {
    "date": "2026-12-09",
@@ -139,14 +187,6 @@
   },
   {
    "date": "2026-12-08",
-   "theme": "agriculture",
-   "titre": "Transformation du cacao : visite de la cheffe de la diplomatie de l'UE à Yopougon",
-   "texte": "Kaja Kallas a visité une chocolaterie à Abidjan le 8 déc. 2026 ; l'UE indique avoir investi plus de 500 M€ (≈ 328 Mds FCFA) dans le cacao ivoirien depuis 2021.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/08/cote-divoire/economie/cote-divoire-la-haute-representante-de-lue-pour-les-affaires-etrangeres-kaja-kallas-simpregne-de-la-transformation-du-cacao-ivoirien_203454.html"
-  },
-  {
-   "date": "2026-12-08",
    "theme": "finance",
    "titre": "La BRVM lance sa « BRVM Academy » pour diffuser la culture boursière dans l'UEMOA",
    "texte": "Lancée le 8 déc. 2026 à Abidjan, l'académie vise les 8 pays de l'UEMOA : cours publics sans prérequis, parcours spécialisés sur 2 niveaux et formations sur mesure.",
@@ -160,46 +200,6 @@
    "texte": "Convention signée le 8 déc. 2026 à Abidjan pour un usage responsable de l'IA dans les filières agricoles (productivité, compétitivité, résilience).",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-le-firca-et-deloitte-signent-une-convention-de-partenariat-pour-lutilisation-responsable-de-lia-dans-lagriculture/"
-  },
-  {
-   "date": "2026-12-07",
-   "theme": "politiques",
-   "titre": "Budget 2027 : 18 466 milliards FCFA présentés au Sénat, croissance visée à 6,6 %",
-   "texte": "Présentation du 7 déc. 2026 à Yamoussoukro : enveloppe en hausse de 6,4 %, déficit ramené de 3,8 % à 3,5 % du PIB ; 25,1 % du budget pour l'investissement.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-budget-2027-adama-coulibaly-annonce-aux-senateurs-une-enveloppe-de-18-466-milliards-fcfa-et-mise-sur-66-de-croissance_203430.html"
-  },
-  {
-   "date": "2026-12-07",
-   "theme": "politiques",
-   "titre": "Sénat : lois de règlement 2025 et de finances rectificative 2026 adoptées",
-   "texte": "Vote unanime en commission le 7 déc. 2026 : budget 2026 révisé à 17 372,7 Mds FCFA ; 250 Mds mobilisés pour les subventions (carburant, gaz, agriculteurs).",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-le-senat-adopte-a-lunanimite-les-lois-de-reglement-du-budget-2025-et-de-finances-rectificative-2026/"
-  },
-  {
-   "date": "2026-12-07",
-   "theme": "finance",
-   "titre": "BRVM : l'introduction en bourse de Coris Bank CI sursouscrite à 237,64 %",
-   "texte": "Offre ouverte le 30 nov. 2026, close en avance : 149,1 Mds FCFA demandés par 27 641 investisseurs pour une offre de 62,74 Mds FCFA.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-marche-financier-une-offre-publique-de-vente-sursouscrite-a-23764-par-les-investisseurs-communique/"
-  },
-  {
-   "date": "2026-12-07",
-   "theme": "agriculture",
-   "titre": "Stocks résiduels de cacao : producteurs et coopératives se concertent le 14 décembre",
-   "texte": "Annonce du 7 déc. 2026 après le rapport du Conseil Café-Cacao sur la campagne 2025-2026 : traçabilité et critères de prise en charge des stocks au menu.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/economie/cote-divoire-crise-du-cacao-ce-que-des-producteurs-et-cooperatives-preparent-pour-faire-entendre-leur-voix_203426.html"
-  },
-  {
-   "date": "2026-12-07",
-   "theme": "inclusion financière",
-   "titre": "Bagoué : budget 2027 de 10,87 milliards FCFA et 62 AVEC appuyées",
-   "texte": "Session du 4 déc. 2026 à Papara : budget en hausse de 22,56 %, 81,75 % pour l'investissement ; 124 M FCFA remis à 62 associations villageoises d'épargne et de crédit.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/07/cote-divoire/politique/cote-divoire-region-de-la-bagoue-1087-milliards-fcfa-adoptes-pour-2027-124-millions-destines-aux-associations-villageoises_203396.html"
   }
  ],
  "indicateurs": [

@@ -712,3 +712,43 @@ a,button,[role="button"],summary{-webkit-tap-highlight-color:rgba(232,119,34,.22
 @media (prefers-reduced-motion:no-preference){.ac-new{animation:acNew .5s ease-out both}}
 @keyframes acNew{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
 @media print{.ac-new{background:none;color:#000;border:1px solid #000}}
+
+/* ===== Agent Interface 12/12/2026 : « Le cacao ivoirien, de la récolte à l'actualité » (colonnes animées, accueil — voir blog.js) ===== */
+.cc-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+.cc-chart{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 20px}
+.cc-chart figcaption{font-size:.92rem;color:var(--text);margin:0 0 10px}
+.cc-cols{list-style:none;margin:0;padding:0;display:flex;align-items:flex-end;gap:14px;height:240px;border-bottom:2px solid var(--line)}
+.cc-c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0;position:relative}
+.cc-v{display:flex;flex-direction:column;align-items:center;font-variant-numeric:tabular-nums;line-height:1.15;margin-bottom:6px;opacity:0;transition:opacity .4s ease calc(var(--d,0ms) + .5s)}
+.cc-v b{color:var(--blue);font-size:1rem}
+.cc-v small{font-size:.74rem;font-weight:700}
+.cc-v small.up{color:var(--green-d)}.cc-v small.dn{color:var(--orange-d)}
+.cc-bar{position:relative;width:100%;max-width:72px;flex:1;display:flex;align-items:flex-end}
+.cc-bar i{display:block;width:100%;height:var(--h);border-radius:10px 10px 3px 3px;background:linear-gradient(180deg,#8B5A2B,#5C3A1E);transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.3,.7,.2,1) var(--d,0ms)}
+.cc-c.drop .cc-bar i{background:linear-gradient(180deg,var(--orange),var(--orange-d))}
+.cc-c.nd .cc-bar i{height:100%;background:repeating-linear-gradient(135deg,transparent 0 7px,var(--line) 7px 9px);border:1px dashed var(--muted);border-bottom:0}
+.cc-c.nd .cc-v{color:var(--muted);font-weight:700}
+.cc-y{position:absolute;bottom:-26px;font-size:.8rem;color:var(--muted);white-space:nowrap}
+.cc-cols.in .cc-bar i{transform:scaleY(1)}
+.cc-cols.in .cc-v{opacity:1}
+.cc-src{margin:38px 0 0;font-size:.76rem;color:var(--muted)}
+section.cocoa .cc-src a{display:inline!important}
+.cc-sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.cc-news{background:var(--sand);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.cc-news h3{margin:0 0 10px;font-size:1.05rem}
+.cc-news ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.cc-news li{display:flex;flex-direction:column;gap:3px;font-size:.9rem;padding-left:12px;border-left:3px solid var(--orange)}
+.cc-news time{font-size:.76rem;font-weight:700;color:var(--orange-d);letter-spacing:.02em}
+.cc-news li a{font-weight:600;color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+.cc-news li span{color:var(--text);font-size:.85rem}
+.cc-news em{color:var(--muted);font-style:normal}
+.cc-more{display:inline-block;margin-top:12px;font-weight:700;color:var(--blue);min-height:24px}
+.cc-news a:focus-visible,.cc-src a:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:3px}
+[data-theme="dark"] .cc-v b,[data-theme="dark"] .cc-news li a,[data-theme="dark"] .cc-more{color:#8EC5FF}
+[data-theme="dark"] .cc-news time,[data-theme="dark"] .cc-v small.dn{color:#FFB25C}
+[data-theme="dark"] .cc-v small.up{color:#4ED19A}
+[data-theme="dark"] .cc-bar i{background:linear-gradient(180deg,#C88A4E,#8B5A2B)}
+[data-theme="dark"] .cc-c.drop .cc-bar i{background:linear-gradient(180deg,#FFB25C,var(--orange))}
+@media (max-width:760px){.cc-grid{grid-template-columns:1fr}.cc-cols{height:200px;gap:8px}.cc-chart,.cc-news{padding:14px 12px}.cc-v b{font-size:.88rem}.cc-y{font-size:.72rem}}
+@media (prefers-reduced-motion:reduce){.cc-bar i,.cc-v{transition:none}.cc-bar i{transform:none}.cc-v{opacity:1}}
+@media print{.cc-bar i{transform:none!important}.cc-v{opacity:1!important}.cc-grid{grid-template-columns:1fr}}

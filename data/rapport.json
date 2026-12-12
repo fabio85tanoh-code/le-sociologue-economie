@@ -1,120 +1,121 @@
 {
- "date": "2026-12-11",
- "titre": "Rapport du superviseur — 11 décembre 2026 (passage tardif)",
- "resume": "Passage du superviseur effectué en soirée (vers 21 h UTC) : le passage de 08:00, comme ceux de Savoirs, Promotion Facebook, Promotion et Cours, a échoué ce matin pour dépassement du quota d'utilisation (USAGE_LIMIT_REACHED). Le site reste techniquement sain : tous les JSON se chargent, app.js, blog.js, formations.js et cloud.js passent node --check, et les 9 pages testées s'affichent sans erreur JavaScript, sans page vide ni débordement en 1280 et 390 px. Cette nuit, l'Agent Recherche a porté le catalogue à 358 articles (+14), l'Agent Profil n'a trouvé aucune nouvelle publication, l'Agent Débats n'a reçu aucun envoi, et l'Agent Interface a publié 7 actualités avant 07:45 puis achevé son amélioration dans la journée ; Promotion et Promotion Facebook ont été relancés ce soir et ont abouti. Les cours densifiés le 10/12 (Sociologie du travail, RSE) et le catalogue du jour sont synchronisés ce soir sur le site public. Aucun passage de Savoirs ni de Cours aujourd'hui.",
+ "date": "2026-12-12",
+ "titre": "Rapport du superviseur — 12 décembre 2026",
+ "resume": "Passage à l'heure (08:00). Les agents de la nuit (Recherche, Débats, Profil, Interface) ont tous réussi : 11 nouveaux articles en libre accès (367 au catalogue), profil de Dr Tanoh vérifié (494 citations, h = 12), 6 actualités du 9-11 décembre publiées avant 07:45 et une nouvelle visualisation animée « Le cacao ivoirien, de la récolte à l'actualité » sur l'accueil. En revanche, les 4 agents du 11/12 au matin (Savoirs, Promotion Facebook, Promotion, Cours) ont échoué pour quota d'utilisation dépassé (USAGE_LIMIT_REACHED) ; Promotion et Promotion Facebook ont été relancés le soir, mais Savoirs et Cours n'ont rien produit le 11/12. Tous les contrôles techniques sont au vert (JSON, JavaScript, 18 cours et 56 graphiques, 18 PowerPoint, affichage 1280/390 px sans erreur ni débordement) ; 3 chiffres d'actualité vérifiés et conformes à leur source. Aucune contribution aux débats (1 débat publié).",
  "controles": [
   {
-   "nom": "JSON valides",
+   "nom": "JSON",
    "ok": true,
-   "detail": "Tous les fichiers data/*.json et data/ppt/*.json se chargent."
+   "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
   },
   {
-   "nom": "Scripts (node --check)",
+   "nom": "JavaScript",
    "ok": true,
-   "detail": "app.js, blog.js (nouvelle version Interface), formations.js, cloud.js : OK."
+   "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
   },
   {
-   "nom": "Cours et diapositives",
+   "nom": "Cours et graphiques",
    "ok": true,
-   "detail": "18 cours, 56 diapositives graphiques : labels et valeurs de même longueur, source et url présentes ; 18 PowerPoint data/ppt présents ; aucune mention UE/ECUE, enseignant ou université."
+   "detail": "18 cours (la consigne en mentionne 16), 56 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 fichiers data/ppt/<id>.json présents ; aucune mention de code UE/ECUE, d'enseignant ou d'université."
   },
   {
    "nom": "Actualités",
    "ok": true,
-   "detail": "maj 2026-12-11T06:40Z, 25 items du 7 au 10 déc. 2026 (< 90 jours), 10 indicateurs."
+   "detail": "data/actualites.json mis à jour le 12/12 à 07:00 UTC ; 25 items du 8 au 11 déc. 2026 (moins de 90 jours), 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "9 réponses 200 ; 1 PDF fupress.net non joignable depuis l'environnement de contrôle (délai dépassé), à recontrôler par l'Agent Recherche."
+   "detail": "6 réponses 200 (dont 2 PDF Kurukanfuga en 206 avec GET, 406 en HEAD) ; blocages anti-robots : Cahiers Agricultures (403), Taylor & Francis (403), IMIST (302 en boucle). Aucun lien mort avéré."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "2 réponses 200 ; 3 DOI (Taylor & Francis, SAGE, Wiley) renvoient 403 aux robots = blocage éditeur, pas lien mort."
+   "detail": "4 réponses 200 (thèse HAL : 500 en HEAD puis 200 en GET) ; Wiley (doi 10.1111/desc.13448) : 403 = blocage robots."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JS, pas de page vide, débordement horizontal 0 px."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement horizontal."
   },
   {
-   "nom": "Vérification de 3 chiffres",
+   "nom": "Qualité éditoriale (3 chiffres)",
    "ok": true,
-   "detail": "Confirmés sur la source : OPV Coris Bank CI sursouscrite à 237,64 % (149,1 Mds FCFA, 27 641 investisseurs, AIP) ; budget 2027 de 18 466 Mds FCFA, +6,4 %, croissance visée 6,6 %, déficit 3,5 % du PIB, 25,1 % d'investissement (KOACI) ; 250 000-300 000 t de cacao attendues en décembre, -25 à -37,5 % (Daba Finance)."
+   "detail": "Conformes à la source : cajou 57 % transformé (770 000 t sur 1,36 Mt, AIP) ; Orange Corners 12/20 start-up, 280 M FCFA, plus de 350 entrepreneurs et 3 000 emplois depuis 2019 (KOACI) ; inflation UEMOA 2,4 % en oct. 2026, alimentation +3,3 %, transport +6,1 %, prévision 1,1 % (Financial Afrik, d'après la BCEAO). Le communiqué BAD (PATEGI-II) n'a pas pu être relu (page protégée)."
   },
   {
-   "nom": "Statut des tâches programmées",
-   "ok": false,
-   "detail": "5 échecs USAGE_LIMIT_REACHED le 11/12 : Interface (après publication des actualités), Superviseur 08:00, Savoirs 08:07, Promotion Facebook 08:30, Promotion 09:43, Cours 10:37. Interface, Promotion Facebook et Promotion ont été relancés en soirée avec succès ; Savoirs et Cours n'ont pas tourné."
+   "nom": "Article rétracté",
+   "ok": true,
+   "detail": "L'article IJAFAME 2026 rétracté n'a pas été réintroduit dans data/recherche.json (il n'apparaît que dans les points à vérifier de data/auteur.json)."
+  },
+  {
+   "nom": "index.html",
+   "ok": true,
+   "detail": "Document intérieur de l'artifact identique à celui du site public, hormis les trois ajouts propres au site public (bloc SEO, contenu seo-static, cloud.js)."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "14 articles réels ajoutés (358 au total) ; une entrée Cairn (« Tontines d'aujourd'hui… ») à reconfirmer en libre accès. L'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) est toujours au catalogue. Retiré le 11/12 au soir sur demande de Fabrice (357 articles)."
+   "resume": "12/12 03:17-03:23 : 11 articles réels ajoutés (367 au total), thèmes rééquilibrés (minimum 24 par thème) ; PDF OpenEdition/Springer/AJOL non recontrôlés (anti-robots)."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "0 envoi à examiner ; 1 débat publié (artifact et site public)."
+   "resume": "12/12 04:21 : 0 envoi à examiner (collection submissions vide) ; 1 débat publié au total."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "Aucune nouvelle publication (Google Scholar, ORCID, OpenAlex, HAL inchangés) ; 30 publications."
+   "resume": "12/12 05:09 : aucune nouvelle publication ; 30 publications ; métriques Google Scholar 494 citations, h = 12 ; OpenAlex ne rattache plus l'article homonyme BioCatalogue 2010."
   },
   {
    "agent": "interface",
-   "statut": "alerte",
-   "resume": "Actualités publiées avant 07:45 (7 nouveautés) ; passage interrompu par le quota puis amélioration (blog.js, styles.css) achevée dans la journée ; tests d'affichage OK."
+   "statut": "ok",
+   "resume": "12/12 06:23 : 6 actualités ajoutées et publiées avant 07:45 ; nouvelle visualisation animée du cacao (production par campagne, ICCO) sur l'accueil, testée sans erreur."
   },
   {
    "agent": "savoirs",
    "statut": "echec",
-   "resume": "Échec à 08:08 (USAGE_LIMIT_REACHED) ; aucun ajout aujourd'hui (268 questions, 5 parcours ouverts, 33 concepts inchangés)."
+   "resume": "11/12 08:07 : échec USAGE_LIMIT_REACHED, aucun ajout ce jour-là. Passage du 12/12 à 08:07 en cours au moment du contrôle."
   },
   {
    "agent": "cours",
    "statut": "echec",
-   "resume": "Échec à 10:37 (USAGE_LIMIT_REACHED) ; densifications du 10/12 (Sociologie du travail, RSE) synchronisées ce soir."
+   "resume": "11/12 10:37 : échec USAGE_LIMIT_REACHED, aucune densification (dernières : Sociologie du travail et RSE le 10/12)."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 7a826e0 poussé sur main (11 fichiers : blog.js, styles.css, actualites, auteur, courses, recherche, promotion, journal, rapport, 2 PowerPoint) ; index.html inchangé hors ajouts du site public. Contrôle à J+2 min : accueil 200, /api/debats renvoie 1 débat, /api/chat répond (texte non vide), rapport et catalogue (358 articles) à jour en ligne."
+   "resume": "Synchronisation en cours (voir journal) ; avant synchronisation, site public 200 et /api/debats = 1 débat."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Quota : 6 tâches sur 10 ont échoué ce matin pour USAGE_LIMIT_REACHED (déjà fin novembre). Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine) ou vérifier le quota d'utilisation, comme prévu dans le rappel du 19/12.",
-  "Priorité 2 — Recherche : article IJAFAME 2026 rétracté retiré le 11/12 sur demande de Fabrice ; ajouter cette exclusion à la consigne de l'Agent Recherche pour qu'il ne le réintroduise pas.",
-  "Priorité 3 — Consigne du superviseur : le site compte 18 cours et non 16 ; mettre la consigne à jour.",
-  "Priorité 4 — Débats : un seul débat publié depuis le 21/11 et aucun envoi ; un appel à contributions ciblé (étudiants de master, page Facebook) ferait vivre l'espace.",
-  "Priorité 5 — Interface : en cas de quota limité, se contenter de l'étape 1 (actualités), l'amélioration de code pouvant attendre le lendemain."
+  "Priorité 1 — Quota : 4 tâches ont échoué le 11/12 (Savoirs, Promotion Facebook, Promotion, Cours) pour USAGE_LIMIT_REACHED, après 6 échecs la veille. Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine, Cours un jour sur deux) ou vérifier le quota.",
+  "Priorité 2 — Consigne du superviseur : le site compte 18 cours et non 16 ; mettre la consigne à jour.",
+  "Priorité 3 — Débats : aucun envoi depuis le 21/11 ; lancer un appel à contributions ciblé (étudiants de master, page Facebook, enseignants des institutions contactées).",
+  "Priorité 4 — Recherche : les PDF OpenEdition, Springer et AJOL ne sont plus vérifiables par robot ; s'appuyer sur la page de l'article (statut OA via Unpaywall/OpenAlex) plutôt que sur le PDF pour décider d'un retrait.",
+  "Priorité 5 — Actualités : l'indicateur d'inflation ivoirienne date de septembre 2026 ; le mettre à jour dès la publication de la note de conjoncture BCEAO de novembre."
  ],
  "indicateurs": {
   "cours": 18,
-  "articles_recherche": 357,
+  "articles_recherche": 367,
   "publications_auteur": 30,
-  "debats_publies": "1 (artifact : 1)",
-  "actualites": 25,
-  "episodes_podcast": 8,
-  "parcours_ouverts": 5,
-  "questions_formations": 268,
-  "concepts_glossaire": 33
+  "debats_publies": 1,
+  "actualites": 25
  },
  "empreintes": {
   "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
-  "blog.js": "e3aa9a57222fd48c73e9c5d568de664ed2ed52c4ac4493dbcafa68265131427e",
+  "blog.js": "1f6944d54bca9159682e7d534f69cfa02141a59725c8f73497a9f053f40389b5",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "5aca5d1f791e884de80210dda124c34603946b732b30285b6800f2b9816904fb",
-  "data/actualites.json": "7686271536b640edf8f5ce419997fba2c5e53bc5cbaf5fa07f267d199853ab52",
-  "data/auteur.json": "5ddd49277942f49c7606f97c46b71fc4dfed3da1e84132f1a8d3a8899a6ae2a3",
+  "styles.css": "e6fe984df9aa06ed0fcf828f7b428ac7d3cc1af6b45f516d7afca78ae6b49082",
+  "data/actualites.json": "5cd267e48c3a80b7ec52f518035ca43156634738942c8c00f463e3bb85b913cf",
+  "data/auteur.json": "f872dc2cc9b817ca739ca98cda3ffb629f685dd7a995272d9ba05cca753f9a6c",
   "data/content.json": "9c35aba723e001e71b2a04e191aaab6eed4b288a46ebd82a7fd3ba20b6a773cd",
   "data/courses.json": "49528978803d5a6a85f2b99c81f98a008a5819b4d3a3a6ea3e6db3459f97430a",
   "data/formations.json": "dc0aef9258a9aead4fb317e6529222cf2befb6ee73124c495998fcec8a7b94f8",
-  "data/recherche.json": "0d987e94b45c2249b7182ac83782b0133f366f693b5012c746e4ff192de1a5e2",
+  "data/recherche.json": "1c95b1e44eeeb79b57caa5906a94f975b934b60efb71c327fe454aba85226fbe",
   "data/promotion.json": "93288e63950d05c3bcdb1a72570be5aa99fa4688e5c4de1e42c9d33d44f852dc",
   "data/podcast.json": "e1a902c94537445577320705dd858220b8aedeb5cefe7e52afcdc3ff04bb81cd",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",

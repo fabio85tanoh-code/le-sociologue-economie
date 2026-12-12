@@ -964,3 +964,43 @@ AFTER.podcast = (arg) => {
   AFTER.actualites = (a) => { if (prev) prev(a); try { build(); markNew(); } catch (e) { clear(); } };
   window.addEventListener("hashchange", () => { if (!/^#actualites\b/.test(location.hash)) clear(); });
 })();
+
+/* ===== Agent Interface 12/12/2026 — ACCUEIL : « Le cacao ivoirien, de la récolte à l'actualité » =====
+   Colonnes animées de la production de fèves (série « cacao-production » de data/observatoire.json, ICCO),
+   avec la variation d'une campagne à l'autre et les campagnes non estimées signalées « n.d. » (jamais inventées),
+   suivies des 3 dernières brèves « cacao » de data/actualites.json (mises à jour chaque jour par l'agent).
+   Liste ordonnée lisible par les lecteurs d'écran (valeurs en texte), animation à l'apparition,
+   désactivée si l'utilisateur réduit les animations ; couleurs adaptées au mode sombre et à l'impression. */
+(() => {
+  const nf = v => Math.round(v).toLocaleString("fr-FR").replace(/ /g, " ");
+  const camp = y => `${y}/${String((y + 1) % 100).padStart(2, "0")}`;
+  const dfr = d => { const p = String(d || "").split("-"); return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : esc(d || ""); };
+  function block() {
+    const S = (((OBS || {}).series) || []).find(s => s.id === "cacao-production"); if (!S || !Array.isArray(S.points)) return "";
+    const P = S.points.filter(p => p && typeof p.annee === "number"); const V = P.filter(p => typeof p.valeur === "number"); if (V.length < 2) return "";
+    const max = Math.max(...V.map(p => p.valeur)) * 1.08; let prev = null;
+    const cols = P.map((p, k) => {
+      if (typeof p.valeur !== "number") { prev = null; return `<li class="cc-c nd" style="--d:${k * 90}ms"><span class="cc-v">n.d.</span><span class="cc-bar" aria-hidden="true"><i style="--h:100%"></i></span><span class="cc-y">${camp(p.annee)}</span><span class="cc-sr">Campagne ${camp(p.annee)} : aucune estimation définitive vérifiée.</span></li>`; }
+      const ch = prev != null ? Math.round((p.valeur - prev) / prev * 1000) / 10 : null; prev = p.valeur;
+      const chs = ch == null ? "" : `<small class="${ch < 0 ? "dn" : "up"}">${ch > 0 ? "+" : ""}${String(ch).replace(".", ",")} %</small>`;
+      return `<li class="cc-c${ch != null && ch <= -10 ? " drop" : ""}" style="--d:${k * 90}ms"><span class="cc-v"><b>${nf(p.valeur)}</b>${chs}</span><span class="cc-bar" aria-hidden="true"><i style="--h:${(p.valeur / max * 100).toFixed(1)}%"></i></span><span class="cc-y">${camp(p.annee)}</span><span class="cc-sr">Campagne ${camp(p.annee)} : ${nf(p.valeur)} milliers de tonnes${ch == null ? "" : `, ${ch > 0 ? "+" : ""}${String(ch).replace(".", ",")} % par rapport à la campagne précédente`}.</span></li>`;
+    }).join("");
+    const N = (((ACTU || {}).items) || []).filter(i => /cacao/i.test((i.titre || "") + " " + (i.texte || ""))).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
+    const news = N.length ? `<div class="cc-news"><h3>La filière dans l'actualité</h3><ul>${N.map(i => `<li><time datetime="${esc(i.date)}">${dfr(i.date)}</time> <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titre)}</a><span>${esc(i.texte)} <em>(${esc(i.source)})</em></span></li>`).join("")}</ul><a class="cc-more" href="#actualites">Toutes les actualités →</a></div>` : "";
+    return `<section class="s cocoa" aria-labelledby="ccH"><div class="wrap"><div class="sh"><div><div class="kicker">Filière stratégique</div><h2 id="ccH">Le cacao ivoirien, de la récolte à l'actualité</h2><p>Premier producteur mondial, la Côte d'Ivoire vit au rythme de ses campagnes cacaoyères : volumes récoltés, prix au producteur, stocks et climat.</p></div><a href="#observatoire">L'observatoire →</a></div>
+      <div class="cc-grid"><figure class="cc-chart"><figcaption><b>${esc(S.titre)}</b> (${esc(S.unite)}), par campagne d'octobre à septembre</figcaption><ol class="cc-cols" aria-label="Production de cacao par campagne">${cols}</ol><p class="cc-src">Source : <a href="${esc(S.url)}" target="_blank" rel="noopener">${esc(S.source)}</a>. ${esc(S.methodologie || "")} « n.d. » : aucune estimation définitive vérifiée.</p></figure>${news}</div></div></section>`;
+  }
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); let b = ""; try { b = block(); } catch (e) { b = ""; } if (!b) return h;
+    for (const re of [/(<section class="s dist[\s\S]*?<\/section>)/, /(<section class="s themes[\s\S]*?<\/section>)/, /(<section class="s trend[\s\S]*?<\/section>)/]) if (re.test(h)) return h.replace(re, "$1" + b);
+    return h + b; };
+  const accA = AFTER.accueil;
+  AFTER.accueil = (a) => { accA(a);
+    const ol = document.querySelector(".cc-cols"); if (!ol) return;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const play = () => { if (reduce) { ol.classList.add("in"); return; } requestAnimationFrame(() => requestAnimationFrame(() => ol.classList.add("in"))); };
+    if (reduce || !("IntersectionObserver" in window)) { play(); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { play(); io.disconnect(); } }), { threshold: .2 });
+    io.observe(ol);
+  };
+})();

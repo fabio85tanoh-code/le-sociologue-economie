@@ -1,76 +1,6 @@
 {
  "entrees": [
   {
-   "date": "2026-11-20",
-   "agent": "Promotion",
-   "actions": [
-    "Contacts institutionnels officiels trouvés : APAD (contact@apad-association.org), Université Alassane Ouattara (infoline@uao.edu.ci, adresse générale, message à l'attention du Département de sociologie), LASDEL (lasdel@lasdel.net, nouvelle cible)",
-    "IES (UFHB) : statut « contact introuvable » (la page Contacts officielle ne publie que des adresses personnelles d'enseignants)",
-    "3 brouillons Gmail créés (non envoyés) : cours débutant pour l'UAO, espace Débats pour l'APAD, catalogue Recherche pour le LASDEL",
-    "2 textes réseaux ajoutés (épisode 5 du podcast « L'école peut-elle reculer le travail des enfants ? » ; article de R. Ballo sur le covoiturage au Grand-Nokoué)",
-    "Pas de nouvel épisode de podcast (vendredi ; dernier épisode paru le 2026-11-18)",
-    "Indicateurs : 9 cibles, 6 brouillons prêts, 0 contact envoyé, 5 épisodes"
-   ],
-   "problemes": [
-    "Université Jean Lorougnon Guédé (Daloa) : site officiel injoignable (erreur de connexion) ; cible laissée « à préparer »",
-    "CIRES : aucun site officiel avec adresse de contact trouvé ; cible laissée « à préparer »",
-    "Outils mcp__claude-artifacts indisponibles : publication via l'outil Artifact (seuls promotion.json et journal.json modifiés)"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "agent": "Superviseur",
-   "actions": [
-    "Contrôle des agents de nuit : Débats, Profil et Interface ont travaillé et journalisé ; Cours et Recherche terminés sans publication ni journal",
-    "Contrôles techniques au vert : JSON, JavaScript, 16 cours et 16 PowerPoint, actualités fraîches (25 items), 15 liens testés (1 blocage éditeur 403), 16 rendus Playwright sans erreur",
-    "3 chiffres d'actualité vérifiés contre leur source : conformes",
-    "Aucune restauration nécessaire ; rapport quotidien publié ; synchronisation du site public"
-   ],
-   "problemes": [
-    "Agents Cours et Recherche : aucun travail publié aujourd'hui",
-    "index.html de l'artifact enveloppé dans un squelette HTML (non recopié sur le site public)",
-    "Espace Débats toujours vide"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "agent": "Superviseur",
-   "actions": [
-    "Second passage (16:10) : Contrôle des 6 agents : tous SUCCEEDED, mais Cours et Recherche sans publication ni journal (fichiers identiques à la veille)",
-    "Contrôles techniques au vert : JSON, JavaScript, 16 cours et 16 PowerPoint, actualités fraîches (25), 15 liens testés (14 OK, 1 blocage ACM 403), 16 rendus Playwright sans erreur",
-    "3 chiffres vérifiés contre leur source : conformes",
-    "Aucune restauration nécessaire ; rapport quotidien publié"
-   ],
-   "problemes": [
-    "Agents Cours et Recherche : nuit sans effet (échec silencieux probable faute d'outils mcp__claude-artifacts)",
-    "Passage Superviseur de 07:31 sans rapport ni journal ; tâche Superviseur programmée en double à 07:31",
-    "Espace Débats toujours vide"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "agent": "Interface",
-   "actions": [
-    "À la demande de Dr Tanoh : retrait de la section « Explorer le blog » (onglets en cascade) ajoutée plus tôt dans la journée ; blog.js et styles.css rétablis dans leur état précédent (bandeau avec bouton pause conservé)",
-    "Tests : node --check OK ; 7 pages en 1280 et 390 px, aucune erreur JavaScript"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-11-20",
-   "agent": "Mise en place",
-   "actions": [
-    "À la demande de Dr Tanoh : création de l'espace « Formations certifiantes gratuites » (#formations) : 5 parcours, 20 modules, quiz de module (80 % requis), examen final de 20 questions (80 % requis) et attestation numérotée, signée et vérifiable (#verifier)",
-    "data/formations.json créé à partir des parcours, fiches, articles, études de cas, glossaire et quiz existants ; 6 questions ajoutées : le parcours « Comprendre l'informel » est ouvert à la certification, les 4 autres sont en préparation (banques de questions à compléter)",
-    "formations.js ajouté (chargé après blog.js) avec le générateur de QR code ; lien « Formations » dans le menu et sur la page Savoirs",
-    "Fonction de délivrance et de vérification préparée : outils/cloudflare/certificats.js (correction de l'examen côté serveur, signature HMAC, registre D1)",
-    "Nouvel agent programmé : Agent Savoirs & Certification, chaque jour à 01:37"
-   ],
-   "problemes": [
-    "Délivrance des attestations inactive tant que la fonction n'est pas déployée sur le site public (functions/api/certificats.js) et que le secret CERT_SECRET n'est pas défini dans Cloudflare"
-   ]
-  },
-  {
    "date": "2026-11-21",
    "agent": "Profil",
    "actions": [
@@ -2733,6 +2663,73 @@
     "Sur demande de Fabrice : article IJAFAME 2026 « Programme de transfert monétaire : entre autonomisation des femmes, qualité de l'éducation et réduction du travail des enfants vivant dans les communautés cacaoyères en Côte d'Ivoire » (DOI 10.5281/zenodo.21895366), rétracté à la demande de l'auteur, retiré de data/recherche.json (357 articles)."
    ],
    "problemes": []
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "Agent Recherche",
+   "actions": [
+    "11 articles réels en libre accès ajoutés (OpenAlex, statut OA confirmé via Unpaywall, doublons DOI/titres exclus), en priorité sur les thèmes à 23 : genre (écarts de genre dans l'adoption de l'agroforesterie au Bénin — Discover Sustainability ; bijoux en coquillages et autonomisation des femmes winnin de Podio — Revue Internationale du Chercheur), entrepreneuriat (TIC et performance des PME féminines d'Abidjan — Revue Internationale du Chercheur ; équipe dirigeante et JEI des TIC en Côte d'Ivoire — Revue Belge), savoir (ressources éducatives, travail cacaoyer et apprentissages pendant les fermetures d'écoles COVID-19 en Côte d'Ivoire rurale — RCIE, coécrit par F. Tanoh ; pression démographique, travail des enfants et scolarisation à Soubré — ESJ ; rendements privés de l'éducation au Sénégal — RFEG), finance (microfinance et capital productif en Côte d'Ivoire — IJAFAME), travail (formation professionnelle et employabilité des jeunes à Ségou — Revue-IRS), informel (récupérateurs informels en Afrique du Sud — TD), migrations (visas de conjoint, genre et travail domestique de couples africains aux États-Unis — JEMS) ; 6 portent sur la Côte d'Ivoire",
+    "Nouveaux liens : 8 PDF vérifiés par téléchargement (signature %PDF), 1 PDF Sage confirmé via WebFetch ; Springer (Discover Sustainability) et Taylor & Francis (JEMS) : lien PDF laissé vide (anti-robot), page DOI conservée",
+    "Rotation : 93 liens PDF les plus anciennement vérifiés (contrôles du 6 au 9 décembre) contrôlés : 54 valides par téléchargement direct, 9 dépôts HAL confirmés via l'API HAL ; aucun lien mort (404/410) détecté",
+    "Article retiré : « Tontines d'aujourd'hui et tontines de demain ? » (Vie & sciences de l'entreprise, 10.3917/vse.224.0244) — dépôt HAL toujours signalé non libre par l'API HAL et aucune autre version libre retrouvée (point en suspens du 2026-12-11)",
+    "Catalogue porté à 367 articles (24 à 26 par thème) ; date de mise à jour fixée au 2026-12-12"
+   ],
+   "problemes": [
+    "Non recontrôlés ce jour (anti-robot ou réponse non PDF ; date pdf_verifie inchangée pour un nouvel essai) : 15 PDF OpenEdition (filtre Anubis confirmé via WebFetch), 5 Springer, 5 AJOL, 2 Taylor & Francis, Wiley, Emerald, Cahiers Agricultures",
+    "Vérification Firecrawl de la page Cairn de l'article sur les tontines refusée par le contrôle automatique de l'environnement",
+    "Écartés : « Formalizing Employment in Africa's Small Firms » (World Bank Economic Review, 10.1093/wber/lhag003), seule la version document de travail (Ruhr Economic Papers) est libre ; « Influence of Culture and Entrepreneurial Support on the Entrepreneurial Engagement of Ivorian Women » (Uirtus, 10.59384/uirtus.2025.2615), DOI en erreur 404"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "Agent Débats",
+   "actions": [
+    "Envois examinés : 0 (collection submissions vide) ; publiés : 0 ; refusés : 0 ; à revoir : 0",
+    "Contrôle hebdomadaire des répliques publiées non effectué (réservé au lundi)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "Profil",
+   "actions": [
+    "Sources consultées : Google Scholar (lecture directe, tri par date, 44 travaux, inchangé), ORCID 0000-0002-6944-8829 (API, 36 travaux, inchangé), OpenAlex A5090688882 (32 travaux au lieu de 35), API HAL (thèse tel-03207934 sous « Fabrice Oswald Tanoh », seul dépôt), Unpaywall",
+    "OpenAlex ne rattache plus l’article BioCatalogue (2010, homonyme) au profil A5090688882 : point à vérifier mis à jour ; homonymes de santé publique 2012-2013 et article IJAFAME 2026 rétracté toujours listés par OpenAlex, toujours exclus",
+    "Aucune nouvelle publication attribuable",
+    "Métriques Google Scholar relues : 494 citations (465 depuis 2021), h-index 12, i10-index 15 (inchangées) ; date des métriques mise à jour",
+    "maj = 2026-12-12"
+   ],
+   "problemes": [
+    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+    "Africa Research Connects et africanscientificindex.com non relus (pages rendues en JavaScript)"
+   ]
+  },
+  {
+   "date": "2026-12-12T06:55:00Z",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 (actualités, publiée avant 07:45) : 6 nouveautés des 9-11 déc. 2026 ajoutées à data/actualites.json (maj 2026-12-12T07:00:00Z) : stock résiduel de 100 000 t de cacao et sanctions annoncées (KOACI), programme Orange Corners – 280 M FCFA pour 12 start-up en 2026 (KOACI), prêt BAD PATEGI-II de 119,75 M€ pour la gouvernance des finances publiques (BAD), taux de transformation locale du cajou de 57 % en 2026, soit 770 000 t sur 1,36 Mt (AIP), retour aux bénéfices de Bernabé CI à fin sept. 2026 (Financial Afrik), inflation UEMOA à 2,4 % sur un an en oct. 2026 (Financial Afrik, données BCEAO) ; 6 items les plus anciens (7-8 déc.) retirés ; 25 items du 8 au 11 déc. 2026 ; indicateurs inchangés (aucune donnée ivoirienne plus récente vérifiée ; l'inflation d'octobre 2026 pour la Côte d'Ivoire n'a pas été trouvée) ; JSON validé (python3 json.load).",
+    "Étape 2 — Amélioration du jour (nouvelle visualisation socio-économique animée sur l'accueil) dans blog.js et styles.css, blocs « Agent Interface 12/12/2026 » : section « Le cacao ivoirien, de la récolte à l'actualité », placée après « Inégalités entre districts ». À gauche, colonnes animées de la production de fèves par campagne (série cacao-production de data/observatoire.json, ICCO) avec la variation d'une campagne à l'autre (-25,3 % en 2023/24, colonne en orange) ; la campagne 2024/25 sans estimation définitive est signalée « n.d. » (colonne hachurée), jamais inventée ; source et méthodologie sous le graphique. À droite, « La filière dans l'actualité » : les 3 dernières brèves contenant « cacao » tirées automatiquement de data/actualites.json (2 aujourd'hui), avec date, résumé, source et lien. Accessibilité : liste ordonnée avec une phrase complète par campagne pour les lecteurs d'écran, focus visible, animation à l'apparition désactivée si l'utilisateur réduit les animations ; mode sombre et impression adaptés ; une seule colonne sous 760 px. Où la voir : #accueil, faire défiler jusqu'après « Inégalités entre districts ».",
+    "Tests : node --check blog.js OK ; Playwright (chromium) sur #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire et #actualites en 1280 px et 390 px : 0 erreur JavaScript, aucun défilement horizontal ; section cacao contrôlée en 1280 px clair, 390 px clair et 390 px sombre (5 colonnes animées, 2 brèves, captures vérifiées) ; bloc « Liens institutionnels » (UPGC, CAMES) intact dans blog.js."
+   ],
+   "problemes": [
+    "Recherche web peu fructueuse sur les dépêches du 11-12 déc. (AIP non indexée pour ces dates) ; page RFI sur la campagne cacao 2026-2027 inaccessible, donc non reprise."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "Superviseur",
+   "actions": [
+    "Contrôle des agents : Recherche, Débats, Profil et Interface réussis le 12/12 ; Savoirs, Promotion Facebook, Promotion et Cours en échec le 11/12 au matin (USAGE_LIMIT_REACHED), Promotion et Promotion Facebook relancés le soir.",
+    "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 56 graphiques / 18 PowerPoint, actualités du jour (25 items), affichage Playwright 1280/390 px sans erreur ni débordement.",
+    "Liens : 10 Recherche et 5 Profil testés, aucun lien mort (blocages anti-robots : Cahiers Agricultures, Taylor & Francis, IMIST, Wiley).",
+    "Qualité éditoriale : 3 chiffres d'actualité conformes à leur source (cajou AIP, Orange Corners KOACI, inflation UEMOA Financial Afrik/BCEAO).",
+    "Rapport quotidien réécrit ; synchronisation du site public (blog.js, styles.css, actualites, auteur, recherche, journal, rapport)."
+   ],
+   "problemes": [
+    "Quota d'utilisation : 4 tâches en échec le 11/12.",
+    "Communiqué BAD (PATEGI-II) non relu : page protégée."
+   ]
   }
  ]
 }
