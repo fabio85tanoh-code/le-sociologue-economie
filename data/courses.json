@@ -4883,7 +4883,7 @@
       "Le marché offre des opportunités saisies par les paysans"
      ]
     },
-    "notes": "Ce débat classique oppose James Scott à Samuel Popkin, tous deux spécialistes du Vietnam. Pour Scott, la communauté villageoise garantit un minimum vital et les paysans résistent à ce qui menace leur subsistance. Pour Popkin, chaque paysan est un acteur rationnel qui calcule, y compris lorsqu'il participe aux institutions collectives, lesquelles ne sont pas toujours égalitaires. En Côte d'Ivoire, les deux lectures sont utiles : l'adhésion à une coopérative cacaoyère relève du calcul (accès aux primes, aux intrants) mais aussi de loyautés lignagères et villageoises. L'enjeu de Master est de dépasser l'opposition en observant empiriquement les arbitrages."
+    "notes": "Ce débat classique oppose James Scott à Samuel Popkin, tous deux spécialistes du Vietnam. Pour Scott, la communauté villageoise garantit un minimum vital ; il reprend l'image de l'historien Tawney : le paysan vit avec de l'eau jusqu'au cou, et une vaguelette suffit à le noyer. D'où la préférence pour les stratégies sûres. Pour Popkin, chaque paysan est un acteur rationnel qui calcule, y compris dans les institutions collectives, lesquelles ne sont pas toujours égalitaires. En Côte d'Ivoire, l'adhésion à une coopérative cacaoyère relève du calcul (primes, intrants) mais aussi de loyautés lignagères. L'enjeu de Master est de dépasser l'opposition en observant empiriquement les arbitrages."
    },
    {
     "type": "cas_ci",
@@ -4997,13 +4997,6 @@
     "notes": "Comparer permet de dénaturaliser le cas ivoirien. En France, Mendras analyse la disparition de la société paysanne traditionnelle au profit d'une agriculture professionnalisée. Au Vietnam, Scott et Popkin lisent différemment les mêmes révoltes paysannes de l'époque coloniale. Au Brésil, le Mouvement des sans-terre politise la question foncière par des occupations de grandes propriétés. Chacun de ces cas éclaire un aspect de nos campagnes : la modernisation agricole, la rationalité des acteurs, et la terre comme enjeu politique. Pensez aux points communs et aux différences : en Côte d'Ivoire, la terre est moins concentrée dans de grands domaines que disputée entre autochtones, migrants et générations."
    },
    {
-    "type": "citation",
-    "titre": "Avoir de l'eau jusqu'au cou",
-    "texte": "Idée : la population rurale est comme un homme qui a en permanence de l'eau jusqu'au cou ; une simple vaguelette suffit à le noyer.",
-    "auteur": "R. H. Tawney (1932), repris par J. C. Scott (1976)",
-    "notes": "Scott ouvre son livre de 1976 par cette image de l'historien Tawney, formulée à propos de la Chine rurale. Elle résume l'idée de vulnérabilité : quand on vit près du seuil de subsistance, un petit choc, une mauvaise pluie, une baisse de prix, une maladie, peut tout faire basculer. C'est pourquoi le paysan préfère souvent une stratégie sûre à une stratégie plus rentable mais risquée. Pensez aux producteurs de coton du Nord confrontés à l'attaque des jassides ou aux planteurs de cacao face à la chute des prix : leurs choix prudents ne sont pas de l'archaïsme, mais une rationalité de la survie."
-   },
-   {
     "type": "graphique",
     "titre": "Un pays qui s'urbanise",
     "kind": "line",
@@ -5053,7 +5046,56 @@
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SP.RUR.TOTL.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "La population rurale passe de 60,3 % à 45,5 % de la population ivoirienne entre 1990 et 2025 : les ruraux sont désormais minoritaires, plus tôt que dans la moyenne subsaharienne (55,3 %).",
-    "notes": "Ce graphique situe le monde rural dans la dynamique démographique. En 1990, six Ivoiriens sur dix vivaient en milieu rural ; en 2025, ils ne sont plus que 45,5 % (Banque mondiale, mise à jour du 11 novembre 2026). La Côte d'Ivoire a franchi le seuil de la majorité urbaine vers 2017, alors que la moyenne subsaharienne reste à 55,3 % de ruraux. Attention : la population rurale continue de croître en nombre absolu ; c'est sa part qui diminue. Pour l'analyse socioéconomique, cela signifie des campagnes plus liées aux villes : transferts d'argent, migrations saisonnières, marchés urbains. Demandez aux étudiants comment ces liens transforment les stratégies des ménages paysans."
+    "notes": "Ce graphique situe le monde rural dans la dynamique démographique. En 1990, six Ivoiriens sur dix vivaient en milieu rural ; en 2025, ils ne sont plus que 45,5 % (Banque mondiale, mise à jour du 11 novembre 2026). La Côte d'Ivoire a franchi le seuil de la majorité urbaine vers 2017, alors que la moyenne subsaharienne reste à 55,3 % de ruraux. Attention : c'est la part des ruraux qui diminue, pas leur nombre, comme le montre la diapositive suivante. Pour l'analyse socioéconomique, cela signifie des campagnes plus liées aux villes : transferts d'argent, migrations saisonnières, marchés urbains. Demandez aux étudiants comment ces liens transforment les stratégies des ménages paysans."
+   },
+   {
+    "type": "graphique",
+    "titre": "Moins de ruraux en part, plus en nombre",
+    "kind": "bar",
+    "labels": [
+     "1960",
+     "1970",
+     "1980",
+     "1990",
+     "2000",
+     "2010",
+     "2020",
+     "2025"
+    ],
+    "series": [
+     {
+      "nom": "Population rurale",
+      "valeurs": [
+       3.0,
+       3.9,
+       5.2,
+       7.4,
+       10.1,
+       11.9,
+       13.9,
+       14.9
+      ]
+     },
+     {
+      "nom": "Population urbaine",
+      "valeurs": [
+       0.7,
+       1.5,
+       3.1,
+       4.8,
+       7.6,
+       10.6,
+       15.0,
+       17.8
+      ]
+     }
+    ],
+    "unite": "millions d'habitants",
+    "source": "Nations unies, DESA, World Urbanization Prospects 2025 (définitions nationales), via Our World in Data (mise à jour du 17/02/2026), consulté le 12/12/2026",
+    "url": "https://ourworldindata.org/grapher/urban-and-rural-population",
+    "maj": "2026-12",
+    "lecture": "Les ruraux passent de 3,0 à 14,9 millions entre 1960 et 2025 : ils sont cinq fois plus nombreux, même si les citadins (17,8 millions) les ont dépassés vers 2020.",
+    "notes": "Ce graphique complète le précédent. En part, le monde rural recule ; en nombre, il n'a jamais été aussi peuplé : 14,9 millions de ruraux en 2025 selon les Nations unies, contre 7,4 millions en 1990 et 3,0 millions en 1960. Les citadins, 17,8 millions, les dépassent depuis le début des années 2020. Prudence : la frontière entre urbain et rural suit la définition nationale, et un reclassement de localités peut déplacer des milliers de personnes sans qu'elles bougent. Sociologiquement, plus de ruraux signifie plus de pression sur la terre, plus de jeunes en quête d'emploi et de nouvelles tensions autour du tutorat foncier. Demandez aux étudiants ce que cela change pour la loi de 1998."
    },
    {
     "type": "schema",
@@ -5363,7 +5405,7 @@
    ]
   },
   "id": "approche-socioeconomique-du-monde-rural",
-  "maj_densification": "2026-12-01"
+  "maj_densification": "2026-12-12"
  },
  {
   "titre": "Défis globaux en agroéconomie",
@@ -5454,23 +5496,23 @@
    },
    {
     "type": "cas_ci",
-    "titre": "Anacarde : premier producteur, transformateur minoritaire",
-    "contexte": "Dans le Nord et le Centre, l'anacarde est devenu une culture majeure. L'enjeu est désormais de transformer localement une production largement exportée brute.",
+    "titre": "Anacarde : de l'export brut à l'usine",
+    "contexte": "Dans le Nord et le Centre, l'anacarde est devenu une culture majeure. Après des décennies d'exportation brute, la transformation locale progresse rapidement depuis 2023.",
     "chiffres": [
      {
-      "valeur": "944 673 t",
-      "label": "noix de cajou produites en 2024",
-      "source": "economie-ivoirienne.ci, 2025"
+      "valeur": "1 549 221 t",
+      "label": "noix brutes commercialisées en 2025, record",
+      "source": "CCAK, via AIP, 9 février 2026"
      },
      {
-      "valeur": "21 %",
-      "label": "de la production transformée localement en 2023",
-      "source": "economie-ivoirienne.ci, 2025"
+      "valeur": "43 %",
+      "label": "de la production transformée localement en 2025",
+      "source": "CCAK, via Fraternité Matin, 20 janvier 2026"
      },
      {
-      "valeur": "50 %",
-      "label": "objectif de transformation locale d'ici 2030",
-      "source": "economie-ivoirienne.ci, 2025"
+      "valeur": "80 %",
+      "label": "nouvel objectif de transformation locale d'ici 2030",
+      "source": "Gouvernement, via APA, novembre 2026"
      }
     ],
     "analyse": [
@@ -5478,7 +5520,7 @@
      "La transformation crée des emplois, souvent féminins, dans les villes du Nord",
      "La remontée de filière suppose crédit, énergie, compétences et accès aux marchés"
     ],
-    "notes": "La Côte d'Ivoire est le premier producteur mondial de noix de cajou : près de 945 000 tonnes en 2024. Mais la part transformée localement, passée de 6,22 % en 2016 à 21 % en 2023, reste minoritaire ; l'objectif officiel est de 50 % en 2030. Sociologiquement, cette remontée de filière pose des questions précises : qui obtient les agréments et les financements ? Quelles conditions de travail pour les ouvrières des usines de décorticage de Korhogo ou de Bouaké ? Comment les collecteurs et les acheteurs, souvent étrangers, s'adaptent-ils ? Le cas permet aussi de discuter la position de l'Afrique dans le régime alimentaire actuel."
+    "notes": "La Côte d'Ivoire est le premier producteur mondial de noix de cajou : 1 549 221 tonnes commercialisées en 2025, un record annoncé par le Conseil du coton, de l'anacarde et du karité. La transformation locale, de 2 % en 2011 et 21 % en 2023, atteint 43 % en 2025, soit environ 660 000 tonnes ; les autorités ont annoncé 57 % fin 2026 et visent désormais 80 % en 2030. Sociologiquement, cette remontée de filière pose des questions précises : qui obtient les agréments et les financements ? Quelles conditions de travail pour les ouvrières, qui occupent environ deux emplois sur trois dans les usines de Korhogo ou de Bouaké ? Comment collecteurs et acheteurs étrangers s'adaptent-ils ?"
    },
    {
     "type": "processus",
@@ -5505,7 +5547,7 @@
       "texte": "Les lots non conformes perdent l'accès au marché européen"
      }
     ],
-    "notes": "Le règlement (UE) 2023/1115 sur les produits sans déforestation, modifié et reporté par le règlement 2025/2650, s'appliquera aux grandes entreprises à partir du 30 décembre 2026. Il concerne notamment le cacao, le café et le caoutchouc. Sa logique est une chaîne de preuve : géolocalisation de la parcelle, preuve d'absence de déforestation après la date butoir du 31 décembre 2020, traçabilité, puis déclaration de diligence. Le sociologue y voit une norme globale qui redistribue le pouvoir : elle valorise les coopératives bien organisées et les exportateurs équipés, mais peut exclure les petits producteurs sans papiers fonciers ni carte de producteur. Le lien avec la loi foncière de 1998 est direct."
+    "notes": "Le règlement (UE) 2023/1115 sur les produits sans déforestation, modifié et reporté par le règlement 2025/2650, s'applique aux grandes et moyennes entreprises à partir du 30 décembre 2026, date confirmée sans nouveau report par la Commission en mai 2026. Sa logique est une chaîne de preuve : géolocalisation de la parcelle, preuve d'absence de déforestation après la date butoir du 31 décembre 2020, traçabilité, puis déclaration de diligence. Cette norme globale redistribue le pouvoir : elle valorise les coopératives bien organisées et les exportateurs équipés, mais peut exclure les petits producteurs sans papiers fonciers ni carte de producteur. Le lien avec la loi foncière de 1998 est direct."
    },
    {
     "type": "cas_ci",
@@ -5518,9 +5560,9 @@
       "source": "economie-ivoirienne.ci, 2025"
      },
      {
-      "valeur": "236 000 t",
-      "label": "au plus fort de la crise du jasside",
-      "source": "economie-ivoirienne.ci, 2025"
+      "valeur": "310 307 t",
+      "label": "coton graine produit en 2025-2026",
+      "source": "Gouvernement, via AIP, 3 novembre 2026"
      },
      {
       "valeur": "130 000 → 106 000",
@@ -5533,16 +5575,7 @@
      "Le système intégré coton-intrants-crédit transmet le risque aux producteurs",
      "Le report vers l'anacarde modifie usages de la terre et rapports de genre"
     ],
-    "notes": "Le coton est central pour le Nord ivoirien, notamment autour de Korhogo. Après un record proche de 560 000 tonnes de coton graine en 2020-2021, l'attaque des jassides en 2022 a fait chuter la production jusqu'à 236 000 tonnes ; elle est remontée à 348 000 tonnes en 2023-2024. Le nombre d'exploitants est passé de 130 000 à 106 000 en deux ans. Ce cas montre comment un risque biologique, amplifié par le climat, devient un risque social : les intrants étant fournis à crédit, les mauvaises récoltes endettent les producteurs. Le prix d'achat de 310 FCFA le kilo pour le premier choix en 2025-2026 a été maintenu pour retenir les planteurs."
-   },
-   {
-    "type": "stat",
-    "titre": "Une dépendance céréalière qui recule",
-    "valeur": "61,5 %",
-    "label": "taux de couverture des besoins céréaliers en 2024",
-    "source": "economie-ivoirienne.ci, 2025",
-    "commentaire": "Contre 48,3 % en 2012 : les progrès sont réels, mais près de 40 % des besoins céréaliers dépendent encore des importations, notamment de riz.",
-    "notes": "Ce chiffre ouvre la question de la souveraineté alimentaire. Le taux de couverture des besoins en céréales est passé de 48,3 % en 2012 à 61,5 % en 2024, grâce notamment aux programmes rizicoles et au PNIA 2, dont le coût est évalué à plus de 12 000 milliards FCFA sur 2018-2025. Mais une part importante reste importée, ce qui expose les ménages urbains aux chocs de prix internationaux, comme en 2008 ou en 2022. Avec Sen, on rappellera que la disponibilité nationale ne garantit pas l'accès des ménages pauvres. Le PNIA 3, lancé en juin 2026, place justement la souveraineté alimentaire en tête de ses cinq axes."
+    "notes": "Le coton est central pour le Nord ivoirien, notamment autour de Korhogo. Après un record proche de 560 000 tonnes de coton graine en 2020-2021, l'attaque des jassides en 2022 a fait chuter la production jusqu'à 236 000 tonnes. La reprise reste incomplète : 348 000 tonnes en 2023-2024, puis environ 311 000 en 2024-2025 et 310 307 en 2025-2026, pour une prévision de 353 400. Le nombre d'exploitants est passé de 130 000 à 106 000 en deux ans. Les intrants étant fournis à crédit, les mauvaises récoltes endettent les producteurs. Pour la campagne 2026-2027, l'État maintient le prix du premier choix à 310 FCFA le kilo, grâce à un soutien d'environ 30 milliards FCFA."
    },
    {
     "type": "comparaison",
@@ -5583,6 +5616,76 @@
      }
     ],
     "notes": "Ces trois cas prolongent nos filières. Le Ghana et la Côte d'Ivoire, qui dominent l'offre mondiale de cacao, ont instauré ensemble pour la campagne 2020-2021 un différentiel de revenu décent de 400 dollars par tonne, payé par les acheteurs : une tentative de cartel de producteurs dans un marché dominé par les broyeurs. Le Vietnam montre l'autre face de l'anacarde : il transforme une large part des noix brutes produites en Afrique de l'Ouest. Le Brésil, avec le moratoire sur le soja de 2006, anticipe la logique de l'EUDR : conditionner l'achat à l'absence de déforestation. Discutez ce qui est transposable et ce qui ne l'est pas."
+   },
+   {
+    "type": "graphique",
+    "titre": "Cajou : l'Afrique produit, l'Asie transforme",
+    "kind": "line",
+    "labels": [
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2018",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       63.4,
+       185.0,
+       380.0,
+       703.0,
+       761.3,
+       848.7,
+       968.7,
+       1028.4,
+       1225.9,
+       944.7
+      ]
+     },
+     {
+      "nom": "Inde",
+      "valeurs": [
+       520.0,
+       544.0,
+       613.0,
+       745.0,
+       817.0,
+       703.0,
+       738.0,
+       752.0,
+       782.0,
+       794.9
+      ]
+     },
+     {
+      "nom": "Vietnam",
+      "valeurs": [
+       67.6,
+       204.3,
+       311.7,
+       352.0,
+       266.4,
+       348.5,
+       399.3,
+       328.8,
+       347.6,
+       306.2
+      ]
+     }
+    ],
+    "unite": "milliers de tonnes de noix brutes",
+    "source": "FAO, FAOSTAT, production de noix de cajou en coque (élément 5510, produit 217), via Our World in Data (mise à jour du 23/11/2026, dernière année disponible : 2024), consulté le 12/12/2026",
+    "url": "https://ourworldindata.org/grapher/cashew-nut-production",
+    "maj": "2026-12",
+    "lecture": "La production ivoirienne de noix brutes passe de 63 à 945 milliers de tonnes entre 2000 et 2024 et dépasse durablement l'Inde à partir de 2020 ; le Vietnam, grand transformateur, produit trois fois moins.",
+    "notes": "Ce graphique, tiré de la FAO, montre une inversion historique. En 2000, la Côte d'Ivoire produisait 63 000 tonnes de noix de cajou, contre 520 000 pour l'Inde ; elle la dépasse à partir de 2020 et culmine à 1,23 million de tonnes en 2023, soit environ 28 % de la production mondiale. Le Vietnam, lui, produit à peine 300 000 tonnes mais transforme une grande partie des noix brutes africaines. Prudence : la FAO s'arrête en 2024 et diffère des chiffres nationaux de commercialisation, qui donnent 1,55 million de tonnes en 2025. Sociologiquement, demandez aux étudiants pourquoi la valeur ajoutée a longtemps échappé aux producteurs, et ce que change la montée de la transformation locale."
    },
    {
     "type": "graphique",
@@ -5633,10 +5736,10 @@
      }
     ],
     "unite": "milliers de tonnes de fèves",
-    "source": "FAO, FAOSTAT, production de fèves de cacao (élément 5510, produit 661), via Our World in Data (mise à jour du 25/02/2026, dernière année disponible : 2024)",
+    "source": "FAO, FAOSTAT, production de fèves de cacao (élément 5510, produit 661), via Our World in Data (mise à jour du 23/11/2026, dernière année disponible : 2024)",
     "url": "https://ourworldindata.org/grapher/cocoa-bean-production",
     "maj": "2026-12",
-    "lecture": "La production ivoirienne de fèves passe de 1 401 à 2 359 milliers de tonnes entre 2000 et 2022, chute à 1 822 en 2023 puis 1 890 en 2024 ; celle du Ghana tombe de 1 047 (2021) à 530. Climat et maladies frappent les deux pays.",
+    "lecture": "La production ivoirienne passe de 1 401 à 2 359 milliers de tonnes entre 2000 et 2022, puis retombe à 1 890 en 2024 ; le Ghana chute de 1 047 (2021) à 530. Climat et maladies pèsent partout.",
     "notes": "Ce graphique compare la production de fèves de cacao des deux premiers producteurs mondiaux, selon la FAO. La Côte d'Ivoire passe de 1,4 million de tonnes en 2000 à près de 2,4 millions en 2022, avant une forte baisse en 2023 et 2024. Le Ghana suit une trajectoire semblable, mais plus marquée : de 1,0 million de tonnes en 2021 à 530 000 tonnes en 2024. Expliquez les facteurs : aléas climatiques, maladie du swollen shoot, vieillissement des vergers, orpaillage sur les terres agricoles. Ce recul de l'offre a fait flamber les cours mondiaux. Demandez aux étudiants qui a profité de cette flambée, et qui en a supporté les coûts."
    },
    {
@@ -5732,7 +5835,7 @@
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SN.ITK.DEFC.ZS?format=json&per_page=200",
     "maj": "2026-12",
     "lecture": "La sous-alimentation ivoirienne baisse de 18,9 % à 9,4 % entre 2001 et 2020, puis remonte à 11,4 % en 2024 : les progrès de production n'immunisent pas contre les chocs de prix.",
-    "notes": "Ce graphique suit la prévalence de la sous-alimentation estimée par la FAO. En Côte d'Ivoire, elle est divisée par deux entre 2001 et 2020, de 18,9 % à 9,4 % de la population, puis remonte à 11,4 % en 2023 et 2024. La moyenne subsaharienne, elle, repart à la hausse dès 2015 et atteint 22,3 %. Il s'agit d'estimations modélisées, révisées à chaque édition : on lit des tendances, pas des valeurs exactes. Reliez cette remontée à la diapositive sur la couverture céréalière et aux chocs de prix de 2022. Avec Sen, interrogez l'accès : qui, dans les villes et les campagnes, a perdu la capacité d'acheter sa nourriture ?"
+    "notes": "Ce graphique suit la prévalence de la sous-alimentation estimée par la FAO. En Côte d'Ivoire, elle est divisée par deux entre 2001 et 2020, de 18,9 % à 9,4 % de la population, puis remonte à 11,4 % en 2023 et 2024. La moyenne subsaharienne, elle, repart à la hausse dès 2015 et atteint 22,3 %. Il s'agit d'estimations modélisées, révisées à chaque édition : on lit des tendances, pas des valeurs exactes. Reliez cette remontée aux chocs de prix de 2022, qui ont frappé un pays encore importateur de riz. Avec Sen, interrogez l'accès : qui, dans les villes et les campagnes, a perdu la capacité d'acheter sa nourriture ?"
    },
    {
     "type": "graphique",
@@ -5794,7 +5897,7 @@
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/AG.YLD.CREL.KG?format=json&per_page=200",
     "maj": "2026-12",
     "lecture": "Le rendement céréalier ivoirien passe de 1 682 à 2 542 kg/ha entre 2000 et 2024, après une longue stagnation (2010-2022) ; il dépasse nettement la moyenne subsaharienne (1 453 kg/ha), mais reste sous le Ghana.",
-    "notes": "Ce graphique suit le rendement moyen des céréales, riz et maïs en tête, selon la FAO. En Côte d'Ivoire, il progresse de 1 682 kg par hectare en 2000 à 2 542 en 2024, avec un plateau de 2010 à 2022 puis une reprise récente. La moyenne subsaharienne reste autour de 1 450 kg par hectare, le Ghana atteint 2 632. Prudence : un rendement moyen mélange cultures, zones et techniques très différentes. Reliez ce graphique à la diapositive sur la couverture céréalière : la hausse des rendements contribue à réduire la dépendance au riz importé. Interrogez les conditions sociales de cette hausse : accès aux semences, aux engrais, au crédit et aux bas-fonds aménagés, inégal selon le genre."
+    "notes": "Ce graphique suit le rendement moyen des céréales, riz et maïs en tête, selon la FAO. En Côte d'Ivoire, il progresse de 1 682 kg par hectare en 2000 à 2 542 en 2024, après un plateau de 2010 à 2022. La moyenne subsaharienne reste autour de 1 450 kg, le Ghana atteint 2 632. Prudence : un rendement moyen mélange cultures, zones et techniques très différentes. Cette hausse contribue à réduire la dépendance : le taux de couverture des besoins céréaliers passe de 48,3 % en 2012 à 61,5 % en 2024 (economie-ivoirienne.ci, 2025), mais le riz importé reste massif. Interrogez les conditions sociales de la hausse : semences, engrais, crédit et bas-fonds aménagés, inégalement accessibles selon le genre."
    },
    {
     "type": "exercice",
@@ -5998,7 +6101,7 @@
    ]
   },
   "id": "defis-globaux-en-agroeconomie",
-  "maj_densification": "2026-12-01"
+  "maj_densification": "2026-12-12"
  },
  {
   "titre": "Paradigmes de l'entrepreneuriat et des PME",

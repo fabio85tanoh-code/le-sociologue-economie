@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -751,9 +751,57 @@
    "statut": "brouillon prêt",
    "date": "2026-12-11",
    "note": "Adresse « Email Us » de la page Contact officielle (masquée par la protection anti-spam du site, décodée). Site en anglais : message rédigé en français, à adapter si Fabrice le souhaite."
+  },
+  {
+   "nom": "Afrobarometer (réseau panafricain de recherche par enquêtes)",
+   "type": "réseau de recherche (enquêtes d'opinion sur la gouvernance et les politiques publiques)",
+   "pays": "Afrique (réseau panafricain, siège Accra)",
+   "public": "chercheurs et partenaires nationaux du réseau",
+   "angle": "Catalogue Recherche – rubrique Politiques publiques (24 articles en libre accès)",
+   "url_contact": "https://www.afrobarometer.org/contact-us/",
+   "email_public": "info@afrobarometer.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-12",
+   "note": "Adresse « General queries » de la page Contact officielle. Site en anglais : message rédigé en français, à adapter si Fabrice le souhaite."
+  },
+  {
+   "nom": "Global Africa (revue panafricaine de sciences humaines et sociales, LASPAD, Université Gaston Berger)",
+   "type": "revue scientifique",
+   "pays": "Sénégal (revue panafricaine)",
+   "public": "chercheurs, auteurs et doctorants",
+   "angle": "Catalogue Recherche en libre accès (367 articles, 15 rubriques)",
+   "url_contact": "https://www.globalafricasciences.org/contact",
+   "email_public": "contact@globalafricasciences.org",
+   "statut": "brouillon prêt",
+   "date": "2026-12-12",
+   "note": "Adresse générique de l'en-tête du site officiel (masquée par la protection anti-spam, décodée) ; à vérifier par Fabrice avant envoi."
+  },
+  {
+   "nom": "Bibliothèque universitaire (Service commun de la documentation), Université Cheikh Anta Diop de Dakar",
+   "type": "bibliothèque universitaire",
+   "pays": "Sénégal",
+   "public": "étudiants et enseignants-chercheurs",
+   "angle": "Catalogue Recherche en libre accès",
+   "url_contact": "https://www.bu.ucad.sn/fr/node/22",
+   "email_public": "",
+   "statut": "contact introuvable",
+   "date": "2026-12-12",
+   "note": "Le site officiel ne publie que des adresses nominatives de responsables, aucune adresse générique."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-12",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Sans banque ni garantie, comment les commerçants de Bouaké trouvent-ils les ressources pour tenir leur activité ? Dans un article de 2026 (revue Akofena, n° 20), Sogo Jacques Ble analyse, à partir d'une enquête qualitative auprès de commerçants des marchés de Kôkô et du Grand Marché, ces marchés comme des espaces d'innovation sociale : confiance, crédit informel, tontines et entraide y pallient l'insuffisance des dispositifs institutionnels. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Marchés du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/marches/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #ÉconomieInformelle #Bouaké #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-12",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "Pourquoi un pays premier producteur mondial de cacao investit-il si peu dans la recherche ? Le cours « Économie du savoir » (niveau débutant) explique pourquoi une connaissance est un bien « non rival » que le marché seul sous-produit (Machlup, Arrow, Romer, Foray), distingue information, connaissance et compétence, et discute la place des savoirs tacites et endogènes dans l'économie ivoirienne. Diaporama, quiz, courte vidéo et question de débat : faut-il d'abord investir dans la recherche formelle ou valoriser les savoirs endogènes ? En accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/economie-du-savoir/ #SociologieÉconomique #ÉconomieDuSavoir #CôteDIvoire"
+  },
   {
    "date": "2026-12-11",
    "reseau": "LinkedIn / Facebook / groupes d'étudiants",
@@ -921,18 +969,6 @@
    "reseau": "Facebook / groupes d'étudiants / X",
    "statut": "à publier par Fabrice",
    "texte": "Comment les Abidjanaises se déplacent-elles la nuit ? À partir d'une trentaine d'entretiens, Ayité Mawussi et Vakaramoko Bamba (EchoGéo, 2025) montrent que le recours aux VTC (e-hailing) est une adaptation stratégique à la congestion et à l'insécurité des transports. À lire en libre accès dans la rubrique Numérique du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/numerique/ #SociologieÉconomique #CôteDIvoire #Numérique #Genre"
-  },
-  {
-   "date": "2026-11-27",
-   "reseau": "LinkedIn / WhatsApp / groupes d'étudiants (déjà publié sur la page Facebook le 27/11)",
-   "statut": "à publier par Fabrice",
-   "texte": "Peut-on interroger une vendeuse d'Adjamé sur ses revenus sans lui demander vraiment son accord ? Le nouveau cours « Éthique de la recherche » (niveau intermédiaire) présente les trois principes du Rapport Belmont (respect des personnes, bienfaisance, justice) et leurs traductions sur le terrain : consentement éclairé, confidentialité, protection des populations vulnérables et réduction des risques, avec le cadre ivoirien (comité national d'éthique, loi sur les données personnelles). Diaporama, quiz, courte vidéo et question de débat sur l'observation dissimulée. Indispensable avant une enquête de mémoire ou de thèse, en accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/ethique-de-la-recherche/ #SociologieÉconomique #ÉthiqueDeLaRecherche #CôteDIvoire #MéthodesDEnquête"
-  },
-  {
-   "date": "2026-11-27",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "En milieu rural, le diplôme ouvre-t-il les portes du crédit ? Dans un article de 2026 (revue Akofena), Souhena Marie Antoinette Degoua et Kouassi Kra Joseph Adjei mobilisent la théorie des capitaux de Bourdieu pour examiner comment le capital humain influe sur l'accès au crédit dans la sous-préfecture de Divo, à partir d'une enquête auprès de 238 acteurs des métiers ruraux et d'entretiens semi-directifs. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Finance du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/finance/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #InclusionFinancière #MondeRural"
   }
  ],
  "brouillons_email": [
@@ -1210,11 +1246,21 @@
    "date": "2026-12-11",
    "cible": "AERC, Nairobi",
    "objet": "À l'attention de l'AERC : 24 articles en libre accès sur l'inclusion financière et la finance populaire en Afrique"
+  },
+  {
+   "date": "2026-12-12",
+   "cible": "Afrobarometer",
+   "objet": "À l'attention d'Afrobarometer : 24 articles en libre accès sur les politiques publiques en Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-12-12",
+   "cible": "Revue Global Africa (LASPAD, UGB)",
+   "objet": "À l'attention de la revue Global Africa : un catalogue de 367 articles en libre accès sur l'économie et la société ouest-africaines"
   }
  ],
  "indicateurs": {
-  "cibles": 63,
-  "brouillons_prets": 55,
+  "cibles": 66,
+  "brouillons_prets": 57,
   "contacts_envoyes": 0,
   "episodes_podcast": 8
  },
@@ -1587,6 +1633,27 @@
     "sujet": "Article : déterminants de l'accès des jeunes à l'emploi formel en Côte d'Ivoire (Kouakou & Kadjo, African Scientific Journal 2024 ; aussi au catalogue sous 10.5281/zenodo.14208601) — texte « publications_reseaux » du 10/12 repris",
     "post_id": "1497944830062628_122114240091560327",
     "programme_pour": "2026-12-12T18:00:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "cle": "10.1177/17454999261453153",
+    "sujet": "Article coécrit par Dr Fabrice TANOH : ressources éducatives pendant les fermetures d'écoles COVID-19, travail cacaoyer des enfants et apprentissages en Côte d'Ivoire rurale (Lim et al., Research in Comparative and International Education 2026)",
+    "post_id": "1497944830062628_122114432523560327",
+    "programme_pour": "publié le 2026-12-12T08:33Z"
+   },
+   {
+    "date": "2026-12-12",
+    "cle": "sociologie-du-travail@2026-12-10",
+    "sujet": "Cours enrichi « Sociologie du travail » (graphique « Informalité selon le sexe en Afrique de l'Ouest », OIT ILOSTAT EMP_NIFL_SEX_RT, CI 2022 : 95,4 % F / 89,2 % H)",
+    "post_id": "1497944830062628_122114432571560327",
+    "programme_pour": "2026-12-13T12:00:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "cle": "10.5281/zenodo.22161579",
+    "sujet": "Article : transformation numérique et entrepreneuriat féminin, 250 dirigeantes de PME à Abidjan (Koffi, Revue Internationale du Chercheur 2026)",
+    "post_id": "1497944830062628_122114432631560327",
+    "programme_pour": "2026-12-13T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

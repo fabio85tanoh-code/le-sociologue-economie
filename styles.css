@@ -752,3 +752,15 @@ section.cocoa .cc-src a{display:inline!important}
 @media (max-width:760px){.cc-grid{grid-template-columns:1fr}.cc-cols{height:200px;gap:8px}.cc-chart,.cc-news{padding:14px 12px}.cc-v b{font-size:.88rem}.cc-y{font-size:.72rem}}
 @media (prefers-reduced-motion:reduce){.cc-bar i,.cc-v{transition:none}.cc-bar i{transform:none}.cc-v{opacity:1}}
 @media print{.cc-bar i{transform:none!important}.cc-v{opacity:1!important}.cc-grid{grid-template-columns:1fr}}
+
+/* Agent Interface 13/12/2026 — « Pour aller plus loin » sous les articles de fond : navigation précédent / suivant */
+.pm-nav{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.pm-pn{display:flex;flex-direction:column;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;text-decoration:none;color:inherit;min-width:0;transition:border-color .2s,transform .2s}
+.pm-pn small{color:var(--muted);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.pm-pn span{font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.pm-pn:hover{border-color:var(--orange);text-decoration:none;transform:translateY(-2px)}
+.pm-pn:focus-visible{outline:3px solid #F77F00;outline-offset:2px}
+.pm-nx{text-align:right}
+@media (max-width:640px){.pm-nav{grid-template-columns:1fr;gap:12px}.pm-nx{text-align:left}}
+@media (prefers-reduced-motion:reduce){.pm-pn{transition:none}.pm-pn:hover{transform:none}}
+@media print{.pm-nav{display:none}}

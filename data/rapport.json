@@ -1,127 +1,122 @@
 {
- "date": "2026-12-12",
- "titre": "Rapport du superviseur — 12 décembre 2026",
- "resume": "Passage à l'heure (08:00). Les agents de la nuit (Recherche, Débats, Profil, Interface) ont tous réussi : 11 nouveaux articles en libre accès (367 au catalogue), profil de Dr Tanoh vérifié (494 citations, h = 12), 6 actualités du 9-11 décembre publiées avant 07:45 et une nouvelle visualisation animée « Le cacao ivoirien, de la récolte à l'actualité » sur l'accueil. En revanche, les 4 agents du 11/12 au matin (Savoirs, Promotion Facebook, Promotion, Cours) ont échoué pour quota d'utilisation dépassé (USAGE_LIMIT_REACHED) ; Promotion et Promotion Facebook ont été relancés le soir, mais Savoirs et Cours n'ont rien produit le 11/12. Tous les contrôles techniques sont au vert (JSON, JavaScript, 18 cours et 56 graphiques, 18 PowerPoint, affichage 1280/390 px sans erreur ni débordement) ; 3 chiffres d'actualité vérifiés et conformes à leur source. Aucune contribution aux débats (1 débat publié).",
+ "date": "2026-12-13",
+ "titre": "Rapport du superviseur — 13 décembre 2026",
+ "resume": "Passage à l'heure (08:00). Tous les agents ont réussi leur dernier passage, sans aucun échec de quota depuis le 11/12 : 11 nouveaux articles en libre accès (378 au catalogue), profil de Dr Tanoh vérifié (30 publications, 494 citations, h = 12), 4 actualités publiées à 06:25 et un nouveau maillage interne « Pour aller plus loin » sous les 10 articles de fond ; la veille, Savoirs (12 questions, 2 concepts), Cours (2 cours densifiés, 58 graphiques) et Promotion (2 brouillons, 1 publication Facebook) ont aussi produit. Tous les contrôles techniques sont au vert (JSON, JavaScript, 18 cours et 18 PowerPoint, affichage 1280/390 px sans erreur ni débordement). Trois chiffres de cours vérifiés et conformes à la Banque mondiale ; la vérification des actualités n'a pas pu être faite (lecture web non autorisée à temps). Aucune contribution aux débats (1 débat publié).",
  "controles": [
   {
-   "nom": "JSON",
+   "nom": "JSON valides",
    "ok": true,
    "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
   },
   {
-   "nom": "JavaScript",
+   "nom": "JavaScript (node --check)",
    "ok": true,
-   "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
+   "detail": "app.js, blog.js, formations.js et cloud.js sans erreur de syntaxe."
   },
   {
    "nom": "Cours et graphiques",
    "ok": true,
-   "detail": "18 cours (la consigne en mentionne 16), 56 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 fichiers data/ppt/<id>.json présents ; aucune mention de code UE/ECUE, d'enseignant ou d'université."
+   "detail": "18 cours (la consigne en annonce 16), 58 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 data/ppt/<id>.json présents."
   },
   {
-   "nom": "Actualités",
+   "nom": "Mentions interdites dans les cours",
    "ok": true,
-   "detail": "data/actualites.json mis à jour le 12/12 à 07:00 UTC ; 25 items du 8 au 11 déc. 2026 (moins de 90 jours), 10 indicateurs."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université (seules occurrences « UEMOA », légitimes)."
+  },
+  {
+   "nom": "Actualités du jour",
+   "ok": true,
+   "detail": "maj 2026-12-13T06:24:50Z (publiée à 06:25) ; 25 items du 8 au 11 déc. 2026, tous de moins de 90 jours ; 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "6 réponses 200 (dont 2 PDF Kurukanfuga en 206 avec GET, 406 en HEAD) ; blocages anti-robots : Cahiers Agricultures (403), Taylor & Francis (403), IMIST (302 en boucle). Aucun lien mort avéré."
+   "detail": "10/10 accessibles : 8 en 200 direct ; PDF MDPI (404 en HEAD) et Frontiers (204 en HEAD) répondent 200 application/pdf en GET."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "4 réponses 200 (thèse HAL : 500 en HEAD puis 200 en GET) ; Wiley (doi 10.1111/desc.13448) : 403 = blocage robots."
+   "detail": "1 en 200 (OSF) ; 4 en 403 = blocage éditeur aux robots (AERA, APA, ACM ×2), pas des liens morts."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement horizontal."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations et #article-a01 en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
    "ok": true,
-   "detail": "Conformes à la source : cajou 57 % transformé (770 000 t sur 1,36 Mt, AIP) ; Orange Corners 12/20 start-up, 280 M FCFA, plus de 350 entrepreneurs et 3 000 emplois depuis 2019 (KOACI) ; inflation UEMOA 2,4 % en oct. 2026, alimentation +3,3 %, transport +6,1 %, prévision 1,1 % (Financial Afrik, d'après la BCEAO). Le communiqué BAD (PATEGI-II) n'a pas pu être relu (page protégée)."
-  },
-  {
-   "nom": "Article rétracté",
-   "ok": true,
-   "detail": "L'article IJAFAME 2026 rétracté n'a pas été réintroduit dans data/recherche.json (il n'apparaît que dans les points à vérifier de data/auteur.json)."
+   "detail": "Conformes à l'API Banque mondiale (mise à jour du 11/11/2026) : population rurale 46,0 % (2024) et 45,5 % (2025) ; internautes 38,41 / 40,65 / 41,43 % (2022-2024) ; scolarisation supérieure 11,1 / 11,6 / 12,3 % (2022-2024). Les chiffres d'actualité (cacao -48 %, budget 2027, filets sociaux du Cavally) n'ont pas pu être relus : lecture web non autorisée à temps."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Document intérieur de l'artifact identique à celui du site public, hormis les trois ajouts propres au site public (bloc SEO, contenu seo-static, cloud.js)."
-  },
-  {
-   "nom": "Site public",
-   "ok": true,
-   "detail": "Après synchronisation : page d'accueil 200, /api/debats renvoie {\"items\":[1 débat]}, /api/chat renvoie un champ text non vide."
+   "detail": "Document intérieur de l'artifact identique à celui du dépôt, hors ajouts propres au site public (SEO, seo-static, cloud.js) : non modifié."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "12/12 03:17-03:23 : 11 articles réels ajoutés (367 au total), thèmes rééquilibrés (minimum 24 par thème) ; PDF OpenEdition/Springer/AJOL non recontrôlés (anti-robots)."
+   "resume": "13/12 03:17-03:21 : 11 articles réels ajoutés (378 au total) ; PDF OpenEdition, Springer, AJOL non recontrôlés (anti-robots)."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "12/12 04:21 : 0 envoi à examiner (collection submissions vide) ; 1 débat publié au total."
+   "resume": "13/12 04:21 : 0 envoi à examiner (collection submissions vide) ; 1 débat publié au total."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "12/12 05:09 : aucune nouvelle publication ; 30 publications ; métriques Google Scholar 494 citations, h = 12 ; OpenAlex ne rattache plus l'article homonyme BioCatalogue 2010."
+   "resume": "13/12 05:09 : aucune nouvelle publication ; 30 publications ; 494 citations, h = 12 (Google Scholar)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "12/12 06:23 : 6 actualités ajoutées et publiées avant 07:45 ; nouvelle visualisation animée du cacao (production par campagne, ICCO) sur l'accueil, testée sans erreur."
+   "resume": "13/12 06:23 : 4 actualités publiées à 06:25 ; bloc « Pour aller plus loin » et navigation précédent/suivant sous les 10 articles de fond (blog.js, styles.css), testés sans erreur."
   },
   {
    "agent": "savoirs",
-   "statut": "echec",
-   "resume": "11/12 08:07 : échec USAGE_LIMIT_REACHED, aucun ajout ce jour-là. Passage du 12/12 à 08:07 en cours au moment du contrôle."
+   "statut": "ok",
+   "resume": "12/12 08:08-08:17 : 12 questions ajoutées (p02/m3) et 2 concepts (Gouvernance, Pluriactivité). Décision attendue : 10 questions hors sujet héritées dans p02/m3. Passage du 13/12 en cours."
   },
   {
    "agent": "cours",
-   "statut": "echec",
-   "resume": "11/12 10:37 : échec USAGE_LIMIT_REACHED, aucune densification (dernières : Sociologie du travail et RSE le 10/12)."
+   "statut": "ok",
+   "resume": "12/12 10:37 : 2 cours densifiés (monde rural, agroéconomie) et PowerPoint régénérés ; API Banque mondiale inaccessible pour l'agent ce jour-là (5 graphiques non revérifiés)."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 5e12079 poussé sur main (blog.js, styles.css, actualites, auteur, recherche, journal, rapport) ; index.html inchangé. Contrôle à +2 min : site public 200, actualités du 12/12 en ligne, /api/debats = 1 débat (1 dans l'artifact), /api/chat répond (définition de l'encastrement non vide)."
+   "resume": "Synchronisation prévue juste après ce rapport (12 fichiers différents de l'artifact)."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Quota : 4 tâches ont échoué le 11/12 (Savoirs, Promotion Facebook, Promotion, Cours) pour USAGE_LIMIT_REACHED, après 6 échecs la veille. Alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine, Cours un jour sur deux) ou vérifier le quota.",
+  "Priorité 1 — Savoirs : trancher le sort des 10 questions hors sujet du module p02/m3 « Inégalités de genre » (les garder, ou les déplacer vers p03 avec des copies renommées).",
   "Priorité 2 — Consigne du superviseur : le site compte 18 cours et non 16 ; mettre la consigne à jour.",
   "Priorité 3 — Débats : aucun envoi depuis le 21/11 ; lancer un appel à contributions ciblé (étudiants de master, page Facebook, enseignants des institutions contactées).",
-  "Priorité 4 — Recherche : les PDF OpenEdition, Springer et AJOL ne sont plus vérifiables par robot ; s'appuyer sur la page de l'article (statut OA via Unpaywall/OpenAlex) plutôt que sur le PDF pour décider d'un retrait.",
-  "Priorité 5 — Actualités : l'indicateur d'inflation ivoirienne date de septembre 2026 ; le mettre à jour dès la publication de la note de conjoncture BCEAO de novembre."
+  "Priorité 4 — Actualités : l'indicateur d'inflation ivoirienne date de septembre 2026 ; le mettre à jour dès la note de conjoncture BCEAO suivante.",
+  "Priorité 5 — Recherche : pour les PDF bloqués aux robots (OpenEdition, Springer, AJOL), décider des retraits d'après la page de l'article et le statut OA (OpenAlex/Unpaywall), pas d'après le PDF."
  ],
  "indicateurs": {
   "cours": 18,
-  "articles_recherche": 367,
+  "articles_recherche": 378,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
   "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
-  "blog.js": "1f6944d54bca9159682e7d534f69cfa02141a59725c8f73497a9f053f40389b5",
+  "blog.js": "5ebbde104c1de494268b647aa00e25891966d8075017020837fefe14fd9cf481",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "e6fe984df9aa06ed0fcf828f7b428ac7d3cc1af6b45f516d7afca78ae6b49082",
-  "data/actualites.json": "5cd267e48c3a80b7ec52f518035ca43156634738942c8c00f463e3bb85b913cf",
-  "data/auteur.json": "f872dc2cc9b817ca739ca98cda3ffb629f685dd7a995272d9ba05cca753f9a6c",
-  "data/content.json": "9c35aba723e001e71b2a04e191aaab6eed4b288a46ebd82a7fd3ba20b6a773cd",
-  "data/courses.json": "49528978803d5a6a85f2b99c81f98a008a5819b4d3a3a6ea3e6db3459f97430a",
-  "data/formations.json": "dc0aef9258a9aead4fb317e6529222cf2befb6ee73124c495998fcec8a7b94f8",
-  "data/recherche.json": "1c95b1e44eeeb79b57caa5906a94f975b934b60efb71c327fe454aba85226fbe",
-  "data/promotion.json": "93288e63950d05c3bcdb1a72570be5aa99fa4688e5c4de1e42c9d33d44f852dc",
+  "styles.css": "e257bb6bb1aa59810f6dca57eb42b0234051d91776561be52b61bca9cfd6e517",
+  "data/actualites.json": "907cef6d0f50e34a38494d9d2aa46c2ad9807ab1b3877259faa02458d863c6c0",
+  "data/auteur.json": "8099e1816aa0013e8826409b8c44891a1046d4f17d6fce9d0d3156d9a9faa35d",
+  "data/content.json": "7d21b3d0961716394cb3508bbf2322ba110bf9f21ad0a999798b7fd11bcc81d7",
+  "data/courses.json": "054ac11586b0fc629f19819b08f10154c88060e31d25c8cf98cadd95297535ed",
+  "data/formations.json": "b97fa1cda78b229e38177485177a5c9a7674e5a12adff694f82bb79c2f73f338",
+  "data/recherche.json": "1a361b890033b9e2a7605034e2486c6cf3d4ee4bae1351c4ba2ec6ad64ce090a",
+  "data/promotion.json": "7077fe4ddbafd1685d07271dd44dfcbee576fa580df5f4de7d3d2b84278ca4ab",
   "data/podcast.json": "e1a902c94537445577320705dd858220b8aedeb5cefe7e52afcdc3ff04bb81cd",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
   "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",

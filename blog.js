@@ -1004,3 +1004,43 @@ AFTER.podcast = (arg) => {
     io.observe(ol);
   };
 })();
+
+/* ===== Agent Interface 13/12/2026 — maillage interne : « Pour aller plus loin » sous chaque article de fond =====
+   Sous chaque article de fond (#article-<id>), un bloc relie : 1) les articles de fond les plus proches (mots-clés,
+   région, thème), 2) les cours du même thème, 3) les concepts du glossaire cités dans l'article, 4) les actualités
+   récentes du même champ (data/actualites.json), 5) les articles scientifiques en libre accès du thème, avec un lien
+   vers le catalogue filtré ; plus une navigation « article précédent / suivant ». Liens internes visibles par les robots
+   et les lecteurs ; aucun fichier de données modifié. */
+(function () {
+  const KEY = { "economie informelle": "informel", "entrepreneuriat": "entrepreneuriat", "marches urbains": "marches", "travail et jeunesse": "travail", "agriculture et chaines de valeur": "agriculture", "transport et mobilite": "transport", "digitalisation et finance": "numerique", "inegalites": "inegalites", "genre et economie": "genre", "dette et vie quotidienne": "dette" };
+  const RKEY = { transport: ["developpement", "politiques"], dette: ["finance"], numerique: ["numerique", "finance"] };
+  const AKEY = { informel: ["informel", "emploi"], entrepreneuriat: ["entrepreneuriat"], marches: ["entrepreneuriat", "prix"], travail: ["emploi", "education"], agriculture: ["agriculture"], transport: ["politiques"], numerique: ["numerique", "finance"], inegalites: ["programmes sociaux", "foncier"], genre: ["genre", "programmes sociaux"], dette: ["finance"] };
+  const lab = k => (typeof THEMES !== "undefined" && THEMES[k]) || k || "";
+  const keyOf = a => KEY[fold(a.theme || "").trim()] || fold(a.theme || "").slice(0, 8);
+  const words = a => new Set((a.mots_cles || []).map(m => fold(m)));
+  function block(id) {
+    const L = ((C || {}).articles || []), i = L.findIndex(x => slug(x.id) === id); if (i < 0) return "";
+    const a = L[i], k = keyOf(a), W = words(a);
+    const near = L.filter(x => x !== a).map(x => { let s = 0; words(x).forEach(w => { if (W.has(w)) s += 2; }); if (x.region && x.region === a.region) s += 1; if (keyOf(x) === k) s += 3; return [s, x]; })
+      .sort((p, q) => q[0] - p[0]).slice(0, 3).map(p => p[1]);
+    const cours = (typeof COURSES !== "undefined" && COURSES || []).filter(c => c.theme_site === k).slice(0, 3);
+    const txt = fold([a.titre, a.chapo, ...(a.corps || [])].join(" "));
+    const concepts = ((C || {}).glossaire || []).filter(g => { const t = fold(g.terme || "").replace(/\s*\(.*\)$/, "").trim(); return t.length > 3 && txt.includes(t); }).slice(0, 8);
+    const ak = AKEY[k] || [], news = (((ACTU || {}).items) || []).filter(n => ak.includes(String(n.theme || "").toLowerCase())).slice(0, 3);
+    const rk = RKEY[k] || [k], R = (((RECH || {}).articles) || []).filter(r => rk.includes(r.theme));
+    const recent = R.slice().sort((p, q) => String(q.annee || "").localeCompare(String(p.annee || ""))).slice(0, 3);
+    const col = (t, body) => `<div class="pm-c"><h3>${t}</h3>${body}</div>`;
+    let h = "";
+    if (near.length) h += col("Articles de fond proches", `<ul>${near.map(x => `<li><a href="#article-${esc(slug(x.id))}">${esc(x.titre)}</a> <small>${esc(x.theme || "")}${x.temps_lecture ? " · " + esc(x.temps_lecture) : ""}</small></li>`).join("")}</ul>`);
+    if (cours.length) h += col("Cours sur ce thème", `<ul>${cours.map(c => `<li><a href="#cours-${esc(c.id)}">${esc(c.titre)}</a> <small>${esc(c.niveau || "")}</small></li>`).join("")}</ul><a class="pm-all" href="#cours">Tous les cours gratuits →</a>`);
+    if (concepts.length) h += col("Concepts clés de l'article", `<p class="pm-tags">${concepts.map(g => `<a class="chip" href="#savoirs-glossaire" title="${esc(String(g.definition || "").slice(0, 140))}">${esc(g.terme)}</a>`).join(" ")}</p><a class="pm-all" href="#savoirs-glossaire">Tout le glossaire →</a>`);
+    if (news.length) h += col("Dans l'actualité", `<ul>${news.map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.titre)}</a> <small>${esc(n.source || "")}, ${esc(typeof fmtDate === "function" ? fmtDate(n.date) : n.date)}</small></li>`).join("")}</ul><a class="pm-all" href="#actualites">Toutes les actualités →</a>`);
+    if (recent.length) h += col("Recherche en libre accès", `<ul>${recent.map(r => `<li><a href="${esc(r.url || ("https://doi.org/" + r.doi))}" target="_blank" rel="noopener">${esc(r.titre)}</a> <small>${esc(r.revue || "")}${r.annee ? ", " + esc(r.annee) : ""}</small></li>`).join("")}</ul><a class="pm-all" href="#recherche-${esc(rk[0])}">Les ${R.length} articles « ${esc(lab(rk[0]))} » →</a>`);
+    const prev = L[(i - 1 + L.length) % L.length], next = L[(i + 1) % L.length];
+    const nav = L.length > 1 ? `<nav class="pm-nav" aria-label="Autres articles de fond"><a class="pm-pn" href="#article-${esc(slug(prev.id))}" rel="prev"><small>← Article précédent</small><span>${esc(prev.titre)}</span></a><a class="pm-pn pm-nx" href="#article-${esc(slug(next.id))}" rel="next"><small>Article suivant →</small><span>${esc(next.titre)}</span></a></nav>` : "";
+    if (!h && !nav) return "";
+    return `<section class="s pm" aria-labelledby="pmA"><div class="wrap"><div class="kicker">Pour aller plus loin</div><h2 id="pmA">Prolonger la lecture</h2>${h ? `<div class="pm-g">${h}</div>` : ""}${nav}</div></section>`;
+  }
+  const old = ROUTES.article;
+  if (typeof old === "function") ROUTES.article = (id) => { const h = old(id); if (!id) return h; let b = ""; try { b = block(id); } catch (e) { b = ""; } return b ? h + b : h; };
+})();
