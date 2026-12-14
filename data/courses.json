@@ -6193,7 +6193,7 @@
       "Construire l'avenir par des engagements avec des partenaires"
      ]
     },
-    "notes": "Saras Sarasvathy oppose deux logiques. La causation, enseignée dans les écoles de gestion, part d'un objectif et sélectionne les moyens : on rédige un plan d'affaires, on estime un marché. L'effectuation part des moyens : identité, connaissances, réseau. L'entrepreneur raisonne en perte acceptable et co-construit son activité avec ceux qui s'engagent à ses côtés. Cette grille est très éclairante en Côte d'Ivoire, où beaucoup de créateurs démarrent avec une épargne de tontine, un parent fournisseur et une clientèle de quartier. Attention toutefois : l'effectuation n'est pas un éloge de l'improvisation, mais une rationalité adaptée à l'incertitude."
+    "notes": "Sarasvathy oppose deux logiques. La causation part d'un objectif et sélectionne les moyens : on rédige un plan d'affaires, on estime un marché. L'effectuation part des moyens : identité, connaissances, réseau. L'entrepreneur n'engage que ce qu'il peut se permettre de perdre, noue tôt des partenariats avec clients et associés, et transforme les imprévus en opportunités : le marché émerge chemin faisant. Cette grille éclaire la Côte d'Ivoire, où beaucoup de créateurs démarrent avec une épargne de tontine, un parent fournisseur et une clientèle de quartier. Demandez si la start-up de Cocody qui rédige un plan pour des investisseurs relève plutôt de la causation. L'effectuation n'est pas de l'improvisation, mais une rationalité adaptée à l'incertitude."
    },
    {
     "type": "cas_ci",
@@ -6201,9 +6201,9 @@
     "contexte": "L'économie ivoirienne combine un noyau de grandes entreprises, un tissu de PME formelles et une très large économie informelle de micro-activités.",
     "chiffres": [
      {
-      "valeur": "89,2 %",
-      "label": "des emplois sont informels",
-      "source": "MEPS, ENE 2019"
+      "valeur": "≈ 82 %",
+      "label": "des emplois sont informels en 2025",
+      "source": "ANStat (Fraternité Matin, 20/05/2026)"
      },
      {
       "valeur": "98 %",
@@ -6221,7 +6221,7 @@
      "Le « chaînon manquant » des entreprises moyennes limite l'emploi formel",
      "L'informalité est aussi une stratégie face aux coûts de la formalisation"
     ],
-    "notes": "Ces chiffres dessinent une économie duale. Selon l'Enquête nationale sur l'emploi de 2019, 89,2 % des emplois sont informels, et la proportion atteint 94,5 % chez les femmes. Les PME représentent 98 % du tissu économique formel mais, selon le ministre du Commerce en 2016, seulement environ 20 % de la richesse nationale. On parle souvent de « chaînon manquant » pour désigner la rareté des entreprises moyennes. Le sociologue évitera deux pièges : voir l'informel comme un archaïsme, ou comme une simple fraude. Avec Keith Hart, qui a forgé la notion de secteur informel à Accra en 1973, on y lit des stratégies rationnelles dans un environnement institutionnel contraignant."
+    "notes": "Ces chiffres dessinent une économie duale. Selon l'ANStat, relayée par Fraternité Matin en mai 2026, le taux d'informalité de l'emploi est d'environ 82 % en 2025, contre 91,9 % en 2018 ; l'Enquête nationale sur l'emploi de 2019 donnait 89,2 %. Ces enquêtes ne sont pas strictement comparables : retenez l'ordre de grandeur. Le gouvernement vise 73,5 % en 2030 avec le Programme national de réduction de l'informalité. Les PME représentent 98 % du tissu formel mais environ 20 % de la richesse nationale : c'est le « chaînon manquant ». Avec Keith Hart, qui a forgé la notion de secteur informel à Accra en 1973, on y lit des stratégies rationnelles dans un environnement contraignant."
    },
    {
     "type": "stat",
@@ -6349,7 +6349,7 @@
      }
     ],
     "unite": "nouvelles immatriculations pour 1 000 personnes de 15 à 64 ans",
-    "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de nouvelles entreprises : immatriculations de sociétés à responsabilité limitée pour 1 000 personnes de 15 à 64 ans), mise à jour du 11/11/2026, consultée le 02/12/2026",
+    "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de nouvelles entreprises : immatriculations de sociétés à responsabilité limitée pour 1 000 personnes de 15 à 64 ans), mise à jour du 11/11/2026, consultée le 13/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/IC.BUS.NDNS.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "La densité de nouvelles sociétés passe de 1,4 à 8,3 pour 1 000 adultes entre 2014 et 2024 (pic à 8,6 en 2023), loin devant le Ghana et le Sénégal. Elle ne mesure que l'entrepreneuriat formel.",
@@ -6397,17 +6397,17 @@
        15.6,
        21.3,
        27.3,
-       31.4,
+       29.3,
        31.5
       ]
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI, indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB), mise à jour du 11/11/2026, consultée le 02/12/2026",
+    "source": "Banque mondiale, WDI, indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB), mise à jour du 11/11/2026, consultée le 13/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Le crédit au secteur privé ivoirien passe de 8,9 % du PIB en 2005 à 21,9 % en 2023 (22,7 % en 2025), sous le Sénégal. Le financement des projets passe largement par d'autres canaux.",
-    "notes": "Cet indicateur rapporte au PIB l'ensemble des crédits accordés aux entreprises et aux ménages par les institutions financières. En Côte d'Ivoire, il passe de 8,9 % du PIB en 2005 à 21,9 % en 2023, et 22,7 % en 2025 selon la même base, mais reste en dessous du Sénégal (31,4 % en 2023, 30,9 % en 2025). La moyenne subsaharienne est tirée vers le haut par quelques grands systèmes bancaires : comparez avec prudence. Pour le sociologue, ce faible crédit bancaire rend visibles les autres circuits : épargne familiale, tontines, microfinance, crédit fournisseur. Demandez aux étudiants comment un commerçant d'Adjamé finance concrètement son stock et ce que cela dit du rôle du capital social."
+    "notes": "Cet indicateur rapporte au PIB l'ensemble des crédits accordés aux entreprises et aux ménages par les institutions financières. En Côte d'Ivoire, il passe de 8,9 % du PIB en 2005 à 21,9 % en 2023, et 22,7 % en 2025 selon la même base, mais reste en dessous du Sénégal (31,5 % en 2023, 30,9 % en 2025). La moyenne subsaharienne est tirée vers le haut par quelques grands systèmes bancaires : comparez avec prudence. Pour le sociologue, ce faible crédit bancaire rend visibles les autres circuits : épargne familiale, tontines, microfinance, crédit fournisseur. Demandez aux étudiants comment un commerçant d'Adjamé finance concrètement son stock et ce que cela dit du rôle du capital social."
    },
    {
     "type": "graphique",
@@ -6461,40 +6461,81 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateur SL.EMP.SELF.ZS (travailleurs indépendants : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 11/11/2026, consultée le 02/12/2026",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.SELF.ZS (travailleurs indépendants : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 11/11/2026, consultée le 13/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SL.EMP.SELF.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "En 2025, 71,0 % des actifs ivoiriens travaillent à leur compte ou comme aides familiaux, contre 81,9 % en 1991 (moyenne subsaharienne : 77,7 %). Être « indépendant » ne signifie pas entreprendre par choix.",
     "notes": "Ce graphique mesure la part des travailleurs indépendants dans l'emploi : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux. En Côte d'Ivoire, elle recule de 81,9 % en 1991 à 71,0 % en 2025, comme au Ghana, tandis que la moyenne subsaharienne reste à 77,7 %. Ce sont des estimations modélisées de l'OIT : à manier avec prudence. Le point sociologique est central pour ce cours : la majorité des « entrepreneurs » sont des travailleurs à leur compte sans salariés, souvent par nécessité. Demandez aux étudiants quel paradigme rend compte de la vendeuse d'attiéké ou du réparateur de téléphones : opportunité, organisation, valeur ou innovation ?"
    },
    {
-    "type": "schema",
-    "titre": "Causation et effectuation",
-    "kind": "flux",
-    "noeuds": [
+    "type": "graphique",
+    "titre": "Peu d'indépendants deviennent employeurs",
+    "kind": "line",
+    "labels": [
+     "1991",
+     "2000",
+     "2010",
+     "2015",
+     "2019",
+     "2022",
+     "2025"
+    ],
+    "series": [
      {
-      "label": "Moyens disponibles",
-      "texte": "Qui je suis, ce que je sais, qui je connais"
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       0.9,
+       1.1,
+       1.0,
+       1.5,
+       3.0,
+       1.5,
+       1.5
+      ]
      },
      {
-      "label": "Perte acceptable",
-      "texte": "Engager seulement ce que l'on peut se permettre de perdre"
+      "nom": "Ghana",
+      "valeurs": [
+       2.2,
+       5.8,
+       5.3,
+       5.6,
+       6.9,
+       7.5,
+       7.5
+      ]
      },
      {
-      "label": "Partenariats",
-      "texte": "Clients et associés s'engagent tôt et co-construisent le projet"
+      "nom": "Sénégal",
+      "valeurs": [
+       0.8,
+       0.8,
+       0.8,
+       0.9,
+       1.8,
+       1.3,
+       1.3
+      ]
      },
      {
-      "label": "Imprévus exploités",
-      "texte": "Les surprises deviennent des opportunités plutôt que des obstacles"
-     },
-     {
-      "label": "Effets nouveaux",
-      "texte": "Le marché et l'entreprise émergent de l'action collective"
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       6.5,
+       6.6,
+       6.3,
+       6.2,
+       6.5,
+       6.6,
+       6.7
+      ]
      }
     ],
-    "lecture": "L'effectuation part des moyens et non d'un objectif fixé : elle décrit bien l'entrepreneuriat sous forte incertitude, fréquent en contexte informel.",
-    "notes": "Ce schéma reprend la logique de l'effectuation proposée par Saras Sarasvathy, que nous avons opposée à la causation. Au lieu de fixer un objectif puis de chercher les moyens, l'entrepreneur part de ce qu'il a : son identité, ses savoirs, son réseau. Il engage seulement ce qu'il peut perdre, construit des partenariats précoces et transforme les imprévus en opportunités. Le marché émerge chemin faisant. Illustrez avec la vendeuse d'attiéké qui démarre avec un petit stock, une clientèle de voisinage et l'appui d'une tontine. Demandez aux étudiants si la start-up de Cocody suit davantage la causation, notamment lorsqu'elle rédige un plan d'affaires pour des investisseurs."
+    "unite": "% de l'emploi total",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.MPYR.ZS (employeurs, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 11/11/2026, consultée le 13/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SL.EMP.MPYR.ZS?format=json&per_page=500",
+    "maj": "2026-12",
+    "lecture": "En 2025, 1,5 % seulement des actifs ivoiriens sont employeurs, contre 71 % d'indépendants : l'immense majorité travaille seule ou en famille. Le Ghana (7,5 %) et la moyenne subsaharienne (6,7 %) comptent davantage d'employeurs.",
+    "notes": "Ce graphique complète le précédent. Parmi les indépendants, seuls les employeurs embauchent au moins un salarié de façon continue. En Côte d'Ivoire, ils représentent 1,5 % de l'emploi en 2025, contre 7,5 % au Ghana et 6,7 % en moyenne subsaharienne ; le pic de 3,0 % en 2019 relève d'estimations modélisées par l'OIT, à lire avec prudence. Le décalage avec les 71 % d'indépendants est le point sociologique majeur : l'« entrepreneur » typique est un travailleur à son compte, souvent par nécessité, et non un créateur d'emplois au sens de Schumpeter. Demandez aux étudiants quels obstacles sociaux et institutionnels freinent le passage du statut de travailleur à son compte à celui d'employeur : crédit, fiscalité, confiance, obligations familiales."
    },
    {
     "type": "exercice",
@@ -6698,7 +6739,7 @@
    ]
   },
   "id": "paradigmes-de-l-entrepreneuriat-et-des-pme",
-  "maj_densification": "2026-12-02"
+  "maj_densification": "2026-12-13"
  },
  {
   "titre": "Socio-anthropologie du développement",
@@ -6871,13 +6912,79 @@
     "notes": "Appliquons nos outils à un projet ivoirien réel. Selon la Banque mondiale, 99 % des terres rurales n'étaient pas enregistrées ; PAMOFOR a permis de délivrer plus de 33 000 certificats en 2023, et PRESFOR vise 500 000 certificats supplémentaires d'ici 2029. Le socio-anthropologue demande : qui sont les courtiers locaux du projet ? Comment les comités villageois de gestion foncière arbitrent-ils entre aînés, cadets, femmes et migrants ? Quelles normes pratiques gouvernent la délimitation des parcelles ? Le chiffre de certificats est un indicateur de performance pour le bailleur ; il ne dit rien de la paix sociale ni de la sécurité réelle des ayants droit."
    },
    {
-    "type": "stat",
-    "titre": "Un développement humain encore moyen",
-    "valeur": "0,582",
-    "label": "Indice de développement humain de la Côte d'Ivoire en 2023",
-    "source": "PNUD, Rapport sur le développement humain 2025",
-    "commentaire": "157e rang sur 193 pays : une progression rapide, mais une catégorie « IDH moyen » qui rappelle l'écart entre croissance et bien-être.",
-    "notes": "Le Rapport sur le développement humain 2025 du PNUD attribue à la Côte d'Ivoire un IDH de 0,582 pour 2023, soit le 157e rang sur 193 pays, dans la catégorie des pays à développement humain moyen. Le pays figure parmi les plus fortes progressions récentes. Ce chiffre permet une réflexion épistémologique : l'IDH, inspiré par Amartya Sen, mesure santé, éducation et revenu, mais il reste un indicateur agrégé, produit par des institutions internationales. Un socio-anthropologue se demandera ce que cet indice rend visible et ce qu'il masque : inégalités régionales entre Nord et Sud, entre villes et campagnes, ou entre hommes et femmes."
+    "type": "graphique",
+    "titre": "Développement humain : rattrapage et écarts",
+    "kind": "line",
+    "labels": [
+     "1990",
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020",
+     "2023",
+     "2025"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       0.368,
+       0.404,
+       0.422,
+       0.458,
+       0.515,
+       0.546,
+       0.581,
+       0.59
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       0.434,
+       0.485,
+       0.511,
+       0.556,
+       0.587,
+       0.61,
+       0.631,
+       0.64
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       0.372,
+       0.39,
+       0.423,
+       0.474,
+       0.507,
+       0.52,
+       0.535,
+       0.543
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       0.403,
+       0.434,
+       0.472,
+       0.509,
+       0.538,
+       0.557,
+       0.574,
+       0.578
+      ]
+     }
+    ],
+    "unite": "indice de développement humain (0 à 1)",
+    "source": "PNUD, Rapport sur le développement humain 2026 (série révisée 1990-2025), via Our World in Data (mise à jour du 07/12/2026), consulté le 13/12/2026 ; rang : AIP, 04/12/2026",
+    "url": "https://ourworldindata.org/grapher/human-development-index",
+    "maj": "2026-12",
+    "lecture": "L'IDH ivoirien passe de 0,368 en 1990 à 0,590 en 2025 (158e sur 193), au-dessus de la moyenne subsaharienne (0,578) mais sous le Ghana (0,640). La moyenne masque les inégalités internes.",
+    "notes": "Ce graphique remplace le seul chiffre de 2023 par une trajectoire. Selon le Rapport sur le développement humain 2026 du PNUD, lancé le 4 décembre 2026, l'IDH ivoirien atteint 0,590 en 2025, son plus haut niveau depuis 1990, au 158e rang sur 193 pays, dans la catégorie « développement humain moyen ». Après la stagnation des années de crise, le rattrapage est net depuis 2010. Attention : chaque rapport révise toute la série, ainsi 2023 vaut désormais 0,581 contre 0,582 dans l'édition 2025 ; ne mélangez jamais deux éditions. Pour le socio-anthropologue, l'indice agrège santé, éducation et revenu : demandez ce qu'il ne dit pas des écarts entre Abidjan et le Nord rural, ou entre femmes et hommes."
    },
    {
     "type": "monde",
@@ -6941,7 +7048,7 @@
      }
     ],
     "unite": "% de la population",
-    "source": "Banque mondiale, WDI, indicateur SM.POP.TOTL.ZS (stock de migrants internationaux, % de la population), mise à jour du 11/11/2026, consultée le 02/12/2026 : 2024 reste la dernière année disponible",
+    "source": "Banque mondiale, WDI, indicateur SM.POP.TOTL.ZS (stock de migrants internationaux, % de la population), mise à jour du 11/11/2026, consultée le 13/12/2026 : 2024 reste la dernière année disponible",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SM.POP.TOTL.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Les migrants internationaux représentent 9,0 % de la population ivoirienne en 2024, contre 15,0 % en 1990, soit plus de quatre fois la moyenne subsaharienne (2,0 %). L'économie de plantation s'est construite avec eux.",
@@ -7007,7 +7114,7 @@
      }
     ],
     "unite": "% du revenu national brut",
-    "source": "Banque mondiale, WDI, indicateur DT.ODA.ODAT.GN.ZS (aide publique au développement nette reçue, % du RNB), données OCDE-CAD, mise à jour du 11/11/2026, consultée le 02/12/2026",
+    "source": "Banque mondiale, WDI, indicateur DT.ODA.ODAT.GN.ZS (aide publique au développement nette reçue, % du RNB), données OCDE-CAD, mise à jour du 11/11/2026, consultée le 13/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/DT.ODA.ODAT.GN.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "L'aide nette reçue par la Côte d'Ivoire oscille fortement : 21,1 % du RNB en 1994, 0,6 % en 2005, 3,1 % en 2023. Ces pics suivent des moments de crise et d'allègement de dette.",
@@ -7061,10 +7168,10 @@
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI, indicateur BX.TRF.PWKR.DT.GD.ZS (envois de fonds des travailleurs migrants reçus, % du PIB), mise à jour du 11/11/2026, consultée le 02/12/2026 ; montant envoyé depuis la Côte d'Ivoire : indicateur BM.TRF.PWKR.CD.DT",
+    "source": "Banque mondiale, WDI, indicateur BX.TRF.PWKR.DT.GD.ZS (envois de fonds des travailleurs migrants reçus, % du PIB), mise à jour du 11/11/2026, consultée le 13/12/2026 ; montant envoyé depuis la Côte d'Ivoire : indicateur BM.TRF.PWKR.CD.DT",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;BFA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=100",
     "maj": "2026-12",
-    "lecture": "En 2023, les transferts reçus pèsent 10,6 % du PIB au Sénégal contre 1,6 % en Côte d'Ivoire. Pays d'accueil, la Côte d'Ivoire voit aussi partir des fonds : environ 2 milliards de dollars envoyés en 2024.",
+    "lecture": "En 2023, les transferts reçus pèsent 10,6 % du PIB au Sénégal contre 1,6 % en Côte d'Ivoire (2,0 % en 2024). Pays d'accueil, la Côte d'Ivoire voit aussi partir environ 2 milliards de dollars en 2024.",
     "notes": "Ce graphique compare le poids des envois de fonds des migrants dans trois économies. Au Sénégal, ils atteignent 10,6 % du PIB en 2023 : la migration est une ressource majeure pour les familles. En Côte d'Ivoire, ils restent faibles, 1,6 % en 2023, car le pays est surtout une terre d'accueil ; selon la même base, environ 2 milliards de dollars en sont sortis en 2024 vers les pays d'origine. Seuls les flux enregistrés sont comptés : les transferts informels échappent aux statistiques. Faites le lien avec le cas des plantations : les revenus du cacao financent aussi des maisons et des projets au Burkina Faso ou au Mali."
    },
    {
@@ -7298,7 +7405,7 @@
    ]
   },
   "id": "socio-anthropologie-du-developpement",
-  "maj_densification": "2026-12-02"
+  "maj_densification": "2026-12-13"
  },
  {
   "titre": "Organisations, pauvreté et conflits",

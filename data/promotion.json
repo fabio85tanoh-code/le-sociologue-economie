@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -787,9 +787,45 @@
    "statut": "contact introuvable",
    "date": "2026-12-12",
    "note": "Le site officiel ne publie que des adresses nominatives de responsables, aucune adresse générique."
+  },
+  {
+   "nom": "CREA (Centre de recherches économiques appliquées), Faculté des sciences économiques et de gestion, Université Cheikh Anta Diop de Dakar",
+   "type": "centre de recherche",
+   "pays": "Sénégal",
+   "public": "chercheurs, doctorants et stagiaires en économie appliquée",
+   "angle": "Catalogue Recherche, rubrique Agriculture (25 articles en libre accès)",
+   "url_contact": "https://crea.ucad.sn/sites/default/files/Note%20information%20CREA%201.pdf",
+   "email_public": "crea@ucad.edu.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-13",
+   "note": "Adresse générique figurant sur l'en-tête officiel du CREA (note d'information de février 2022) ; page contact du site non consultable aujourd'hui."
+  },
+  {
+   "nom": "UFR Sciences de l'Homme et de la Société (UFR SHS), Université Félix Houphouët-Boigny (Abidjan)",
+   "type": "UFR (sociologie, anthropologie)",
+   "pays": "Côte d'Ivoire",
+   "public": "étudiants et enseignants-chercheurs en sociologie",
+   "angle": "Cours de niveau débutant",
+   "url_contact": "https://mesrs-vist.ci/detail_structure.php?id=67",
+   "email_public": "",
+   "statut": "contact introuvable",
+   "date": "2026-12-13",
+   "note": "Seule adresse trouvée : une adresse Gmail du décanat publiée sur la plateforme VIST du ministère, pas sur un site de l'UFHB ; non retenue. À compléter si Fabrice dispose de l'adresse officielle."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-13",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Un diplôme suffit-il pour trouver un emploi à Abidjan, ou faut-il aussi « connaître quelqu'un » ? Le cours « Théorie du capital humain et social » (niveau intermédiaire) confronte le capital humain (Schultz, Becker, Mincer) et le capital social (Bourdieu, Coleman, Putnam, Granovetter), puis les applique à l'école, à l'emploi des jeunes et aux inégalités en Côte d'Ivoire, en discutant notamment l'indice de capital humain de la Banque mondiale (0,38 pour le pays en 2020). Diaporama, quiz, courte vidéo et question de débat : l'accès à l'emploi qualifié dépend-il davantage du diplôme ou des relations ? En accès libre sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/cours/theorie-du-capital-humain-et-social/ #SociologieÉconomique #CapitalSocial #EmploiDesJeunes #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-13",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+   "statut": "à publier par Fabrice",
+   "texte": "🎧 Socio-Éco, épisode 8 : « Orpaillage clandestin : un désordre bien gouverné ? » Derrière le désordre apparent des sites d'orpaillage du nord ivoirien, il existe des règles d'accès à la terre, de partage de la production et de gestion des sites. À partir de trois articles en libre accès du catalogue de recherche (Konan 2022 ; Ouattara et Kambire 2023 ; Badou et Atse 2025) et des grilles de Pigou, Coase et Ostrom, l'épisode interroge la gouvernance de l'or, les limites de la répression et le partage des dégâts. Environ 4 minutes, avec transcription et sources, sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/podcast/ep08-orpaillage/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #Orpaillage #Podcast #CôteDIvoire"
+  },
   {
    "date": "2026-12-12",
    "reseau": "LinkedIn / Facebook",
@@ -957,18 +993,6 @@
    "reseau": "Facebook / groupes d'étudiants / WhatsApp",
    "statut": "à publier par Fabrice",
    "texte": "Une entreprise qui finance une école tout en polluant un quartier est-elle socialement responsable ? Le cours « Responsabilité sociale des entreprises » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » aborde la RSE sous l'angle de la sociologie économique : de Bowen à l'ISO 26000, théories des parties prenantes et néo-institutionnelles, cas ivoiriens (travail des enfants dans le cacao, déchets toxiques de 2006, mines, sites industriels) et nouvelles obligations de vigilance. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/responsabilite-sociale-des-entreprises/ #SociologieÉconomique #CôteDIvoire #RSE"
-  },
-  {
-   "date": "2026-11-28",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "Pourquoi la certification « cacao biologique » reste-t-elle marginale en Côte d'Ivoire ? Dans un article de 2026 (Cahiers Agricultures), François Ruf, Josué Kiendré et Hadrien Di Roberto s'appuient sur des enquêtes auprès de 245 planteurs de deux coopératives pour expliquer notamment la faible adhésion des planteurs d'origine burkinabè, désormais majoritaires dans la filière. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Agriculture du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/agriculture/ #SociologieÉconomique #CôteDIvoire #Cacao #Agriculture"
-  },
-  {
-   "date": "2026-11-28",
-   "reseau": "Facebook / groupes d'étudiants / X",
-   "statut": "à publier par Fabrice",
-   "texte": "Comment les Abidjanaises se déplacent-elles la nuit ? À partir d'une trentaine d'entretiens, Ayité Mawussi et Vakaramoko Bamba (EchoGéo, 2025) montrent que le recours aux VTC (e-hailing) est une adaptation stratégique à la congestion et à l'insécurité des transports. À lire en libre accès dans la rubrique Numérique du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/numerique/ #SociologieÉconomique #CôteDIvoire #Numérique #Genre"
   }
  ],
  "brouillons_email": [
@@ -1256,11 +1280,16 @@
    "date": "2026-12-12",
    "cible": "Revue Global Africa (LASPAD, UGB)",
    "objet": "À l'attention de la revue Global Africa : un catalogue de 367 articles en libre accès sur l'économie et la société ouest-africaines"
+  },
+  {
+   "date": "2026-12-13",
+   "cible": "CREA, Université Cheikh Anta Diop de Dakar",
+   "objet": "À l'attention du CREA : 25 articles en libre accès sur l'agriculture et la filière cacao"
   }
  ],
  "indicateurs": {
-  "cibles": 66,
-  "brouillons_prets": 57,
+  "cibles": 68,
+  "brouillons_prets": 58,
   "contacts_envoyes": 0,
   "episodes_podcast": 8
  },
@@ -1654,6 +1683,27 @@
     "sujet": "Article : transformation numérique et entrepreneuriat féminin, 250 dirigeantes de PME à Abidjan (Koffi, Revue Internationale du Chercheur 2026)",
     "post_id": "1497944830062628_122114432631560327",
     "programme_pour": "2026-12-13T18:00:00Z"
+   },
+   {
+    "date": "2026-12-13",
+    "cle": "10.5281/zenodo.18247629",
+    "sujet": "Article : commercialisation de l'igname et réduction de la pauvreté à Dabakala (Tape, J_GRAD 2025)",
+    "post_id": "1497944830062628_122114863401560327",
+    "programme_pour": "publié le 2026-12-13T08:40Z"
+   },
+   {
+    "date": "2026-12-13",
+    "cle": "glossaire-pluriactivite",
+    "sujet": "Concept du glossaire « Pluriactivité » (Ellis 1998 ; exemple d'un ménage planteur de la Nawa)",
+    "post_id": "1497944830062628_122114863689560327",
+    "programme_pour": "2026-12-14T12:00:00Z"
+   },
+   {
+    "date": "2026-12-13",
+    "cle": "actu-2026-12-10-cajou-transformation-57",
+    "sujet": "Actualité : 57 % du cajou ivoirien transformé localement en 2026, 770 000 t sur 1,36 Mt (AIP, 10/12/2026)",
+    "post_id": "1497944830062628_122114863719560327",
+    "programme_pour": "2026-12-14T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

@@ -1044,3 +1044,18 @@ AFTER.podcast = (arg) => {
   const old = ROUTES.article;
   if (typeof old === "function") ROUTES.article = (id) => { const h = old(id); if (!id) return h; let b = ""; try { b = block(id); } catch (e) { b = ""; } return b ? h + b : h; };
 })();
+
+/* ===== Agent Interface 14/12/2026 — animation sobre : transition douce entre les pages =====
+   À chaque changement de page (navigation par le menu, les cartes ou les liens internes), le contenu de #main
+   apparaît en fondu (0,32 s) et l'en-tête de page glisse légèrement vers le haut (0,42 s). Uniquement sur
+   « hashchange » (pas lors des rafraîchissements de données), opacité seule sur #main pour ne pas perturber les
+   éléments en position fixe (visionneuse, boîtes de dialogue) ; désactivé si l'utilisateur réduit les animations. */
+(function () {
+  let t = 0;
+  window.addEventListener("hashchange", () => {
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    requestAnimationFrame(() => { const el = document.getElementById("main"); if (!el) return;
+      el.classList.remove("pg-in"); void el.offsetWidth; el.classList.add("pg-in");
+      clearTimeout(t); t = setTimeout(() => el.classList.remove("pg-in"), 600); });
+  });
+})();

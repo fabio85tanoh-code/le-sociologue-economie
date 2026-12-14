@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "methode": "Articles repérés via les API de HAL (filtre openAccess_bool:true, type ART) et du DOAJ (revues en libre accès), puis enrichis et contrôlés via Unpaywall (statut OA, PDF, licence) ; OpenAlex (filtre is_oa:true, type article) est de nouveau interrogé depuis le 2026-11-23. Ne sont retenus que des articles publiés dans une revue identifiée, en libre accès vérifié, portant sur les thèmes de la sociologie économique (priorité à la Côte d'Ivoire et à l'Afrique de l'Ouest) ; doublons et prépublications écartés. Chaque lien a été testé : seuls les PDF renvoyant effectivement un fichier PDF sont conservés, et les landing pages bloquées par un anti-robot sont remplacées par le lien DOI. Les liens PDF sont recontrôlés par rotation (un tiers à chaque passage, date dans « pdf_verifie ») ; pour HAL, protégé par un anti-robot, la présence du fichier est confirmée via l'API HAL.",
  "articles": [
   {
@@ -288,7 +288,7 @@
    "pdf": "https://hal.science/hal-05397647/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.4000/140dw",
@@ -378,7 +378,7 @@
    "pdf": "https://uirtus.net/wp-content/uploads/2025/11/uirtus.2025.2635.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1038/s42949-025-00299-5",
@@ -402,7 +402,7 @@
    "pdf": "https://www.nature.com/articles/s42949-025-00299-5.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.14208601",
@@ -425,7 +425,7 @@
    "pdf": "https://hal.science/hal-04810804/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.48346/IMIST.PRSM/ajlp-gs.v7i3.47909",
@@ -515,7 +515,7 @@
    "pdf": "https://hal.science/hal-04887432/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.57832/ytqz-f895",
@@ -582,7 +582,7 @@
    "pdf": "https://hal.science/hal-04633467/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.60842/RASS-PGPA.4.VOL.4.N5.2024",
@@ -714,7 +714,7 @@
    "pdf": "https://imt-mines-ales.hal.science/hal-04748611/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1016/j.teler.2023.100114",
@@ -847,7 +847,7 @@
    "pdf": "https://hal.science/hal-04315661/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "hal:hal-04371452",
@@ -869,7 +869,7 @@
    "pdf": "https://hal.science/hal-04371452/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.3389/fenvs.2023.1154091",
@@ -892,7 +892,7 @@
    "pdf": "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154091/pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1016/j.wds.2023.100074",
@@ -915,7 +915,7 @@
    "pdf": "https://hal.science/hal-05182390/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.19182/bft2023.356.a37132",
@@ -938,7 +938,7 @@
    "pdf": "https://hal.science/hal-05181050/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "doaj:80792734224b490aa04162bc53c3b8f9",
@@ -1005,7 +1005,7 @@
    "pdf": "https://hal.science/hal-03983251/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-11"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "doaj:0691ef055dd74a6e8d3f841b0d2f443d",
@@ -3672,7 +3672,7 @@
    "pdf": "https://univ-eiffel.hal.science/hal-04525074v1/document",
    "licence": "Manuscrit auteur déposé sur HAL",
    "source_verification": "openalex+hal-api",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1111/issr.12373",
@@ -3739,7 +3739,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2410/1847",
    "licence": "cc-by-nc",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.18559/rielf.2025.1.2277",
@@ -3762,7 +3762,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/2277/1063",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.25518/0770-7576.7477",
@@ -3808,7 +3808,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/20699/20128",
    "licence": "cc-by",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1017/s0022278x24000430",
@@ -3831,7 +3831,7 @@
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F1AC0541250A2DC5BDA7592D08D1C329/S0022278X24000430a.pdf/div-class-title-business-elites-and-the-political-economy-of-philanthropy-in-west-and-central-africa-div.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.4000/11nd9",
@@ -3878,7 +3878,7 @@
    "pdf": "https://revues.ulaval.ca/ojs/index.php/facteurs-humains/article/download/54035/2583",
    "licence": "cc-by",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.4314/rasp.v6i3.3",
@@ -4455,7 +4455,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/2057/1433",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.18449210",
@@ -4477,7 +4477,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2314/1784",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.24209260",
@@ -4501,7 +4501,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2570/1976",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1051/cagri/2026010",
@@ -4549,7 +4549,7 @@
    "pdf": "https://ijssrr.com/journal/article/download/3188/2192",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.18559/rielf.2024.2.1840",
@@ -4572,7 +4572,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/1840/986",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.22716124",
@@ -4595,7 +4595,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2201/2062",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.22844111",
@@ -4619,7 +4619,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2967/2344",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.22844724",
@@ -4641,7 +4641,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2973/2350",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.18449183",
@@ -4665,7 +4665,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2312/1782",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.17912897",
@@ -4688,7 +4688,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2522/2017",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.22860957",
@@ -4712,7 +4712,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2985/2362",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.18559/rielf.2025.2.2703",
@@ -4736,7 +4736,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/2703/1126",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.48734/akofena.n021.vol.5.04.2026",
@@ -4759,7 +4759,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/09/04-S21v04-30-Ernest-KPAN-Gon-Emile-GUEU_35-46.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1111/1758-5899.70031",
@@ -4831,7 +4831,7 @@
    "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/306018/287679",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.19044/esj.2024.v20n29p69",
@@ -5155,7 +5155,7 @@
    "pdf": "https://www.rass-pgpa.org/wp-content/uploads/2026/07/VOL6-N3-06.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doaj (PDF vérifié : signature %PDF, le DOI y renvoie directement)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.3917/rjpa.012.0208",
@@ -5221,7 +5221,7 @@
    "pdf": "https://www.rass-pgpa.org/wp-content/uploads/2026/07/VOL6-N3-10.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doaj (PDF vérifié : signature %PDF, le DOI y renvoie directement)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.23882/emss26249",
@@ -5244,7 +5244,7 @@
    "pdf": "https://ojs.nmdjournals.org/index.php/emss/article/download/249/187",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.21494/iste.op.2024.1238",
@@ -5266,7 +5266,7 @@
    "pdf": "https://www.openscience.fr/IMG/pdf/iste_std24v4n1_15.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.4314/akiri.v4i3.69",
@@ -5288,7 +5288,7 @@
    "pdf": "https://www.ajol.info/index.php/akiri/article/download/338411/317809",
    "licence": "cc-by",
    "source_verification": "openalex+doi ; page AJOL vérifiée via Firecrawl (PDF déclaré dans citation_pdf_url, accès direct filtré par anti-robot)",
-   "pdf_verifie": "2026-12-07"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.19607017",
@@ -5312,7 +5312,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/1694/1153",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1007/s44217-024-00204-9",
@@ -5817,7 +5817,7 @@
    "pdf": "https://www.ajol.info/index.php/akiri/article/download/338401/317800",
    "licence": "cc-by",
    "source_verification": "openalex+crossref (PDF AJOL vérifié via Firecrawl : application/pdf ; accès direct filtré par anti-robot)",
-   "pdf_verifie": "2026-12-09"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.4000/14dky",
@@ -6140,7 +6140,7 @@
    "pdf": "https://www.nature.com/articles/s41598-026-42681-y.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.4314/ijbcs.v18i6.5",
@@ -6166,7 +6166,7 @@
    "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/290010/272884",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF AJOL confirmé via Firecrawl : application/pdf, accès direct filtré par anti-robot)",
-   "pdf_verifie": "2026-12-07"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.18697/ajfand.144.25160",
@@ -6190,7 +6190,7 @@
    "pdf": "https://hal.science/hal-05553501/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal+crossref (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1016/j.jrurstud.2026.104349",
@@ -6214,7 +6214,7 @@
    "pdf": "https://edepot.wur.nl/721618",
    "licence": "cc-by",
    "source_verification": "openalex+crossref (PDF du dépôt de Wageningen vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.18535/sshj.v9i09.2026",
@@ -6236,7 +6236,7 @@
    "pdf": "https://sshjournal.com/index.php/sshj/article/download/2026/842",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1017/dap.2025.10007",
@@ -6263,7 +6263,7 @@
    "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/73227B9D9066CB6E5F3CFCAAE1E2C727/S2632324925100072a.pdf/div-class-title-informal-savings-groups-and-food-security-during-the-covid-19-pandemic-evidence-from-nigeria-div.pdf",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1057/s41302-026-00339-7",
@@ -6335,7 +6335,7 @@
    "pdf": "https://sajems.org/index.php/sajems/article/download/6768/4076",
    "licence": "cc-by",
    "source_verification": "openalex+crossref (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1111/gwao.13183",
@@ -6661,7 +6661,7 @@
    "pdf": "https://www.ajol.info/index.php/ijep/article/download/299470/281551",
    "licence": "cc-by",
    "source_verification": "openalex+crossref (PDF AJOL vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-06"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1007/s12571-025-01518-8",
@@ -6897,7 +6897,7 @@
    "pdf": "https://hal.science/hal-04724508v1/file/Manuscript_with_author_details_revised%20and%20editable2.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (manuscrit auteur déposé sur HAL, PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.60659/geotrope.2.2025.1",
@@ -6967,7 +6967,7 @@
    "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/265433/250480",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF AJOL, PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-07"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1051/cagri/2024027",
@@ -7018,7 +7018,7 @@
    "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/314965/296289",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+crossref (PDF AJOL, PDF vérifié : signature %PDF ; vol. 19 n° 5, mis en ligne en janvier 2026)",
-   "pdf_verifie": "2026-12-07"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.18559/rielf.2025.1.2448",
@@ -7041,7 +7041,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/fr/article/download/2448/1088",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+crossref (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.48734/akofena.n019.vol.2.02.2026",
@@ -7064,7 +7064,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/03/02-M19v02-12-Akoum-Elvis-Privat-KOGA-Konan-Jerome-KOUAKOU_017-036.pdf",
    "licence": "cc-by-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF, métadonnées contrôlées sur le PDF éditeur)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1111/rode.13189",
@@ -7110,7 +7110,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/328/212",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+page revue (DOI Zenodo de la revue ; PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.19044/esj.2026.v22n16p174",
@@ -7708,7 +7708,7 @@
    "pdf": "https://revues.uqac.ca/index.php/revueot/article/download/1800/1562",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.3917/g12000.421.0051",
@@ -7753,7 +7753,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/957/870",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex + page de la revue (PDF vérifié : signature %PDF ; DOI OpenAlex renvoyant à SSRN, non retenu)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.5281/zenodo.20290000",
@@ -7776,7 +7776,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2769/2197",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.63315/80h1tv71",
@@ -7798,7 +7798,7 @@
    "pdf": "https://journals.brandonu.ca/jrcd/article/download/2358/635",
    "licence": "libre accès (revue diamant)",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.19044/esj.2026.v22n11p121",
@@ -7821,7 +7821,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/20957/20375",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.1016/j.appdev.2024.101654",
@@ -7878,7 +7878,7 @@
    "pdf": "https://www.nature.com/articles/s44458-025-00020-8.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.14426/ahmr.v11i3.2799",
@@ -7902,7 +7902,7 @@
    "pdf": "https://epubs.ac.za/index.php/ahmr/article/download/2799/2078",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-10"
+   "pdf_verifie": "2026-12-14"
   },
   {
    "id": "10.83817/ric.v7i4.1933",
@@ -8751,6 +8751,310 @@
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
    "pdf_verifie": "2026-12-13"
+  },
+  {
+   "id": "10.4000/17agx",
+   "titre": "Mobile Women Bodies between Stigma and Empowerment: stories from Burkina Faso-Côte d’Ivoire migration corridor",
+   "auteurs": [
+    "Marc Mouoboum Meda",
+    "Giulia Casentini"
+   ],
+   "annee": 2026,
+   "revue": "Archivio antropologico mediterraneo",
+   "volume": "28",
+   "numero": "2",
+   "pages": "",
+   "doi": "10.4000/17agx",
+   "langue": "en",
+   "theme": "migrations",
+   "region": "Burkina Faso – Côte d'Ivoire (corridor migratoire)",
+   "resume": "À partir d'études de cas de femmes mobiles dans le corridor migratoire Burkina Faso–Côte d'Ivoire, l'article analyse comment se manifeste, dans des sociétés aux normes patriarcales, la stigmatisation des femmes qui migrent seules, soupçonnées de prostitution et réputées exposées à de multiples dangers. Les entretiens récents mettent toutefois en lumière les compétences, les réussites sociales et économiques et la nouvelle place sociale acquises par la migration, faisant du corps féminin un lieu où se négocient les normes patriarcales.",
+   "url": "https://journals.openedition.org/aam/13254",
+   "pdf": "",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (page OpenEdition résolue ; PDF OpenEdition protégé par anti-robot, lien PDF non renseigné)"
+  },
+  {
+   "id": "10.34257/gjhssb159045",
+   "titre": "Les Femmes Peulhes dans la Sous-Préfecture de Togoniéré au Nord de la Côte d’Ivoire, entre Résilience et Adaptation",
+   "auteurs": [
+    "Konan Kouamé Hyacinthe",
+    "Sekongo Kafandja Aminata"
+   ],
+   "annee": 2026,
+   "revue": "Global Journal of Human-Social Science",
+   "volume": "26",
+   "numero": "1",
+   "pages": "53-58",
+   "doi": "10.34257/gjhssb159045",
+   "langue": "fr",
+   "theme": "migrations",
+   "region": "Côte d'Ivoire (Togoniéré, Nord)",
+   "resume": "À partir d'une enquête auprès de 366 femmes peules réparties dans 18 villages de la sous-préfecture de Togoniéré, l'article examine la résilience et l'adaptation de ces migrantes dans une zone frontalière marquée par la pression sur les ressources naturelles. Elles combinent élevage, agriculture et commerce, activités qui améliorent leur revenu et leur statut social malgré un accès limité au foncier et au crédit, d'où des recommandations portant sur le crédit, les réseaux de soutien et l'égalité de genre.",
+   "url": "https://doi.org/10.34257/gjhssb159045",
+   "pdf": "https://globaljournals.org/GJHSS_Volume26/les-femmes-peulhes-dans-la-sous-prefecture-de-togoniere-au-no-a1ad171bcb.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.21895366",
+   "titre": "Programme de transfert monétaire : entre autonomisation des femmes, qualité de l'éducation et réduction du travail des enfants vivant dans les communautés cacaoyères en Côte d'Ivoire",
+   "auteurs": [
+    "Fabrice Tanoh"
+   ],
+   "annee": 2026,
+   "revue": "International Journal of Accounting, Finance, Auditing, Management and Economics (IJAFAME)",
+   "volume": "7",
+   "numero": "10",
+   "pages": "54-81",
+   "doi": "10.5281/zenodo.21895366",
+   "langue": "fr",
+   "theme": "genre",
+   "region": "Côte d'Ivoire (Bouaflé, Daloa)",
+   "resume": "À partir d'un essai contrôlé randomisé à quatre groupes mené dans les régions cacaoyères de Bouaflé et Daloa (2 451 élèves au départ, 3 808 à l'évaluation finale, et des entretiens avec 30 femmes et 27 enseignants), l'article évalue l'effet combiné d'un transfert monétaire via les AVEC et d'une intervention pédagogique de type TaRL sur l'autonomisation des femmes, les apprentissages et le travail des enfants. Il met en évidence un impact marqué sur l'autonomisation économique et sociale des femmes, des effets modestes et différenciés en lecture et en calcul, et une modération seulement indirecte du travail des enfants par la médiation conjointe des AVEC et de l'école.",
+   "url": "https://ijafame.org/index.php/ijafame/article/view/2579",
+   "pdf": "https://ijafame.org/index.php/ijafame/article/download/2579/2731",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.17838140",
+   "titre": "E-commerce and socio-occupational integration among young graduates in Abidjan (Côte d'Ivoire)",
+   "auteurs": [
+    "Félix Richard Brou",
+    "Anne Debora N'Guessan",
+    "César Léonce Koffi Eben-Ezer"
+   ],
+   "annee": 2025,
+   "revue": "ISRG Journal of Arts, Humanities & Social Sciences (ISRGJAHSS)",
+   "volume": "III",
+   "numero": "VI",
+   "pages": "339-345",
+   "doi": "10.5281/zenodo.17838140",
+   "langue": "en",
+   "theme": "travail",
+   "region": "Côte d'Ivoire (Abidjan)",
+   "resume": "L'article examine comment l'entrepreneuriat par le commerce électronique contribue à l'insertion socioprofessionnelle des jeunes diplômés d'Abidjan, en analysant les logiques sociales qui justifient le recours à cette activité. Fondée sur une approche mixte (guide d'entretien et questionnaire), l'étude dégage le profil sociologique des diplômés, les conditions et stratégies d'exercice du e-commerce et les représentations sociales qui lui sont associées.",
+   "url": "https://doi.org/10.5281/zenodo.17838140",
+   "pdf": "https://zenodo.org/records/17838141/files/ISRGJAHSS1003362025.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+zenodo (fichier PDF ouvert confirmé via l'API Zenodo ; téléchargement direct bloqué par anti-robot)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.24400681",
+   "titre": "Le rôle modérateur de la satisfaction dans la relation entre la fiabilité du service et la fidélité des clients du mobile money en Côte d'Ivoire",
+   "auteurs": [
+    "Kouadio Jean-Paul N'Daoule",
+    "Robert Congo Bosson",
+    "Judith Marina Seka"
+   ],
+   "annee": 2026,
+   "revue": "International Journal of Accounting, Finance, Auditing, Management and Economics (IJAFAME)",
+   "volume": "7",
+   "numero": "14",
+   "pages": "826-850",
+   "doi": "10.5281/zenodo.24400681",
+   "langue": "fr",
+   "theme": "finance",
+   "region": "Côte d'Ivoire (cinq villes)",
+   "resume": "À partir d'une enquête menée en août 2024 auprès de 516 clients du mobile money dans cinq villes ivoiriennes, l'étude teste si la satisfaction, cognitive et affective, modère le lien entre la fiabilité perçue du service et la fidélité des clients. La fiabilité est positivement associée à la fidélité, mais les auteurs concluent à l'absence de preuve d'une modération par la satisfaction avec les instruments disponibles.",
+   "url": "https://ijafame.org/index.php/ijafame/article/view/2796",
+   "pdf": "https://ijafame.org/index.php/ijafame/article/download/2796/2923",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.4314/ijbcs.v18i4.21",
+   "titre": "Femmes, contribution des produits issus des espèces végétales associées aux cacaoyers et sécurité alimentaire des ménages producteurs de cacao dans le centre de la Côte d'Ivoire",
+   "auteurs": [
+    "Affia Sonmia Francia Kossonou",
+    "Kanga Justin Kouassi",
+    "Yao Bertin Kouakou",
+    "Venance-Pâques Gniayou Kouadio",
+    "Kouassi Bruno Kpangui",
+    "Constant Yves Adou Yao"
+   ],
+   "annee": 2024,
+   "revue": "International Journal of Biological and Chemical Sciences",
+   "volume": "18",
+   "numero": "4",
+   "pages": "1478-1498",
+   "doi": "10.4314/ijbcs.v18i4.21",
+   "langue": "fr",
+   "theme": "agriculture",
+   "region": "Côte d'Ivoire (Centre, zone de transition forêt-savane)",
+   "resume": "Fondée sur des entretiens auprès de 268 femmes du centre de la Côte d'Ivoire, l'étude analyse la contribution des 79 espèces végétales associées aux cacaoyers (bananier plantain, avocatier, oranger, palmier à huile, etc.) à la sécurité alimentaire des ménages impliqués dans la cacaoculture. Selon la méthode CARI, ces agroforêts permettent à 80 % des ménages enquêtés d'être en sécurité alimentaire, les femmes privilégiant les espèces destinées à l'autoconsommation et à la vente.",
+   "url": "https://doi.org/10.4314/ijbcs.v18i4.21",
+   "pdf": "https://www.ajol.info/index.php/ijbcs/article/download/283729/267289",
+   "licence": "cc-by-nc-sa",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.22179256",
+   "titre": "Faisabilité de la cogestion consultative et coopérative de la pêche continentale dans les petites retenues d'eau du Département de Katiola (Hambol, Côte d'Ivoire)",
+   "auteurs": [
+    "Midaboban Adèle Coulibaly",
+    "Kouadio Augustin Alla"
+   ],
+   "annee": 2026,
+   "revue": "American Journal of Innovative Research & Applied Sciences (AJIRAS)",
+   "volume": "23",
+   "numero": "3",
+   "pages": "1-12",
+   "doi": "10.5281/zenodo.22179256",
+   "langue": "fr",
+   "theme": "environnement",
+   "region": "Côte d'Ivoire (Katiola, Hambol)",
+   "resume": "À partir d'enquêtes de terrain (six entretiens semi-directifs et un questionnaire auprès de 56 usagers), l'article évalue la faisabilité institutionnelle, socio-économique, politique, écologique et technique d'une cogestion de la pêche continentale dans les petites retenues d'eau du département de Katiola. La cogestion consultative apparaît globalement faisable, portée par une adhésion sociale quasi unanime (98,2 %) et par le rôle central des femmes dans la transformation et la commercialisation du poisson, tandis que le stade coopératif reste défavorable à court terme.",
+   "url": "https://doi.org/10.5281/zenodo.22179256",
+   "pdf": "https://zenodo.org/records/22179257/files/Coulibaly-Ref06-2-23ajiras200826.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+zenodo (fichier PDF ouvert confirmé via l'API Zenodo ; téléchargement direct bloqué par anti-robot)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.22961350",
+   "titre": "Politique environnementale et extractivisme en Côte d'Ivoire",
+   "auteurs": [
+    "Botiagne Marc Essis"
+   ],
+   "annee": 2025,
+   "revue": "Revue Africaine de Science Politique et Sociale",
+   "volume": "",
+   "numero": "55",
+   "pages": "354-383",
+   "doi": "10.5281/zenodo.22961350",
+   "langue": "fr",
+   "theme": "politiques",
+   "region": "Côte d'Ivoire",
+   "resume": "Mobilisant l'approche cognitive des politiques publiques, une recherche documentaire et des entretiens semi-directifs, l'article analyse la politique environnementale ivoirienne à l'épreuve de l'extractivisme. Il montre qu'elle traduit une dynamique de consécration de l'écoresponsabilité, mise à mal toutefois par une permissivité des pouvoirs publics génératrice de dérives extractivistes.",
+   "url": "https://doi.org/10.5281/zenodo.22961350",
+   "pdf": "https://zenodo.org/records/22961351/files/artessis.extract.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+zenodo (fichier PDF ouvert confirmé via l'API Zenodo ; téléchargement direct bloqué par anti-robot)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.19388017",
+   "titre": "Finance verte et entrepreneuriat durable : quels leviers pour les PME du secteur agricole ?",
+   "auteurs": [
+    "Sika Agnonvi",
+    "Sèdjro Guillaume Nonkoudje",
+    "K. Louis Tekpanzo",
+    "Yao Messah Kounetsron"
+   ],
+   "annee": 2026,
+   "revue": "African Scientific Journal",
+   "volume": "3",
+   "numero": "35",
+   "pages": "840",
+   "doi": "10.5281/zenodo.19388017",
+   "langue": "fr",
+   "theme": "entrepreneuriat",
+   "region": "Bénin",
+   "resume": "À partir de 46 entretiens semi-directifs auprès d'agripreneurs de cinq régions agricoles du Bénin, l'article analyse le rôle de la finance verte dans la promotion de l'entrepreneuriat durable au sein des PME agricoles. Perçue comme un levier de transition écologique et de résilience climatique, la finance verte reste d'accès limité (produits inadaptés, rareté des subventions, absence de guichets verts décentralisés), tandis que les pratiques durables renforcent en retour la crédibilité des PME auprès des institutions financières.",
+   "url": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/view/1730",
+   "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/1730/1605",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.17536795",
+   "titre": "Entre raréfaction des ressources et autonomisation économique : le mareyage féminin à Diéviéssou, centre de la Côte d'Ivoire",
+   "auteurs": [
+    "Srompo Inès Zibo",
+    "Kouadio Augustin Alla"
+   ],
+   "annee": 2025,
+   "revue": "American Journal of Innovative Research & Applied Sciences (AJIRAS)",
+   "volume": "21",
+   "numero": "5",
+   "pages": "15-28",
+   "doi": "10.5281/zenodo.17536795",
+   "langue": "fr",
+   "theme": "marches",
+   "region": "Côte d'Ivoire (Diéviéssou, Béoumi)",
+   "resume": "À partir d'un questionnaire auprès de 30 mareyeuses, d'observations directes et d'une recherche documentaire, l'étude analyse comment la disponibilité et les conditions d'approvisionnement en poisson influencent la situation économique et sociale des commerçantes de Diéviéssou (Béoumi). La raréfaction des ressources halieutiques renchérit l'approvisionnement et réduit les marges, mais le mareyage, avec des bénéfices hebdomadaires moyens supérieurs à 40 000 F CFA, demeure une source de revenus et d'autonomie, encore précaire et limitée en capacité d'investissement.",
+   "url": "https://doi.org/10.5281/zenodo.17536795",
+   "pdf": "https://zenodo.org/records/17536796/files/Augustin-Ref1-5-21aji021125.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+zenodo (fichier PDF ouvert confirmé via l'API Zenodo ; téléchargement direct bloqué par anti-robot)",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.1007/s43546-025-00936-2",
+   "titre": "Money transfer and monetary well-being of beneficiaries: what is the role of mobile money in the fight against poverty in Côte d’Ivoire?",
+   "auteurs": [
+    "Coulibaly Mamadou",
+    "Kouakou Fidele Konan"
+   ],
+   "annee": 2025,
+   "revue": "SN Business & Economics",
+   "volume": "5",
+   "numero": "11",
+   "pages": "188",
+   "doi": "10.1007/s43546-025-00936-2",
+   "langue": "en",
+   "theme": "developpement",
+   "region": "Côte d'Ivoire (Abidjan)",
+   "resume": "À partir d'estimations bivariées récursives et logit à effet de seuil sur une enquête auprès de 1 536 personnes à Abidjan, l'étude examine le rôle du mobile money dans la lutte contre la pauvreté monétaire des bénéficiaires de transferts d'argent. Elle estime qu'un transfert de 14 000 FCFA par mois permet de sortir de la pauvreté monétaire et que l'usage du mobile money réduit la pauvreté des bénéficiaires de 0,74 %, et recommande de porter les transferts du Projet filets sociaux productifs à 42 000 FCFA par trimestre.",
+   "url": "https://doi.org/10.1007/s43546-025-00936-2",
+   "pdf": "",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (DOI résolu ; PDF Springer protégé par anti-robot, lien PDF non renseigné)"
+  },
+  {
+   "id": "10.4314/akiri.v4i3.17",
+   "titre": "Débats citoyens et vie sociopolitique en Côte d’Ivoire à l’ère du numérique",
+   "auteurs": [
+    "Konan Zagoh Martial Yao",
+    "Olive-Martial Kokoi Asseu"
+   ],
+   "annee": 2026,
+   "revue": "AKIRI (Revue des sciences humaines et sociales, lettres, langues et civilisations)",
+   "volume": "4",
+   "numero": "3",
+   "pages": "232-248",
+   "doi": "10.4314/akiri.v4i3.17",
+   "langue": "fr",
+   "theme": "numerique",
+   "region": "Côte d'Ivoire (District d'Abidjan)",
+   "resume": "Fondée sur une démarche qualitative menée dans le District d'Abidjan et sur la théorie des effets, l'étude évalue l'effet des débats citoyens numériques sur la vie sociopolitique ivoirienne. Elle identifie le numérique comme nouveau levier d'élargissement du nombre de débatteurs, met en évidence ses effets tangibles sur l'action publique, les acteurs politiques et la mobilisation rapide des citoyens, et en souligne aussi les revers.",
+   "url": "https://www.ajol.info/index.php/akiri/article/view/337856",
+   "pdf": "https://www.ajol.info/index.php/akiri/article/download/337856/317346",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF vérifié : signature %PDF) ; page AJOL",
+   "pdf_verifie": "2026-12-14"
+  },
+  {
+   "id": "10.5281/zenodo.18297762",
+   "titre": "Facteurs socioculturels des pratiques de management des PME agroalimentaires en Côte d'Ivoire : une approche qualitative exploratoire",
+   "auteurs": [
+    "Doh Bi Doua Prosper",
+    "Soro To N'Golo Brahima",
+    "Zerehoue Percy Ypoté Hermann"
+   ],
+   "annee": 2026,
+   "revue": "International Journal of Financial Accountability, Economics, Management, and Auditing (IJFAEMA)",
+   "volume": "",
+   "numero": "",
+   "pages": "",
+   "doi": "10.5281/zenodo.18297762",
+   "langue": "fr",
+   "theme": "organisations",
+   "region": "Côte d'Ivoire",
+   "resume": "À partir d'entretiens auprès de 15 dirigeants de PME agroalimentaires ivoiriennes, analysés par contenu thématique, l'article explore les facteurs socioculturels qui contextualisent les pratiques de management. Il en dégage quatre dimensions (obligation de solidarité africaine de l'employé, proximité socioculturelle entre dirigeant et employé, origine socioculturelle et caractéristiques personnelles des deux parties), confirmant la théorie de la contingence tout en relevant la diversité des pratiques selon les dirigeants.",
+   "url": "https://doi.org/10.5281/zenodo.18297762",
+   "pdf": "https://zenodo.org/records/18297763/files/IJFAEMA.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+zenodo (fichier PDF ouvert confirmé via l'API Zenodo ; téléchargement direct bloqué par anti-robot)",
+   "pdf_verifie": "2026-12-14"
   }
  ]
 }

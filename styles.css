@@ -764,3 +764,11 @@ section.cocoa .cc-src a{display:inline!important}
 @media (max-width:640px){.pm-nav{grid-template-columns:1fr;gap:12px}.pm-nx{text-align:left}}
 @media (prefers-reduced-motion:reduce){.pm-pn{transition:none}.pm-pn:hover{transform:none}}
 @media print{.pm-nav{display:none}}
+
+/* ===== Agent Interface 14/12/2026 — transition douce entre les pages (classe posée par blog.js) ===== */
+@keyframes pgIn{from{opacity:0}to{opacity:1}}
+@keyframes pgUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#main.pg-in{animation:pgIn .32s ease-out both}
+#main.pg-in>:first-child{animation:pgUp .42s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){#main.pg-in,#main.pg-in>:first-child{animation:none}}
+@media print{#main.pg-in,#main.pg-in>:first-child{animation:none;opacity:1;transform:none}}

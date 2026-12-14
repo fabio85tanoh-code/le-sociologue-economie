@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-13T06:24:50Z",
+ "maj": "2026-12-14T06:25:14Z",
  "items": [
+  {
+   "date": "2026-12-11",
+   "theme": "regional",
+   "titre": "Sénégal : l'examen du programme FMI de 2,2 milliards USD lié au budget 2027",
+   "texte": "Selon le FMI (10 déc. 2026), son conseil n'examinera le programme de 2,2 Md USD qu'après l'entrée en vigueur du budget 2027 du Sénégal et des assurances de financement.",
+   "source": "Senego",
+   "url": "https://senego.com/fmi-le-budget-2027-du-senegal-doit-entrer-en-vigueur-avant-lexamen-du-programme_2033761.html"
+  },
   {
    "date": "2026-12-11",
    "theme": "agriculture",
@@ -40,6 +48,14 @@
    "texte": "En 2026, 12 des 20 start-up visées ont reçu 280 millions FCFA ; depuis 2019, plus de 350 entrepreneurs appuyés et plus de 3 000 emplois créés.",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/11/cote-divoire/economie/cote-divoire-entrepreneuriat-des-jeunes-mamadou-toure-veut-quadrupler-les-capacites-de-financement-du-programme-orange-corners_203570.html"
+  },
+  {
+   "date": "2026-12-10",
+   "theme": "regional",
+   "titre": "Ghana : le COCOBOD verse 3,2 milliards de cedis aux acheteurs de cacao en trois tranches",
+   "texte": "Le COCOBOD règle 3,2 Md GH¢ aux sociétés d'achat agréées : 600 M les 10 et 11 déc. 2026, puis 2 Md le 14 déc., selon le vice-ministre des Finances.",
+   "source": "News Ghana",
+   "url": "https://newsghana.com.gh/cocobod-ghc3-2bn-payment-lbcs/"
   },
   {
    "date": "2026-12-10",
@@ -107,19 +123,27 @@
   },
   {
    "date": "2026-12-09",
+   "theme": "finance",
+   "titre": "BRVM : l'indice Composite gagne 40,6 % depuis le début de l'année",
+   "texte": "Le 9 déc. 2026, le BRVM Composite clôture à 486,28 points (+40,64 % sur l'année) et le BRVM 30 à 236,26 points (+42,12 %), pour 3,78 Md FCFA échangés.",
+   "source": "Flux Bourse (Bulletin officiel de la cote BRVM)",
+   "url": "https://fluxbourse.com/boc/2026-12-09.html"
+  },
+  {
+   "date": "2026-12-09",
+   "theme": "agriculture",
+   "titre": "Cacao : les arrivages de la grande campagne ne dépasseraient pas 1 million de tonnes",
+   "texte": "Selon producteurs et exportateurs, les arrivages aux ports n'excéderont pas 1 million de t d'ici fin février 2027, la sécheresse liée à El Niño ayant réduit la récolte.",
+   "source": "BusinessDay (Reuters)",
+   "url": "https://businessday.co.za/world/africa/2026-12-09-ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults"
+  },
+  {
+   "date": "2026-12-09",
    "theme": "regional",
    "titre": "UEMOA : l'inflation remonte à 2,4 % sur un an en octobre 2026",
    "texte": "Alimentation (+3,3 %) et transport (+6,1 %) tirent les prix en oct. 2026, après 0 % en moyenne en 2025 ; la BCEAO prévoit 1,1 % sur l'année 2026.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/12/09/uemoa-1-dinflation-en-moyenne-et-pourtant-tout-augmente/"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "agriculture",
-   "titre": "Cacao : les arrivages aux ports reculent, la sécheresse liée à El Niño en cause",
-   "texte": "Les exportateurs attendent 250 000 à 300 000 t de cacao aux ports en décembre 2026, soit 25 à 37,5 % de moins qu'en décembre 2025.",
-   "source": "Daba Finance",
-   "url": "https://dabafinance.com/fr/nouvelles/Les-livraisons-de-cacao-en-Cte-dIvoire-chutent-de-48--en-raison-de-la-scheresse-lie-au-phnomne-El-Nio"
   },
   {
    "date": "2026-12-09",
@@ -170,36 +194,12 @@
    "url": "https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/"
   },
   {
-   "date": "2026-12-09",
-   "theme": "entrepreneuriat",
-   "titre": "Jouets non étiquetés en français : les commerçants demandent un sursis",
-   "texte": "Communiqué du 7 déc. 2026 (SYCAOPAO, UCEAO) : moratoire demandé jusqu'au 31 janv. 2027 pour écouler les stocks importés avant les fêtes.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/09/cote-divoire/societe/cote-divoire-jouets-non-etiquetes-en-francais-les-commercants-craignent-une-vague-de-saisies-et-reclament-un-sursis-jusquau-31-janvier-2027_203498.html"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "politiques",
-   "titre": "Guitry : budget communal 2027 de 1,8 milliard FCFA, dont 1,4 milliard d'investissement",
-   "texte": "Session du 8 déc. 2026 : crédits d'investissement en hausse de plus de 28 % ; la commune disposait de moins de 150 M FCFA de budget avant 2018.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-la-municipalite-de-guitry-prevoit-un-budget-de-plus-de-18-milliard-fcfa-pour-2027-avec-une-priorite-aux-investissements/"
-  },
-  {
    "date": "2026-12-08",
    "theme": "regional",
    "titre": "UMOA-Titres : 11 400 milliards FCFA levés par les États de l'UMOA à fin novembre 2026",
    "texte": "Au 30 nov. 2026, 11 400,62 Mds FCFA mobilisés sur le marché régional des titres publics (+1,59 % sur un an) ; Côte d'Ivoire et Sénégal en concentrent 62 %.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/12/08/umoa-titres-11-400-milliards-de-fcfa-leves-depuis-janvier-la-cote-divoire-et-le-senegal-en-concentrent-62/"
-  },
-  {
-   "date": "2026-12-08",
-   "theme": "entrepreneuriat",
-   "titre": "PME : COFINA et la banque autrichienne OeEB signent une ligne de 7,87 milliards FCFA",
-   "texte": "Signée le 30 nov. 2026 à Vienne, la facilité de 12 M€ vise le « chaînon manquant » des MPME ; au moins 30 % (≈ 2,36 Mds FCFA) pour l'entrepreneuriat féminin.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/08/cote-divoire/economie/cote-divoire-financement-des-pme-un-partenariat-de-787-milliards-fcfa-ouvre-de-nouvelles-perspectives-aux-entrepreneurs-ivoiriens_203471.html"
   }
  ],
  "indicateurs": [
