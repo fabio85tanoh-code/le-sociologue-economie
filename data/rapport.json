@@ -88,7 +88,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "En cours au moment de la rédaction : 12 fichiers à pousser (blog.js, styles.css, actualites, auteur, content, courses, formations, 2 PowerPoint, promotion, recherche, journal) + rapport ; index.html inchangé."
+   "resume": "Commit b09e3db poussé sur main à 08:10 UTC (blog.js, styles.css, actualites, auteur, content, courses, formations, 2 PowerPoint, promotion, recherche, journal, rapport) ; index.html inchangé. Contrôle à +2 min : site public 200, actualités du 14/12 en ligne, /api/debats = 1 débat (1 dans l'artifact), /api/chat répond (définition de l'encastrement non vide)."
   }
  ],
  "optimisations": [
