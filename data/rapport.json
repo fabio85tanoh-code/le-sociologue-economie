@@ -93,7 +93,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "En cours au moment de la rédaction (voir le journal)."
+   "resume": "Commit a8cf44d poussé sur main à 08:13 UTC (blog.js, styles.css, 30 images img/hd/, actualites, auteur, content, courses, formations, 2 PowerPoint, podcast + épisode 9 en MP3, podcast.xml, promotion, recherche, journal, rapport) ; index.html inchangé. Contrôle à +2 min : site public 200, actualités du 15/12 en ligne, épisode 9 et images HD en 200, /api/debats = 1 débat (1 dans l'artifact), /api/chat répond (définition de l'encastrement non vide)."
   }
  ],
  "optimisations": [
