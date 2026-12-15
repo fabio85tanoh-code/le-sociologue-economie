@@ -109,13 +109,13 @@
     "chiffres": [
      {
       "valeur": "0,07 %",
-      "label": "du PIB consacré à la R&D",
-      "source": "UNESCO-ISU, donnée 2016"
+      "label": "du PIB consacré à la R&D (2016)",
+      "source": "Banque mondiale, WDI (UNESCO-ISU), GB.XPD.RSDV.GD.ZS, consulté le 15/12/2026"
      },
      {
-      "valeur": "1,79 %",
-      "label": "moyenne mondiale R&D / PIB",
-      "source": "UNESCO, Rapport sur la science 2021 (donnée 2018)"
+      "valeur": "2,6 %",
+      "label": "moyenne mondiale R&D / PIB (2023)",
+      "source": "Banque mondiale, WDI (UNESCO-ISU), GB.XPD.RSDV.GD.ZS, consulté le 15/12/2026"
      },
      {
       "valeur": "110e / 139",
@@ -124,20 +124,51 @@
      }
     ],
     "analyse": [
-     "L'écart avec la moyenne mondiale dépasse un facteur vingt-cinq",
+     "L'écart avec la moyenne mondiale dépasse un facteur trente, à années différentes",
      "La donnée R&D date de 2016 : la statistique elle-même est un enjeu",
      "Le classement GII reflète aussi institutions, infrastructures et marchés"
     ],
-    "notes": "Ces trois chiffres sont à manipuler avec prudence, mais ils sont parlants. Selon l'Institut de statistique de l'UNESCO, la Côte d'Ivoire consacrait 0,07 % de son PIB à la recherche-développement en 2016, la dernière année disponible. La moyenne mondiale était de 1,79 % en 2018. Dans l'Indice mondial de l'innovation 2026 de l'OMPI, le pays est classé 110e sur 139 économies, comme en 2025. Remarquez que la dernière donnée de dépense de recherche date de près de dix ans : l'absence de statistiques régulières est en soi un indicateur de la faible institutionnalisation de la recherche. En TD, nous discuterons de ce que ces indicateurs mesurent mal, notamment l'innovation informelle."
+    "notes": "Ces trois chiffres sont à manipuler avec prudence, mais ils sont parlants. Selon les données de l'Institut de statistique de l'UNESCO reprises par la Banque mondiale, la Côte d'Ivoire consacrait 0,07 % de son PIB à la recherche-développement en 2016, dernière année disponible, quand la moyenne mondiale atteint 2,6 % en 2023. Les années diffèrent : la comparaison donne un ordre de grandeur, pas une mesure exacte. Dans l'Indice mondial de l'innovation 2026 de l'OMPI, le pays est classé 110e sur 139 économies. Remarquez que la dernière donnée de dépense de recherche date de près de dix ans : l'absence de statistiques régulières est en soi un indicateur de la faible institutionnalisation de la recherche."
    },
    {
-    "type": "stat",
-    "titre": "Un pays de plus en plus connecté",
-    "valeur": "40,7 %",
-    "label": "de la population utilise Internet fin 2025",
-    "source": "DataReportal (Kepios), Digital 2026 : Côte d'Ivoire, données d'octobre 2025",
-    "commentaire": "Environ 13,4 millions d'internautes pour 49,7 millions de connexions mobiles : l'accès progresse, les usages productifs du savoir restent inégaux.",
-    "notes": "Selon le rapport Digital 2026 de DataReportal, fin 2025, 40,7 % des Ivoiriens utilisent Internet, soit environ 13,4 millions de personnes, alors que le pays compte près de 49,7 millions de connexions mobiles, beaucoup de personnes ayant plusieurs puces. Le rapport met en garde contre la comparaison directe avec les éditions précédentes, car les méthodes sont révisées. L'accès au savoir circule de plus en plus par le téléphone : tutoriels, groupes de messagerie, prix agricoles. Mais près de six personnes sur dix restent hors ligne, surtout en milieu rural. Et être connecté ne signifie pas produire ou s'approprier des connaissances : la fracture numérique est aussi une fracture d'usages."
+    "type": "graphique",
+    "titre": "Haut débit fixe : un retard massif",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Ghana",
+     "Sénégal",
+     "Afrique subsaharienne",
+     "Monde"
+    ],
+    "series": [
+     {
+      "nom": "2016",
+      "valeurs": [
+       0.52,
+       0.29,
+       0.65,
+       0.4,
+       12.2
+      ]
+     },
+     {
+      "nom": "2024",
+      "valeurs": [
+       1.6,
+       0.66,
+       4.04,
+       0.84,
+       19.31
+      ]
+     }
+    ],
+    "unite": "abonnements à l'Internet haut débit fixe pour 100 habitants",
+    "source": "Banque mondiale, WDI (données UIT), indicateur IT.NET.BBND.P2 (abonnements au haut débit fixe, pour 100 personnes), mise à jour du 11/11/2026, consultée le 15/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF;WLD/indicator/IT.NET.BBND.P2?format=json&per_page=400&date=2016:2024",
+    "maj": "2026-12",
+    "lecture": "En 2024, la Côte d'Ivoire compte 1,6 abonnement au haut débit fixe pour 100 habitants, trois fois plus qu'en 2016 mais douze fois moins que la moyenne mondiale. Le savoir en ligne passe surtout par le mobile.",
+    "notes": "Ce graphique complète la courbe de l'usage d'Internet. Le haut débit fixe, c'est la fibre ou l'ADSL des bureaux, des universités, des laboratoires et de quelques ménages. Selon l'UIT, reprise par la Banque mondiale, la Côte d'Ivoire passe de 0,5 à 1,6 abonnement pour 100 habitants entre 2016 et 2024, au-dessus de la moyenne subsaharienne, mais très loin de la moyenne mondiale, 19,3. Prudence sur le saut sénégalais de 2024, qui peut refléter un changement de comptage. Lecture sociologique : produire du savoir, héberger des données ou suivre un cours en ligne suppose une connexion stable ; l'accès par forfait mobile, coûteux et limité, favorise la consultation plus que la production."
    },
    {
     "type": "cas_ci",
@@ -211,7 +242,7 @@
      }
     ],
     "unite": "% de la tranche d'âge sachant lire et écrire (2021)",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateurs SE.ADT.LITR.ZS et SE.ADT.1524.LT.ZS (taux d'alphabétisation), année 2021, mise à jour du 11/11/2026, consultée le 06/12/2026",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateurs SE.ADT.LITR.ZS et SE.ADT.1524.LT.ZS (taux d'alphabétisation), année 2021, mise à jour du 11/11/2026, consultée le 15/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;WLD/indicator/SE.ADT.LITR.ZS?format=json&per_page=200",
     "maj": "2026-12",
     "lecture": "En 2021, un adulte ivoirien sur deux sait lire et écrire, contre deux sur trois en Afrique subsaharienne. Chez les 15-24 ans, le taux monte à 67 % : l'écart entre générations signale un rattrapage scolaire encore inachevé.",
@@ -277,7 +308,7 @@
      }
     ],
     "unite": "% (taux brut de scolarisation)",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR (scolarisation dans le supérieur, % brut), mise à jour du 11/11/2026, consultée le 06/12/2026",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR (scolarisation dans le supérieur, % brut), mise à jour du 11/11/2026, consultée le 15/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SE.TER.ENRR?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 7,5 % en 2008 à 12,3 % en 2024 : une progression réelle, mais un niveau inférieur au Sénégal (15,3 %) et au Ghana (21,3 %).",
@@ -343,7 +374,7 @@
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS (dépenses publiques d'éducation, % du PIB), mise à jour du 11/11/2026, consultée le 06/12/2026",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS (dépenses publiques d'éducation, % du PIB), mise à jour du 11/11/2026, consultée le 15/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "La dépense publique d'éducation ivoirienne oscille autour de 3,4 % du PIB (3,6 % en 2024, seule valeur 2024 publiée), comme la moyenne subsaharienne, quand le Sénégal dépasse 6 % en 2023. L'effort reste stable, non croissant.",
@@ -409,11 +440,11 @@
      }
     ],
     "unite": "% de la population",
-    "source": "Banque mondiale, WDI (estimations UIT), indicateur IT.NET.USER.ZS (personnes utilisant Internet, % de la population), mise à jour du 11/11/2026, consultée le 06/12/2026",
+    "source": "Banque mondiale, WDI (estimations UIT), indicateur IT.NET.USER.ZS (personnes utilisant Internet, % de la population), mise à jour du 11/11/2026, consultée le 15/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;SSF/indicator/IT.NET.USER.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "L'usage d'Internet stagne autour de 36-41 % en Côte d'Ivoire depuis 2016, quand le Sénégal passe de 26 % à 60 %. Prudence : la série ivoirienne de l'UIT a été révisée en 2018.",
-    "notes": "Ce graphique nuance la diapositive sur la connexion. D'après les estimations de l'Union internationale des télécommunications reprises par la Banque mondiale, 41,4 % des Ivoiriens utilisent Internet en 2024, un niveau proche de 2016. Le Sénégal, parti plus bas, atteint 60 %. La moyenne subsaharienne progresse régulièrement mais reste inférieure. Attention : la baisse ivoirienne de 2018 correspond probablement à une révision de méthode, pas à un recul réel ; évitez d'interpréter les petites variations. Lecture sociologique : l'accès à l'économie du savoir dépend du coût des données, de l'électricité, de la langue et de la scolarisation. Demandez aux étudiants qui, autour d'eux, reste hors ligne, et pourquoi."
+    "notes": "D'après les estimations de l'UIT reprises par la Banque mondiale, 41,4 % des Ivoiriens utilisent Internet en 2024, un niveau proche de 2016, quand le Sénégal, parti plus bas, atteint 60 %. Le rapport Digital 2026 de DataReportal donne un ordre de grandeur voisin : 40,7 % d'internautes fin 2025, soit environ 13,4 millions de personnes, pour près de 49,7 millions de connexions mobiles. Attention : la baisse ivoirienne de 2018 correspond probablement à une révision de méthode, et les deux sources ne se comparent pas directement. Lecture sociologique : l'accès dépend du coût des données, de l'électricité, de la langue et de la scolarisation ; être connecté ne signifie pas produire du savoir."
    },
    {
     "type": "schema",
@@ -646,7 +677,7 @@
    ]
   },
   "id": "economie-du-savoir",
-  "maj_densification": "2026-12-06"
+  "maj_densification": "2026-12-15"
  },
  {
   "titre": "Sociologie et anthropologie économique",
@@ -8746,16 +8777,54 @@
     "notes": "Deux dispositifs majeurs. Les filets sociaux productifs ont touché 457 000 ménages entre 2017 et 2024, avec 36 000 francs CFA par trimestre pendant trois ans, et plus de 5 000 associations villageoises d'épargne et de crédit créées. La Couverture maladie universelle revendiquait environ 23 millions d'enrôlés à la mi-décembre 2025 et près de 25,5 millions en juin 2026, selon le ministère, pour une population recensée de 29,4 millions en 2021. Faites distinguer trois niveaux : l'enrôlement, la possession de la carte et l'usage effectif des soins. Paugam aide à penser le rapport des bénéficiaires à l'assistance : fierté, honte, stratégies de présentation de soi face aux agents."
    },
    {
-    "type": "concept",
-    "titre": "L'empowerment selon Kabeer",
-    "definition": "Processus par lequel des personnes privées de la capacité de faire des choix stratégiques de vie acquièrent cette capacité, à travers ressources, capacité d'agir et réalisations.",
-    "auteur": "Kabeer, 1999",
-    "points": [
-     "Ressources : accès et droits sur terre, revenu, réseaux",
-     "Agency : pouvoir de décider, négocier, contester",
-     "Réalisations : résultats effectifs en bien-être"
+    "type": "graphique",
+    "titre": "Achever le primaire : l'écart filles-garçons",
+    "kind": "line",
+    "labels": [
+     "2000",
+     "2006",
+     "2012",
+     "2018",
+     "2024"
     ],
-    "notes": "Naila Kabeer, dans Development and Change en 1999, refuse les mesures simplistes de l'empowerment. Elle propose trois dimensions liées : les ressources, la capacité d'agir, qu'elle appelle agency, et les réalisations. Un transfert monétaire remis à une femme est une ressource ; il ne devient empowerment que si elle décide de son usage et que cela produit un changement dans sa vie. Appliquez au cas des filets sociaux : verser l'argent aux femmes suffit-il ? Les données de l'OCDE sur la Côte d'Ivoire montrent que l'accès des femmes à la terre et à l'héritage reste très inégal, ce qui limite les ressources de départ."
+    "series": [
+     {
+      "nom": "Côte d'Ivoire, filles",
+      "valeurs": [
+       29.1,
+       29.3,
+       46.0,
+       65.2,
+       80.8
+      ]
+     },
+     {
+      "nom": "Côte d'Ivoire, garçons",
+      "valeurs": [
+       46.4,
+       47.9,
+       57.7,
+       71.7,
+       79.7
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne, filles",
+      "valeurs": [
+       47.8,
+       56.7,
+       63.1,
+       66.4,
+       68.1
+      ]
+     }
+    ],
+    "unite": "% du groupe d'âge concerné",
+    "source": "Banque mondiale, WDI, indicateurs SE.PRM.CMPT.FE.ZS et SE.PRM.CMPT.MA.ZS (taux d'achèvement du primaire, filles et garçons ; données Institut de statistique de l'UNESCO), mise à jour du 11/11/2026, consultée le 15/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SE.PRM.CMPT.FE.ZS?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "L'écart d'achèvement du primaire entre filles et garçons passe de 17 points en 2000 à la quasi-parité en 2024. Lecture prudente : la série ivoirienne connaît de fortes variations récentes, signe de révisions de données.",
+    "notes": "Ce graphique mesure l'équité de genre dans l'accès aux capabilités éducatives, au sens de Sen et de Kabeer. En 2000, à peine 29 % des filles ivoiriennes achevaient le primaire, contre 46 % des garçons. En 2024, filles et garçons dépassent tous deux 79 %. Soulignez deux précautions. Le taux d'achèvement est un indicateur brut, sensible aux redoublements et aux estimations de population : la baisse de 2022 puis le saut de 2023 interdisent de surinterpréter une année isolée. Surtout, la parité au primaire ne garantit ni la qualité des apprentissages ni la poursuite au secondaire. Demandez aux étudiants quels mécanismes sociaux, travail domestique, mariage précoce, coût de l'école, peuvent freiner ensuite les filles."
    },
    {
     "type": "stat",
@@ -9175,7 +9244,7 @@
    ]
   },
   "id": "equite-vulnerabilite-et-developpement",
-  "maj_densification": "2026-12-05"
+  "maj_densification": "2026-12-15"
  },
  {
   "titre": "Étude de marché",
@@ -9322,25 +9391,66 @@
     "notes": "Le Mobile Money illustre la construction sociale d'un marché. Selon le tableau de bord 2025 de la BCEAO, la Côte d'Ivoire compte près de 110 millions de comptes de monnaie électronique ouverts, mais seulement 33 millions actifs, soit 30,4 %. Le taux de bancarisation strict n'est que de 37,1 %. Ce succès repose sur un réseau dense d'agents de quartier, sur la confiance personnelle et sur des usages sociaux comme l'envoi d'argent à la famille ou le paiement des cotisations de tontine. L'écart entre comptes ouverts et comptes actifs est une leçon de méthode : une étude de marché doit observer les usages réels, pas seulement compter les comptes."
    },
    {
-    "type": "comparaison",
-    "titre": "Qualitatif et quantitatif",
-    "gauche": {
-     "titre": "Méthodes qualitatives",
-     "points": [
-      "Entretiens, focus groups, observation, achat simulé",
-      "Comprendre motivations, catégories, réseaux de confiance",
-      "Petits échantillons choisis, saturation des données"
-     ]
-    },
-    "droite": {
-     "titre": "Méthodes quantitatives",
-     "points": [
-      "Questionnaire, comptages, relevés de prix, panels",
-      "Estimer tailles, fréquences, élasticités, segments",
-      "Échantillons représentatifs, marges d'erreur"
-     ]
-    },
-    "notes": "Les deux familles de méthodes répondent à des questions différentes. Le qualitatif répond au pourquoi et au comment : pourquoi les clientes préfèrent tel tissu, comment se négocie le crédit entre grossiste et détaillante. On raisonne par saturation : on arrête quand les nouveaux entretiens n'apprennent plus rien. Le quantitatif répond au combien : combien de ménages achètent, à quelle fréquence, à quel prix. Il exige un échantillon construit et le calcul d'une marge d'erreur. Rappelez la méthode de l'achat simulé, très utile pour les prix dans les marchés où le prix affiché n'existe pas et se négocie selon la relation."
+    "type": "graphique",
+    "titre": "Une clientèle de plus en plus urbaine",
+    "kind": "line",
+    "labels": [
+     "1990",
+     "1995",
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020",
+     "2025"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       39.7,
+       41.3,
+       43.1,
+       45.1,
+       47.2,
+       49.5,
+       51.8,
+       54.5
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       35.7,
+       40.0,
+       43.9,
+       47.5,
+       50.7,
+       53.6,
+       56.2,
+       58.9
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       28.4,
+       30.6,
+       32.7,
+       35.1,
+       37.5,
+       39.8,
+       42.2,
+       44.7
+      ]
+     }
+    ],
+    "unite": "% de la population totale",
+    "source": "Banque mondiale, WDI, indicateur SP.URB.TOTL.IN.ZS (population urbaine en % du total ; estimations des Nations unies, World Urbanization Prospects), mise à jour du 11/11/2026, consultée le 15/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SSF/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "La part des urbains passe de 39,7 % en 1990 à 54,5 % en 2025 : plus d'un Ivoirien sur deux vit en ville. Ces estimations onusiennes dépendent des définitions nationales de l'urbain, à manier avec prudence.",
+    "notes": "Toute étude de marché commence par situer la population à atteindre. La Côte d'Ivoire est devenue majoritairement urbaine au milieu des années 2010 et la part des urbains atteint 54,5 % en 2025, dix points au-dessus de la moyenne subsaharienne. Pour l'analyste, cela signifie des marchés plus denses, des circuits de distribution plus courts et de nouveaux modes de consommation, sans effacement des liens avec le village : envois d'argent, achats pour la famille, retours saisonniers. Rappelez que ces chiffres sont des estimations onusiennes fondées sur des définitions nationales de l'urbain. Demandez aux étudiants comment l'urbanisation modifie la base de sondage et pourquoi Abidjan ne résume pas le marché ivoirien."
    },
    {
     "type": "cas_ci",
@@ -9730,7 +9840,7 @@
    ]
   },
   "id": "etude-de-marche",
-  "maj_densification": "2026-12-05"
+  "maj_densification": "2026-12-15"
  },
  {
   "id": "ethique-de-la-recherche",
@@ -9790,7 +9900,7 @@
       "idee": "L'enquête de terrain est aussi une relation politique et morale"
      }
     ],
-    "notes": "Cette frise montre que l'éthique de la recherche est née de drames. Le Code de Nuremberg, en 1947, répond aux expériences médicales menées dans les camps nazis et pose le consentement volontaire comme absolument essentiel. La Déclaration d'Helsinki, adoptée en 1964 par l'Association médicale mondiale, exige depuis sa révision de 1975 l'examen des protocoles par un comité indépendant ; sa dernière version date d'octobre 2024. Le Rapport Belmont, en 1979, fait suite à l'étude de Tuskegee. Enfin, Didier Fassin et Alban Bensa rappellent, pour les sciences sociales, que l'enquête engage des rapports de pouvoir : l'éthique ne se réduit pas à un formulaire signé."
+    "notes": "Cette frise montre que l'éthique de la recherche est née de drames. Le Code de Nuremberg, en 1947, répond aux expériences médicales des camps nazis et pose le consentement volontaire comme absolument essentiel. La Déclaration d'Helsinki, adoptée en 1964 par l'Association médicale mondiale, exige depuis 1975 l'examen des protocoles par un comité indépendant ; sa dernière version date d'octobre 2024. Le Rapport Belmont, en 1979, fait suite à l'étude de Tuskegee, où 399 hommes afro-américains atteints de syphilis furent suivis de 1932 à 1972 sans information honnête ni traitement, selon les CDC. Enfin, Fassin et Bensa rappellent que l'enquête de terrain engage des rapports de pouvoir."
    },
    {
     "type": "processus",
@@ -9842,9 +9952,14 @@
       "source": "Loi n° 2013-450 du 19 juin 2013"
      },
      {
-      "valeur": "2025",
-      "label": "formation du CNESVS à la soumission en ligne",
-      "source": "Fratmat via AllAfrica, 1er septembre 2025"
+      "valeur": "≈ 1 000",
+      "label": "chercheurs menant des recherches cliniques",
+      "source": "Global Health EDCTP3, fiche projet CECABI II (2024-2027), consultée le 15/12/2026"
+     },
+     {
+      "valeur": "2",
+      "label": "nouveaux comités d'éthique institutionnels créés",
+      "source": "Global Health EDCTP3, projet CECABI I, consulté le 15/12/2026"
      }
     ],
     "analyse": [
@@ -9852,7 +9967,7 @@
      "La loi soumet certains traitements de données à des fins de recherche à autorisation",
      "Les enquêtes de sciences sociales doivent aussi protéger identités et données sensibles"
     ],
-    "notes": "Ce cas situe l'éthique dans le droit ivoirien. Le Comité national d'éthique des sciences de la vie et de la santé examine les protocoles de recherche en santé ; en août 2025, il a formé ses membres et ses partenaires à l'utilisation d'une plateforme de soumission en ligne, selon Fratmat. Par ailleurs, la loi n° 2013-450 du 19 juin 2013 encadre la protection des données à caractère personnel et confie le contrôle à l'ARTCI ; les données sensibles, comme la santé, l'origine ethnique ou les opinions, y sont strictement protégées. Pour un mémoire de sociologie, la leçon est claire : même sans essai clinique, anonymiser et sécuriser les données est une obligation, pas une option."
+    "notes": "Ce cas situe l'éthique dans le droit et les institutions ivoiriennes. Le Comité national d'éthique des sciences de la vie et de la santé examine les protocoles de recherche en santé ; le projet européen CECABI I a soutenu la création de deux comités institutionnels qui le complètent, et CECABI II, prévu de 2024 à 2027, vise à former au moins 12 % des quelque 1 000 chercheurs du pays engagés dans la recherche clinique. En août 2025, le comité a adopté une plateforme de soumission en ligne ; en juillet 2026, Abidjan a accueilli un atelier régional sur l'évaluation des protocoles, selon Fratmat. La loi n° 2013-450 confie enfin le contrôle des données personnelles à l'ARTCI."
    },
    {
     "type": "processus",
@@ -9882,13 +9997,33 @@
     "notes": "La confidentialité est la composante la plus concrète du travail quotidien. Les informations sur le participant sont confidentielles. On retire les identifiants personnels des données et on ne relève qu'un nombre limité de contacts. Les noms ne figurent pas sur les formulaires de collecte ; ils ne sont notés que si l'enquêteur doit programmer un entretien ultérieur, sur une liste séparée. Les données papier sont rangées sous clé, les fichiers numériques protégés par mot de passe. Enfin, les noms ne sont jamais révélés hors de l'équipe. Discutez d'un piège fréquent : dans un petit village, une citation trop précise suffit à reconnaître la personne, même sans son nom."
    },
    {
-    "type": "stat",
-    "titre": "Tuskegee, le contre-modèle",
-    "valeur": "40 ans",
-    "label": "d'observation de 399 hommes atteints de syphilis, sans traitement",
-    "source": "CDC, The Untreated Syphilis Study at Tuskegee (1932-1972)",
-    "commentaire": "Les participants, des hommes afro-américains pauvres, n'ont reçu ni information véritable ni traitement, même après la diffusion de la pénicilline.",
-    "notes": "L'étude de Tuskegee, menée par le Service de santé publique des États-Unis de 1932 à 1972, a suivi 399 hommes afro-américains atteints de syphilis et 201 hommes non atteints servant de groupe témoin, selon les Centres de contrôle des maladies. Les participants n'ont jamais reçu d'information honnête ni le traitement disponible, même après la diffusion de la pénicilline. Ce scandale cumule les trois violations : absence de consentement, préjudice grave, sélection injuste de personnes pauvres et racisées. Il a conduit au Rapport Belmont. Faites réfléchir les étudiants : pourquoi ces hommes-là ont-ils été choisis, et pas d'autres ?"
+    "type": "schema",
+    "titre": "Le parcours éthique d'un protocole",
+    "kind": "flux",
+    "noeuds": [
+     {
+      "label": "Protocole rédigé",
+      "texte": "Objectifs, risques, consentement, gestion des données décrits par le chercheur"
+     },
+     {
+      "label": "Avis du comité",
+      "texte": "Le comité d'éthique évalue protection des participants et validité scientifique"
+     },
+     {
+      "label": "Autorisations",
+      "texte": "Autorité de régulation pour un essai clinique ; ARTCI pour certaines données"
+     },
+     {
+      "label": "Terrain suivi",
+      "texte": "Toute modification substantielle repasse devant le comité ; incidents signalés"
+     },
+     {
+      "label": "Restitution",
+      "texte": "Résultats rendus aux participants, données archivées ou détruites selon le protocole"
+     }
+    ],
+    "lecture": "L'éthique n'est pas un tampon initial : c'est un circuit continu, de la conception à la restitution, où le comité garde un droit de regard.",
+    "notes": "Ce schéma relie les éléments vus jusqu'ici. Tout commence par un protocole écrit, qui décrit les risques, la procédure de consentement et la gestion des données. Le comité d'éthique rend ensuite un avis. Pour un essai clinique en Côte d'Ivoire, cet avis précède l'autorisation de l'Autorité ivoirienne de régulation pharmaceutique ; pour certains traitements de données personnelles, la loi de 2013 prévoit l'intervention de l'ARTCI. Sur le terrain, toute modification importante doit être soumise à nouveau, et les incidents sont signalés. Enfin, on restitue les résultats. Demandez aux étudiants à quelle étape un mémoire de sociologie échappe le plus souvent au contrôle, et pourquoi."
    },
    {
     "type": "monde",
@@ -10034,7 +10169,7 @@
      }
     ],
     "unite": "articles scientifiques et techniques publiés",
-    "source": "Banque mondiale, WDI, indicateur IP.JRN.ARTC.SC (articles de revues scientifiques et techniques, données NSF), mise à jour du 11/11/2026, consultée le 06/12/2026",
+    "source": "Banque mondiale, WDI, indicateur IP.JRN.ARTC.SC (articles de revues scientifiques et techniques, données NSF), mise à jour du 11/11/2026, consultée le 15/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/IP.JRN.ARTC.SC?format=json&per_page=200",
     "maj": "2026-12",
     "lecture": "Les articles scientifiques ivoiriens passent d'environ 100 en 2003 à 392 en 2023. Plus de recherche, c'est plus de protocoles à évaluer et plus de responsabilités éthiques.",
@@ -10270,7 +10405,7 @@
     }
    ]
   },
-  "maj_densification": "2026-12-06",
+  "maj_densification": "2026-12-15",
   "td_en_ligne": "td-ethique"
  },
  {
@@ -10806,5 +10941,506 @@
    ]
   },
   "maj_densification": "2026-12-07"
+ },
+ {
+  "id": "logiciels-de-traitement-des-donnees",
+  "titre": "Logiciels de traitement des données quantitatives et qualitatives",
+  "niveau": "Avancé",
+  "niveau_site": "avance",
+  "theme_site": "savoir",
+  "accroche": "Votre enquête sur les tontines de Korhogo tient-elle encore debout une fois les données nettoyées ?",
+  "resume": "Ce cours apprend à traiter de vraies données d'enquête avec des logiciels libres et gratuits : préparer et nettoyer une base dans un tableur, tester des relations avec JASP, jamovi ou R, coder des entretiens avec QualCoder ou Taguette, puis articuler chiffres et récits. Il insiste sur la traçabilité, la reproductibilité et la protection des données des enquêtés, à partir de terrains ivoiriens : insertion des jeunes, tontines, anacarde, Mobile Money.",
+  "objectifs": [
+   "Documenter et nettoyer une base de données d'enquête en traçant chaque correction",
+   "Choisir et interpréter un test statistique adapté au type des variables",
+   "Coder un corpus d'entretiens avec un logiciel libre et rédiger un mémo analytique",
+   "Articuler résultats chiffrés et matériau qualitatif dans le respect des enquêtés"
+  ],
+  "plan": [
+   "La chaîne de traitement des données",
+   "Préparer et analyser des données quantitatives",
+   "Coder et analyser des données qualitatives",
+   "Méthodes mixtes et protection des données"
+  ],
+  "slides": [
+   {
+    "type": "concept",
+    "titre": "Traiter des données, un geste sociologique",
+    "definition": "Quantifier, c'est convenir puis mesurer : avant tout calcul, il faut définir des catégories, des codes et des conventions d'équivalence qui ont une histoire et des effets sociaux.",
+    "auteur": "Desrosières, 1993",
+    "points": [
+     "Coder une réponse, c'est déjà la classer dans une catégorie",
+     "Un nettoyage mal documenté modifie silencieusement les résultats",
+     "Le logiciel exécute ; le chercheur reste responsable des choix"
+    ],
+    "notes": "On ouvre le cours par une idée centrale d'Alain Desrosières : les chiffres ne tombent pas du ciel, ils résultent de conventions. Avant de lancer un logiciel, on décide ce qu'est un « emploi », un « ménage » ou un « revenu », et ces décisions orientent les résultats. Le traitement des données n'est donc pas une étape technique neutre placée après la sociologie : c'est déjà de la sociologie. Demandez aux étudiants de citer une catégorie d'enquête qui leur paraît évidente, par exemple « travailleur informel », puis montrez combien de définitions concurrentes existent. Le fil du cours sera de rendre chaque choix visible, traçable et discutable."
+   },
+   {
+    "type": "auteurs",
+    "titre": "Repères pour traiter les données",
+    "items": [
+     {
+      "auteur": "Karl Pearson",
+      "annee": 1900,
+      "idee": "Le test du Chi² compare effectifs observés et effectifs attendus"
+     },
+     {
+      "auteur": "Glaser et Strauss",
+      "annee": 1967,
+      "idee": "La théorisation ancrée fait émerger les catégories du terrain"
+     },
+     {
+      "auteur": "Alain Desrosières",
+      "annee": 1993,
+      "idee": "Les statistiques reposent sur des conventions sociales de mesure"
+     },
+     {
+      "auteur": "Creswell et Plano Clark",
+      "annee": 2018,
+      "idee": "Les méthodes mixtes articulent mesure chiffrée et compréhension qualitative"
+     }
+    ],
+    "notes": "Quatre repères structurent le cours. Karl Pearson propose en 1900 le test du Chi², que nous utiliserons pour tester l'association entre deux variables qualitatives. Glaser et Strauss fondent en 1967 la théorisation ancrée, qui inspire le codage inductif des entretiens. Alain Desrosières rappelle que toute statistique repose sur des conventions. Creswell et Plano Clark proposent une typologie des dispositifs de méthodes mixtes. Insistez sur la complémentarité : le cours ne choisit pas entre quantitatif et qualitatif, il apprend à traiter les deux avec rigueur et à les faire dialoguer."
+   },
+   {
+    "type": "processus",
+    "titre": "La chaîne de traitement des données",
+    "etapes": [
+     {
+      "titre": "Collecter",
+      "texte": "Questionnaire, entretien, observation, collecte mobile avec KoboToolbox ou ODK"
+     },
+     {
+      "titre": "Saisir et coder",
+      "texte": "Une ligne par enquêté, une colonne par variable ; transcription fidèle"
+     },
+     {
+      "titre": "Nettoyer",
+      "texte": "Doublons, valeurs hors plage, codes 999, codages incohérents"
+     },
+     {
+      "titre": "Analyser",
+      "texte": "Statistiques, tests, codage thématique et mémos analytiques"
+     },
+     {
+      "titre": "Restituer",
+      "texte": "Graphiques, rapport, soutenance et retour aux enquêtés"
+     }
+    ],
+    "notes": "Tout travail de données suit une chaîne en cinq étapes. Les applications gratuites de collecte mobile, comme KoboToolbox ou ODK, sont très utilisées par les ONG et les instituts d'enquête. La saisie obéit à une règle simple : une ligne par observation, une colonne par variable. Le nettoyage est souvent négligé alors qu'il conditionne tout le reste : une erreur non corrigée se propage à chaque calcul. L'analyse et la restitution viennent ensuite. Rappelez que la restitution inclut un retour vers les personnes enquêtées, souvent oublié. Chaque étape doit laisser une trace écrite : c'est la condition de la reproductibilité."
+   },
+   {
+    "type": "comparaison",
+    "titre": "Logiciels libres ou sous licence",
+    "gauche": {
+     "titre": "Libres et gratuits",
+     "points": [
+      "LibreOffice Calc, JASP, jamovi, R, QualCoder, Taguette",
+      "Installables partout, sans budget ni licence",
+      "Scripts et projets partageables, analyses reproductibles"
+     ]
+    },
+    "droite": {
+     "titre": "Sous licence payante",
+     "points": [
+      "Excel, SPSS, Stata, NVivo, Atlas.ti, MAXQDA",
+      "Répandus dans les entreprises et certains laboratoires",
+      "Coût élevé, accès lié à l'institution employeuse"
+     ]
+    },
+    "notes": "Pour chaque tâche du traitement de données, il existe au moins un logiciel libre de bon niveau. JASP et jamovi proposent des menus proches de SPSS ; R permet tout, au prix de l'apprentissage du code ; QualCoder et Taguette couvrent l'essentiel de ce que fait NVivo pour un mémoire. Les logiciels payants restent répandus dans certaines structures, et il est utile de savoir qu'ils existent. Mais un étudiant, un laboratoire ou un bureau d'études sans budget logiciel doit pouvoir travailler : c'est pourquoi le cours privilégie les outils libres. Les compétences acquises se transfèrent facilement d'un logiciel à l'autre."
+   },
+   {
+    "type": "schema",
+    "titre": "Du fichier brut à la base propre",
+    "kind": "flux",
+    "noeuds": [
+     {
+      "label": "Fichier brut",
+      "texte": "Conservé intact : on ne travaille que sur une copie"
+     },
+     {
+      "label": "Dictionnaire",
+      "texte": "Chaque variable définie, avec ses codes et sa plage valide"
+     },
+     {
+      "label": "Repérage",
+      "texte": "Filtres, tris et mises en forme pour voir les anomalies"
+     },
+     {
+      "label": "Correction tracée",
+      "texte": "Chaque modification notée dans un journal de nettoyage"
+     },
+     {
+      "label": "Base propre",
+      "texte": "Enregistrée en .xlsx et .csv, prête pour l'analyse"
+     }
+    ],
+    "lecture": "Le nettoyage se documente comme une méthode : un autre chercheur doit pouvoir refaire chaque correction à partir du fichier brut et du journal.",
+    "notes": "Ce schéma décrit le nettoyage comme une procédure, pas comme un bricolage. On ne touche jamais au fichier brut. Le dictionnaire des variables indique, par exemple, que 999 signifie non-réponse ou que l'âge valide va de 18 à 80 ans. On repère les anomalies avec le filtre automatique, la suppression des doublons et une mise en forme conditionnelle. Chaque correction est notée : identifiant, variable, problème, solution. Une valeur impossible, comme un âge de 199 ans, est rendue manquante, jamais devinée. À la fin, la base propre est enregistrée en .xlsx et en .csv, format lu par JASP, jamovi et R."
+   },
+   {
+    "type": "concept",
+    "titre": "Le test du Chi² d'indépendance",
+    "definition": "Test qui compare, dans un tableau croisé de deux variables qualitatives, les effectifs observés aux effectifs attendus si les variables étaient indépendantes.",
+    "auteur": "Pearson, 1900",
+    "points": [
+     "Condition prudente : tous les effectifs attendus au moins égaux à 5",
+     "Si p < 0,05, on rejette l'hypothèse d'indépendance",
+     "Le V de Cramér mesure ensuite l'intensité du lien"
+    ],
+    "notes": "Le Chi² est le test le plus utilisé en sociologie quantitative, parce que nos variables sont souvent qualitatives : sexe, statut d'emploi, appartenance à une tontine. Expliquez la logique : on imagine le tableau qu'on obtiendrait si les deux variables n'avaient aucun lien, puis on mesure l'écart avec le tableau réel. Dans JASP, le test se trouve dans le menu Frequencies, Contingency Tables ; dans jamovi, Frequencies, Independent Samples. Insistez sur deux précautions : la p-value ne dit pas l'intensité du lien, d'où le V de Cramér ; et une association n'est jamais une preuve de causalité."
+   },
+   {
+    "type": "comparaison",
+    "titre": "Coder un entretien : deux logiques",
+    "gauche": {
+     "titre": "Codage déductif",
+     "points": [
+      "Codes définis avant la lecture, à partir des hypothèses",
+      "Exemple : réseau, confiance, prix, coopérative",
+      "Comparaison facile entre entretiens"
+     ]
+    },
+    "droite": {
+     "titre": "Codage inductif",
+     "points": [
+      "Codes qui émergent de ce que disent les enquêtés",
+      "Inspiré de la théorisation ancrée",
+      "Révèle des logiques que le chercheur n'attendait pas"
+     ]
+    },
+    "notes": "Le codage consiste à étiqueter des passages d'entretien selon leur sens. Dans la logique déductive, on part d'une grille construite à partir des hypothèses : si l'on étudie l'insertion des jeunes avec la théorie des réseaux, on crée un code « réseau ». Dans la logique inductive, issue de la théorisation ancrée, on laisse émerger les catégories du terrain. En pratique, on combine les deux : une grille de départ enrichie au fil de la lecture. QualCoder et Taguette permettent de créer les codes, de les appliquer à des passages et d'exporter tous les extraits d'un même code. Le logiciel organise ; l'interprétation reste au chercheur."
+   },
+   {
+    "type": "cas_ci",
+    "titre": "Le recensement 2021, un défi de traitement",
+    "contexte": "Le Recensement général de la population et de l'habitat de 2021 a produit une base nationale : chaque personne recensée devient une ligne à saisir, contrôler, coder et apurer avant toute publication.",
+    "chiffres": [
+     {
+      "valeur": "29 389 150",
+      "label": "habitants recensés en Côte d'Ivoire",
+      "source": "INS, RGPH 2021"
+     }
+    ],
+    "analyse": [
+     "À cette échelle, le contrôle des incohérences doit être automatisé",
+     "Les catégories de profession ou d'activité résultent de choix de codage",
+     "Les petites enquêtes de terrain obéissent aux mêmes règles, en plus petit"
+    ],
+    "notes": "Le recensement de 2021 offre un exemple parlant. Près de 29,4 millions de personnes ont été recensées : derrière ce chiffre, il y a des millions de lignes à saisir, contrôler et coder. Les instituts statistiques automatisent les contrôles de cohérence, par exemple un âge incompatible avec un niveau d'études, et documentent chaque règle d'apurement. Les catégories publiées, comme les groupes de profession, résultent elles aussi de choix de codage. Faites le lien avec le travail des étudiants : une enquête de cinquante questionnaires obéit exactement aux mêmes principes de traçabilité, en plus petit. C'est une bonne occasion de rappeler l'idée de Desrosières sur les conventions."
+   },
+   {
+    "type": "stat",
+    "titre": "Travailler en ligne ou hors ligne",
+    "valeur": "41,4 %",
+    "label": "de la population ivoirienne utilise Internet (2024)",
+    "source": "Banque mondiale, WDI, IT.NET.USER.ZS (estimations UIT), mise à jour du 11/11/2026",
+    "commentaire": "Une large partie des étudiants et des terrains reste mal connectée : privilégier des logiciels qui fonctionnent hors ligne et des fichiers légers.",
+    "notes": "Ce chiffre de la Banque mondiale, fondé sur les estimations de l'Union internationale des télécommunications, rappelle une contrainte concrète : en 2024, environ quatre Ivoiriens sur dix utilisent Internet. Pour le traitement des données, cela a des conséquences pratiques. Les outils entièrement en ligne, comme Google Sheets ou la version web de Taguette, supposent une connexion stable. LibreOffice, JASP, jamovi, R et QualCoder fonctionnent hors ligne une fois installés. Conseillez aux étudiants de télécharger les installateurs quand ils disposent d'une bonne connexion et de les partager ensuite sur clé USB. Le choix d'un logiciel est aussi une question sociale d'accès."
+   },
+   {
+    "type": "graphique",
+    "titre": "L'accès à Internet progresse lentement",
+    "kind": "line",
+    "labels": [
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       36.0,
+       36.0,
+       38.4,
+       40.7,
+       41.4
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       53.3,
+       55.0,
+       56.8,
+       59.2,
+       60.1
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       26.7,
+       29.0,
+       31.1,
+       32.3,
+       33.6
+      ]
+     }
+    ],
+    "unite": "% de la population",
+    "source": "Banque mondiale, WDI, indicateur IT.NET.USER.ZS (personnes utilisant Internet ; estimations UIT), mise à jour du 11/11/2026, consultée le 15/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN;SSF/indicator/IT.NET.USER.ZS?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "La part des internautes ivoiriens passe de 36,0 % à 41,4 % entre 2020 et 2024, au-dessus de la moyenne subsaharienne mais loin du Sénégal. L'accès reste inégal selon le milieu de résidence.",
+    "notes": "Le graphique replace la Côte d'Ivoire dans son environnement. Entre 2020 et 2024, la part des internautes progresse de cinq points environ, plus que la moyenne subsaharienne mais nettement moins qu'au Sénégal. Restez prudent dans la lecture : ce sont des estimations, et elles ne disent rien des écarts entre villes et campagnes, entre hommes et femmes, ni de la qualité de la connexion. Pour notre cours, la conséquence est pratique : il faut savoir travailler hors ligne, avec des fichiers légers, et prévoir des solutions de repli pour les étudiants et les enquêteurs qui n'ont pas de connexion régulière."
+   },
+   {
+    "type": "schema",
+    "titre": "Mesurer, puis comprendre",
+    "kind": "flux",
+    "noeuds": [
+     {
+      "label": "Questionnaire",
+      "texte": "Mesurer la fréquence d'une pratique et ses associations"
+     },
+     {
+      "label": "Résultat chiffré",
+      "texte": "Par exemple : les alphabétisées utilisent plus le Mobile Money"
+     },
+     {
+      "label": "Entretiens ciblés",
+      "texte": "Interroger des personnes des deux groupes comparés"
+     },
+     {
+      "label": "Interprétation",
+      "texte": "Comprendre les mécanismes : confiance, apprentissage, aide des proches"
+     }
+    ],
+    "lecture": "Dispositif explicatif séquentiel : le qualitatif éclaire un résultat chiffré sans prétendre en mesurer la fréquence.",
+    "notes": "Ce schéma illustre le dispositif mixte explicatif séquentiel décrit par Creswell et Plano Clark. On commence par un questionnaire qui révèle une association, par exemple entre alphabétisation et usage du Mobile Money chez des commerçantes. On mène ensuite des entretiens auprès de personnes des deux groupes pour comprendre les mécanismes : apprentissage auprès des enfants, rôle de l'agent du quartier, confiance. Précisez la division du travail : le chiffre dit combien et avec quoi c'est associé ; l'entretien dit comment et pourquoi. Les deux autres dispositifs, convergent et exploratoire séquentiel, se construisent sur la même logique de complémentarité."
+   },
+   {
+    "type": "monde",
+    "titre": "D'où viennent ces logiciels libres",
+    "exemples": [
+     {
+      "pays": "Nouvelle-Zélande",
+      "texte": "R a été conçu à l'Université d'Auckland par Ross Ihaka et Robert Gentleman au début des années 1990."
+     },
+     {
+      "pays": "États-Unis",
+      "texte": "ODK est né à l'Université de Washington ; KoboToolbox à la Harvard Humanitarian Initiative, pour les enquêtes humanitaires."
+     },
+     {
+      "pays": "France",
+      "texte": "Iramuteq, développé par Pierre Ratinaud, s'appuie sur R pour l'analyse lexicale de textes."
+     }
+    ],
+    "notes": "Ces exemples montrent que les logiciels libres sont des biens communs construits par des chercheurs. R a été conçu en Nouvelle-Zélande puis développé par une communauté mondiale. ODK et KoboToolbox sont nés dans des universités américaines pour répondre aux besoins d'enquêtes dans des contextes difficiles, notamment humanitaires, et sont aujourd'hui très utilisés en Afrique de l'Ouest. Iramuteq, développé en France, permet d'analyser des corpus de textes. Soulignez que ces outils sont ouverts : chacun peut les utiliser, les traduire ou y contribuer. Les chercheurs africains peuvent aussi produire leurs propres outils, modules et tutoriels."
+   },
+   {
+    "type": "concept",
+    "titre": "Protéger les données des enquêtés",
+    "definition": "Toute donnée permettant d'identifier une personne doit être collectée avec son consentement, limitée au nécessaire, sécurisée et utilisée seulement pour la finalité annoncée.",
+    "auteur": "Loi ivoirienne n° 2013-450",
+    "points": [
+     "Pseudonymes et identifiants codés dès la saisie",
+     "Fichiers protégés, copies de sauvegarde, accès limité",
+     "Autorité de protection en Côte d'Ivoire : l'ARTCI"
+    ],
+    "notes": "Traiter des données, c'est manipuler des informations sur des personnes. En Côte d'Ivoire, la loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel encadre ces traitements, et l'ARTCI en est l'autorité de contrôle. Concrètement : on recueille le consentement éclairé, on remplace les noms par des pseudonymes ou des codes dès la saisie, on ne garde que les informations nécessaires, on protège les fichiers par mot de passe et on évite de faire circuler une base sur un groupe de messagerie. Dans un petit village, un détail comme le métier et l'âge peut suffire à reconnaître quelqu'un."
+   },
+   {
+    "type": "exercice",
+    "titre": "Atelier : nettoyer et tester",
+    "consigne": "À partir d'une base fictive de commerçantes du grand marché de Korhogo, repérez les anomalies, nettoyez la base, calculez une médiane, puis testez avec JASP le lien entre alphabétisation et usage du Mobile Money.",
+    "etapes": [
+     "Nettoyer la base et tenir le journal des corrections",
+     "Décrire : effectif valide, moyenne, médiane",
+     "Tester avec le Chi² et interpréter avec prudence"
+    ],
+    "notes": "Cet atelier prépare directement le TD en ligne. Distribuez une petite base fictive comportant quelques anomalies. Les étudiants travaillent par deux : l'un manipule le tableur, l'autre tient le journal des corrections, puis ils inversent les rôles pour l'analyse dans JASP ou jamovi. Circulez pour vérifier trois points : le fichier brut est conservé, les valeurs impossibles sont rendues manquantes et non devinées, et la conclusion du test distingue association et causalité. Terminez par une mise en commun de cinq minutes sur les erreurs les plus fréquentes."
+   }
+  ],
+  "quiz_etudiant": [
+   {
+    "q": "Dans une base de données d'enquête bien construite, une ligne correspond à :",
+    "options": [
+     "une variable",
+     "une observation (un enquêté)",
+     "une modalité de réponse",
+     "une question du questionnaire"
+    ],
+    "bonne": 1,
+    "explication": "Une ligne = une observation, une colonne = une variable."
+   },
+   {
+    "q": "L'âge d'un enquêté est saisi « 199 ». Que faut-il faire ?",
+    "options": [
+     "Le remplacer par la moyenne",
+     "Le remplacer par 19",
+     "Rendre la valeur manquante et noter la correction",
+     "Supprimer toute la ligne"
+    ],
+    "bonne": 2,
+    "explication": "Une valeur impossible ne se devine pas : on la rend manquante et on documente la correction."
+   },
+   {
+    "q": "Pour tester le lien entre deux variables qualitatives, on utilise :",
+    "options": [
+     "le t de Student",
+     "la corrélation de Pearson",
+     "l'ANOVA",
+     "le test du Chi² d'indépendance"
+    ],
+    "bonne": 3,
+    "explication": "Le Chi² compare effectifs observés et effectifs attendus sous l'hypothèse d'indépendance."
+   },
+   {
+    "q": "QualCoder et Taguette servent à :",
+    "options": [
+     "coder des entretiens et autres textes",
+     "calculer des tests statistiques",
+     "collecter des données sur téléphone",
+     "créer des diaporamas"
+    ],
+    "bonne": 0,
+    "explication": "Ce sont des logiciels libres d'analyse qualitative assistée par ordinateur."
+   },
+   {
+    "q": "Un résultat p = 0,003 au test du Chi² signifie que :",
+    "options": [
+     "une variable cause l'autre",
+     "le lien est forcément fort",
+     "on rejette l'indépendance au seuil de 5 %",
+     "les variables sont indépendantes"
+    ],
+    "bonne": 2,
+    "explication": "p < 0,05 conduit à rejeter l'hypothèse d'indépendance, sans rien dire de l'intensité ni de la causalité."
+   }
+  ],
+  "eval_enseignant": {
+   "verifier": [
+    "Les étudiants conservent le fichier brut et tiennent un journal de nettoyage",
+    "Ils choisissent le test d'après le type des variables et lisent χ², ddl, p et V de Cramér",
+    "Ils codent un extrait d'entretien avec une grille et justifient leurs codes"
+   ],
+   "grille": [
+    {
+     "critere": "Préparation des données",
+     "attendu": "Anomalies repérées, corrections justifiées et tracées, N final exact"
+    },
+    {
+     "critere": "Analyse quantitative",
+     "attendu": "Indicateurs exacts, test adapté, conditions vérifiées, conclusion prudente"
+    },
+    {
+     "critere": "Analyse qualitative",
+     "attendu": "Codes pertinents, définitions claires, verbatims bien choisis"
+    },
+    {
+     "critere": "Articulation et éthique",
+     "attendu": "Chiffres et récits confrontés, limites signalées, données protégées"
+    }
+   ],
+   "activite_td": "Chaque étudiant reçoit une base fictive située à Korhogo ou dans le Poro (jeunes diplômés, tontines, anacarde ou Mobile Money), comportant trois anomalies. Il la nettoie dans un tableur, calcule des indicateurs, réalise un test du Chi² dans JASP ou jamovi, code trois extraits d'entretien avec une grille, puis rapproche le résultat chiffré d'un extrait. Un QCM de dix questions complète l'évaluation.",
+   "questions_reflexives": [
+    "Les étudiants ont-ils compris pourquoi une valeur impossible ne doit pas être devinée ?",
+    "Ai-je assez montré la différence entre significativité, intensité et causalité ?",
+    "Les postes étaient-ils équipés des logiciels avant la séance ?"
+   ]
+  },
+  "debat": {
+   "question": "Le logiciel d'analyse qualitative rend-il l'interprétation plus rigoureuse, ou seulement plus mécanique ?",
+   "pistes": [
+    "Pour : il rend le codage systématique, traçable et vérifiable par un autre chercheur",
+    "Contre : il pousse à compter les codes et à fragmenter le discours au détriment du sens",
+    "Position intermédiaire : l'outil aide si la grille, les mémos et la relecture restent au centre"
+   ]
+  },
+  "synthese": {
+   "points": [
+    "Une analyse ne vaut que ce que vaut la préparation des données",
+    "Le test se choisit d'après le type des variables",
+    "Le logiciel qualitatif organise ; le chercheur interprète",
+    "Mesurer, puis comprendre, en protégeant les enquêtés"
+   ],
+   "a_retenir": "Des données propres, des choix tracés et des enquêtés protégés : c'est la base de toute analyse sérieuse."
+  },
+  "references": [
+   {
+    "auteur": "Desrosières, A.",
+    "annee": 1993,
+    "titre": "La politique des grands nombres. Histoire de la raison statistique",
+    "editeur": "La Découverte"
+   },
+   {
+    "auteur": "Glaser, B. G. et Strauss, A. L.",
+    "annee": 1967,
+    "titre": "The Discovery of Grounded Theory",
+    "editeur": "Aldine"
+   },
+   {
+    "auteur": "Creswell, J. W. et Plano Clark, V. L.",
+    "annee": 2018,
+    "titre": "Designing and Conducting Mixed Methods Research (3e éd.)",
+    "editeur": "SAGE"
+   },
+   {
+    "auteur": "Field, A.",
+    "annee": 2018,
+    "titre": "Discovering Statistics Using IBM SPSS Statistics (5e éd.)",
+    "editeur": "SAGE"
+   },
+   {
+    "auteur": "Paillé, P. et Mucchielli, A.",
+    "annee": 2021,
+    "titre": "L'analyse qualitative en sciences humaines et sociales (5e éd.)",
+    "editeur": "Armand Colin"
+   },
+   {
+    "auteur": "Saldaña, J.",
+    "annee": 2021,
+    "titre": "The Coding Manual for Qualitative Researchers (4e éd.)",
+    "editeur": "SAGE"
+   }
+  ],
+  "video": {
+   "titre": "Des données propres d'abord",
+   "scenes": [
+    {
+     "type": "question",
+     "texte": "Vos chiffres sont-ils *vraiment* propres ?"
+    },
+    {
+     "type": "etapes",
+     "titre": "Nettoyer une base",
+     "items": [
+      "Doublons",
+      "Hors plage",
+      "Codes 999"
+     ]
+    },
+    {
+     "type": "motcle",
+     "tag": "Pearson, 1900",
+     "texte": "Le *Chi²*",
+     "sous": "Observé contre attendu"
+    },
+    {
+     "type": "compare",
+     "titre": "Coder un entretien",
+     "gauche": "Déductif",
+     "droite": "Inductif"
+    },
+    {
+     "type": "stat",
+     "valeur": "41,4 %",
+     "label": "d'internautes en Côte d'Ivoire (2024)",
+     "source": "Banque mondiale, WDI"
+    },
+    {
+     "type": "retenir",
+     "texte": "Mesurer, puis *comprendre*"
+    }
+   ]
+  },
+  "maj_densification": "2026-12-15",
+  "td_en_ligne": "td-logiciels"
  }
 ]

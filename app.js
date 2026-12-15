@@ -328,7 +328,7 @@ function renderCV(c) {
     reel($("#reelBox"), c.video || { scenes: [] }, true);
   } else if (CV.tab === "td" && c.td_en_ligne) {
     box.innerHTML = `<div class="tdx" id="tdBox"><p style="color:var(--muted)">Chargement du TD…</p></div>`;
-    loadTD(c.td_en_ligne).then(() => { const el = $("#tdBox"); if (el && window.TDEthique) window.TDEthique.mount(el, "groupe"); }).catch(() => { const el = $("#tdBox"); if (el) el.innerHTML = `<div class="notice i">Le TD en ligne est momentanément indisponible. Réessayez plus tard.</div>`; });
+    loadTD(c.td_en_ligne).then(eng => { const el = $("#tdBox"); if (el && eng) eng.mount(el, "groupe"); }).catch(() => { const el = $("#tdBox"); if (el) el.innerHTML = `<div class="notice i">Le TD en ligne est momentanément indisponible. Réessayez plus tard.</div>`; });
   } else if (CV.tab === "quiz") {
     box.innerHTML = `<div style="max-width:780px"><div class="notice i" style="margin-bottom:18px">Évaluation formative : répondez, lisez l'explication, puis comparez votre score aux objectifs du cours.</div><div id="cq"></div></div>`; quizPlayer($("#cq"), c.quiz_etudiant || []);
   } else if (CV.tab === "enseignant") {
@@ -344,12 +344,16 @@ function renderCV(c) {
     box.innerHTML = `<div class="card" style="max-width:900px"><div class="kicker">Références</div><ol>${(c.references || []).map(r => `<li style="margin-bottom:10px">${esc(r.auteur)} (${esc(r.annee)}). <i>${esc(r.titre)}</i>. ${esc(r.editeur || "")}<br>${oaLinks(r.titre + " " + String(r.auteur).split(/[ ,]/)[0])}</li>`).join("")}</ol><div class="notice i" style="margin-top:14px">Les liens lancent une recherche dans des moteurs académiques ouverts ; privilégiez les versions en libre accès (HAL, OpenEdition, Persée, CODESRIA, AJOL). Voir aussi la <a href="#bibliotheque">Bibliothèque ouverte</a>.</div></div>`;
   }
 }
+/* TD en ligne : chaque TD a sa banque (td/<id>-data.js) et son moteur ; td-ethique reste servi par td/td-ethique.js. */
+const TD_ENGINES = { "td-ethique": ["td/td-ethique.js", "TDEthique"], "td-logiciels": ["td/td-logiciels.js", "TDLogiciels"] };
 function loadTD(id) {
-  if (loadTD.p) return loadTD.p;
+  loadTD.p = loadTD.p || {};
+  const safe = String(id).replace(/[^a-z0-9-]/g, ""); const eng = TD_ENGINES[safe] || TD_ENGINES["td-ethique"];
+  if (loadTD.p[safe]) return loadTD.p[safe];
   const add = (tag, attrs) => new Promise((ok, ko) => { const e = document.createElement(tag); Object.assign(e, attrs); e.onload = ok; e.onerror = ko; document.head.appendChild(e); });
-  const safe = String(id).replace(/[^a-z0-9-]/g, "");
-  loadTD.p = Promise.all([add("link", { rel: "stylesheet", href: "td/td.css" }), add("script", { src: `td/${safe}-data.js` }).then(() => add("script", { src: "td/td-ethique.js" }))]).catch(e => { loadTD.p = null; throw e; });
-  return loadTD.p;
+  const css = document.querySelector('link[href="td/td.css"]') ? Promise.resolve() : add("link", { rel: "stylesheet", href: "td/td.css" });
+  loadTD.p[safe] = Promise.all([css, add("script", { src: `td/${safe}-data.js` }).then(() => add("script", { src: eng[0] }))]).then(() => window[eng[1]]).catch(e => { loadTD.p[safe] = null; throw e; });
+  return loadTD.p[safe];
 }
 async function downloadPpt(c) {
   if (!S.dl) return toast("Téléchargement indisponible dans cette vue : demandez le fichier à l'équipe pédagogique.");

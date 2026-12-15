@@ -1,14 +1,17 @@
 // Copies des TD en ligne : dépôt par les groupes, consultation et notation par l'enseignant.
 // À déployer en functions/api/td-copies.js (Cloudflare Pages). Utilise la base D1 (binding DB) et le secret ADMIN_TOKEN.
 // POST /api/td-copies {td, code, g, rapporteur, membres:[], copie, verif}      → {ok, id, recu}      (public, anti-abus)
-// GET  /api/td-copies?td=ethique[&code=ETH-0312]   (Authorization: Bearer <ADMIN_TOKEN>) → {items:[…]}
+// GET  /api/td-copies?td=ethique|logiciels[&code=ETH-0312]   (Authorization: Bearer <ADMIN_TOKEN>) → {items:[…]}
 // PUT  /api/td-copies {id, notes:{a,b,c,note,absents:[…]}}  (Authorization: Bearer <ADMIN_TOKEN>) → {ok}
 // DELETE /api/td-copies {id}                                   (Authorization: Bearer <ADMIN_TOKEN>) → {ok}  (copie et note supprimées)
 // Si l'envoi d'e-mails est configuré (secrets MAIL_*), une copie est aussi envoyée à l'enseignant.
 import { json, db, quota, clean, ipHash, isAdmin } from "../../lib/api.js";
 import { sendMany, mailConfigured, esc } from "../../lib/mail.js";
 
-const TDS = { ethique: { titre: "TD Éthique de la recherche", email: "fabio85tanoh@gmail.com", prefixe: "TDETH1" } };
+const TDS = {
+  ethique: { titre: "TD Éthique de la recherche", email: "fabio85tanoh@gmail.com", prefixe: "TDETH1" },
+  logiciels: { titre: "TD Logiciels de traitement des données", email: "fabio85tanoh@gmail.com", prefixe: "TDLOG1" }
+};
 
 let ready = false;
 async function table(env) {
