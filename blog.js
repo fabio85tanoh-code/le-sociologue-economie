@@ -1059,3 +1059,54 @@ AFTER.podcast = (arg) => {
       clearTimeout(t); t = setTimeout(() => el.classList.remove("pg-in"), 600); });
   });
 })();
+
+/* ===== Agent Interface 15/12/2026 — rendu HD et performance de la visionneuse de la galerie (#auteur) =====
+   Les 15 photos agrandies étaient chargées en JPEG d'origine (≈ 5,3 Mo au total, jusqu'à 563 Ko par photo).
+   Elles sont désormais servies en WebP haute définition (img/hd/<photo>-1280.webp et -2400.webp, ≈ 62 % plus légères
+   à définition égale) : le navigateur prend 1280 px sur téléphone et écran standard, 2400 px sur grand écran Retina.
+   La vignette floutée s'affiche d'abord, la HD la remplace dès qu'elle est décodée, et les photos voisines sont
+   préchargées pour une navigation sans attente. Repli automatique sur le JPEG si le WebP n'est pas pris en charge.
+   Toutes les fonctions de la visionneuse sont conservées (clavier, flèches, balayage, piège du focus, retour du focus). */
+(function () {
+  let WEBP = null;
+  const webpOK = () => { if (WEBP === null) { try { WEBP = document.createElement("canvas").toDataURL("image/webp").indexOf("data:image/webp") === 0; } catch (e) { WEBP = false; } } return WEBP; };
+  const hdSrc = f => { const n = (String(f).match(/^img\/([a-z0-9-]+)\.jpg$/) || [])[1]; if (!n || !webpOK()) return f;
+    const need = (window.innerWidth || 1280) * Math.min(window.devicePixelRatio || 1, 2) * 0.96; return `img/hd/${n}-${need > 1280 ? 2400 : 1280}.webp`; };
+  const old = AFTER.auteur;
+  AFTER.auteur = (a) => { old(a);
+    const lb0 = $("#lb"); if (!lb0 || typeof PHOTOS === "undefined" || !PHOTOS.length) return;
+    const lb = lb0.cloneNode(true); lb0.replaceWith(lb); /* retire les anciens gestionnaires (qui chargeaient les JPEG d'origine) */
+    const im = lb.querySelector("#lbImg"), cap = lb.querySelector("#lbCap"), x = lb.querySelector("#lbX"); if (!im) return;
+    lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "Visionneuse de photos");
+    let nav = lb.querySelector(".lb-nav");
+    if (!nav) { nav = document.createElement("div"); nav.className = "lb-nav"; lb.appendChild(nav); }
+    nav.innerHTML = `<button class="ib lb-p" type="button" aria-label="Photo précédente">‹</button><span class="lb-n" aria-live="polite"></span><button class="ib lb-s" type="button" aria-label="Photo suivante">›</button>`;
+    im.decoding = "async";
+    const N = PHOTOS.length, cache = {}; let cur = 0, back = null, pre = 0;
+    const load = p => { const s = hdSrc(p.f); if (cache[s]) return cache[s];
+      return (cache[s] = new Promise(res => { const i = new Image(); i.decoding = "async";
+        i.onload = () => (i.decode ? i.decode().catch(() => 0) : Promise.resolve()).then(() => res(s));
+        i.onerror = () => { if (s === p.f) return res(null); const j = new Image(); j.onload = () => res(p.f); j.onerror = () => res(null); j.src = p.f; };
+        i.src = s; })); };
+    const show = i => { cur = (i + N) % N; const p = PHOTOS[cur];
+      im.classList.add("lb-ld"); im.src = p.f.replace("img/", "img/thumbs/"); im.dataset.want = p.f; im.alt = p.c; if (cap) cap.textContent = p.c;
+      const nEl = nav.querySelector(".lb-n"); nEl.textContent = `${cur + 1} / ${N}`;
+      load(p).then(s => { if (im.dataset.want !== p.f) return; if (s) im.src = s; im.classList.remove("lb-ld");
+        if (s && /\.webp$/.test(s)) nEl.innerHTML = `${cur + 1} / ${N} <span class="lb-hd" title="Image haute définition (WebP ${s.indexOf("-2400") > 0 ? "2400" : "1280"} px)">HD</span>`; });
+      clearTimeout(pre); pre = setTimeout(() => { load(PHOTOS[(cur + 1) % N]); load(PHOTOS[(cur - 1 + N) % N]); }, 350); };
+    const close = () => { lb.hidden = true; document.body.classList.remove("lb-open"); if (back && back.focus) back.focus(); };
+    $$("[data-g]").forEach(b => b.onclick = () => { back = b; show(+b.dataset.g); lb.hidden = false; document.body.classList.add("lb-open"); setTimeout(() => x && x.focus(), 0); });
+    nav.querySelector(".lb-p").onclick = e => { e.stopPropagation(); show(cur - 1); };
+    nav.querySelector(".lb-s").onclick = e => { e.stopPropagation(); show(cur + 1); };
+    lb.onclick = e => { if (e.target === lb || e.target === x) close(); };
+    lb.addEventListener("keydown", e => {
+      if (e.key === "Escape") { e.preventDefault(); close(); }
+      else if (e.key === "ArrowLeft") show(cur - 1);
+      else if (e.key === "ArrowRight") show(cur + 1);
+      else if (e.key === "Tab") { const f = [x, ...nav.querySelectorAll("button")].filter(Boolean); const k = f.indexOf(document.activeElement);
+        if (e.shiftKey && k <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && k === f.length - 1) { e.preventDefault(); f[0].focus(); } }
+    });
+    let sx = null; lb.addEventListener("touchstart", e => { sx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
+  };
+})();

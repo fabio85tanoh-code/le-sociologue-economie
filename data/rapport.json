@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
- "titre": "Rapport du superviseur — 14 décembre 2026",
- "resume": "Passage à 08:00. Tous les agents ont réussi leur dernier passage, sans échec de quota : 13 nouveaux articles en libre accès (391 au catalogue), profil de Dr Tanoh vérifié (30 publications, Google Scholar non relu aujourd'hui), 4 actualités publiées à 06:25 et une transition animée entre les pages ; la veille, Savoirs (12 questions p04, leçon p02/m4, 2 concepts), Cours (2 cours densifiés, 60 graphiques) et Promotion (1 brouillon, 2 textes réseaux, 3 posts Facebook dont 2 programmés aujourd'hui) ont aussi produit. Tous les contrôles techniques sont au vert (JSON, JavaScript, 18 cours et 18 PowerPoint, affichage 1280/390 px sans erreur ni débordement). Trois chiffres de cours vérifiés et conformes à la Banque mondiale ; les chiffres d'actualité n'ont toujours pas pu être relus (lecture web non autorisée à temps, 2e jour consécutif). Aucune contribution aux débats (1 débat publié).",
+ "date": "2026-12-15",
+ "titre": "Rapport du superviseur — 15 décembre 2026",
+ "resume": "Le site reste en bonne santé technique : JSON valides, JavaScript sans erreur, 18 cours et 62 graphiques conformes, affichage correct en 1280 et 390 px sur les 9 pages testées. Cette nuit, le catalogue Recherche est passé à 405 articles (+14), l'Agent Interface a publié 7 actualités à 06:26 UTC et des images HD (WebP 1280/2400 px) pour la galerie du chercheur, et l'épisode 9 du podcast (femmes et foncier rural) de la veille arrive sur le site public avec cette synchronisation. Point éditorial à trancher : l'article IJAFAME 2026 sur le transfert monétaire, attribué à Fabrice Tanoh et que l'Agent Profil exclut comme rétracté, figure toujours dans le catalogue Recherche (ajouté le 14/12). La vérification des chiffres d'actualité est impossible pour le 3e jour : la lecture des pages web n'est pas autorisée à temps dans la session du superviseur, et l'API Banque mondiale n'est pas joignable depuis le terminal. Aucun débat nouveau : 1 débat publié, aucun envoi en attente.",
  "controles": [
   {
    "nom": "JSON valides",
    "ok": true,
-   "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
+   "detail": "Tous les data/*.json, data/ppt/*.json, site.webmanifest et outils/manifest.json se chargent ; podcast.xml est un XML valide (9 épisodes)."
   },
   {
    "nom": "JavaScript (node --check)",
@@ -16,110 +16,116 @@
   {
    "nom": "Cours et graphiques",
    "ok": true,
-   "detail": "18 cours (la consigne en annonce 16), 60 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 data/ppt/<id>.json présents."
+   "detail": "18 cours (la consigne en annonce 16), 62 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 data/ppt/<id>.json présents."
   },
   {
    "nom": "Mentions interdites dans les cours",
    "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université dans data/courses.json."
   },
   {
    "nom": "Actualités du jour",
    "ok": true,
-   "detail": "maj 2026-12-14T06:25:14Z ; 25 items du 8 au 11 déc. 2026 (tous de moins de 90 jours) ; 10 indicateurs. Aucun item daté du 12 ou 13 déc. (week-end)."
+   "detail": "maj 2026-12-15T06:26:01Z ; 25 items du 7 au 14 déc. 2026 (tous de moins de 90 jours) ; 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "10/10 en 200 (5 articles ajoutés le 14/12 et 5 tirés au hasard)."
+   "detail": "8 en 200 ; 2 en 403 = blocage des éditeurs aux robots (Cairn, Sage), pas des liens morts."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "3 en 200 (OSF ×2, site BOLD Lab) ; 2 en 403 = blocage éditeur aux robots (APA, ACM), pas des liens morts."
+   "detail": "2 en 200 (thèse HAL, site BOLD Lab) ; 3 en 403 = blocage aux robots (ACM ×2, Zenodo via doi.org)."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations et #actualites en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire et #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
-   "ok": true,
-   "detail": "Conformes à l'API Banque mondiale (mise à jour du 11/11/2026) : employeurs 1,5 % de l'emploi en CI en 2025 (3,0 % en 2019 ; Ghana 7,5 %) ; population rurale 46,0 % (2024) et 45,5 % (2025) ; internautes 38,41 / 40,65 / 41,43 % (2022-2024). Chiffres d'actualité (FMI Sénégal, COCOBOD, cajou 57 %) non relus : lecture web non autorisée à temps."
+   "ok": false,
+   "detail": "Non vérifiable pour le 3e jour : lecture refusée (autorisation non accordée à temps) pour AIP (cajou 57 %), Flux Bourse (BRVM 486,28 pts) et KOACI (Orange Corners, 280 M FCFA) ; API Banque mondiale injoignable depuis le terminal. Chiffres non contredits, mais non contrôlés."
+  },
+  {
+   "nom": "Cohérence Profil / Recherche",
+   "ok": false,
+   "detail": "data/recherche.json contient l'article IJAFAME 2026 « Programme de transfert monétaire… » (DOI 10.5281/zenodo.21895366) attribué à Fabrice Tanoh, que l'Agent Profil exclut comme rétracté à la demande de l'auteur."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Document intérieur de l'artifact identique à celui du dépôt, hors ajouts propres au site public (SEO, seo-static, cloud.js) : non modifié."
+   "detail": "Document intérieur de l'artifact identique au index.html du site public une fois retirés ses trois ajouts (SEO, seo-static, cloud.js) : aucun report nécessaire."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "14/12 03:17-03:21 : 13 articles réels ajoutés (391 au total) ; 99 PDF recontrôlés, aucun lien mort ; 38 PDF non recontrôlés (anti-robots)."
+   "resume": "15/12 03:17-07:12 (près de 4 h) : 14 articles réels ajoutés (405 au total, 27 par thème) ; 103 PDF recontrôlés, aucun lien mort ; 2 articles NTELA écartés (404)."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "14/12 04:21 : 0 envoi à examiner ; contrôle hebdomadaire du lundi : 1 débat publié, 0 réplique, aucune violation."
+   "resume": "15/12 04:21 : 0 envoi à examiner (collection submissions vide)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "14/12 05:09 : aucune nouvelle publication (30) ; Google Scholar non relu (accès refusé), métriques du 13/12 conservées (494 citations, h = 12)."
+   "resume": "15/12 05:09 : aucune nouvelle publication (30) ; Google Scholar toujours non lu, métriques du 13/12 conservées (494 citations, h = 12)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "14/12 06:23 : 4 actualités publiées à 06:25 ; transition en fondu entre les pages (blog.js, styles.css), testée sans erreur."
+   "resume": "15/12 06:23-06:31 : 7 actualités publiées à 06:26 UTC ; visionneuse de la galerie du chercheur en HD (30 images WebP dans img/hd/), testée sans erreur."
   },
   {
    "agent": "savoirs",
-   "statut": "ok",
-   "resume": "13/12 08:08-08:14 : 12 questions (p04), leçon p02/m4, 2 concepts (Asymétrie d'information, Rationalité limitée) ; 5 parcours ouverts, 292 questions. Passage du 14/12 en cours."
+   "statut": "alerte",
+   "resume": "14/12 : passage réussi mais anormalement long (08:08-23:21) ; 12 questions, leçon p03/m1, 2 concepts (Trou structural, Isomorphisme institutionnel) ; 5 parcours ouverts, 304 questions. Passage du 15/12 en cours."
   },
   {
    "agent": "cours",
    "statut": "ok",
-   "resume": "13/12 10:37 : 2 cours densifiés (entrepreneuriat et PME, socio-anthropologie du développement), nouveaux graphiques employeurs et IDH, PowerPoint régénérés."
+   "resume": "14/12 10:37-10:40 : 2 cours densifiés (organisations, pauvreté et conflits ; économie de l'environnement), nouveau graphique énergies renouvelables, PowerPoint régénérés."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit b09e3db poussé sur main à 08:10 UTC (blog.js, styles.css, actualites, auteur, content, courses, formations, 2 PowerPoint, promotion, recherche, journal, rapport) ; index.html inchangé. Contrôle à +2 min : site public 200, actualités du 14/12 en ligne, /api/debats = 1 débat (1 dans l'artifact), /api/chat répond (définition de l'encastrement non vide)."
+   "resume": "En cours au moment de la rédaction (voir le journal)."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Vérification éditoriale : la lecture des pages d'actualité est refusée depuis 2 jours dans la session du superviseur ; autoriser la lecture web (ou les domaines aip.ci, koaci.com, senego.com, newsghana.com.gh) pour pouvoir contrôler les chiffres du bandeau.",
-  "Priorité 2 — Consigne du superviseur : le site compte 18 cours et non 16 ; mettre la consigne à jour.",
-  "Priorité 3 — Débats : aucun envoi depuis le 21/11 ; lancer un appel à contributions ciblé (étudiants de master, page Facebook, institutions contactées).",
-  "Priorité 4 — Savoirs : leçons manquantes pour p03 et p04 (0/4 chacun) ; les rédiger en priorité pour des parcours déjà ouverts à la certification.",
-  "Priorité 5 — Profil : Google Scholar inaccessible à l'agent le 14/12 ; prévoir OpenAlex comme source de secours pour les citations, en l'indiquant clairement."
+  "Priorité 1 — Catalogue Recherche : retirer l'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) et ajouter une liste d'exclusion commune aux agents Recherche, Profil et Promotion (décision de Fabrice attendue).",
+  "Priorité 2 — Vérification éditoriale : autoriser la lecture web (ou les domaines aip.ci, koaci.com, fluxbourse.com) et l'accès à api.worldbank.org pour la session du superviseur ; sans cela, les chiffres du bandeau ne sont plus contrôlés depuis 3 jours.",
+  "Priorité 3 — Agent Savoirs : son passage du 14/12 a duré plus de 15 h ; limiter sa durée (par ex. une seule leçon et 10 questions par nuit) pour éviter les conflits de publication et l'usure du quota.",
+  "Priorité 4 — Débats : aucun envoi depuis le 21/11 ; lancer un appel à contributions ciblé (page Facebook, institutions contactées par l'Agent Promotion).",
+  "Priorité 5 — Consigne du superviseur : mettre à jour le nombre de cours (18 et non 16)."
  ],
  "indicateurs": {
   "cours": 18,
-  "articles_recherche": 391,
+  "articles_recherche": 405,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
   "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
-  "blog.js": "bf99c420c0a68083f8c37adb3257183cdd3f329d97a72e9015378b1c9e039e04",
+  "blog.js": "de9125eddb1e523e5083b755e36e186ff796e854d7d20c67beeab1d6de32403f",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "e04d0e9651777656d9342fef6bd0feb86007c1f33c730434e0b6e1df51e4c9f1",
-  "data/actualites.json": "14aa6ba132c6c483a4e1cd3967d506334012b65cec70353072a3ced62a28ac3c",
-  "data/auteur.json": "8e2558c5d836ae2f8fea17d61d49bf4a6751cc39f53a9d14675558609fb1c47a",
-  "data/content.json": "5fa6915add7d4c93bbd6fb061fb85b1a1be8dc8f1084963789adcc09b89d012e",
-  "data/courses.json": "905a8b4eadb0860826976814e6d72cc989cc75668267f178aca447feaf085547",
-  "data/formations.json": "f4728a4ac0b0ca7b33a3f5ceb29ecb6459de7159c1b170bb97ba04a92a6204da",
-  "data/recherche.json": "68cdc3eedb670bcf2ecf3a201f1401e9a078d0ffac16ce46919d650e7f3a2114",
-  "data/promotion.json": "88c755c952943b0d6e203ff0988708b6f65d7df2324012d8beaeabdeadc443e8",
-  "data/podcast.json": "e1a902c94537445577320705dd858220b8aedeb5cefe7e52afcdc3ff04bb81cd",
+  "styles.css": "7007d266e07a0f75dcb77b6bc8e0354097f3b471d767a5c427ecf303b908bb4e",
+  "data/actualites.json": "dcff1f419f6636d2b1ca3724e3fad955be774b5a8811e7655c3a2e01c7f9598e",
+  "data/auteur.json": "6312c06abd4f675e973d188b8df2b8abc4656bc274d17066d0d6d5f78bb22573",
+  "data/content.json": "ca35e7e05861fe14cd0d8f46e0b9066a5fd0add9d42a335c0ee2561268c1174c",
+  "data/courses.json": "25ecf20e158f51c61573bae873e146bd5d03e3ab657394a8f9c1cab912a14020",
+  "data/formations.json": "5dcc2f0034f4cad023646f6874640162e1bae0386922cf0bc8718ed342eacd40",
+  "data/recherche.json": "49735ae35c4cbf18fefd65a34d5b1d8c9293f7b688542f0699d77a49449b52e2",
+  "data/promotion.json": "5a9ee8c407ab42f8c1f2a9002fce78341c75b5da6be98fd42f79a0de691f1f4d",
+  "data/podcast.json": "41af98ca97ad094d7322c95442c3fbef996c25ea39f2cce0053120590eb2b885",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
   "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
-  "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946"
+  "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946",
+  "podcast.xml": "2df4387dec06d2aba4176ea89c1869ec0b7f515183e2ead93ede6839f4c4fae8"
  }
 }

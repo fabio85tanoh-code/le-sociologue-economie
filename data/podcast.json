@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "titre": "Socio-Éco, le podcast",
  "sous_titre": "La sociologie économique de la Côte d'Ivoire, racontée en quelques minutes",
  "presentation": "Chaque épisode part d'une question simple de la vie économique ivoirienne et la relit avec les outils de la sociologie : données publiques, enquêtes de terrain et travaux de recherche. Les épisodes s'appuient sur les cours, les études de cas et les publications présentés sur le blog, cités à la fin de chaque transcription.",
@@ -824,6 +824,127 @@
    "duree_s": 246,
    "audio": "media/podcast/ep08-orpaillage.mp3",
    "taille": 1971975
+  },
+  {
+   "id": "ep09-foncier-femmes",
+   "numero": 9,
+   "titre": "Femmes et foncier rural : cultiver la terre sans la posséder ?",
+   "theme": "genre",
+   "date": "2026-12-14",
+   "resume": "Les femmes sont partout dans les champs ivoiriens, mais rarement propriétaires de la terre. À partir de quatre articles en libre accès de la rubrique Genre du catalogue Recherche (Pete 2024 ; Diarrassouba, Adombi et Adon 2024 ; Ourega 2024 ; Adiko 2025) et de l'étude de cas sur la loi foncière de 1998 du cours « Approche socioéconomique du monde rural », cet épisode distingue droit d'usage et droit de propriété, et montre comment les arrangements locaux et le capital social pèsent autant que la loi.",
+   "liens": [
+    {
+     "titre": "Cours : Approche socioéconomique du monde rural (niveau avancé)",
+     "url": "#cours-approche-socioeconomique-du-monde-rural"
+    },
+    {
+     "titre": "Catalogue Recherche : rubrique Genre",
+     "url": "#recherche"
+    },
+    {
+     "titre": "Épisode 4 : Cacao, la forêt, la rente et les planteurs",
+     "url": "#podcast-ep04-cacao"
+    }
+   ],
+   "sources": [
+    "Pete E. (2024), La loi foncière de 1998 : une aubaine pour les femmes rurales ivoiriennes ?, Pensées Genre, Penser Autrement, 4(1), 95-112, DOI 10.60842/RASS-PGPA.06.VOL.4.N1.2024",
+    "Diarrassouba D., Adombi E. M. C. et Adon K. P. (2024), Le genre dans les arrangements agro-fonciers chez les Malinkés de Diandéguéla (Côte d'Ivoire), Ziglôbitha, 4(11), 363-376, DOI 10.60632/ziglobitha.n011.22.vol.4.2024",
+    "Ourega D. L. (2024), Gouvernance locale et accès des femmes à la propriété foncière à Zépréghué et Zadjiguia à Daloa (Côte d'Ivoire), Pensées Genre, Penser Autrement, 4(4), 137-153, DOI 10.60842/RASS-PGPA.10.VOL.4.N4.2024",
+    "Adiko A. F. (2025), Micro-Parcellization and Intensification Practices in Women's Market Gardening in Korhogo (Côte d'Ivoire), Social Science and Humanities Journal, 9(9), 9049-9059, DOI 10.18535/sshj.v9i09.2026",
+    "Loi n° 98-750 du 23 décembre 1998 relative au domaine foncier rural (Côte d'Ivoire)",
+    "Banque mondiale (2024), données sur l'enregistrement foncier rural et le projet PAMOFOR, citées dans le cours du blog « Approche socioéconomique du monde rural » (niveau avancé), étude de cas « Le foncier rural après la loi de 1998 »",
+    "Polanyi K. (1944), The Great Transformation, Farrar & Rinehart",
+    "Granovetter M. (1985), Economic Action and Social Structure: The Problem of Embeddedness, American Journal of Sociology, 91(3), 481-510"
+   ],
+   "dialogue": [
+    [
+     "Aïcha",
+     "Bonjour et bienvenue dans Socio-Éco, le podcast du blog Sociologie de l'Économie. Marc, aujourd'hui, on parle de la terre, et de celles qui la travaillent sans toujours la posséder : les femmes rurales."
+    ],
+    [
+     "Marc",
+     "Un sujet central en Côte d'Ivoire. Dans les champs, les femmes sont partout. Mais quand on demande à qui appartient la parcelle, la réponse change souvent."
+    ],
+    [
+     "Aïcha",
+     "Commençons par le droit. La loi du 23 décembre 1998 relative au domaine foncier rural ne fixe aucune condition d'âge ni de sexe pour accéder à la propriété. Sur le papier, la porte est ouverte."
+    ],
+    [
+     "Marc",
+     "C'est justement la question que pose Eric Pete, dans un article paru en 2024 dans la revue Pensées Genre, Penser Autrement : cette loi a-t-elle été une aubaine pour les femmes rurales ? Son constat : malgré l'espoir qu'elle a suscité, leur accès à la propriété foncière reste faible."
+    ],
+    [
+     "Aïcha",
+     "Parce qu'une loi ne s'applique pas dans le vide. Le cours « Approche socioéconomique du monde rural » du blog rappelle que, selon des chiffres de la Banque mondiale publiés en 2024, l'enregistrement restait absent pour 99 pour cent des terres rurales. Au quotidien, les droits coutumiers organisent l'accès à la terre."
+    ],
+    [
+     "Marc",
+     "Et quand des certificats fonciers sont délivrés, les femmes n'en reçoivent qu'une petite part. Le même cours cite le projet PAMOFOR : plus de 33 000 certificats, dont 22 pour cent délivrés à des femmes."
+    ],
+    [
+     "Aïcha",
+     "La sociologie nous invite donc à regarder les arrangements locaux. Chez les Malinké de Diandéguéla, Drissa Diarrassouba, Elodie Adombi et Kouadio Patrick Adon montrent que les normes coutumières permettent aux femmes d'accéder à la terre pour les cultures vivrières."
+    ],
+    [
+     "Marc",
+     "Accéder, oui. Posséder, beaucoup moins. Les auteurs soulignent que la propriété foncière féminine peine encore à s'affirmer. Toute la différence est là : entre un droit d'usage et un droit de propriété."
+    ],
+    [
+     "Aïcha",
+     "Autrement dit, une femme peut cultiver une parcelle pendant des années sans être sûre de la garder."
+    ],
+    [
+     "Marc",
+     "Exactement. Et sans titre, il est difficile d'investir, d'emprunter ou de transmettre. Mais rien n'est figé. À Daloa, chez les Bété de Zépréghué et de Zadjiguia, Dabé Laurent Ourega observe un accès croissant des femmes à la propriété de la terre, malgré les restrictions coutumières."
+    ],
+    [
+     "Aïcha",
+     "Comment l'explique-t-il ?"
+    ],
+    [
+     "Marc",
+     "Par les systèmes de gouvernance locale et par les relations sociales qui rendent cet accès possible. La terre se négocie : avec la famille, le lignage, les autorités villageoises."
+    ],
+    [
+     "Aïcha",
+     "On retrouve une idée fondatrice de la sociologie économique, développée par Karl Polanyi puis par Mark Granovetter : l'économie est encastrée dans les relations sociales. La terre n'est pas seulement un bien ; c'est aussi un lien qu'on entretient."
+    ],
+    [
+     "Marc",
+     "Allons maintenant dans le nord. Dans le département de Korhogo, Adiko F. Adiko a enquêté auprès de 150 maraîchères de trois sous-préfectures."
+    ],
+    [
+     "Aïcha",
+     "Et les chiffres sont frappants : 84,6 pour cent des parcelles ne dépassent pas un quart d'hectare, et seules 5 pour cent des productrices détiennent un titre de propriété."
+    ],
+    [
+     "Marc",
+     "Des parcelles minuscules, rarement sécurisées. Pourtant, l'enquête décrit des stratégies d'intensification, fertilisation chimique et organique, traitements phytosanitaires, qui varient d'un village à l'autre. L'auteur y voit le signe de leur capacité d'innovation."
+    ],
+    [
+     "Aïcha",
+     "C'est important : parler d'inégalités ne veut pas dire parler seulement de victimes. Ces productrices innovent dans les marges que leur laissent les règles foncières."
+    ],
+    [
+     "Marc",
+     "Alors, Aïcha, faut-il d'abord changer la loi, ou les arrangements locaux ?"
+    ],
+    [
+     "Aïcha",
+     "Une lecture possible de ces travaux : la loi est nécessaire, mais ne suffit pas. C'est dans les familles, les lignages et les villages que se décide, concrètement, qui cultive et qui possède."
+    ],
+    [
+     "Marc",
+     "Pour aller plus loin, ces quatre articles sont en libre accès dans la rubrique Genre du catalogue Recherche du blog, et le cours « Approche socioéconomique du monde rural » consacre une étude de cas au foncier après la loi de 1998."
+    ],
+    [
+     "Aïcha",
+     "Les références complètes figurent dans la transcription. Merci de nous avoir écoutés, et à lundi prochain dans Socio-Éco !"
+    ]
+   ],
+   "duree_s": 245,
+   "audio": "media/podcast/ep09-foncier-femmes.mp3",
+   "taille": 1963198
   }
  ],
  "invitations": [

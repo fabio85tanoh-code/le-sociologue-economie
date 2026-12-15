@@ -1,6 +1,46 @@
 {
- "maj": "2026-12-14T06:25:14Z",
+ "maj": "2026-12-15T06:26:01Z",
  "items": [
+  {
+   "date": "2026-12-14",
+   "theme": "regional",
+   "titre": "Commerce intra-africain : Patrick Achi propose un « pacte législatif de Monrovia »",
+   "texte": "Le commerce intra-africain a atteint près de 214 Md USD en 2025 (+5,5 %), mais reste sous 15 % des échanges de biens africains (4e AG de la CoSPAL, 9-11 déc.).",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-integration-africaine-patrick-achi-propose-un-pacte-legislatif-pour-dynamiser-le-commerce-intra-africain/"
+  },
+  {
+   "date": "2026-12-14",
+   "theme": "emploi",
+   "titre": "Anacarde : l'OIA achève la formation de 1 000 jeunes applicateurs phytosanitaires",
+   "texte": "Lancé en août 2026, le programme de formation et d'insertion de 1 000 jeunes a formé sa dernière cohorte du 27 au 29 nov. 2026 à Yamoussoukro (jeunes orientés par l'AEJ).",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-loia-anacarde-releve-le-defi-de-la-formation-de-1-000-jeunes-applicateurs-de-produits-phytosanitaires/"
+  },
+  {
+   "date": "2026-12-14",
+   "theme": "finance",
+   "titre": "Finance populaire : une AVEC d'artisans d'Agboville partage près de 3,8 M FCFA",
+   "texte": "Fin de cycle le 13 déc. 2026 : 3,445 M FCFA d'épargne, 1 M FCFA de prêts accordés et 300 000 FCFA d'intérêts redistribués aux membres de l'AVEC « Espoir d'un artisan ».",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-pres-de-4-millions-fcfa-partages-entre-les-membres-de-lavec-espoir-dun-artisan-dagboville/"
+  },
+  {
+   "date": "2026-12-14",
+   "theme": "politiques",
+   "titre": "Commerce : validation de l'annuaire statistique 2020-2025 du ministère",
+   "texte": "Atelier des 14 et 15 déc. 2026 à Abidjan pour valider six années de statistiques (2020-2025) du ministère du Commerce, de l'Industrie et de l'Artisanat, avec l'ANStat.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-annuaire-statistique-le-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/"
+  },
+  {
+   "date": "2026-12-12",
+   "theme": "regional",
+   "titre": "UMOA-Titres : le Sénégal lève 75,4 milliards FCFA le 11 décembre",
+   "texte": "Dakar a mobilisé 75,422 Md FCFA le 11 déc. 2026 pour 75 Md recherchés ; ses émissions cumulées depuis janvier 2026 dépassent 2 800 Md FCFA.",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/12/umoa-titres-le-papier-senegalais-toujours-couru/"
+  },
   {
    "date": "2026-12-11",
    "theme": "regional",
@@ -123,19 +163,19 @@
   },
   {
    "date": "2026-12-09",
+   "theme": "agriculture",
+   "titre": "Cacao : le cours mondial vers 5 380 $/t, stocks ICE au plus haut depuis 2,5 ans",
+   "texte": "Le 9 déc. 2026, le contrat à terme reculait vers 5 380 $/t ; les stocks certifiés ICE atteignaient 3 986 676 sacs au 8 déc., malgré des expéditions ivoiriennes faibles.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/cocoa/news/608279"
+  },
+  {
+   "date": "2026-12-09",
    "theme": "finance",
    "titre": "BRVM : l'indice Composite gagne 40,6 % depuis le début de l'année",
    "texte": "Le 9 déc. 2026, le BRVM Composite clôture à 486,28 points (+40,64 % sur l'année) et le BRVM 30 à 236,26 points (+42,12 %), pour 3,78 Md FCFA échangés.",
    "source": "Flux Bourse (Bulletin officiel de la cote BRVM)",
    "url": "https://fluxbourse.com/boc/2026-12-09.html"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "agriculture",
-   "titre": "Cacao : les arrivages de la grande campagne ne dépasseraient pas 1 million de tonnes",
-   "texte": "Selon producteurs et exportateurs, les arrivages aux ports n'excéderont pas 1 million de t d'ici fin février 2027, la sécheresse liée à El Niño ayant réduit la récolte.",
-   "source": "BusinessDay (Reuters)",
-   "url": "https://businessday.co.za/world/africa/2026-12-09-ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults"
   },
   {
    "date": "2026-12-09",
@@ -147,38 +187,6 @@
   },
   {
    "date": "2026-12-09",
-   "theme": "regional",
-   "titre": "Ghana : 500 millions USD pour moderniser le réseau électrique d'ici 2030",
-   "texte": "Annoncée le 8 déc. 2026 avec le budget 2027 du Ghana, l'enveloppe couvre 2027-2030 et doit réduire le recours aux centrales d'urgence.",
-   "source": "Capmad",
-   "url": "https://www.capmad.com/article/ghana-500-millions-usd-pour-moderniser-le-reseau-electrique-entre-2027-et-2030"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "finance",
-   "titre": "Blanchiment : l'UE retire la Côte d'Ivoire de sa liste des pays tiers à haut risque",
-   "texte": "Décision signée le 7 déc. 2026 par la Commission européenne, après la sortie du pays de la « liste grise » du GAFI le 30 oct. 2026 à Paris.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/09/cote-divoire/economie/cote-divoire-la-commission-de-lue-prend-acte-de-la-decision-du-gafi-et-retire-la-cote-divoire-de-la-liste-des-pays-tiers-a-haut-risque_203503.html"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "politiques",
-   "titre": "Sommet économique États-Unis-Afrique : Abidjan accueillera l'édition 2027",
-   "texte": "La 18e édition (Maurice, 6-9 déc. 2026) s'achève sur 5,9 Mds $ d'accords annoncés ; un comité national prépare la 19e édition à Abidjan.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-le-pm-beugre-mambe-promet-une-organisation-de-premier-rang-du-sommet-economique-etats-unis-afrique-2027-a-abidjan/"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "emploi",
-   "titre": "Budget 2027 : 82,7 milliards FCFA pour la jeunesse et l'insertion validés au Sénat",
-   "texte": "Crédits de 82,69 Mds FCFA adoptés à l'unanimité en commission le 9 déc. 2026 ; le ministère annonce 97,9 % de ses indicateurs 2026 réalisés.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/09/cote-divoire/politique/cote-divoire-budget-2027-le-senat-donne-son-feu-vert-a-une-enveloppe-de-plus-de-826-milliards-fcfa-pour-la-jeunesse_203510.html"
-  },
-  {
-   "date": "2026-12-09",
    "theme": "emploi",
    "titre": "Handicap et emploi : seulement 0,7 % des effectifs du privé formel",
    "texte": "Job dating inclusif (Invest for Jobs, Orange CI) : 250 candidatures reçues, 123 jeunes diplômés présélectionnés pour rencontrer dix entreprises.",
@@ -186,20 +194,12 @@
    "url": "https://www.aip.ci/cote-divoire-aip-dix-entreprises-mobilisees-pour-favoriser-le-recrutement-des-jeunes-diplomes-en-situation-de-handicap/"
   },
   {
-   "date": "2026-12-09",
-   "theme": "numerique",
-   "titre": "Commerce en ligne : des achats sur Amazon payables en francs CFA",
-   "texte": "Annonce du 9 déc. 2026 : la solution Cart'In inclut transport, douane, TVA et livraison dans un prix unique ; délai annoncé d'environ 15 jours.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/"
-  },
-  {
-   "date": "2026-12-08",
-   "theme": "regional",
-   "titre": "UMOA-Titres : 11 400 milliards FCFA levés par les États de l'UMOA à fin novembre 2026",
-   "texte": "Au 30 nov. 2026, 11 400,62 Mds FCFA mobilisés sur le marché régional des titres publics (+1,59 % sur un an) ; Côte d'Ivoire et Sénégal en concentrent 62 %.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/08/umoa-titres-11-400-milliards-de-fcfa-leves-depuis-janvier-la-cote-divoire-et-le-senegal-en-concentrent-62/"
+   "date": "2026-12-07",
+   "theme": "agriculture",
+   "titre": "Cacao : 454 466 t arrivées aux ports du 1er octobre au 6 décembre, -43 % sur un an",
+   "texte": "Arrivages cumulés de 454 466 t du 1er oct. au 6 déc. 2026, contre 804 288 t un an plus tôt ; 67 063 t sur la seule semaine au 6 déc. (données publiques ivoiriennes).",
+   "source": "Barchart (données Bloomberg)",
+   "url": "https://www.webull.com/news/16053494569468928"
   }
  ],
  "indicateurs": [

@@ -7543,15 +7543,6 @@
     "notes": "Le foncier rural est le terrain idéal pour articuler pauvreté et conflit. Jean-Pierre Chauveau a montré que le tutorat liait l'accès à la terre à un devoir de reconnaissance envers le tuteur. Quand la forêt disponible disparaît et que les jeunes autochtones reviennent de la ville sans emploi, ces arrangements sont contestés. Selon la Banque mondiale, environ 99 % des terres rurales ne sont pas enregistrées. La certification progresse lentement : un peu plus de 33 000 certificats en 2023, dont 22 % au bénéfice de femmes. Les comités villageois de gestion foncière sont des organisations : demandez qui y siège, qui en est exclu et qui contrôle l'information."
    },
    {
-    "type": "stat",
-    "titre": "La pauvreté, toile de fond",
-    "valeur": "37,5 %",
-    "label": "de la population ivoirienne sous le seuil de pauvreté en 2021",
-    "source": "ANSTAT, EHCVM 2021 (présentation officielle, 2025)",
-    "commentaire": "54,4 % en milieu rural contre 22,2 % en ville : les organisations rurales (coopératives, comités, groupements) opèrent dans un contexte de rareté aiguë.",
-    "notes": "Ce chiffre de l'Enquête harmonisée sur les conditions de vie des ménages rappelle le contexte. En 2021, 37,5 % de la population vit sous le seuil national, contre 39,4 % en 2018. L'écart entre rural, 54,4 %, et urbain, 22,2 %, est décisif pour notre cours : les coopératives agricoles, les groupements de femmes et les comités de gestion fonctionnent dans les zones où la pauvreté est la plus forte. Le seuil retenu en 2021 était d'environ 1 012 francs CFA par jour et par personne. Interrogez les étudiants : que signifie gérer une caisse commune quand plus de la moitié des membres vivent sous ce seuil ?"
-   },
-   {
     "type": "cas_ci",
     "titre": "L'orpaillage clandestin, organisation et conflits",
     "contexte": "L'orpaillage illégal mobilise des chaînes organisées : financeurs, chefs de puits, manœuvres, acheteurs d'or. Il entre en conflit avec les planteurs, les autorités coutumières et l'État.",
@@ -7577,11 +7568,11 @@
    {
     "type": "stat",
     "titre": "Un travail massivement informel",
-    "valeur": "89,2 %",
-    "label": "des emplois relèvent de l'informel en Côte d'Ivoire",
-    "source": "ANSTAT, ENE 2019 (DGE)",
-    "commentaire": "Sans contrat ni syndicat, les conflits de travail échappent aux procédures légales et se règlent par la parenté, la défection ou la rupture.",
-    "notes": "Près de neuf emplois sur dix sont informels selon l'Enquête nationale sur l'emploi de 2019. Cela change la nature des conflits de travail. Dans un atelier de couture ou une gare de gbaka, il n'y a ni délégué du personnel ni inspection du travail effective. Le conflit prend alors d'autres formes : départ de l'apprenti, recours au chef de communauté, conflit autour du « versement » quotidien du chauffeur au propriétaire du véhicule. Faites le lien avec Hirschman : là où la prise de parole n'est pas institutionnalisée, la défection devient la réponse dominante, ce qui fragilise les petites organisations."
+    "valeur": "≈ 82 %",
+    "label": "des emplois relèvent de l'informel en Côte d'Ivoire (2025)",
+    "source": "ANStat, données 2025 relayées par KOACI (11/11/2026) et Africa24 (nov. 2026)",
+    "commentaire": "Contre 91,9 % en 2018 : sans contrat ni syndicat, les conflits de travail se règlent surtout par la parenté, la défection ou la rupture.",
+    "notes": "L'ANStat estime le taux d'informalité de l'emploi à 82,4 % en 2025, contre 91,9 % en 2018, selon les chiffres repris par la presse lors du lancement du Programme national de réduction de l'informalité, qui vise 73,5 % en 2030. Le chiffre de l'ENE 2019 (89,2 %) relevait d'une autre enquête : comparez avec prudence. L'essentiel est sociologique : plus de huit travailleurs sur dix n'ont ni contrat écrit ni accès aux procédures légales de règlement des différends. Les conflits de travail passent alors par la négociation interpersonnelle, l'intervention d'un aîné ou d'un leader communautaire, ou par le départ pur et simple. Demandez aux étudiants qui arbitre un conflit entre un patron de garage et son apprenti à Adjamé."
    },
    {
     "type": "monde",
@@ -7634,7 +7625,7 @@
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;SSF/indicator/SI.POV.DDAY?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Au seuil international de 3 $ par jour, 20,8 % des Ivoiriens vivent dans la pauvreté en 2021, contre 46,2 % en moyenne subsaharienne. La pauvreté reste massive et inégalement répartie.",
-    "notes": "Ce graphique utilise le seuil international de pauvreté de 3 dollars par jour, en parité de pouvoir d'achat 2021, qui permet de comparer les pays. En 2021, 20,8 % des Ivoiriens vivent sous ce seuil, un niveau proche du Sénégal et nettement inférieur à la moyenne subsaharienne de 46,2 %. Rappelez la différence avec le taux national de 37,5 %, calculé avec un seuil national plus élevé : les deux chiffres sont justes, mais ne mesurent pas la même chose. Pour notre cours, l'essentiel est la répartition : la pauvreté se concentre dans les zones rurales, là où coopératives et associations gèrent des ressources rares et donc conflictuelles."
+    "notes": "Ce graphique utilise le seuil international de pauvreté de 3 dollars par jour, en parité de pouvoir d'achat 2021, qui permet de comparer les pays. En 2021, 20,8 % des Ivoiriens vivent sous ce seuil, un niveau proche du Sénégal et nettement inférieur à la moyenne subsaharienne de 46,2 %. Rappelez la différence avec le taux national de 37,5 %, calculé avec un seuil national plus élevé : les deux chiffres sont justes, mais ne mesurent pas la même chose. Pour notre cours, l'essentiel est la répartition : la pauvreté se concentre dans les zones rurales, là où coopératives et associations gèrent des ressources rares et donc conflictuelles. Complétez avec la mesure nationale : selon l'ANSTAT (EHCVM 2021), 37,5 % des Ivoiriens vivent sous le seuil national de pauvreté, avec 54,4 % en milieu rural contre 22,2 % en ville. Les deux mesures ne se comparent pas directement : seuil national et seuil international n'ont pas la même base."
    },
    {
     "type": "graphique",
@@ -7724,6 +7715,48 @@
     "maj": "2026-12",
     "lecture": "En 2025, près de sept actifs ivoiriens sur dix (69,4 %) occupent encore un emploi vulnérable, contre huit sur dix en 2001. Le recul est réel mais plus lent qu'au Ghana (60,0 %).",
     "notes": "L'emploi vulnérable regroupe les travailleurs indépendants et les aides familiaux, c'est-à-dire ceux qui ont le moins de chances d'avoir un contrat ou une protection sociale. Selon les estimations modélisées de l'OIT reprises par la Banque mondiale (mise à jour de novembre 2026), la part passe en Côte d'Ivoire de 80,2 % en 2001 à 69,4 % en 2025, un niveau proche de la moyenne subsaharienne (71,0 %). Le Ghana recule plus vite, à 60,0 %. Pour notre cours, ce chiffre éclaire la forme des conflits : dans les ateliers, les gares ou les exploitations familiales, les tensions se règlent rarement par des procédures formelles, mais par la parenté, la défection ou la médiation communautaire. Prudence : ce sont des estimations modélisées, pas une enquête directe."
+   },
+   {
+    "type": "graphique",
+    "titre": "Jeunes sans emploi ni formation, 2022",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Ghana",
+     "Sénégal"
+    ],
+    "series": [
+     {
+      "nom": "Ensemble",
+      "valeurs": [
+       18.83,
+       27.6,
+       33.88
+      ]
+     },
+     {
+      "nom": "Femmes",
+      "valeurs": [
+       24.57,
+       29.8,
+       43.03
+      ]
+     },
+     {
+      "nom": "Hommes",
+      "valeurs": [
+       12.86,
+       25.24,
+       25.11
+      ]
+     }
+    ],
+    "unite": "% des 15-24 ans",
+    "source": "Banque mondiale, WDI, indicateurs SL.UEM.NEET.ZS, SL.UEM.NEET.FE.ZS et SL.UEM.NEET.MA.ZS (jeunes ni en emploi, ni en études, ni en formation, données OIT ; base du 11/11/2026)",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SL.UEM.NEET.ZS?format=json&date=2022",
+    "maj": "2026-12",
+    "lecture": "En 2022, près d'un jeune Ivoirien sur cinq (18,8 %) n'est ni en emploi ni en formation ; près d'une jeune femme sur quatre (24,6 %). Ce vivier disponible n'explique pas à lui seul les conflits.",
+    "notes": "Ce graphique compare la part des 15-24 ans qui ne sont ni en emploi, ni en études, ni en formation, pour la même année 2022. La Côte d'Ivoire se situe sous le Ghana et le Sénégal, mais l'écart entre filles et garçons y est marqué : 24,6 % contre 12,9 %. Lecture prudente : ces jeunes ne sont pas inactifs au sens social, beaucoup aident en famille ou cherchent des petits boulots. Pour notre cours, ils forment un vivier mobilisable par des organisations informelles, sites d'orpaillage ou réseaux de transport, sans qu'on puisse en déduire un lien mécanique avec la violence. Attention : les séries nationales proviennent d'enquêtes différentes selon les années ; ne comparez pas 2017 et 2022."
    },
    {
     "type": "schema",
@@ -7957,7 +7990,7 @@
    ]
   },
   "id": "organisations-pauvrete-et-conflits",
-  "maj_densification": "2026-12-04"
+  "maj_densification": "2026-12-14"
  },
  {
   "titre": "Économie de l'environnement",
@@ -8252,6 +8285,64 @@
    },
    {
     "type": "graphique",
+    "titre": "Énergies renouvelables : surtout du bois",
+    "kind": "line",
+    "labels": [
+     "1990",
+     "1995",
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       73.6,
+       74.9,
+       63.7,
+       77.9,
+       75.4,
+       64.5,
+       61.8
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       80.6,
+       79.8,
+       71.6,
+       61.4,
+       51.9,
+       44.0,
+       40.0
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       70.72,
+       73.31,
+       72.64,
+       70.52,
+       70.55,
+       68.03,
+       70.27
+      ]
+     }
+    ],
+    "unite": "% de la consommation finale d'énergie",
+    "source": "Banque mondiale, WDI, indicateur EG.FEC.RNEW.ZS (part des énergies renouvelables dans la consommation finale d'énergie, données AIE, IRENA, ONU et Banque mondiale ; base du 11/11/2026)",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SSF/indicator/EG.FEC.RNEW.ZS?format=json&per_page=200",
+    "maj": "2026-12",
+    "lecture": "Plus de 60 % de l'énergie consommée en Côte d'Ivoire est « renouvelable » en 2020, mais il s'agit surtout de bois et de charbon. Renouvelable ne veut pas dire durable : la biomasse pèse sur la forêt.",
+    "notes": "L'Afrique subsaharienne affiche une part d'énergies renouvelables très élevée, autour de 70 %, contre 21 % dans l'Union européenne (2020). Le Ghana, lui, passe de 80,6 % à 40,0 % en trente ans. La raison est sociale avant d'être technique : la biomasse traditionnelle, bois de feu et charbon de bois, domine la cuisson des ménages. En Côte d'Ivoire, la part recule de 79,1 % en 2011 à 58,2 % en 2021 avec la progression du gaz butane et de l'électricité thermique en ville. Comme pour la cuisson propre, un indicateur « vert » peut masquer une pression forte sur la forêt et la santé. Question aux étudiants : faut-il se réjouir de la baisse de cette part ?"
+   },
+   {
+    "type": "graphique",
     "titre": "Émissions de CO2 par habitant, 2024",
     "kind": "bar",
     "labels": [
@@ -8507,7 +8598,7 @@
    ]
   },
   "id": "economie-de-l-environnement",
-  "maj_densification": "2026-12-04"
+  "maj_densification": "2026-12-14"
  },
  {
   "titre": "Équité, vulnérabilité et développement",
