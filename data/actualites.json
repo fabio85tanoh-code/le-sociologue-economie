@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T06:26:01Z",
+ "maj": "2026-12-16T06:24:35Z",
  "items": [
   {
    "date": "2026-12-14",
@@ -34,12 +34,28 @@
    "url": "https://www.aip.ci/cote-divoire-aip-annuaire-statistique-le-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/"
   },
   {
+   "date": "2026-12-13",
+   "theme": "politiques",
+   "titre": "Budget 2027 : le Sénat adopte à l'unanimité 18 466,1 milliards FCFA",
+   "texte": "Le budget de l'État pour 2027 et son annexe fiscale ont été adoptés par le Sénat à Yamoussoukro : 18 466,1 Mds FCFA, en hausse de 6,4 % par rapport à 2026.",
+   "source": "Le360 Afrique",
+   "url": "https://afrique.le360.ma/economie/cote-divoire-adoption-dun-budget-de-plus-de-2815-milliards-deuros-pour-2027_JCPABJPPXRCA7DMJVHOLNDZJS4/"
+  },
+  {
    "date": "2026-12-12",
    "theme": "regional",
    "titre": "UMOA-Titres : le Sénégal lève 75,4 milliards FCFA le 11 décembre",
    "texte": "Dakar a mobilisé 75,422 Md FCFA le 11 déc. 2026 pour 75 Md recherchés ; ses émissions cumulées depuis janvier 2026 dépassent 2 800 Md FCFA.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/12/12/umoa-titres-le-papier-senegalais-toujours-couru/"
+  },
+  {
+   "date": "2026-12-12",
+   "theme": "genre",
+   "titre": "Leadership féminin : un programme de 76 milliards FCFA lancé pour 2030",
+   "texte": "Le Programme d'appui au leadership féminin (PALF), lancé le 12 déc. 2026 à Abidjan par une ONG, vise les 31 régions d'ici 2030 avec 76 Mds FCFA annoncés.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/index.php/article/2026/12/12/cote-divoire/politique/cote-divoire-leadership-feminin-rebecca-yao-lance-le-palf-pour-propulser-les-femmes-aux-postes-de-decision_203624.html"
   },
   {
    "date": "2026-12-11",
@@ -56,14 +72,6 @@
    "texte": "215 000 t reçues à Abidjan et San Pedro en nov. 2026, contre 414 000 t un an plus tôt ; la grande campagne ne dépasserait pas 1 million de t d'ici fév. 2027.",
    "source": "Ecomatin",
    "url": "https://ecomatin.net/cacao-en-cote-divoire-el-nino-ravive-les-craintes-sur-loffre-mondiale"
-  },
-  {
-   "date": "2026-12-11",
-   "theme": "politiques",
-   "titre": "Budget 2027 : 18 466,1 milliards FCFA validés à l'unanimité en commission au Sénat",
-   "texte": "Vote du 10 déc. 2026 (16 voix pour) : croissance attendue de 6,6 % en 2027 et déficit ramené de 3,8 % à 3,5 % du PIB ; droit de sortie du cajou porté de 5 à 7 %.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/11/cote-divoire/politique/cote-divoire-budget-2027-18-4661-milliards-fcfa-le-senat-valide-a-lunanimite-le-projet-du-gouvernement_203584.html"
   },
   {
    "date": "2026-12-11",
@@ -162,20 +170,20 @@
    "url": "https://www.aip.ci/cote-divoire-aip-tonkpi-nihidaley-2026-le-japon-finance-la-construction-de-neuf-salles-de-classe-a-man/"
   },
   {
+   "date": "2026-12-10",
+   "theme": "genre",
+   "titre": "Entrepreneuriat féminin : une femme accompagnée sur dix obtient un crédit",
+   "texte": "Au 7e Forum du leadership féminin (10 déc. 2026), la Fondation SEPHIS dit avoir mobilisé 3 Mds FCFA de crédits, mais seule 1 entrepreneure sur 10 est financée.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-forum-du-leadership-feminin-la-fondation-sephis-plaide-pour-un-meilleur-acces-au-financement-des-pme-feminines/"
+  },
+  {
    "date": "2026-12-09",
    "theme": "agriculture",
    "titre": "Cacao : le cours mondial vers 5 380 $/t, stocks ICE au plus haut depuis 2,5 ans",
    "texte": "Le 9 déc. 2026, le contrat à terme reculait vers 5 380 $/t ; les stocks certifiés ICE atteignaient 3 986 676 sacs au 8 déc., malgré des expéditions ivoiriennes faibles.",
    "source": "Trading Economics",
    "url": "https://tradingeconomics.com/commodity/cocoa/news/608279"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "finance",
-   "titre": "BRVM : l'indice Composite gagne 40,6 % depuis le début de l'année",
-   "texte": "Le 9 déc. 2026, le BRVM Composite clôture à 486,28 points (+40,64 % sur l'année) et le BRVM 30 à 236,26 points (+42,12 %), pour 3,78 Md FCFA échangés.",
-   "source": "Flux Bourse (Bulletin officiel de la cote BRVM)",
-   "url": "https://fluxbourse.com/boc/2026-12-09.html"
   },
   {
    "date": "2026-12-09",
@@ -192,14 +200,6 @@
    "texte": "Job dating inclusif (Invest for Jobs, Orange CI) : 250 candidatures reçues, 123 jeunes diplômés présélectionnés pour rencontrer dix entreprises.",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-dix-entreprises-mobilisees-pour-favoriser-le-recrutement-des-jeunes-diplomes-en-situation-de-handicap/"
-  },
-  {
-   "date": "2026-12-07",
-   "theme": "agriculture",
-   "titre": "Cacao : 454 466 t arrivées aux ports du 1er octobre au 6 décembre, -43 % sur un an",
-   "texte": "Arrivages cumulés de 454 466 t du 1er oct. au 6 déc. 2026, contre 804 288 t un an plus tôt ; 67 063 t sur la seule semaine au 6 déc. (données publiques ivoiriennes).",
-   "source": "Barchart (données Bloomberg)",
-   "url": "https://www.webull.com/news/16053494569468928"
   }
  ],
  "indicateurs": [

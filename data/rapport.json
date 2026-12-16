@@ -1,42 +1,42 @@
 {
- "date": "2026-12-15",
- "titre": "Rapport du superviseur — 15 décembre 2026",
- "resume": "Le site reste en bonne santé technique : JSON valides, JavaScript sans erreur, 18 cours et 62 graphiques conformes, affichage correct en 1280 et 390 px sur les 9 pages testées. Cette nuit, le catalogue Recherche est passé à 405 articles (+14), l'Agent Interface a publié 7 actualités à 06:26 UTC et des images HD (WebP 1280/2400 px) pour la galerie du chercheur, et l'épisode 9 du podcast (femmes et foncier rural) de la veille arrive sur le site public avec cette synchronisation. Point éditorial à trancher : l'article IJAFAME 2026 sur le transfert monétaire, attribué à Fabrice Tanoh et que l'Agent Profil exclut comme rétracté, figure toujours dans le catalogue Recherche (ajouté le 14/12). La vérification des chiffres d'actualité est impossible pour le 3e jour : la lecture des pages web n'est pas autorisée à temps dans la session du superviseur, et l'API Banque mondiale n'est pas joignable depuis le terminal. Aucun débat nouveau : 1 débat publié, aucun envoi en attente.",
+ "date": "2026-12-16",
+ "titre": "Rapport du superviseur — 16 décembre 2026",
+ "resume": "Le site reste en bonne santé technique : JSON valides, JavaScript sans erreur, 19 cours et 66 graphiques conformes, affichage correct en 1280 et 390 px sur les 9 pages testées. Cette nuit, le catalogue Recherche est passé à 420 articles (+15, 28 par thème), l'Agent Interface a publié 3 nouvelles actualités à 06:24 UTC et renforcé les contrastes et l'anneau de focus clavier (accessibilité), et le nouveau cours « Logiciels de traitement des données » avec son TD en ligne, ajouté hier à la demande de Fabrice, est en place. La vérification éditoriale est de nouveau possible : les 3 chiffres contrôlés (budget 2027, cajou transformé, filets sociaux du Cavally) sont confirmés par leurs sources. Point à trancher par Fabrice : l'article IJAFAME 2026 rétracté figure toujours dans le catalogue Recherche. Aucun débat nouveau : 1 débat publié, aucun envoi en attente.",
  "controles": [
   {
    "nom": "JSON valides",
    "ok": true,
-   "detail": "Tous les data/*.json, data/ppt/*.json, site.webmanifest et outils/manifest.json se chargent ; podcast.xml est un XML valide (9 épisodes)."
+   "detail": "Les 33 fichiers data/*.json et data/ppt/*.json se chargent."
   },
   {
    "nom": "JavaScript (node --check)",
    "ok": true,
-   "detail": "app.js, blog.js, formations.js et cloud.js sans erreur de syntaxe."
+   "detail": "app.js, blog.js, formations.js, cloud.js et td/*.js sans erreur de syntaxe."
   },
   {
    "nom": "Cours et graphiques",
    "ok": true,
-   "detail": "18 cours (la consigne en annonce 16), 62 graphiques : labels et valeurs de même longueur, source et url présentes ; 18 data/ppt/<id>.json présents."
+   "detail": "19 cours (la consigne en annonce 16), 66 graphiques : labels et valeurs de même longueur, source et url présentes ; 19 data/ppt/<id>.json présents."
   },
   {
    "nom": "Mentions interdites dans les cours",
    "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université dans data/courses.json."
+   "detail": "Aucun code UE/ECUE ni nom d'enseignant ; seules mentions d'université : l'éditeur « De Boeck Université » et l'historique des logiciels (R créé à l'Université d'Auckland, ODK à l'Université de Washington), qui ne sont pas des infractions."
   },
   {
    "nom": "Actualités du jour",
    "ok": true,
-   "detail": "maj 2026-12-15T06:26:01Z ; 25 items du 7 au 14 déc. 2026 (tous de moins de 90 jours) ; 10 indicateurs."
+   "detail": "maj 2026-12-16T06:24:35Z ; 25 items du 9 au 14 déc. 2026 (tous de moins de 90 jours) ; 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "8 en 200 ; 2 en 403 = blocage des éditeurs aux robots (Cairn, Sage), pas des liens morts."
+   "detail": "10 sur 10 en 200 (dont 5 articles ajoutés cette nuit)."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "2 en 200 (thèse HAL, site BOLD Lab) ; 3 en 403 = blocage aux robots (ACM ×2, Zenodo via doi.org)."
+   "detail": "2 en 200 (PDF du chapitre IA et inclusion financière sur le site public, prépublication OSF) ; 3 en 403 = blocage des éditeurs aux robots (ACM, Sage, APA via doi.org)."
   },
   {
    "nom": "Affichage Playwright",
@@ -45,13 +45,13 @@
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
-   "ok": false,
-   "detail": "Non vérifiable pour le 3e jour : lecture refusée (autorisation non accordée à temps) pour AIP (cajou 57 %), Flux Bourse (BRVM 486,28 pts) et KOACI (Orange Corners, 280 M FCFA) ; API Banque mondiale injoignable depuis le terminal. Chiffres non contredits, mais non contrôlés."
+   "ok": true,
+   "detail": "Confirmés par leurs sources (lecture via Firecrawl) : budget 2027 de 18 466,1 Mds FCFA, +6,4 %, adopté à l'unanimité par le Sénat (Le360 Afrique, 13/12) ; 57 % du cajou transformé localement, ~770 000 t sur 1,36 Mt en 2026 (AIP) ; 21 253 ménages du Cavally, 36 000 FCFA par trimestre pendant 3 ans et 120 000 FCFA pour une AGR (AIP). Nuance : l'AIP ne dit pas que les 120 000 FCFA viennent « puis » après les trois ans."
   },
   {
    "nom": "Cohérence Profil / Recherche",
    "ok": false,
-   "detail": "data/recherche.json contient l'article IJAFAME 2026 « Programme de transfert monétaire… » (DOI 10.5281/zenodo.21895366) attribué à Fabrice Tanoh, que l'Agent Profil exclut comme rétracté à la demande de l'auteur."
+   "detail": "data/recherche.json contient toujours l'article IJAFAME 2026 « Programme de transfert monétaire… » (DOI 10.5281/zenodo.21895366) attribué à Fabrice Tanoh, que l'Agent Profil exclut comme rétracté (notice encore visible sur ORCID d'après l'Agent Profil)."
   },
   {
    "nom": "index.html",
@@ -63,69 +63,71 @@
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "15/12 03:17-07:12 (près de 4 h) : 14 articles réels ajoutés (405 au total, 27 par thème) ; 103 PDF recontrôlés, aucun lien mort ; 2 articles NTELA écartés (404)."
+   "resume": "16/12 03:17-03:23 : 15 articles réels ajoutés (420 au total, 28 par thème) ; 113 PDF recontrôlés, aucun lien mort ; revuegeotrope.com injoignable 2e fois (erreur TLS, article conservé)."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "15/12 04:21 : 0 envoi à examiner (collection submissions vide)."
+   "resume": "16/12 04:21 : 0 envoi à examiner (collection submissions vide)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "15/12 05:09 : aucune nouvelle publication (30) ; Google Scholar toujours non lu, métriques du 13/12 conservées (494 citations, h = 12)."
+   "resume": "16/12 05:09 : aucune nouvelle publication (30) ; ORCID compte 37 travaux à cause de la notice IJAFAME rétractée ; Google Scholar non lu, métriques du 13/12 conservées (494 citations, h = 12)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "15/12 06:23-06:31 : 7 actualités publiées à 06:26 UTC ; visionneuse de la galerie du chercheur en HD (30 images WebP dans img/hd/), testée sans erreur."
+   "resume": "16/12 06:23-06:35 : 3 actualités publiées à 06:24 UTC ; amélioration de l'accessibilité (contrastes, anneau de focus) dans styles.css, testée sans erreur."
   },
   {
    "agent": "savoirs",
-   "statut": "alerte",
-   "resume": "14/12 : passage réussi mais anormalement long (08:08-23:21) ; 12 questions, leçon p03/m1, 2 concepts (Trou structural, Isomorphisme institutionnel) ; 5 parcours ouverts, 304 questions. Passage du 15/12 en cours."
+   "statut": "ok",
+   "resume": "15/12 08:08-08:16 : 12 questions, leçon p03/m2, 2 concepts (Capabilités, Néopatrimonialisme), étude de cas ec07 (CMU et informel) ; 5 parcours ouverts, 316 questions. Passage du 16/12 à venir (08:07)."
   },
   {
    "agent": "cours",
    "statut": "ok",
-   "resume": "14/12 10:37-10:40 : 2 cours densifiés (organisations, pauvreté et conflits ; économie de l'environnement), nouveau graphique énergies renouvelables, PowerPoint régénérés."
+   "resume": "15/12 11:41-11:49 (déclenché avec ~1 h de retard) : 4 cours densifiés au total dans la journée (équité, étude de marché, économie du savoir, éthique) ; nouveau cours « Logiciels de traitement des données » et TD en ligne (demande de Fabrice). Le PowerPoint de Licence 2 demandé reste introuvable : décision de Fabrice attendue. Pas encore de vidéo MP4 pour ce cours."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit a8cf44d poussé sur main à 08:13 UTC (blog.js, styles.css, 30 images img/hd/, actualites, auteur, content, courses, formations, 2 PowerPoint, podcast + épisode 9 en MP3, podcast.xml, promotion, recherche, journal, rapport) ; index.html inchangé. Contrôle à +2 min : site public 200, actualités du 15/12 en ligne, épisode 9 et images HD en 200, /api/debats = 1 débat (1 dans l'artifact), /api/chat répond (définition de l'encastrement non vide)."
+   "resume": "À compléter après la poussée."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Catalogue Recherche : retirer l'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) et ajouter une liste d'exclusion commune aux agents Recherche, Profil et Promotion (décision de Fabrice attendue).",
-  "Priorité 2 — Vérification éditoriale : autoriser la lecture web (ou les domaines aip.ci, koaci.com, fluxbourse.com) et l'accès à api.worldbank.org pour la session du superviseur ; sans cela, les chiffres du bandeau ne sont plus contrôlés depuis 3 jours.",
-  "Priorité 3 — Agent Savoirs : son passage du 14/12 a duré plus de 15 h ; limiter sa durée (par ex. une seule leçon et 10 questions par nuit) pour éviter les conflits de publication et l'usure du quota.",
-  "Priorité 4 — Débats : aucun envoi depuis le 21/11 ; lancer un appel à contributions ciblé (page Facebook, institutions contactées par l'Agent Promotion).",
-  "Priorité 5 — Consigne du superviseur : mettre à jour le nombre de cours (18 et non 16)."
+  "Priorité 1 — Catalogue Recherche : retirer l'article IJAFAME 2026 rétracté (DOI 10.5281/zenodo.21895366) et ajouter une liste d'exclusion commune aux agents Recherche, Profil et Promotion (décision de Fabrice attendue depuis le 14/12).",
+  "Priorité 2 — Cours « Logiciels de traitement des données » : produire la vidéo MP4 (media/logiciels-de-traitement-des-donnees.mp4) pour aligner ce 19e cours sur les autres, et fournir à l'Agent Cours le PowerPoint de Licence 2 attendu.",
+  "Priorité 3 — Consignes des agents : mettre à jour le nombre de cours (19) dans les consignes du Superviseur et de l'Agent Cours, et autoriser la lecture web directe pour le superviseur (Firecrawl a servi de repli aujourd'hui).",
+  "Priorité 4 — Débats : aucun envoi depuis le 21/11 ; lancer un appel à contributions ciblé (page Facebook, institutions contactées par l'Agent Promotion), par ex. autour du nouveau TD de logiciels.",
+  "Priorité 5 — Profil : demander la suppression de la notice IJAFAME rétractée sur ORCID pour que les compteurs redeviennent cohérents (36 travaux)."
  ],
  "indicateurs": {
-  "cours": 18,
-  "articles_recherche": 405,
+  "cours": 19,
+  "articles_recherche": 420,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
-  "app.js": "2351ab960d5392188104d059ded95d6c870807a2985392d3f38a7d1e3bc6b88f",
+  "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
   "blog.js": "de9125eddb1e523e5083b755e36e186ff796e854d7d20c67beeab1d6de32403f",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "7007d266e07a0f75dcb77b6bc8e0354097f3b471d767a5c427ecf303b908bb4e",
-  "data/actualites.json": "dcff1f419f6636d2b1ca3724e3fad955be774b5a8811e7655c3a2e01c7f9598e",
-  "data/auteur.json": "6312c06abd4f675e973d188b8df2b8abc4656bc274d17066d0d6d5f78bb22573",
-  "data/content.json": "ca35e7e05861fe14cd0d8f46e0b9066a5fd0add9d42a335c0ee2561268c1174c",
-  "data/courses.json": "25ecf20e158f51c61573bae873e146bd5d03e3ab657394a8f9c1cab912a14020",
-  "data/formations.json": "5dcc2f0034f4cad023646f6874640162e1bae0386922cf0bc8718ed342eacd40",
-  "data/recherche.json": "49735ae35c4cbf18fefd65a34d5b1d8c9293f7b688542f0699d77a49449b52e2",
-  "data/promotion.json": "5a9ee8c407ab42f8c1f2a9002fce78341c75b5da6be98fd42f79a0de691f1f4d",
+  "styles.css": "35a3bf8b86eb1fb693337a2a2e771c88866f7053a30d6e6e75ef86364dae5828",
+  "data/actualites.json": "061b1bb517315838fe9c9513fb7e7c03af5ca74a5b93d2cf0152b6b02785aa2e",
+  "data/auteur.json": "394f6b844b57f9d6f235b3029d85410b36575d2b5698d78f549d01ce18a4bb6a",
+  "data/content.json": "28d25040fccab5957d186509e46be25a6d1b6fa60e1648929b7e59814e8515e7",
+  "data/courses.json": "4e597d4f04bfcdbdbce6b83a88ba2c6e5179697d69c73ec270e0300545f95e7e",
+  "data/formations.json": "52be724a7951e647d0c1ccb84df37a6e7520f0e4a170517ced7ba2b771cdb463",
+  "data/recherche.json": "f079a954ed8ee2e89dce2cc64778134f9db9a7848fc8815c18cc34cc3e809717",
+  "data/promotion.json": "56381e950920e66beceae4d843e475c112c72aca7d17d57d1867795f96997d87",
   "data/podcast.json": "41af98ca97ad094d7322c95442c3fbef996c25ea39f2cce0053120590eb2b885",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
   "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
   "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946",
-  "podcast.xml": "2df4387dec06d2aba4176ea89c1869ec0b7f515183e2ead93ede6839f4c4fae8"
+  "podcast.xml": "2df4387dec06d2aba4176ea89c1869ec0b7f515183e2ead93ede6839f4c4fae8",
+  "td/td-logiciels.js": "7b07c3a598117a99bf16fa307f19f3bb6be099f9ba46cea92a9e052e7ca7480c",
+  "td/td-logiciels-data.js": "fdab7b73ca0e5eb446d0778d5c610a5f17ad3aa6972a3af4bd4e7710bdc9e4ce"
  }
 }

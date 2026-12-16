@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15",
+  "maj": "2026-12-16",
   "nom": "Dr Fabrice TANOH",
   "nom_complet": "Tanoh Fabrice Oswald TANOH",
   "titre": "Sociologue de l'économie, Maître-assistant",
@@ -882,8 +882,8 @@
     "h_index": 12
   },
   "points_a_verifier": [
-    "ORCID : la fiche 0000-0002-6944-8829 affiche bien « Fabrice Tanoh » (36 travaux, dont la thèse HAL et les articles de ce JSON) et c’est aussi l’ORCID rattaché à l’auteur OpenAlex A5090688882. La fiche 0000-0002-9836-1722, mentionnée auparavant, appartient à « Hang (Heather) Do » : elle ne correspond PAS à Fabrice Tanoh et doit être abandonnée.",
-    "Article IJAFAME 2026 « Programme de transfert monétaire : entre autonomisation des femmes, qualité de l’éducation et réduction du travail des enfants… » (vol. 7, n°10, p. 54-81) : RÉTRACTÉ à la demande de l’auteur (notice du 20 septembre 2026 : autorisation d’utilisation des données du projet SEMÉ et réutilisation de matériel déjà publié). Volontairement exclu de la liste ; OpenAlex le recense encore sans mention de rétractation.",
+    "ORCID : la fiche 0000-0002-6944-8829 affiche bien « Fabrice Tanoh » (37 travaux au 16 décembre 2026, dont la thèse HAL et les articles de ce JSON) et c’est aussi l’ORCID rattaché à l’auteur OpenAlex A5090688882. La fiche 0000-0002-9836-1722, mentionnée auparavant, appartient à « Hang (Heather) Do » : elle ne correspond PAS à Fabrice Tanoh et doit être abandonnée.",
+    "Article IJAFAME 2026 « Programme de transfert monétaire : entre autonomisation des femmes, qualité de l’éducation et réduction du travail des enfants… » (vol. 7, n°10, p. 54-81) : RÉTRACTÉ à la demande de l’auteur (notice du 20 septembre 2026 : autorisation d’utilisation des données du projet SEMÉ et réutilisation de matériel déjà publié). Volontairement exclu de la liste ; OpenAlex le recense encore sans mention de rétractation. Sur ORCID, la notice (source « Fabrice Tanoh », DOI Zenodo 10.5281/zenodo.21895367) a été modifiée le 16 décembre 2026 et figure toujours parmi les travaux : à retirer ou à marquer comme rétractée par l’auteur s’il le souhaite.",
     "Deux travaux de santé publique attribués à « Fabrice Tanoh » par OpenAlex (Indoor and Built Environment, 2013 ; Revue d’Épidémiologie et de Santé Publique, 2012) : homonymes, exclus du blog. L’article de bio-informatique « BioCatalogue » (Nucleic Acids Research, 2010, doi:10.1093/nar/gkq394), rattaché à tort au profil OpenAlex A5090688882 à partir du 4 décembre 2026, n’y figure plus au 12 décembre 2026 (32 travaux listés au lieu de 35) ; il reste exclu du blog. Le retrait des deux travaux de santé publique du profil OpenAlex A5090688882, ainsi que le signalement de la rétractation de l’article IJAFAME 2026, doivent être demandés par l’auteur lui-même (formulaire de correction OpenAlex) : l’agent ne peut pas modifier OpenAlex.",
     "Article Lida & Tanoh (Cahiers de l’IREA) : le PDF fourni ne comporte ni année ni numéro ; année 2020 reprise de Google Scholar. Le titre en tête d’article (« Analyse structurale de l’épargne des ménages de cacaoculteur : par la technique de reconnaissance de l’objet ») diffère de celui de l’éditorial et de Google Scholar, retenu ici.",
     "Article Tanoh, Lida & Lognon (RISES) : numéro daté « N°1, décembre 2020 » mais copyright L’Harmattan-Sénégal 2021 ; Google Scholar indique 2021. Année retenue : 2020.",

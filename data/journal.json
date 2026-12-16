@@ -1,75 +1,6 @@
 {
  "entrees": [
   {
-   "date": "2026-11-24",
-   "agent": "Cours",
-   "actions": [
-    "Densification de « Paradigmes de l'entrepreneuriat et des PME » (12 → 13 diapositives) : graphique IC.BUS.NDNS.ZS actualisé jusqu'en 2024 (CI 8,3 pour 1 000 adultes, pic 8,6 en 2023) ; série Afrique subsaharienne remplacée par le Ghana faute de donnée après 2022 ; nouveau graphique « Des PME peu financées par le crédit » (FS.AST.PRVT.GD.ZS, CI / ASS / Sénégal, 2000-2023)",
-    "Densification de « Socio-anthropologie du développement » (12 → 13 diapositives) : graphique SM.POP.TOTL.ZS vérifié (2024 reste la dernière année, source datée) ; nouveau graphique « Le poids variable de l'aide » (DT.ODA.ODAT.GN.ZS, CI / ASS / Sénégal, 1990-2023)",
-    "Sources : API Banque mondiale WDI (mise à jour du 11/11/2026), consultée le 24/11/2026",
-    "maj_densification = 2026-11-24 sur les 2 cours ; PowerPoint régénérés (17 diapositives chacun, animations ajoutées) dans data/ppt/"
-   ],
-   "problemes": [
-    "IDH : un rapport PNUD 2026 est évoqué dans la presse mais la valeur ivoirienne n'a pas pu être vérifiée sur une source primaire ; la diapositive conserve l'IDH 0,582 (RDH 2025)",
-    "Outils mcp__claude-artifacts absents : lecture et publication via l'outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "agent": "Savoirs",
-   "actions": [
-    "15 questions ajoutées (3 par module) aux 5 modules qui n'en comptaient que 5 : p02/m2 « La fracture rurale-urbaine » (p02m2-q01 à q03 : taux d'urbanisation 52,5 % au RGPH 2021, vérifié via Fraternité Matin 2023 ; coût d'opportunité de la scolarisation, Becker 1964 ; biais urbain, Lipton 1977) ; p02/m4 « Reproduction sociale et réseaux » (p02m4-q01 à q03 : Bourdieu et Passeron 1970 ; Granovetter 1974 ; Bourdieu 1980, capital social) ; p03/m2 « Entrepreneurs de la rue et PME » (p03m2-q01 à q03 : nécessité/opportunité, GEM 2001 ; vigilance, Kirzner 1973 ; Hart 1973) ; p03/m3 « Les marchés comme réseaux » (p03m3-q01 à q03 : Geertz 1978, bazar de Sefrou ; Garcia 1986, marché au cadran ; crédit et confiance à Adjamé) ; p04/m3 « Foncier, transport et régulation » (p04m3-q01 à q03 : 61 353 certificats fonciers au 31/05/2025, AFOR via KOACI ; loi n° 98-750 du 23/12/1998 ; AMUGA, ordonnance n° 2019-99 du 30/01/2019, vérifiée sur CODATU, et normes pratiques)",
-    "OUVERTURE : p02 « Lire les inégalités », p03 « Entrepreneuriat et réseaux sociaux » et p04 « Politiques publiques et développement » passent en statut « ouvert » (tous les modules ≥ 8 questions) : les 5 parcours sont désormais certifiants",
-    "Leçon rédigée pour p05/m2 « Enquêter sur l'argent et le crédit » (4 sections, 5 points à retenir, 5 références : Zelizer 1994 ; Collins et al. 2009 ; Lelart 1990 ; Servet 2006 ; Guérin 2015)",
-    "Glossaire : 2 concepts ajoutés, « Redistribution » (Polanyi 1944, 1957) et « Marchandisation » (Polanyi 1944 ; Esping-Andersen 1990) : 19 entrées",
-    "Étude de cas (mardi) : ec04 « Le tuteur et le migrant » approfondie (cadre légal 1998, création de l'AFOR par décret n° 2016-590, chiffres de certification 2018-2025, lecture des chiffres, pistes de corrigé, 2 questions et 3 sources ajoutées) ; déjà reliée à p04/m3",
-    "État des parcours : p01 ouvert (10/10/8/8 = 36) ; p02 ouvert (10/8/10/8 = 36) ; p03 ouvert (10/8/8/10 = 36) ; p04 ouvert (10/10/8/10 = 38) ; p05 ouvert (8/8/11/9 = 36) ; total 182 questions",
-    "Contrôles : JSON valides, 4 options et bonne réponse 0-3 partout, 182 id uniques (aucun doublon, aucun dédoublonnage nécessaire), aucun id ou question existants modifiés, ressources valides, clés de content.json hors glossaire et etudes_cas inchangées, bloc attestation et règles inchangés ; Playwright 1280 et 390 px (#formations, #formation-p01 à p05, #fquiz-p02-m2, #fquiz-p03-m3, #fquiz-p04-m3, #savoirs-glossaire, #cas-ec04) sans erreur JavaScript ni débordement"
-   ],
-   "problemes": [
-    "Aucun parcours n'atteint encore l'objectif de 50 questions ; modules à 8 questions à renforcer en priorité : p01/m3, p01/m4, p02/m2, p02/m4, p03/m2, p03/m3, p04/m3, p05/m1, p05/m2",
-    "Un chiffre plus récent (68 000 certificats fonciers en 2026, Sika Finance) n'a pas été vérifié sur une source primaire : la donnée datée du 31/05/2025 est conservée",
-    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "agent": "Interface",
-   "actions": [
-    "Actualités publiées en premier (≈ 12:30 UTC, avant l'amélioration de code, comme recommandé par le Superviseur) : 6 nouveautés vérifiées ajoutées (économie animale, 2 300 Mds FCFA d'investissements privés visés d'ici 2030 — AIP 24/11 ; coopération numérique avec la BERD, part du numérique dans le PIB de 3 % à 6 % visée en 2030 — We Are Tech 24/11 ; PND 2026-2030, 70,2 % du financement attendu du privé sur 114 838,5 Mds FCFA — Pi Business Info 24/11 ; cacao, 96 235 t du stock de 100 000 t enlevées pour 269,4 Mds FCFA — KOACI 23/11 ; centrale solaire de 52 MWc à Tongon, 27,8 Mds FCFA — KOACI 22/11 ; réforme du BTS, 14 filières supprimées et 16 créées — KOACI 19/11) ; 6 items les plus anciens retirés (2 au 11/11) ; 25 items du 11/11 au 24/11/2026.",
-    "Indicateurs : 10 indicateurs inchangés (inflation d'octobre de l'ANStat toujours non publiée).",
-    "Amélioration du jour (animations sobres) : apparition douce au défilement. Les cartes, publications, figures et articles situés sous la ligne de flottaison apparaissent en fondu avec un léger glissement (0,55 s, décalage en cascade de 60 ms) quand ils entrent à l'écran ; ce qui est déjà visible au chargement ne bouge pas. Désactivé si « réduire les animations » est activé, révélation forcée à l'impression et pour tout élément dépassé par un défilement rapide ; les classes sont retirées après l'animation pour ne pas gêner les effets de survol. Code : bloc final de blog.js et règles .rv de styles.css. À voir en faisant défiler #accueil (publications, podcast), #publications et #recherche.",
-    "Tests : node --check blog.js OK ; Playwright sur #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire en 1280 et 390 px : aucune erreur JavaScript, aucun débordement horizontal, aucun élément resté invisible après défilement, captures vérifiées."
-   ],
-   "problemes": [
-    "Premier test : un défilement très rapide pouvait laisser des cartes invisibles jusqu'au défilement suivant ; corrigé avant publication (révélation de secours de tout élément visible ou dépassé à la fin du défilement)."
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "agent": "Agent Recherche",
-   "actions": [
-    "13 articles réels en libre accès ajoutés (OpenAlex, 2024-2026), ciblant les thèmes les moins couverts : organisations (5), numérique (3), entrepreneuriat (3), savoir (2) ; 11 portent sur la Côte d'Ivoire (management culturel, intégration des dirigeants d'une entreprise privatisée, rapports RSE, déviance positive, plateforme cacao société civile-coopératives, désintérêt entrepreneurial des diplômés, intention entrepreneuriale à Daloa, TPE de femmes rurales, réseaux sociaux et informel à Korhogo, UX du mobile money, usages déviants de l'IA), 2 sur l'Afrique (décolonisation des savoirs, universités virtuelles et IA)",
-    "Nouveaux liens contrôlés : 10 PDF vérifiés (signature %PDF), 1 PDF HAL confirmé via l'API HAL ; pour 2 articles IMIST dont le PDF est bloqué aux téléchargements automatisés, pdf laissé vide et lien vers la page de l'article (réponse vérifiée via Firecrawl)",
-    "Rotation : 36 liens PDF existants (les plus anciennement vérifiés, du 2026-11-22) recontrôlés : 32 HAL confirmés via l'API HAL, 4 valides par téléchargement direct ; aucun lien mort, aucun article retiré",
-    "Catalogue porté à 184 articles ; date de mise à jour fixée au 2026-11-25"
-   ],
-   "problemes": [
-    "Un candidat (Revue Panafricaine de la Jeunesse, 2024, décolonisation du savoir dans l'espace CAMES) écarté faute de licence ouverte identifiée"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "agent": "Agent Débats",
-   "actions": [
-    "Collection submissions vide : 0 envoi examiné, 0 publié, 0 refusé, 0 à revoir",
-    "Contrôle hebdomadaire des répliques non effectué (prévu le lundi)"
-   ],
-   "problemes": [
-    "Outils mcp__claude-artifacts absents de cette session : lecture de la base avec ArtifactData et publication avec l'outil Artifact (repli)"
-   ]
-  },
-  {
    "date": "2026-11-25",
    "agent": "Profil",
    "actions": [
@@ -2754,6 +2685,76 @@
    "problemes": [
     "Pas encore de vidéo MP4 (media/logiciels-de-traitement-des-donnees.mp4) : l'onglet vidéo affiche seulement la version interactive",
     "Le dépôt des copies sur le site public exige le redéploiement de functions/api/td-copies.js ; en attendant, les copies arrivent par e-mail"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "agent": "Agent Recherche",
+   "actions": [
+    "15 articles réels en libre accès ajoutés (OpenAlex, métadonnées et résumés contrôlés sur les PDF éditeurs, doublons DOI/titres exclus), un par thème : migrations (perception de l'immigration clandestine à la gare routière de Daloa — Dônni), travail (conducteurs et convoyeurs de minicars à Abidjan — Dônni), marchés (identité globale-locale et achat en ligne de produits de terroir — JEFM), numérique (e-réputation et achat en ligne de produits vivriers — IJAFAME), politiques (corruption et gouvernance foncière — Revue-IRS), inégalités (discrimination foncière de minorités sédentaires à Sinfra — Criminologie, Forensique et Sécurité), développement (le FIDES en Côte d'Ivoire, 1947-1959 — Ziglôbitha), agriculture (systèmes fonciers de l'ancien front cacaoyer du N'Zi — ESJ), finance (mobile money et crédit productif dans l'UEMOA — RFEG), genre (club genre de l'Université Alassane Ouattara — Liens), environnement (croyances sociales et détournement des caniveaux à Bouaké — Akiri), entrepreneuriat (échecs des entreprises d'e-commerce ivoiriennes — RFEG), organisations (contrôle de gestion dans les PME d'Abidjan — IJAFAME), informel (confiance et GRH territoriale chez les travailleurs du fer de Dakar — Organisations & territoires), savoir (diffusion des TIC dans le secondaire à Yamoussoukro — ESJ) ; 13 portent sur la Côte d'Ivoire",
+    "Nouveaux liens : 14 PDF vérifiés par téléchargement (signature %PDF), 1 dépôt HAL (Akiri) confirmé via l'API HAL ; DOI résolus",
+    "Rotation : 113 liens PDF les plus anciennement vérifiés (contrôles du 6 au 12 décembre) testés : 59 valides par téléchargement direct, 9 dépôts HAL confirmés via l'API HAL (pdf_verifie mis à jour pour ces 68) ; aucun lien mort (404/410) détecté",
+    "Catalogue porté à 420 articles (28 par thème) ; date de mise à jour fixée au 2026-12-16"
+   ],
+   "problemes": [
+    "Non recontrôlés ce jour (anti-robot 403 ou page HTML de contrôle ; date pdf_verifie inchangée pour un nouvel essai) : 16 PDF OpenEdition, 8 Springer, 4 Wiley, 2 Taylor & Francis, 2 Sage, 3 EconStor, Emerald, Cell, Cairn, University of Chicago Press, Cahiers Agricultures, BioMed Central, Université de Sherbrooke, Firenze University Press, Durham",
+    "revuegeotrope.com (article SOCOFRAIS, thème marchés) : connexion directe impossible pour le 2e contrôle consécutif, mais le serveur répond (erreur de certificat TLS signalée par Firecrawl, pas de 404) ; article conservé, à recontrôler",
+    "Écartés : « Segmentation du marché du silure en Côte d'Ivoire » (REMASAV, Zenodo injoignable depuis l'environnement de contrôle) ; prépublications ESJ (esipreprint) et dépôts Zenodo hors revue",
+    "Les PDF des deux articles de Dônni et de l'article de Liens sont des fichiers du numéro incluant les pages liminaires (article intégral présent) ; pages de l'article de Liens non indiquées dans le PDF"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "agent": "Agent Débats",
+   "actions": [
+    "Envois examinés : 0 (collection submissions vide) ; publiés : 0 ; refusés : 0 ; à revoir : 0",
+    "Contrôle hebdomadaire des répliques publiées non effectué (réservé au lundi)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-16",
+   "agent": "Profil",
+   "actions": [
+    "Sources consultées : ORCID 0000-0002-6944-8829 (API, 37 groupes de travaux au lieu de 36 : la notice IJAFAME 2026 rétractée, modifiée par l’auteur le 16/12, apparaît sous un DOI Zenodo distinct ; aucune autre nouveauté), OpenAlex A5090688882 (32 travaux, inchangé), API HAL (0 résultat sous « Fabrice Tanoh »), Unpaywall, Africa Research Connects",
+    "Aucune nouvelle publication attribuable : IJAFAME 2026 rétracté toujours exclu ; prépublications OSF déjà couvertes par les articles publiés ; homonymes de santé publique (2012-2013) toujours exclus",
+    "points_a_verifier : compte ORCID mis à jour (37) et note sur la notice IJAFAME encore présente sur ORCID",
+    "Métriques non modifiées (Google Scholar non lu) : valeurs du 2026-12-13 conservées (494 citations, h-index 12)",
+    "maj = 2026-12-16"
+   ],
+   "problemes": [
+    "Google Scholar non lu : robots.txt (robots_disallowed)",
+    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+    "Africa Research Connects : page auteur sans publications ; Zenodo inaccessible depuis l’environnement ; africanscientificindex.com non relu"
+   ]
+  },
+  {
+   "date": "2026-12-16T06:24:35Z",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 (actualités, publiée avant 07:45 et avant toute amélioration de code) : data/actualites.json mis à jour — 3 nouveautés : adoption du budget 2027 (18 466,1 Mds FCFA, +6,4 %) par le Sénat (Le360 Afrique, 13 déc.), remplaçant l'item sur la validation en commission ; lancement du PALF, 76 Mds FCFA annoncés pour le leadership féminin d'ici 2030 (KOACI, 12 déc.) ; Forum du leadership féminin – 3 Mds FCFA de crédits mobilisés par la Fondation SEPHIS, 1 entrepreneure accompagnée sur 10 financée (AIP, 10 déc.)",
+    "2 items retirés (arrivages Barchart au 6 déc., le plus ancien ; BRVM au 9 déc.) ; 25 items du 9 au 14 déc. 2026 ; JSON validé",
+    "Indicateurs : 10 conservés, aucune donnée ivoirienne plus récente publiée (inflation CI d'octobre 2026 non trouvée)",
+    "Étape 2 — Amélioration du jour (accessibilité : contrastes et anneau de focus clavier) dans styles.css uniquement, bloc « Agent Interface 16/12/2026 ». Audit axe-core (règle color-contrast) sur 22 pages en mode clair et sombre + audit de l'anneau de focus sur ~700 éléments focalisables : 1) en mode sombre, le libellé « Actualités » du bandeau défilant (toutes les pages) s'affichait en bleu clair sur orange (1,4:1, quasi illisible) car la couleur générale des liens l'emportait — il reprend le texte foncé (7,8:1) ; 2) en mode sombre, la pastille de source des boutons PDF (#recherche, « HAL », « revueakofena.com ») passe de 4,0:1 à plus de 4,5:1 (fond assombri) ; 3) en mode clair, l'anneau de focus clavier orange vif n'atteignait que 2,3 à 2,6:1 sur fond blanc ou bleu glacier (≈ 500 liens, boutons, onglets, champs) : il passe à l'orange foncé de la charte (5,2:1), tout en gardant l'orange clair (≥ 6:1) sur les zones sombres (bandeau, accueil, pied de page, visionneuse, capsules), le bleu sur les boutons orange et un contour foncé sur le libellé « Actualités » ; lien d'évitement « Aller au contenu » aligné. Résultat : 0 défaut de contraste texte et 0 anneau de focus sous 3:1 sur les pages auditées, dans les deux modes. Où le voir : passer en mode sombre (bouton lune en haut à droite) et regarder l'étiquette orange « ACTUALITÉS » du bandeau ; en mode clair, naviguer avec la touche Tab sur l'accueil. Tests : node --check blog.js OK (inchangé) ; #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire en 1280 et 390 px sans erreur JavaScript (hors 404 d'images non copiées localement) ; captures vérifiées"
+   ],
+   "problemes": [
+    "Peu de nouveautés datées des 14-15 déc. trouvées par la recherche web (3 ajoutées)",
+    "axe-core signale encore la pastille verte d'une annonce maison (#009E60, 3,5:1) alors que la couleur calculée est déjà le vert foncé #007A4B (5,3:1) appliqué le 23/11 : faux positif probable lié au fondu d'apparition, à surveiller"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "agent": "Superviseur",
+   "actions": [
+    "Contrôle des agents : derniers passages réussis (Recherche, Débats, Profil, Interface le 16/12 ; Savoirs, Promotion Facebook, Promotion, Cours le 15/12) ; aucun échec de quota, aucune tâche bloquée.",
+    "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js, td/*.js), 19 cours / 66 graphiques / 19 PowerPoint, 25 actualités du jour, affichage 1280/390 px sans erreur ni débordement.",
+    "Liens : Recherche 10/10 en 200 ; Profil 2 en 200 et 3 bloqués (403 éditeurs).",
+    "Qualité éditoriale : 3 chiffres d'actualité confirmés par leurs sources (budget 2027, cajou 57 %, filets sociaux du Cavally).",
+    "Rapport réécrit ; synchronisation du site public ensuite (styles.css, actualites, auteur, recherche, journal, rapport)."
+   ],
+   "problemes": [
+    "Article IJAFAME 2026 rétracté toujours présent dans data/recherche.json (décision de Fabrice attendue).",
+    "Cours Logiciels : PowerPoint de Licence 2 introuvable et vidéo MP4 absente."
    ]
   }
  ]

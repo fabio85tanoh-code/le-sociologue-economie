@@ -779,3 +779,17 @@ section.cocoa .cc-src a{display:inline!important}
 .lightbox .lb-n{display:inline-flex;align-items:center;gap:8px;color:#DCE6F0;font-variant-numeric:tabular-nums}
 .lightbox .lb-hd{display:inline-block;padding:2px 7px;border-radius:999px;font-size:.7rem;font-weight:700;letter-spacing:.06em;color:#0B1F33;background:#F77F00}
 @media (max-width:600px){.lightbox{padding:12px}.lightbox img{max-width:100vw;max-height:72vh;border-radius:8px}}
+
+/* ===== Agent Interface 16/12/2026 — accessibilité : contrastes du bandeau en mode sombre et anneau de focus visible partout (WCAG 1.4.3, 1.4.11, 2.4.7) ===== */
+/* Libellé « Actualités » du bandeau : en mode sombre, la couleur générale des liens (bleu clair) l'emportait sur l'orange (1,4:1) — retour au texte foncé (7,8:1) */
+[data-theme="dark"] .tk-la,[data-theme="dark"] .tk-la:hover{color:inherit}
+.tk-la:focus-visible{outline-color:#0B1420}
+/* Pastille de source des boutons PDF : fond assombri en mode sombre pour que le petit texte blanc reste lisible */
+[data-theme="dark"] .btn .pdf-src{background:rgba(0,0,0,.3)}
+/* Anneau de focus clavier en mode clair : l'orange vif sur fond blanc n'atteignait que 2,6:1 ; orange foncé de la charte (5,2:1) */
+:root:not([data-theme="dark"]) :focus-visible{outline-color:var(--orange-d)}
+/* … sauf sur les zones sombres (bandeau, bandeau d'accueil, pied de page, visionneuse, capsules) où l'orange clair reste le plus visible (≥ 6:1) */
+:root:not([data-theme="dark"]) :is(.hero,footer,.ticker,.reel,.lightbox,.stage.dark) :focus-visible{outline-color:#F7A64A}
+:root:not([data-theme="dark"]) .ticker .tk-la:focus-visible{outline-color:#0B1420}
+:root:not([data-theme="dark"]) :is(.btn-o,.cb-btn):focus-visible{outline-color:var(--blue)}
+:root:not([data-theme="dark"]) a.sr.skip-link:focus{outline-color:var(--orange-d)}
