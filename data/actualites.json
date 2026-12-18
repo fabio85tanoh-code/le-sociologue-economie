@@ -1,6 +1,38 @@
 {
- "maj": "2026-12-16T06:24:35Z",
+ "maj": "2026-12-18T16:45:00Z",
  "items": [
+  {
+   "date": "2026-12-15",
+   "theme": "finance",
+   "titre": "Marché de l'UMOA : la Côte d'Ivoire lève 110 milliards FCFA le 15 décembre",
+   "texte": "Émission simultanée de bons à 364 jours et d'obligations à 3, 5 et 7 ans le 15 déc. 2026 : 110 Md FCFA (environ 176 M USD) mobilisés pour le budget de l'État.",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/16/la-cote-divoire-mobilise-110-milliards-fcfa-au-niveau-du-marche-financier-de-lumoa/"
+  },
+  {
+   "date": "2026-12-15",
+   "theme": "agriculture",
+   "titre": "Cacao : stocks ICE à 4,04 millions de sacs, au plus haut depuis près de 3 ans",
+   "texte": "Stocks certifiés ICE : 4 038 150 sacs au 14 déc. 2026. StoneX prévoit une production mondiale en recul de 9,6 % (4,74 Mt) en 2026-2027, avec un déficit de 64 000 t.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/cocoa/news/609913"
+  },
+  {
+   "date": "2026-12-14",
+   "theme": "regional",
+   "titre": "Sénégal : le budget 2027 en vigueur par décret, le FMI attendu les 21-22 décembre",
+   "texte": "Le décret n° 2026-2809 du 14 déc. 2026 met en vigueur le budget 2027 ; le conseil du FMI doit examiner le programme de 2,2 Md USD (1 245 Md FCFA) les 21 ou 22 déc.",
+   "source": "Afrique Sur 7",
+   "url": "https://afrique-sur7.fr/fmi-senegal-conseil-administration-21-22-decembre"
+  },
+  {
+   "date": "2026-12-14",
+   "theme": "programmes sociaux",
+   "titre": "Couverture maladie universelle : 27,4 millions d'inscrits, 84 % de la population",
+   "texte": "En décembre 2026, 27 428 257 personnes sont inscrites à la CMU, soit 84 % de la population, selon le ministère de l'Emploi et de la Protection sociale.",
+   "source": "Le360 Afrique",
+   "url": "https://afrique.le360.ma/societe/cote-divoire-84-de-la-population-inscrite-a-la-couverture-maladie-universelle_EDXQL64TRVGO7DUYTTPY5ACD6U/"
+  },
   {
    "date": "2026-12-14",
    "theme": "regional",
@@ -56,14 +88,6 @@
    "texte": "Le Programme d'appui au leadership féminin (PALF), lancé le 12 déc. 2026 à Abidjan par une ONG, vise les 31 régions d'ici 2030 avec 76 Mds FCFA annoncés.",
    "source": "KOACI",
    "url": "https://www.koaci.com/index.php/article/2026/12/12/cote-divoire/politique/cote-divoire-leadership-feminin-rebecca-yao-lance-le-palf-pour-propulser-les-femmes-aux-postes-de-decision_203624.html"
-  },
-  {
-   "date": "2026-12-11",
-   "theme": "regional",
-   "titre": "Sénégal : l'examen du programme FMI de 2,2 milliards USD lié au budget 2027",
-   "texte": "Selon le FMI (10 déc. 2026), son conseil n'examinera le programme de 2,2 Md USD qu'après l'entrée en vigueur du budget 2027 du Sénégal et des assurances de financement.",
-   "source": "Senego",
-   "url": "https://senego.com/fmi-le-budget-2027-du-senegal-doit-entrer-en-vigueur-avant-lexamen-du-programme_2033761.html"
   },
   {
    "date": "2026-12-11",
@@ -176,30 +200,6 @@
    "texte": "Au 7e Forum du leadership féminin (10 déc. 2026), la Fondation SEPHIS dit avoir mobilisé 3 Mds FCFA de crédits, mais seule 1 entrepreneure sur 10 est financée.",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-forum-du-leadership-feminin-la-fondation-sephis-plaide-pour-un-meilleur-acces-au-financement-des-pme-feminines/"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "agriculture",
-   "titre": "Cacao : le cours mondial vers 5 380 $/t, stocks ICE au plus haut depuis 2,5 ans",
-   "texte": "Le 9 déc. 2026, le contrat à terme reculait vers 5 380 $/t ; les stocks certifiés ICE atteignaient 3 986 676 sacs au 8 déc., malgré des expéditions ivoiriennes faibles.",
-   "source": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/cocoa/news/608279"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "regional",
-   "titre": "UEMOA : l'inflation remonte à 2,4 % sur un an en octobre 2026",
-   "texte": "Alimentation (+3,3 %) et transport (+6,1 %) tirent les prix en oct. 2026, après 0 % en moyenne en 2025 ; la BCEAO prévoit 1,1 % sur l'année 2026.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/09/uemoa-1-dinflation-en-moyenne-et-pourtant-tout-augmente/"
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "emploi",
-   "titre": "Handicap et emploi : seulement 0,7 % des effectifs du privé formel",
-   "texte": "Job dating inclusif (Invest for Jobs, Orange CI) : 250 candidatures reçues, 123 jeunes diplômés présélectionnés pour rencontrer dix entreprises.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-dix-entreprises-mobilisees-pour-favoriser-le-recrutement-des-jeunes-diplomes-en-situation-de-handicap/"
   }
  ],
  "indicateurs": [

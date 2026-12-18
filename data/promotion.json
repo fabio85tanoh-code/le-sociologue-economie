@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-18",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -883,9 +883,57 @@
    "statut": "contact introuvable",
    "date": "2026-12-15",
    "note": "Le site officiel anstat.ci n'a pas pu être consulté ; la seule adresse trouvée (statistiques@stat.plan.gouv.ci) provient d'un annuaire tiers (SESRIC) et non du site de l'institution : non retenue. Fabrice peut vérifier sur anstat.ci."
+  },
+  {
+   "nom": "Ziglôbitha, Revue des Arts, Linguistique, Littérature & Civilisations (Université Peleforo Gon Coulibaly, Korhogo)",
+   "type": "revue scientifique (lettres et sciences humaines et sociales, libre accès, DOAJ)",
+   "pays": "Côte d'Ivoire",
+   "public": "auteurs et lecteurs de la revue, enseignants-chercheurs et doctorants",
+   "angle": "Catalogue Recherche (435 articles en libre accès, dont 9 publiés dans Ziglôbitha)",
+   "url_contact": "https://www.fabula.org/actualites/115123/appel-a-contribution-ziglobitha-revue-des-arts-linguistique-litterature-amp.html",
+   "email_public": "ziglobitha@gmail.com",
+   "statut": "brouillon prêt",
+   "date": "2026-12-18",
+   "note": "Adresse générique de contact et de soumission donnée par la revue elle-même dans son appel à contributions (relayé par Fabula, 2023 ; site de la revue : https://www.ziglobitha.org/, non consulté). L'adresse personnelle du rédacteur en chef figurant sur la même page n'a pas été retenue."
+  },
+  {
+   "nom": "LAM (Les Afriques dans le monde), UMR Sciences Po Bordeaux",
+   "type": "laboratoire de recherche (sciences sociales de l'Afrique)",
+   "pays": "France",
+   "public": "chercheurs et doctorants africanistes",
+   "angle": "Catalogue Recherche (rubriques Développement, Politiques publiques)",
+   "url_contact": "https://www.lam.sciencespobordeaux.fr/",
+   "email_public": "",
+   "statut": "contact introuvable",
+   "date": "2026-12-18",
+   "note": "Le site officiel du LAM n'a pas pu être consulté. Des adresses fonctionnelles (direction.lam@sciencespobordeaux.fr ; communication.lam@sciencespobordeaux.fr) figurent sur la fiche RNSR du ministère et sur la fiche du réseau AEGIS, mais pas sur une page du laboratoire lui-même : non retenues. Fabrice peut les vérifier sur le site du LAM."
+  },
+  {
+   "nom": "Faculté des Sciences de l'Homme et de la Société (FSHS), département de sociologie, Université de Lomé",
+   "type": "département universitaire (sociologie)",
+   "pays": "Togo",
+   "public": "étudiants et enseignants-chercheurs en sociologie",
+   "angle": "Cours de niveau débutant",
+   "url_contact": "https://univ-lome.tg/en/research-structure/",
+   "email_public": "",
+   "statut": "contact introuvable",
+   "date": "2026-12-18",
+   "note": "La page officielle des structures de recherche ne donne que des numéros de téléphone pour l'université et des adresses personnelles (webmail gratuit) de responsables d'équipes : aucune adresse institutionnelle de la FSHS ou du département, rien retenu."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-18",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp / X",
+   "statut": "à publier par Fabrice",
+   "texte": "Comment 13 693 ménages suffisent-ils pour parler des conditions de vie de 29 millions d'Ivoiriens ? Mémoire en préparation ? Le cours « Construction d'un échantillon quantitatif » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » explique pas à pas comment passer d'une population à un échantillon : population cible et accessible, base de sondage, méthodes probabilistes (aléatoire simple, systématique, stratifiée, en grappes) et non probabilistes (quotas, choix raisonné, boule de neige), biais et calcul de la taille de l'échantillon. Exemples ivoiriens réels (RGPH 2021, EHCVM 2021-2022), mise en situation au marché d'Adjamé, diaporama de 14 diapositives, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/construction-d-un-echantillon-quantitatif/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #MéthodesDeRecherche #Mémoire"
+  },
+  {
+   "date": "2026-12-18",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Réduire les pesticides dans le cacao : pourquoi les politiques et les pratiques des planteurs divergent-elles ? Dans un article de 2026 (Cahiers Agricultures, vol. 35), Nastassia Reyes, Stéphanie Owoadé, Constant Yves Adou Yao et Loreleï Guéry s'appuient sur une ethnographie menée dans deux bassins cacaoyers ivoiriens. Elles et il analysent les décalages entre les politiques de réduction des pesticides et les pratiques des producteurs, en mobilisant l'anthropologie de l'action publique, la sociologie de l'ignorance et la justice environnementale. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Environnement du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/environnement/ #SociologieÉconomique #CôteDIvoire #Cacao #Environnement"
+  },
   {
    "date": "2026-12-15",
    "reseau": "LinkedIn / Facebook",
@@ -1053,18 +1101,6 @@
    "reseau": "Facebook / groupes d'étudiants / WhatsApp",
    "statut": "à publier par Fabrice",
    "texte": "L'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau travaillent-ils dans le même monde ? Le cours « Sociologie du travail » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les grands courants de la discipline, de la division du travail au taylorisme et aux relations humaines, et les met à l'épreuve d'un marché du travail ivoirien massivement informel, où salariat protégé, apprentissage, travail familial et auto-emploi coexistent et se hiérarchisent. Quatre parties : travail et emploi, organisation du travail et rapports de pouvoir, l'informalité au cœur du travail ivoirien, précarité et nouvelles formes d'emploi. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/sociologie-du-travail/ Suivez aussi la page Facebook du blog. #SociologieDuTravail #SociologieÉconomique #CôteDIvoire #Étudiants"
-  },
-  {
-   "date": "2026-12-01",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "Qui profite vraiment de la réforme de la filière anacarde de 2013 ? Dans un article de 2026 (European Journal of Development Research), Moussa Kone, Thomas J. Bassett et William A. Munro analysent la « gouvernance distributive » du Conseil du coton et de l'anacarde : fixation d'un prix producteur et promotion de la transformation locale. Ils montrent qu'un biais étatique croissant en faveur des transformateurs nationaux conduit les producteurs à subventionner l'essor de l'industrie de transformation. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Organisations du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/organisations/ #SociologieÉconomique #CôteDIvoire #Anacarde #ChaînesDeValeur"
-  },
-  {
-   "date": "2026-12-01",
-   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-   "statut": "à publier par Fabrice",
-   "texte": "Pauvreté monétaire, indice de Gini, IDH : savez-vous lire une statistique d'inégalités ? La formation certifiante gratuite « Lire les inégalités » (niveau intermédiaire, environ 7 heures) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » propose quatre modules : comprendre les indicateurs, la fracture rurale-urbaine, les inégalités de genre, reproduction sociale et réseaux. Un quiz par module, un examen final, et une attestation de suivi en cas de réussite à 80 %. Ouvert aux étudiants, enseignants, journalistes et analystes d'ONG : https://le-sociologue-economie.pages.dev/formations/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Inégalités #Étudiants"
   }
  ],
  "brouillons_email": [
@@ -1377,11 +1413,16 @@
    "date": "2026-12-15",
    "cible": "Ferdi (Fondation pour les études et recherches sur le développement international)",
    "objet": "À l'attention de la Ferdi : 27 articles en libre accès sur le développement en Afrique"
+  },
+  {
+   "date": "2026-12-18",
+   "cible": "Ziglôbitha (revue, Université Peleforo Gon Coulibaly)",
+   "objet": "À l'attention de la rédaction de Ziglôbitha : vos articles dans un catalogue en libre accès de sociologie économique"
   }
  ],
  "indicateurs": {
-  "cibles": 74,
-  "brouillons_prets": 62,
+  "cibles": 77,
+  "brouillons_prets": 63,
   "contacts_envoyes": 0,
   "episodes_podcast": 9
  },
@@ -1838,6 +1879,27 @@
     "sujet": "Article : crise du cacao et migrations transfrontalières du canton Kôdia vers le Liberia (Gnakabi, Kurukan Fuga 2026) — texte « publications_reseaux » du 14/12 repris",
     "post_id": "1497944830062628_122115766227560327",
     "programme_pour": "2026-12-16T18:00:00Z"
+   },
+   {
+    "date": "2026-12-18",
+    "cle": "cours-logiciels-de-traitement-des-donnees",
+    "sujet": "Nouveau cours « Logiciels de traitement des données quantitatives et qualitatives » (niveau avancé ; JASP, jamovi, R, QualCoder, Taguette ; Desrosières 1993)",
+    "post_id": "1497944830062628_122117112555560327",
+    "programme_pour": "publié le 2026-12-18T16:35Z"
+   },
+   {
+    "date": "2026-12-18",
+    "cle": "10.83999/rid.v5i2.2025.26",
+    "sujet": "Article : durabilité des rapports professionnels entre conducteurs et convoyeurs de minicars (gbaka) à Abidjan (Dago, La revue internationale Dônni 2025)",
+    "post_id": "1497944830062628_122117112579560327",
+    "programme_pour": "2026-12-18T18:00:00Z"
+   },
+   {
+    "date": "2026-12-18",
+    "cle": "glossaire-capabilites",
+    "sujet": "Concept du glossaire « Capabilités » (Sen 1985, 1999 ; Nussbaum 2011 ; exemples : scolarisation des filles, CMU et accès effectif aux soins)",
+    "post_id": "1497944830062628_122117112693560327",
+    "programme_pour": "2026-12-19T12:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

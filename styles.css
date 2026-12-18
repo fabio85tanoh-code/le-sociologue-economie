@@ -793,3 +793,19 @@ section.cocoa .cc-src a{display:inline!important}
 :root:not([data-theme="dark"]) .ticker .tk-la:focus-visible{outline-color:#0B1420}
 :root:not([data-theme="dark"]) :is(.btn-o,.cb-btn):focus-visible{outline-color:var(--blue)}
 :root:not([data-theme="dark"]) a.sr.skip-link:focus{outline-color:var(--orange-d)}
+
+/* ===== Agent Interface 18/12/2026 — lisibilité mobile : tailles minimales des petits textes (≤ 640 px) =====
+   Audit à 390 px (8 pages) : aucun débordement horizontal, mais des textes secondaires trop petits pour une lecture sur téléphone
+   (pastille de source des boutons PDF à 9,8 px ; pied de page « Universités, recherche et financement » à 11,5 px ; étiquettes à 11-12 px).
+   Plancher retenu : 12,5 px pour les étiquettes, 13 px pour les textes à lire. Ordinateur inchangé. */
+@media (max-width:640px){
+  .btn .pdf-src{font-size:.78rem;padding:0 7px}
+  .chip{font-size:.8rem}
+  .kicker{font-size:.8rem}
+  .ad .ad-l,.reel .tg,.ac-new{font-size:.78rem}
+  .cc-y{font-size:.78rem}
+  .eco .eco-t b{font-size:.9rem}
+  .eco .eco-t small{font-size:.8rem;line-height:1.35}
+  .eco .eco-g h5{font-size:.8rem}
+  #main small,#main time{font-size:max(.8rem,1em)}
+}

@@ -847,7 +847,7 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateur SL.EMP.VULN.ZS (emploi vulnérable : indépendants et travailleurs familiaux, estimations modélisées de l'OIT), mise à jour du 11/11/2026, consultée le 07/12/2026",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.VULN.ZS (emploi vulnérable : indépendants et travailleurs familiaux, estimations modélisées de l'OIT), mise à jour du 16/12/2026, consultée le 18/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SL.EMP.VULN.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Selon les estimations de l'OIT, la part de l'emploi vulnérable recule de 78,7 % à 69,4 % entre 2010 et 2025 : un recul lent, qui laisse près de sept actifs sur dix à leur compte ou en aide familiale.",
@@ -890,7 +890,7 @@
      }
     ],
     "unite": "% de l'emploi de chaque sexe",
-    "source": "Banque mondiale, WDI, indicateurs SL.EMP.VULN.FE.ZS et SL.EMP.VULN.MA.ZS (emploi vulnérable par sexe, estimations modélisées de l'OIT), mise à jour du 11/11/2026, consultée le 07/12/2026",
+    "source": "Banque mondiale, WDI, indicateurs SL.EMP.VULN.FE.ZS et SL.EMP.VULN.MA.ZS (emploi vulnérable par sexe, estimations modélisées de l'OIT), mise à jour du 16/12/2026, consultée le 18/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.VULN.FE.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "En 2025, huit travailleuses ivoiriennes sur dix occupent un emploi vulnérable, contre six hommes sur dix. Les deux courbes baissent, mais l'écart d'environ 19 points ne se résorbe pas.",
@@ -917,15 +917,6 @@
      "Les conflits fonciers montrent l'encastrement politique de l'économie"
     ],
     "notes": "Le cacao n'est pas seulement une marchandise exportée. Les travaux de Jean-Pierre Chauveau et de François Ruf ont montré que l'expansion du cacao s'est faite par des arrangements fonciers où un autochtone, le tuteur, accueille un migrant qui lui doit en retour reconnaissance et contreparties. Ce rapport mêle échange marchand et réciprocité, exactement au sens de Polanyi et de Mauss. Quand les normes de réciprocité sont contestées, notamment par les nouvelles générations, les conflits fonciers éclatent, avec des effets politiques majeurs. Le cacao, qui représente environ 40 % de l'offre mondiale et des recettes d'exportation selon la Direction générale de l'économie, est donc un objet sociologique de premier plan."
-   },
-   {
-    "type": "stat",
-    "titre": "La monnaie électronique au quotidien",
-    "valeur": "86,9 %",
-    "label": "taux d'utilisation des services de monnaie électronique en 2025",
-    "source": "BCEAO, Tableau de bord de l'inclusion financière dans l'UEMOA, 2025",
-    "commentaire": "Le Mobile Money dépasse largement la bancarisation stricte (37,1 % en 2025, BCEAO) : la finance du quotidien passe par le téléphone et les réseaux sociaux.",
-    "notes": "Ce chiffre de la BCEAO est révélateur : en 2025, le taux d'utilisation des services de monnaie électronique atteint 86,9 % en Côte d'Ivoire, avec plus de 33 millions de comptes actifs, alors que la bancarisation stricte n'est que de 37,1 %. Attention : un même adulte peut détenir plusieurs comptes, ce taux surestime donc le nombre de personnes réellement servies. Retenez surtout l'écart : beaucoup d'Ivoiriens qui n'ont jamais ouvert de compte bancaire envoient, reçoivent et épargnent par téléphone. Pour le sociologue, le Mobile Money circule dans des réseaux de parenté, entre ville et village. Viviana Zelizer parlerait de marquage social de la monnaie : chaque transfert a un sens et une destination."
    },
    {
     "type": "processus",
@@ -1008,6 +999,40 @@
    },
    {
     "type": "graphique",
+    "titre": "Transferts de migrants : reçus et envoyés",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Sénégal",
+     "Ghana"
+    ],
+    "series": [
+     {
+      "nom": "Transferts reçus",
+      "valeurs": [
+       1311.1,
+       3267.1,
+       2454.3
+      ]
+     },
+     {
+      "nom": "Transferts envoyés",
+      "valeurs": [
+       1634.9,
+       339.6,
+       1037.0
+      ]
+     }
+    ],
+    "unite": "millions de dollars courants, 2023",
+    "source": "Banque mondiale, WDI, indicateurs BX.TRF.PWKR.CD.DT (envois de fonds personnels reçus) et BM.TRF.PWKR.CD.DT (envois de fonds personnels payés), mise à jour du 16/12/2026, consultée le 18/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/BX.TRF.PWKR.CD.DT;BM.TRF.PWKR.CD.DT?source=2&format=json&per_page=100&date=2021:2024",
+    "maj": "2026-12",
+    "lecture": "En 2023, la Côte d'Ivoire envoie plus de transferts de migrants qu'elle n'en reçoit, à l'inverse du Sénégal : ces flux suivent des réseaux de parenté qui relient pays d'accueil et villages d'origine.",
+    "notes": "Ce graphique prolonge Mauss et Polanyi à l'échelle régionale. Les envois de fonds personnels sont les sommes que les migrants transfèrent à leurs proches. En 2023, dernière année disponible pour les trois pays, la Côte d'Ivoire en reçoit 1,3 milliard de dollars mais en envoie 1,6 milliard : c'est un pays d'immigration, d'où partent des transferts vers le Burkina Faso, le Mali ou la Guinée. Le Sénégal, pays d'émigration, reçoit près de dix fois plus qu'il n'envoie. Ces montants, estimés à partir des balances des paiements, ignorent les transferts informels. Lecture sociologique : chaque envoi honore une obligation familiale ; c'est une économie de la dette morale autant que du revenu."
+   },
+   {
+    "type": "graphique",
     "titre": "Comptes bancaires et mobile money",
     "kind": "bar",
     "labels": [
@@ -1046,11 +1071,11 @@
      }
     ],
     "unite": "% des 15 ans et plus",
-    "source": "Banque mondiale, WDI, indicateur FX.OWN.TOTL.ZS (Global Findex : compte dans une institution financière ou de mobile money, % des 15 ans et plus), mise à jour du 11/11/2026, consultée le 07/12/2026",
+    "source": "Banque mondiale, WDI, indicateur FX.OWN.TOTL.ZS (Global Findex : compte dans une institution financière ou de mobile money, % des 15 ans et plus), mise à jour du 16/12/2026, consultée le 18/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/FX.OWN.TOTL.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Les adultes ivoiriens détenant un compte, bancaire ou mobile money, passent de 34,3 % en 2014 à 57,6 % en 2024 ; le Sénégal et le Ghana progressent plus vite.",
-    "notes": "Ce graphique, issu de l'enquête Global Findex, compte les adultes qui possèdent un compte, à la banque ou chez un opérateur de mobile money. La Côte d'Ivoire passe de 34,3 % en 2014 à 57,6 % en 2024, tandis que le Sénégal atteint 76,5 % et le Ghana 81,2 %. La base Global Findex donne 58,2 % en 2024 pour l'Afrique subsaharienne hors pays à revenu élevé : la Côte d'Ivoire se situe donc dans la moyenne régionale, loin derrière ses deux voisins. Lecture sociologique : posséder un compte ne fait pas disparaître les autres circuits. Tontines, crédit entre voisins et dépôts chez un commerçant de confiance coexistent avec le téléphone."
+    "notes": "Ce graphique, issu de l'enquête Global Findex, compte les adultes qui possèdent un compte, à la banque ou chez un opérateur de mobile money : 57,6 % en Côte d'Ivoire en 2024, contre 76,5 % au Sénégal et 81,2 % au Ghana. Les données de la BCEAO éclairent autrement la même réalité : en 2025, le taux d'utilisation des services de monnaie électronique atteint 86,9 %, contre 37,1 % pour la bancarisation stricte ; un même adulte pouvant détenir plusieurs comptes, ce taux surestime le nombre de personnes servies. Lecture sociologique : le téléphone n'efface pas les autres circuits. Tontines, crédit entre voisins et transferts familiaux coexistent avec lui ; Viviana Zelizer parlerait de marquage social de la monnaie."
    },
    {
     "type": "schema",
@@ -1283,7 +1308,7 @@
    ]
   },
   "id": "sociologie-et-anthropologie-economique",
-  "maj_densification": "2026-12-07"
+  "maj_densification": "2026-12-18"
  },
  {
   "titre": "Théorie du capital humain et social",
@@ -10571,42 +10596,6 @@
    },
    {
     "type": "graphique",
-    "titre": "Urbain ou rural : une strate essentielle",
-    "kind": "line",
-    "labels": [
-     "1990",
-     "1995",
-     "2000",
-     "2005",
-     "2010",
-     "2015",
-     "2020",
-     "2025"
-    ],
-    "series": [
-     {
-      "nom": "Côte d'Ivoire, population urbaine",
-      "valeurs": [
-       39.7,
-       41.3,
-       43.1,
-       45.1,
-       47.2,
-       49.5,
-       51.8,
-       54.5
-      ]
-     }
-    ],
-    "unite": "% de la population totale",
-    "source": "Banque mondiale, WDI, indicateur SP.URB.TOTL.IN.ZS (population urbaine, % du total, estimations ONU World Urbanization Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026",
-    "url": "https://api.worldbank.org/v2/country/CIV/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=100",
-    "maj": "2026-12",
-    "lecture": "La part de la population urbaine passe de 39,7 % en 1990 à 54,5 % en 2025 : un échantillon national doit respecter ce poids, sinon il surreprésente villes ou campagnes.",
-    "notes": "Ce graphique justifie concrètement la stratification. Selon les estimations des Nations unies reprises par la Banque mondiale, la population urbaine ivoirienne passe de 39,7 % en 1990 à 54,5 % en 2025. Si l'on enquête seulement là où c'est facile, c'est-à-dire en ville, on surreprésente les urbains, plus scolarisés et plus connectés. Exercice rapide : pour un échantillon national de 400 personnes stratifié de manière proportionnelle selon le milieu, combien d'urbains et de ruraux ? Réponse : 218 urbains, soit 400 multiplié par 0,545, et 182 ruraux. Précisez enfin que la définition de l'urbain varie selon les pays : ces chiffres sont des estimations harmonisées, pas les données du recensement."
-   },
-   {
-    "type": "graphique",
     "titre": "Quotas d'âge : une population très jeune",
     "kind": "bar",
     "labels": [
@@ -10641,7 +10630,7 @@
      }
     ],
     "unite": "% de la population totale, 2025",
-    "source": "Banque mondiale, WDI, indicateurs SP.POP.0014.TO.ZS, SP.POP.1564.TO.ZS et SP.POP.65UP.TO.ZS (structure par âge, estimations des Nations unies, World Population Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026",
+    "source": "Banque mondiale, WDI, indicateurs SP.POP.0014.TO.ZS, SP.POP.1564.TO.ZS et SP.POP.65UP.TO.ZS (structure par âge, estimations des Nations unies, World Population Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026 ; part des 0-14 ans revérifiée le 18/12/2026 (mise à jour du 16/12/2026, valeur inchangée)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;WLD/indicator/SP.POP.0014.TO.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "En 2025, quatre habitants sur dix ont moins de 15 ans en Côte d'Ivoire et moins de 3 % ont 65 ans ou plus : les quotas d'âge d'une enquête doivent suivre cette structure, non celle des pays vieillissants.",
@@ -10673,7 +10662,7 @@
      "Grappes : on tire des quartiers ou villages entiers, pas des individus dispersés",
      "Le rural pèse plus que dans la population : des pondérations corrigent l'écart"
     ],
-    "notes": "Voici un vrai plan de sondage ivoirien, celui de l'EHCVM. D'abord, la population est stratifiée : chaque strate croise une région et un milieu, urbain ou rural. Ensuite, dans chaque strate, on tire des zones de dénombrement, c'est-à-dire des grappes issues du recensement, avec une probabilité proportionnelle à leur nombre de ménages. Enfin, dans chaque zone tirée, on tire douze ménages au hasard. C'est un sondage à deux degrés. Résultat : 13 693 ménages, dont 5 675 urbains et 8 018 ruraux. Faites remarquer que le rural pèse ici plus que son poids dans la population : lors de l'analyse, des pondérations redonnent à chaque ménage son poids réel."
+    "notes": "Voici un vrai plan de sondage ivoirien, celui de l'EHCVM. La population est d'abord stratifiée : chaque strate croise une région et un milieu, urbain ou rural. Dans chaque strate, on tire des zones de dénombrement issues du recensement, avec une probabilité proportionnelle à leur nombre de ménages, puis douze ménages au hasard dans chaque zone : c'est un sondage à deux degrés. Résultat : 13 693 ménages, dont 5 675 urbains et 8 018 ruraux, soit 41 % d'urbains. Or, selon les estimations des Nations unies reprises par la Banque mondiale, 54,5 % des Ivoiriens vivent en ville en 2025. Le rural est donc volontairement surreprésenté : lors de l'analyse, des pondérations redonnent à chaque ménage son poids réel."
    },
    {
     "type": "processus",
@@ -10709,6 +10698,34 @@
      "Une grande taille ne corrige jamais une mauvaise sélection"
     ],
     "notes": "Un biais d'échantillonnage n'est pas une petite erreur due au hasard : c'est une déformation systématique. Premier type : le biais de couverture. Une enquête téléphonique ignore les personnes sans téléphone ; une enquête en ligne ignore celles qui n'ont pas Internet, soit encore une majorité d'Ivoiriens. Deuxième type : l'auto-sélection. Quand on lance un appel à volontaires sur WhatsApp, seuls les plus motivés ou les plus connectés répondent. Troisième idée, essentielle : augmenter la taille de l'échantillon ne corrige pas un biais. Mille réponses biaisées restent biaisées. Demandez aux étudiants quel biais menacerait une enquête sur les revenus réalisée uniquement dans les banques."
+   },
+   {
+    "type": "graphique",
+    "titre": "Enquête en ligne : qui manque à l'appel",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire",
+     "Afrique subsaharienne",
+     "Ghana",
+     "Monde"
+    ],
+    "series": [
+     {
+      "nom": "Utilisateurs d'Internet, 2024",
+      "valeurs": [
+       41.4,
+       36.5,
+       72.2,
+       72.3
+      ]
+     }
+    ],
+    "unite": "% de la population",
+    "source": "Banque mondiale, WDI, indicateur IT.NET.USER.ZS (personnes utilisant Internet, données UIT), mise à jour du 16/12/2026, consultée le 18/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;SSF;WLD;GHA/indicator/IT.NET.USER.ZS?format=json&per_page=200&date=2010:2025",
+    "maj": "2026-12",
+    "lecture": "En 2024, environ 41 % des Ivoiriens utilisent Internet : un questionnaire diffusé seulement en ligne laisse de côté près de six personnes sur dix, sans doute plus rurales, plus âgées et moins scolarisées.",
+    "notes": "Ce graphique illustre le biais de couverture présenté juste avant. Selon les données de l'Union internationale des télécommunications reprises par la Banque mondiale, 41,4 % des Ivoiriens utilisaient Internet en 2024, contre 72,2 % au Ghana et 72,3 % dans le monde. Un questionnaire Google Forms partagé sur WhatsApp ne peut donc atteindre, au mieux, que quatre personnes sur dix, et rarement les mêmes que celles qu'on rencontre au village. Prudence : la série ivoirienne connaît des ruptures de mesure avant 2019, d'où le choix d'une seule année. Demandez aux étudiants quels profils seraient absents d'une enquête en ligne sur l'épargne, et comment combiner en ligne et face à face pour les rejoindre."
    },
    {
     "type": "stat",
@@ -10940,7 +10957,7 @@
     }
    ]
   },
-  "maj_densification": "2026-12-07"
+  "maj_densification": "2026-12-18"
  },
  {
   "id": "logiciels-de-traitement-des-donnees",
