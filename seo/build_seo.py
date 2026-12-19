@@ -66,6 +66,17 @@ def clip(s, n=158):
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
+def iso_dt(x):
+    """Date-heure ISO 8601 complète avec fuseau (exigée par Google pour ProfilePage : dateCreated/dateModified)."""
+    s = str(x or "").strip()
+    m = re.match(r"(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(?::(\d{2}))?(?:\.\d+)?(Z|[+-]\d{2}:?\d{2})?)?$", s)
+    if not m:
+        return None
+    date, hm, sec, tz = m.groups()
+    tz = "+00:00" if (not tz or tz == "Z") else (tz if ":" in tz else tz[:3] + ":" + tz[3:])
+    return f"{date}T{hm or '00:00'}:{sec or '00'}{tz}"
+
+
 def d10(x):
     m = re.match(r"\d{4}-\d{2}-\d{2}", str(x or ""))
     return m.group(0) if m else None
@@ -557,7 +568,7 @@ def build_auteur():
     page("/dr-fabrice-tanoh/", "Dr Fabrice TANOH, sociologue de l'économie (Université Peleforo Gon Coulibaly)",
          a.get("bio_courte") or "Dr Fabrice TANOH, Maître-assistant en sociologie économique à l'Université Peleforo Gon Coulibaly de Korhogo.",
          "".join(b), [("Le chercheur", None)], [dict(person_ld(), **{"@type": "Person"}),
-                                                 {"@type": "ProfilePage", "mainEntity": {"@id": BASE + "/#auteur"}, "url": BASE + "/dr-fabrice-tanoh/", "dateModified": d10(a.get("maj"))}],
+                                                 {"@type": "ProfilePage", "mainEntity": {"@id": BASE + "/#auteur"}, "url": BASE + "/dr-fabrice-tanoh/", "dateModified": iso_dt(a.get("maj"))}],
          "#auteur", d10(a.get("maj")), "1.0", ogtype="profile", image=BASE + "/img/portrait-carre.jpg")
     P = sorted(a.get("publications", []), key=lambda p: -(p.get("annee") or 0))
     b = ['<p class="kick">Publications</p><h1>Publications scientifiques de Dr Fabrice TANOH</h1>',
