@@ -62,6 +62,11 @@
    "nom": "index.html",
    "ok": true,
    "detail": "Document intérieur de l'artifact identique au index.html du site public une fois retirés ses trois ajouts (SEO, seo-static, cloud.js) : aucun report nécessaire."
+  },
+  {
+   "nom": "Site public",
+   "ok": true,
+   "detail": "Accueil 200 ; /api/debats renvoie 1 débat publié (identique à l'artifact) ; /api/chat répond ; actualités du jour en ligne."
   }
  ],
  "taches": [
@@ -94,6 +99,11 @@
    "agent": "cours",
    "statut": "alerte",
    "resume": "Échec de quota le 18/12 à 10:37, mais la relance de l'après-midi a densifié 2 cours (déjà synchronisés). Promotion Facebook et Promotion : même situation (échec le matin, relance réussie l'après-midi)."
+  },
+  {
+   "agent": "synchronisation",
+   "statut": "ok",
+   "resume": "Commit 7fea27f poussé sur main (7 fichiers : blog.js, styles.css, actualités, auteur, journal, rapport, recherche) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats {items:[1]}, /api/chat renvoie un texte, actualités publiques à jour (06:40 UTC)."
   }
  ],
  "optimisations": [
