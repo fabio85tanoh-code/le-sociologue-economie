@@ -1110,3 +1110,60 @@ AFTER.podcast = (arg) => {
     lb.addEventListener("touchend", e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
   };
 })();
+
+/* ===== Agent Interface 19/12/2026 — accessibilité et référencement des graphiques de l'Observatoire (#observatoire) =====
+   Le graphique des séries temporelles (canvas) n'avait qu'un libellé générique « Graphique de la série » : un lecteur
+   d'écran ou un moteur de recherche n'en tirait aucun chiffre. Désormais, à chaque choix de série :
+   1) le canvas porte role="img" et un libellé qui résume la série (période, première et dernière valeurs, minimum, maximum) ;
+   2) une « Lecture rapide » visible donne ce résumé en une phrase, sous le graphique ;
+   3) un bloc repliable « Voir les données en tableau » affiche toutes les valeurs (année, valeur, écart avec l'année précédente),
+      avec légende de tableau et en-têtes de colonnes ;
+   4) la carte des districts annonce elle aussi son indicateur et ses valeurs extrêmes (role="img" + libellé) ;
+   5) en mode sombre, les histogrammes passent du bleu nuit (invisible sur fond sombre) à un bleu clair lisible. */
+(() => {
+  if (typeof AFTER === "undefined") return;
+  const prev = AFTER.observatoire;
+  const nf = v => typeof v === "number" ? v.toLocaleString("fr-FR", { maximumFractionDigits: 2 }) : String(v);
+  const summary = s => {
+    const p = (s.points || []).filter(x => x && typeof x.valeur === "number"); if (!p.length) return null;
+    const u = s.unite ? " " + s.unite : ""; const first = p[0], last = p[p.length - 1];
+    const mx = p.reduce((a, b) => b.valeur > a.valeur ? b : a), mn = p.reduce((a, b) => b.valeur < a.valeur ? b : a);
+    const txt = `${s.titre} : ${nf(first.valeur)}${u} en ${first.annee}, ${nf(last.valeur)}${u} en ${last.annee}` +
+      (p.length > 2 ? ` ; maximum ${nf(mx.valeur)}${u} (${mx.annee}), minimum ${nf(mn.valeur)}${u} (${mn.annee})` : "") + ".";
+    return { p, txt, u };
+  };
+  AFTER.observatoire = arg => {
+    if (prev) prev(arg);
+    if (typeof OBS === "undefined" || !OBS) return;
+    const sel = document.getElementById("sSel"), box = document.querySelector("#main .chart-box"); if (!sel || !box) return;
+    const card = box.parentElement;
+    let lr = document.getElementById("obsLR"), dt = document.getElementById("obsDT");
+    if (!lr) { lr = document.createElement("p"); lr.id = "obsLR"; lr.className = "obs-lr"; box.insertAdjacentElement("afterend", lr); }
+    if (!dt) { dt = document.createElement("details"); dt.id = "obsDT"; dt.className = "obs-dt"; const meta = document.getElementById("sMeta"); (meta || lr).insertAdjacentElement("afterend", dt); }
+    const upd = () => {
+      const s = (OBS.series || [])[+sel.value]; if (!s) return; const r = summary(s);
+      const cv = document.getElementById("chart");
+      if (!r) { lr.textContent = ""; dt.innerHTML = ""; return; }
+      /* mode sombre : les barres bleu nuit (#0E2A47) se confondaient avec le fond des cartes ; on les éclaircit */
+      try { if (document.documentElement.dataset.theme === "dark" && typeof chart !== "undefined" && chart && chart.config && chart.config.type === "bar") { chart.data.datasets[0].backgroundColor = "#5B9BD5"; chart.update(); } } catch (e) {}
+      if (cv) { cv.setAttribute("role", "img"); cv.setAttribute("aria-label", "Graphique — " + r.txt + " Données détaillées dans le tableau ci-dessous."); }
+      lr.innerHTML = `<b>Lecture rapide —</b> ${esc(r.txt)}`;
+      const rows = r.p.map((x, i) => { const d = i ? x.valeur - r.p[i - 1].valeur : null;
+        return `<tr><th scope="row">${esc(String(x.annee))}</th><td>${esc(nf(x.valeur))}</td><td>${d == null ? "—" : (d > 0 ? "+" : d < 0 ? "−" : "") + esc(nf(Math.abs(Math.round(d * 100) / 100)))}</td></tr>`; }).join("");
+      const open = dt.open;
+      dt.innerHTML = `<summary>Voir les données en tableau (${r.p.length} valeurs)</summary><div class="obs-dt-w"><table class="t obs-t"><caption>${esc(s.titre)}${s.unite ? " (" + esc(s.unite) + ")" : ""} — source : ${esc(s.source || "")}</caption><thead><tr><th scope="col">Année</th><th scope="col">Valeur${s.unite ? " (" + esc(s.unite) + ")" : ""}</th><th scope="col">Écart sur un an</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      dt.open = open;
+    };
+    sel.addEventListener("change", () => setTimeout(upd, 0)); upd();
+    /* carte des districts */
+    const mSel = document.getElementById("mSel"), mBox = document.getElementById("mapBox");
+    const updMap = () => {
+      const D = OBS.districts || {}; const k = mSel ? +mSel.value : -1; const I = k < 0 ? D : (D.autres_indicateurs || [])[k]; if (!I || !mBox) return;
+      const e = Object.entries(I.valeurs || {}).filter(([, v]) => typeof v === "number"); if (!e.length) return;
+      e.sort((a, b) => b[1] - a[1]); const u = I.unite ? " " + I.unite : "";
+      mBox.setAttribute("role", "img");
+      mBox.setAttribute("aria-label", `Carte des districts — ${I.indicateur || ""} : valeur la plus élevée ${e[0][0]} (${nf(e[0][1])}${u}), la plus faible ${e[e.length - 1][0]} (${nf(e[e.length - 1][1])}${u}).`);
+    };
+    if (mSel) mSel.addEventListener("change", () => setTimeout(updMap, 0)); updMap();
+  };
+})();

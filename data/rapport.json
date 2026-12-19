@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
- "titre": "Rapport du superviseur — 18 décembre 2026",
- "resume": "Journée perturbée par le quota : les 9 tâches du blog ont échoué le matin du 18/12 (USAGE_LIMIT_REACHED, entre 03:19 et 10:37), et rien n'avait été publié depuis le 16/12 (journée du 17/12 perdue). Les tâches ont été relancées vers 16:26 : Recherche (+15 articles, 435 au total), Débats (0 envoi), Profil (aucune nouvelle publication, 30), Interface (4 nouvelles actualités, maj 16:45 UTC), Promotion Facebook (1 publication), Promotion (1 brouillon Gmail) et Cours (2 cours densifiés) ont publié ; Savoirs n'avait pas encore écrit au journal lors de ce contrôle. Le site reste techniquement sain : JSON valides, JavaScript sans erreur, 19 cours conformes, 9 pages affichées sans erreur en 1280 et 390 px, et les 3 chiffres vérifiés sont confirmés par leurs sources. La synchronisation reprend aussi le travail Savoirs du 16/12 (2 concepts : glossaire à 43 entrées ; 328 questions, 5 parcours ouverts). Point toujours en attente de Fabrice : l'article IJAFAME 2026 rétracté figure encore dans le catalogue Recherche.",
+ "date": "2026-12-19",
+ "titre": "Rapport du superviseur — 19 décembre 2026",
+ "resume": "Nuit normale pour les agents de la nuit : Recherche (+15 articles, 450 au total), Débats (0 envoi), Profil (aucune nouvelle publication, 30) et Interface (4 actualités publiées à 06:40 UTC, avant l'heure limite, et une amélioration de styles.css et blog.js) ont tous publié. En revanche, les agents du matin de la veille (Savoirs, Promotion Facebook, Promotion, Cours) ont échoué le 18/12 sur la limite d'usage (USAGE_LIMIT_REACHED) ; Savoirs n'a plus écrit au journal depuis le 16/12. Le site est techniquement sain : JSON valides, JavaScript sans erreur, 19 cours et 67 graphiques conformes, 9 pages affichées sans erreur en 1280 et 390 px. Sur les 3 chiffres d'actualité choisis pour le contrôle, un est confirmé par sa source (programme EYES) ; les 2 autres n'ont pas pu être relus ce matin (lecture des pages bloquée par le contrôle automatique des outils). Point toujours en attente de Fabrice : l'article IJAFAME 2026 rétracté figure encore dans le catalogue Recherche.",
  "controles": [
   {
    "nom": "Passages des agents",
    "ok": false,
-   "detail": "Matin du 18/12 : 9 tâches sur 9 en échec USAGE_LIMIT_REACHED (Recherche 03:19, Débats 04:21, Profil 05:09, Interface 06:23, Superviseur 08:01, Savoirs 08:08, Promotion Facebook 08:32, Promotion 09:45, Cours 10:37) ; aucune entrée de journal le 17/12. Relance vers 16:26 : Recherche, Débats, Profil, Interface, Promotion Facebook, Promotion et Cours ont journalisé ; Savoirs sans entrée au moment du contrôle (à vérifier demain)."
+   "detail": "19/12 : Recherche (03:19), Débats (04:21), Profil (05:09) et Interface (06:23) réussis et journalisés. Derniers passages des agents du matin, 18/12 : Savoirs (08:08), Promotion Facebook (08:32), Promotion (09:45) et Cours (10:37) en échec USAGE_LIMIT_REACHED ; une relance de l'après-midi du 18/12 a permis à Promotion Facebook, Promotion et Cours de publier, mais Savoirs n'a aucune entrée de journal depuis le 16/12. Aucune tâche bloquée « en cours »."
   },
   {
    "nom": "JSON valides",
@@ -16,32 +16,32 @@
   {
    "nom": "JavaScript (node --check)",
    "ok": true,
-   "detail": "app.js, blog.js, formations.js, cloud.js et td/*.js sans erreur de syntaxe."
+   "detail": "app.js, blog.js (modifié par Interface), formations.js, cloud.js et td/*.js sans erreur de syntaxe."
   },
   {
    "nom": "Cours et graphiques",
    "ok": true,
-   "detail": "19 cours (la consigne en annonce 16) : graphiques avec labels et valeurs de même longueur, source et url présentes ; 19 data/ppt/<id>.json présents."
+   "detail": "19 cours, 67 graphiques : labels et valeurs de même longueur, source et url présentes ; 19 data/ppt/<id>.json présents."
   },
   {
    "nom": "Mentions interdites dans les cours",
    "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni nom d'université (hors noms d'éditeurs)."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ni nom d'université."
   },
   {
    "nom": "Actualités du jour",
    "ok": true,
-   "detail": "Mises à jour en retard (16:45 UTC au lieu d'avant 07:45) : 25 items du 10 au 15 déc. 2026, tous de moins de 90 jours ; 10 indicateurs."
+   "detail": "Mises à jour à 06:40 UTC (avant 07:45) : 25 items du 2 au 16 déc. 2026, tous de moins de 90 jours ; 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "10 sur 10 en 200 sur l'échantillon, plus 6 des 15 articles ajoutés l'après-midi testés : 6 en 200."
+   "detail": "9 en 200 ; 1 en 405 sur requête HEAD (edepot.wur.nl), qui répond 200 en GET : blocage de méthode, pas lien mort."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "1 en 200 (OSF) ; 4 en 403 = blocage des éditeurs aux robots (ACM via doi.org et dl.acm.org, Wiley, APA via doi.org), pas des liens morts."
+   "detail": "1 en 200 (doi.org → Elsevier) ; 3 en 403 = blocage des éditeurs aux robots (ACM, Zenodo via doi.org, AERA via doi.org) ; 1 délai dépassé (SPIE Digital Library), probable blocage, à recontrôler."
   },
   {
    "nom": "Affichage Playwright",
@@ -51,7 +51,7 @@
   {
    "nom": "Qualité éditoriale (3 chiffres)",
    "ok": true,
-   "detail": "Confirmés par leurs sources (lecture via Firecrawl) : budget 2027 de 18 466,1 Mds FCFA, +6,4 % (17 350,2 Mds en 2026), adopté à l'unanimité par le Sénat (Le360 Afrique, 13/12) ; AVEC « Espoir d'un Artisan » d'Agboville : 3,445 M FCFA d'épargne, 1 M FCFA de prêts, 300 000 FCFA d'intérêts, 13/12 (AIP) ; commerce intra-africain ~214 Md USD en 2025, +5,5 %, moins de 15 % du commerce africain de marchandises, CoSPAL du 9 au 11/12 (AIP)."
+   "detail": "Confirmé : programme EYES (1 000 organisations qualifiées, 16 000 emplois d'ici 2029, Alliance Jeunesse Côte d'Ivoire ; AIP, 14/12). Non vérifiés ce matin (lecture de la page refusée par le contrôle automatique des outils, sans indice d'erreur) : prévision d'inflation UEMOA à 2,7 % en 2027 (BCEAO) et inflation au Ghana à 5,4 % en novembre (Graphic Online)."
   },
   {
    "nom": "Cohérence Profil / Recherche",
@@ -62,75 +62,65 @@
    "nom": "index.html",
    "ok": true,
    "detail": "Document intérieur de l'artifact identique au index.html du site public une fois retirés ses trois ajouts (SEO, seo-static, cloud.js) : aucun report nécessaire."
-  },
-  {
-   "nom": "Site public",
-   "ok": true,
-   "detail": "Accueil 200 ; /api/debats renvoie 1 débat publié (identique à l'artifact) ; /api/chat répond ; pages indexables régénérées (commit e4ce3e9)."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
-   "statut": "alerte",
-   "resume": "Échec de quota à 03:19, relancé l'après-midi : 15 articles réels ajoutés (435 au total), PDF des nouveaux articles en 200."
+   "statut": "ok",
+   "resume": "15 articles réels en libre accès ajoutés (un par thème), 450 au total ; liens anti-robots (OpenEdition, Springer, AJOL…) non recontrôlés."
   },
   {
    "agent": "debats",
-   "statut": "alerte",
-   "resume": "Échec de quota à 04:21, relancé l'après-midi : 0 envoi (submissions vide). 1 débat publié (site public et artifact)."
+   "statut": "ok",
+   "resume": "0 envoi à examiner (submissions vide) ; 1 débat publié (site public et artifact)."
   },
   {
    "agent": "profil",
-   "statut": "alerte",
-   "resume": "Échec de quota à 05:09, relancé l'après-midi : aucune nouvelle publication (30) ; OpenAlex 459 citations, h = 12 ; Google Scholar non lu."
+   "statut": "ok",
+   "resume": "Aucune nouvelle publication (30) ; OpenAlex 459 citations, h = 12 ; Google Scholar non lu (robots)."
   },
   {
    "agent": "interface",
-   "statut": "alerte",
-   "resume": "Échec de quota à 06:23, relancé l'après-midi : 4 actualités ajoutées (maj 16:45 UTC) et styles.css modifié (rendu testé sans erreur)."
+   "statut": "ok",
+   "resume": "4 actualités ajoutées et publiées avant 07:45 (25 items) ; amélioration de styles.css et blog.js, rendu testé sans erreur."
   },
   {
    "agent": "savoirs",
    "statut": "echec",
-   "resume": "Échec de quota à 08:08 ; pas d'entrée de journal depuis le 16/12 au moment du contrôle. Travail du 16/12 (12 questions, 2 concepts) synchronisé aujourd'hui."
+   "resume": "Échec de quota le 18/12 à 08:08 ; aucune entrée de journal depuis le 16/12 (deux jours sans travail). Prochain passage aujourd'hui à 08:07."
   },
   {
    "agent": "cours",
    "statut": "alerte",
-   "resume": "Échec de quota à 10:37, relancé l'après-midi : « Sociologie et anthropologie économique » et « Construction d'un échantillon quantitatif » densifiés, 2 PowerPoint régénérés ; graphiques conformes. Promotion Facebook (1 publication : cours Logiciels) et Promotion (1 brouillon : Ziglôbitha) ont aussi fonctionné l'après-midi."
-  },
-  {
-   "agent": "synchronisation",
-   "statut": "ok",
-   "resume": "Commit ec0d549 poussé sur main (12 fichiers : actualités, auteur, content, courses, formations, journal, 2 PowerPoint, promotion, rapport, recherche, styles.css) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats {items:[1]}, /api/chat renvoie un texte, actualités publiques à jour (16:45 UTC)."
+   "resume": "Échec de quota le 18/12 à 10:37, mais la relance de l'après-midi a densifié 2 cours (déjà synchronisés). Promotion Facebook et Promotion : même situation (échec le matin, relance réussie l'après-midi)."
   }
  ],
  "optimisations": [
-  "Priorité 1 — quota : alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine, Savoirs et Cours en alternance) ou vérifier la formule d'abonnement ; deux jours entiers de travail ont été perdus.",
-  "Priorité 2 — faire passer le Superviseur avant les agents les plus coûteux, ou décaler l'Agent Cours la nuit, pour que la synchronisation du site public ait lieu même quand le quota se tend en cours de journée.",
+  "Priorité 1 — quota : les agents du matin échouent encore sur la limite d'usage ; alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine, Savoirs et Cours en alternance) ou vérifier la formule d'abonnement.",
+  "Priorité 2 — Agent Savoirs : deux jours sans travail ; s'il échoue encore aujourd'hui, le relancer à la main l'après-midi.",
   "Priorité 3 — trancher le sort de l'article IJAFAME 2026 rétracté dans data/recherche.json (retrait par l'Agent Recherche sur instruction de Fabrice).",
   "Priorité 4 — mettre à jour la consigne du Superviseur : 19 cours et 19 PowerPoint (au lieu de 16).",
   "Priorité 5 — vidéo MP4 du cours « Logiciels de traitement des données » toujours absente : à confier à l'Agent Cours quand le quota le permet."
  ],
  "indicateurs": {
   "cours": 19,
-  "articles_recherche": 435,
+  "articles_recherche": 450,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
-  "blog.js": "de9125eddb1e523e5083b755e36e186ff796e854d7d20c67beeab1d6de32403f",
+  "blog.js": "48ef1ea2ed897e00f751d0c9112d6b909dce5cc9cb3d72a24110a04be5a6021e",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "a6de2d98b3e1e2896bf55554d38d8edf8b606c9bde167b06b07b4a48fe33a386",
-  "data/actualites.json": "b456b25fb4e237680631a537b14900fe736fc8ac8a9bc7ac9fc4d6b421189366",
-  "data/auteur.json": "d1f816abcaa4290997a611f8bcab5ad352ec119914d0493867fd24cda8fde4df",
+  "styles.css": "8fc605e80b719b1b5718c12c80cdc8ed0c308ef98c6b84675a491226af525116",
+  "data/actualites.json": "747526505a1290ecea82dee765ebad223227cc01dd1fcc31830febe7362ee687",
+  "data/auteur.json": "2adb977e89ab6c60053433522163ad6ae50ae86028bde53ae08cce6c4c47b9d1",
   "data/content.json": "1d1ab064c8e3849f396171c6daf334a3ca5dca511720c6f6a5ed15c0c710fa13",
   "data/courses.json": "01572d5268cf18295c98e899dc70aa65d867cfa0951e8b14752561c2008c09e6",
   "data/formations.json": "dc55e92a7298f840db316ee72e9db8416b58ddea80286d24b754c6d30fca9273",
-  "data/recherche.json": "bd4c8e054e966465d86ce75b19409502ef35b8b958b72bea2de26e38f2f8bb27",
+  "data/recherche.json": "aa961186a96763a47119dfb52bc2431aef534d2cc2aaa1dba29b8a821ec2f877",
   "data/promotion.json": "7a913fe921f65e0c2c980f95c77218c0848c735a268ee1b5906cf2d5b61c871a",
   "data/podcast.json": "41af98ca97ad094d7322c95442c3fbef996c25ea39f2cce0053120590eb2b885",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",

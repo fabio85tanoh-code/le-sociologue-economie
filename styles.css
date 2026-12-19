@@ -809,3 +809,18 @@ section.cocoa .cc-src a{display:inline!important}
   .eco .eco-g h5{font-size:.8rem}
   #main small,#main time{font-size:max(.8rem,1em)}
 }
+
+/* ===== Agent Interface 19/12/2026 — Observatoire : lecture rapide et tableau de données des séries ===== */
+.obs-lr{margin:12px 0 0;font-size:.92rem;line-height:1.55;color:var(--text);background:var(--bg-2, rgba(14,42,71,.04));border-left:3px solid var(--orange, #F77F00);padding:8px 12px;border-radius:0 8px 8px 0}
+.obs-dt{margin:10px 0 12px}
+.obs-dt summary{cursor:pointer;font-weight:600;font-size:.9rem;color:var(--blue-3, #1F5C99);padding:6px 0;min-height:32px;display:flex;align-items:center;gap:6px}
+.obs-dt summary:focus-visible{outline:3px solid var(--orange, #F77F00);outline-offset:2px;border-radius:6px}
+.obs-dt-w{max-height:320px;overflow:auto;margin-top:6px;border:1px solid var(--line);border-radius:10px}
+.obs-t{width:100%;font-size:.86rem;margin:0}
+.obs-t caption{caption-side:top;text-align:left;font-size:.8rem;color:var(--muted);padding:8px 10px}
+.obs-t th,.obs-t td{padding:6px 10px;text-align:right;font-variant-numeric:tabular-nums}
+.obs-t th[scope=row],.obs-t thead th:first-child{text-align:left}
+.obs-t thead th{position:sticky;top:0;background:var(--card)}
+[data-theme="dark"] .obs-lr{background:rgba(255,255,255,.04)}
+[data-theme="dark"] .obs-dt summary{color:#8EC1F0}
+@media print{.obs-dt{display:block}.obs-dt-w{max-height:none;overflow:visible}}
