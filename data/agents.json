@@ -1,11 +1,11 @@
 {
- "maj": "2026-11-26",
+ "maj": "2026-12-19",
  "agents": [
   {
    "id": "savoirs",
    "nom": "Agent Savoirs & Certification",
    "couleur": "#1D4F80",
-   "horaire": "Chaque jour à 08:07 (Abidjan)",
+   "horaire": "Tous les jours sauf le vendredi, à 08:07 (Abidjan)",
    "mission": "Développe la section Savoirs & apprentissage : parcours certifiants, banques de questions, glossaire, études de cas approfondies et quiz ; ouvre les parcours à la certification quand ils sont complets. Les attestations sont délivrées automatiquement au nom de Dr Fabrice TANOH, numérotées et vérifiables en ligne.",
    "fichiers": [
     "data/formations.json",
@@ -16,7 +16,7 @@
    "id": "cours",
    "nom": "Agent Cours",
    "couleur": "#009E60",
-   "horaire": "Chaque jour à 10:37 (Abidjan)",
+   "horaire": "Tous les jours sauf le vendredi, à 10:37 (Abidjan)",
    "mission": "Densifie un à deux cours par jour : données réelles actualisées issues de bases ouvertes (Banque mondiale, ILOSTAT, FAOSTAT, BCEAO), graphiques, schémas, analyses ; régénère le PowerPoint correspondant.",
    "fichiers": [
     "data/courses.json",
@@ -27,7 +27,7 @@
    "id": "recherche",
    "nom": "Agent Recherche",
    "couleur": "#2E6DA4",
-   "horaire": "Chaque jour à 03:17",
+   "horaire": "Dimanche, mardi et jeudi à 03:17 (Abidjan)",
    "mission": "Recense et vérifie de nouveaux articles scientifiques réels en libre accès (OpenAlex, HAL, DOAJ, AJOL, OpenEdition), contrôle les liens de téléchargement et retire les liens morts.",
    "fichiers": [
     "data/recherche.json"
@@ -37,7 +37,7 @@
    "id": "debats",
    "nom": "Agent Débats",
    "couleur": "#C2410C",
-   "horaire": "Chaque jour à 04:21",
+   "horaire": "Tous les jours sauf le vendredi, à 04:21 (Abidjan)",
    "mission": "Examine les contributions et répliques des enseignants, chercheurs et étudiants au regard de la charte, publie celles qui sont conformes et signale les cas douteux à l'éditeur.",
    "fichiers": [
     "base partagée : debats, submissions"
@@ -47,7 +47,7 @@
    "id": "profil",
    "nom": "Agent Profil",
    "couleur": "#7A3E9D",
-   "horaire": "Chaque jour à 05:09",
+   "horaire": "Tous les jours sauf le vendredi, à 05:09 (Abidjan)",
    "mission": "Tient à jour la biographie et les publications de Dr Fabrice TANOH à partir de Google Scholar, ORCID, HAL, OpenAlex et Africa Research Connects.",
    "fichiers": [
     "data/auteur.json"
@@ -57,7 +57,7 @@
    "id": "interface",
    "nom": "Agent Interface",
    "couleur": "#F77F00",
-   "horaire": "Chaque jour à 06:23 (actualités publiées avant 07:45)",
+   "horaire": "Tous les jours sauf le vendredi, à 06:23 (actualités publiées avant 07:45)",
    "mission": "Actualise le bandeau d'actualités socio-économiques et les indicateurs, puis apporte une amélioration ciblée à l'interface (animations, rendu HD, accessibilité, performance) après test.",
    "fichiers": [
     "data/actualites.json",
@@ -69,7 +69,7 @@
    "id": "promotion",
    "nom": "Agent Promotion & vulgarisation",
    "couleur": "#B45309",
-   "horaire": "Chaque jour à 09:43 (Abidjan) ; nouvel épisode de podcast le lundi",
+   "horaire": "Lundi, mercredi et samedi à 09:43 (Abidjan) ; nouvel épisode de podcast le lundi",
    "mission": "Fait connaître le blog auprès des universités, instituts de recherche, chercheurs et étudiants : prépare des messages institutionnels (brouillons Gmail à valider, jamais envoyés seul), des publications pour les réseaux, et produit chaque semaine un épisode du podcast Socio-Éco.",
    "fichiers": [
     "data/promotion.json",
@@ -82,7 +82,7 @@
    "id": "promotion-facebook",
    "nom": "Agent Promotion — page Facebook",
    "couleur": "#1877F2",
-   "horaire": "Chaque jour à 08:30 (Abidjan)",
+   "horaire": "Dimanche, mardi et jeudi à 08:30 (Abidjan)",
    "mission": "Met la page Facebook « Blog de Sociologie de l'économie - Dr Fabrice TANOH » en harmonie avec le site : publie ou programme chaque jour au plus 3 nouveautés produites par les agents (podcast, débats, formations, publications, articles, cours), avec un lien public précis et des chiffres sourcés.",
    "fichiers": [
     "data/promotion.json (clé facebook)"
@@ -92,7 +92,7 @@
    "id": "superviseur",
    "nom": "Agent Superviseur",
    "couleur": "#0E2A47",
-   "horaire": "Chaque jour à 08:00 (Abidjan)",
+   "horaire": "Tous les jours sauf le vendredi, à 08:00 (Abidjan)",
    "mission": "Contrôle le travail de tous les agents (intégrité des fichiers, liens, données sourcées, cohérence), corrige les régressions, rédige le rapport quotidien et synchronise le site public.",
    "fichiers": [
     "data/rapport.json"
