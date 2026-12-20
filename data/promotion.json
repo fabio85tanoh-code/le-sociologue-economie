@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -919,9 +919,45 @@
    "statut": "contact introuvable",
    "date": "2026-12-18",
    "note": "La page officielle des structures de recherche ne donne que des numéros de téléphone pour l'université et des adresses personnelles (webmail gratuit) de responsables d'équipes : aucune adresse institutionnelle de la FSHS ou du département, rien retenu."
+  },
+  {
+   "nom": "Revue Française de Socio-Économie (RFSE), Université de Lille",
+   "type": "revue scientifique (socio-économie)",
+   "pays": "France",
+   "public": "auteurs, lecteurs et comité de la revue (sociologues et économistes)",
+   "angle": "Catalogue Recherche (450 articles en libre accès)",
+   "url_contact": "https://rfse.univ-lille.fr/fileadmin/user_upload/revue-rfse/Images/AAA_RFSE_reparation_VF.pdf",
+   "email_public": "rf-socioeconomie@univ-lille.fr",
+   "statut": "brouillon prêt",
+   "date": "2026-12-19",
+   "note": "Adresse générique de la revue publiée dans ses propres appels à articles (site rfse.univ-lille.fr), indiquée comme adresse de réception des articles ; aucune adresse personnelle retenue."
+  },
+  {
+   "nom": "CERDI (Centre d'études et de recherches sur le développement international, UMR 6587 CNRS – Université Clermont Auvergne)",
+   "type": "laboratoire de recherche (économie du développement)",
+   "pays": "France",
+   "public": "chercheurs et doctorants en économie du développement",
+   "angle": "Catalogue Recherche, rubrique Développement (30 articles)",
+   "url_contact": "https://cerdi.uca.fr/english-version/about-us",
+   "email_public": "direction.cerdi@uca.fr",
+   "statut": "brouillon prêt",
+   "date": "2026-12-19",
+   "note": "Boîte fonctionnelle de la direction publiée par le CERDI sur sa page « About us » ; l'adresse nominative du gestionnaire d'unité figurant sur la même page n'a pas été retenue."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-19",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Le diplôme ouvre-t-il les portes du crédit en milieu rural ? Dans un article de 2026 (revue Akofena, n° 20), Souhena Marie Antoinette Degoua et Kouassi Kra Joseph Adjei étudient, dans la sous-préfecture de Divo, comment le capital humain influe sur l'accès au crédit des acteurs des métiers ruraux. Leur enquête combine un questionnaire auprès de 238 personnes et des entretiens semi-directifs, en mobilisant la théorie des capitaux de Bourdieu. Article en libre accès, avec résumé et lien vers le texte intégral, dans la rubrique Finance du catalogue Recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/finance/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #InclusionFinancière #MondeRural"
+  },
+  {
+   "date": "2026-12-19",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp / X",
+   "statut": "à publier par Fabrice",
+   "texte": "Encastrement, capital social, rente, clientélisme, économie morale, tutorat foncier, liens forts et liens faibles… Ces notions reviennent dans vos cours et vos mémoires ? Le glossaire du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » réunit 43 concepts clés de la sociologie économique. Pour chacun : une définition claire, les auteurs de référence et un exemple tiré de la vie économique ivoirienne (par exemple la jeune commerçante d'Adjamé qui obtient sa première marchandise à crédit grâce à son réseau). En accès libre : https://le-sociologue-economie.pages.dev/glossaire/ #SociologieÉconomique #CôteDIvoire #Étudiants #Glossaire"
+  },
   {
    "date": "2026-12-18",
    "reseau": "Facebook / groupes d'étudiants / WhatsApp / X",
@@ -1089,18 +1125,6 @@
    "reseau": "Facebook / groupes d'étudiants / WhatsApp",
    "statut": "à publier par Fabrice",
    "texte": "Transformer le cacao sur place ou d'abord nourrir le pays ? C'est la question de débat du cours « Défis globaux en agroéconomie » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». Le cours analyse les filières cacao, anacarde et coton face à la volatilité des prix, aux normes de durabilité (dont le règlement européen sur la déforestation), au changement climatique et à la souveraineté alimentaire, en s'appuyant sur Bates, Sen, Friedmann et McMichael. Diaporama, vidéo et quiz en accès libre, idéal pour les étudiants de master en sociologie, économie ou agronomie : https://le-sociologue-economie.pages.dev/cours/defis-globaux-en-agroeconomie/ Suivez aussi la page Facebook du blog. #Agroéconomie #Cacao #SociologieÉconomique #CôteDIvoire"
-  },
-  {
-   "date": "2026-12-02",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "Pourquoi un planteur de Soubré ou un cotonculteur du Poro ne « maximise »-t-il pas toujours son revenu ? Le cours « Approche socioéconomique du monde rural » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » analyse le monde rural ivoirien comme un espace social où se combinent économie paysanne, économie de plantation, règles foncières et stratégies familiales. Il mobilise Chayanov, Scott, Popkin, Mendras, Ellis et Chauveau, du cacao du Sud-Ouest au coton et à l'anacarde du Nord, et met en débat une question vive : la certification foncière issue de la loi de 1998 sécurise-t-elle les ruraux ou accroît-elle les exclusions ? Diaporama, vidéo et quiz en accès libre, pour étudiants de master, enseignants et chercheurs : https://le-sociologue-economie.pages.dev/cours/approche-socioeconomique-du-monde-rural/ #SociologieRurale #SociologieÉconomique #CôteDIvoire #Foncier"
-  },
-  {
-   "date": "2026-12-02",
-   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-   "statut": "à publier par Fabrice",
-   "texte": "L'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau travaillent-ils dans le même monde ? Le cours « Sociologie du travail » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les grands courants de la discipline, de la division du travail au taylorisme et aux relations humaines, et les met à l'épreuve d'un marché du travail ivoirien massivement informel, où salariat protégé, apprentissage, travail familial et auto-emploi coexistent et se hiérarchisent. Quatre parties : travail et emploi, organisation du travail et rapports de pouvoir, l'informalité au cœur du travail ivoirien, précarité et nouvelles formes d'emploi. Diaporama, vidéo et quiz en accès libre : https://le-sociologue-economie.pages.dev/cours/sociologie-du-travail/ Suivez aussi la page Facebook du blog. #SociologieDuTravail #SociologieÉconomique #CôteDIvoire #Étudiants"
   }
  ],
  "brouillons_email": [
@@ -1418,11 +1442,21 @@
    "date": "2026-12-18",
    "cible": "Ziglôbitha (revue, Université Peleforo Gon Coulibaly)",
    "objet": "À l'attention de la rédaction de Ziglôbitha : vos articles dans un catalogue en libre accès de sociologie économique"
+  },
+  {
+   "date": "2026-12-19",
+   "cible": "Revue Française de Socio-Économie (RFSE)",
+   "objet": "À l'attention de la rédaction de la RFSE : 450 articles en libre accès de sociologie économique sur l'Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-12-19",
+   "cible": "CERDI (Université Clermont Auvergne – CNRS)",
+   "objet": "À l'attention du CERDI : 30 articles en libre accès sur le développement en Afrique"
   }
  ],
  "indicateurs": {
-  "cibles": 77,
-  "brouillons_prets": 63,
+  "cibles": 79,
+  "brouillons_prets": 65,
   "contacts_envoyes": 0,
   "episodes_podcast": 9
  },
@@ -1900,6 +1934,20 @@
     "sujet": "Concept du glossaire « Capabilités » (Sen 1985, 1999 ; Nussbaum 2011 ; exemples : scolarisation des filles, CMU et accès effectif aux soins)",
     "post_id": "1497944830062628_122117112693560327",
     "programme_pour": "2026-12-19T12:00:00Z"
+   },
+   {
+    "date": "2026-12-19",
+    "cle": "sociologie-et-anthropologie-economique@2026-12-18",
+    "sujet": "Cours enrichi « Sociologie et anthropologie économique » (graphique « Transferts de migrants : reçus et envoyés », WDI BX.TRF.PWKR.CD.DT / BM.TRF.PWKR.CD.DT, 2023 : CI 1,31 Md $ reçus / 1,63 Md $ envoyés ; Sénégal 3,27 / 0,34)",
+    "post_id": "1497944830062628_122117355327560327",
+    "programme_pour": "publié le 2026-12-19T08:34Z"
+   },
+   {
+    "date": "2026-12-19",
+    "cle": "10.60632/ziglobitha.n020.15.vol.3.2026",
+    "sujet": "Article : fermeture des sites d'orpaillage illégal et trajectoires des jeunes déscolarisés à Fronan, Katiola (Coulibaly, Ziglôbitha 2026)",
+    "post_id": "1497944830062628_122117355417560327",
+    "programme_pour": "2026-12-19T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."

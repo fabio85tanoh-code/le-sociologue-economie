@@ -1,6 +1,38 @@
 {
- "maj": "2026-12-19T06:40:00Z",
+ "maj": "2026-12-20T06:50:00Z",
  "items": [
+  {
+   "date": "2026-12-17",
+   "theme": "agriculture",
+   "titre": "Cacao : le cours remonte vers 5 350 $/t sous l'effet de l'harmattan",
+   "texte": "Le 17 déc. 2026, le cacao à New York est remonté vers 5 350 $/t, plus haut d'une semaine : l'harmattan assèche les zones de production en Côte d'Ivoire et au Ghana.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/cocoa/news/610740"
+  },
+  {
+   "date": "2026-12-17",
+   "theme": "finance",
+   "titre": "Finances publiques : 4 110,6 milliards FCFA de recettes à fin juin 2026",
+   "texte": "À fin juin 2026, les recettes publiques ivoiriennes atteignaient 4 110,6 milliards FCFA, soit 102,4 % de l'objectif de la période (budget 2026 : 17 350,2 milliards).",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/17/cote-divoire/economie/cote-divoire-la-gestion-des-finances-publiques-ivoiriennes-compte-parmi-les-modeles-africains-lexpertise-du-ministre-adama-coulibaly-saluee_203779.html"
+  },
+  {
+   "date": "2026-12-16",
+   "theme": "regional",
+   "titre": "Ghana : prix plancher du cajou fixé à 12 cedis/kg pour 2026/27",
+   "texte": "La TCDA fixe à GH¢12/kg le prix minimum de la noix de cajou brute pour 2026/27 et reporte de trois mois les exportations en début de saison, au profit des usines locales.",
+   "source": "Commodity Board",
+   "url": "https://commodity-board.com/prix-de-la-noix-de-cajou-stables-au-ghana-avec-le-nouveau-prix-plancher-et-le-report-des-exportations"
+  },
+  {
+   "date": "2026-12-16",
+   "theme": "finance",
+   "titre": "UEMOA : le crédit au secteur privé ralentit à +5,2 % à fin septembre",
+   "texte": "Selon le rapport de politique monétaire de déc. 2026, le crédit au privé croît de 5,2 % sur un an à fin sept. 2026 (6,6 % fin juin) ; croissance prévue : 5,8 % en 2027.",
+   "source": "BCEAO",
+   "url": "https://www.bceao.int/fr/publications/rapport-sur-la-politique-monetaire-dans-lumoa-decembre-2026"
+  },
   {
    "date": "2026-12-16",
    "theme": "regional",
@@ -16,6 +48,14 @@
    "texte": "Décret du 16 décembre 2026 : le Centre de promotion des investissements est dissous, dans une refonte de la mobilisation des capitaux privés pour le PND 2026-2030.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
+  },
+  {
+   "date": "2026-12-15",
+   "theme": "agriculture",
+   "titre": "Cacao : StoneX prévoit un déficit mondial de 64 000 t en 2026/27",
+   "texte": "StoneX prévoit une production mondiale de cacao en recul de 9,6 %, à 4,74 Mt en 2026/27 : après un excédent de 494 000 t en 2025/26, un déficit de 64 000 t.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/cocoa/news/609913"
   },
   {
    "date": "2026-12-15",
@@ -147,22 +187,6 @@
   },
   {
    "date": "2026-12-10",
-   "theme": "regional",
-   "titre": "Ghana : le COCOBOD verse 3,2 milliards de cedis aux acheteurs de cacao en trois tranches",
-   "texte": "Le COCOBOD règle 3,2 Md GH¢ aux sociétés d'achat agréées : 600 M les 10 et 11 déc. 2026, puis 2 Md le 14 déc., selon le vice-ministre des Finances.",
-   "source": "News Ghana",
-   "url": "https://newsghana.com.gh/cocobod-ghc3-2bn-payment-lbcs/"
-  },
-  {
-   "date": "2026-12-10",
-   "theme": "finance",
-   "titre": "BAD : 119,75 millions d'euros pour la gouvernance des finances publiques",
-   "texte": "Approuvé le 10 déc. 2026, ce prêt PATEGI-II (environ 78,5 Mds FCFA) vise la mobilisation fiscale, la gestion des finances publiques, le transport et l'énergie.",
-   "source": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/cote-divoire-groupe-banque-africaine-developpement-99334"
-  },
-  {
-   "date": "2026-12-10",
    "theme": "agriculture",
    "titre": "Cajou : 57 % de la production ivoirienne transformée localement en 2026",
    "texte": "Environ 770 000 t de noix transformées sur une production de 1,36 million de t en 2026 ; l'expérience ivoirienne a été partagée à Bissau le 9 déc.",
@@ -171,35 +195,11 @@
   },
   {
    "date": "2026-12-10",
-   "theme": "politiques",
-   "titre": "Électricité : Abidjan rassure malgré la baisse des livraisons du Ghana",
-   "texte": "Début déc. 2026, le Ghana a ramené ses livraisons de pointe vers la Côte d'Ivoire de 90 à 40 MW (-56 %) ; le ministre juge les capacités nationales suffisantes.",
-   "source": "Sika Finance ; AIP",
-   "url": "https://www.sikafinance.com/marches/electricite-le-ghana-reduit-de-56-ses-livraisons-a-la-cote-divoire-et-suspend-ses-exportations-vers-3-pays-voisins_66187"
-  },
-  {
-   "date": "2026-12-10",
    "theme": "foncier",
    "titre": "Logement social et foncier : l'État veut renforcer son rôle",
    "texte": "Annonce du 10 déc. 2026 ; le ministère de l'Urbanisme et du Logement dispose d'un budget 2027 de 198 Mds FCFA (adopté en commission en nov. 2026).",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-le-gouvernement-veut-renforcer-son-role-dans-la-realisation-des-logements-sociaux-et-la-securisation-fonciere/"
-  },
-  {
-   "date": "2026-12-10",
-   "theme": "genre",
-   "titre": "Entrepreneuriat féminin : une femme accompagnée sur dix obtient un crédit",
-   "texte": "Au 7e Forum du leadership féminin (10 déc. 2026), la Fondation SEPHIS dit avoir mobilisé 3 Mds FCFA de crédits, mais seule 1 entrepreneure sur 10 est financée.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-forum-du-leadership-feminin-la-fondation-sephis-plaide-pour-un-meilleur-acces-au-financement-des-pme-feminines/"
-  },
-  {
-   "date": "2026-12-02",
-   "theme": "regional",
-   "titre": "Ghana : l'inflation recule légèrement à 5,4 % en novembre 2026",
-   "texte": "Après 5,5 % en octobre, l'inflation sur un an atteint 5,4 % en novembre 2026 (6,3 % un an plus tôt) ; l'inflation alimentaire tombe à 2,6 %, selon le GSS.",
-   "source": "Graphic Online",
-   "url": "https://www.graphic.com.gh/business/business-news/ghanas-inflation-rate-eases-to-5-4-in-november-2026.html"
   }
  ],
  "indicateurs": [

@@ -1167,3 +1167,51 @@ AFTER.podcast = (arg) => {
     if (mSel) mSel.addEventListener("change", () => setTimeout(updMap, 0)); updMap();
   };
 })();
+
+/* ===== Agent Interface 20/12/2026 — liens directs par thème vers la page Actualités (#actualites-<thème>) =====
+   1) Chaque thème a désormais une adresse propre : #actualites-agriculture, #actualites-finance, #actualites-programmes-sociaux…
+      La page s'ouvre déjà filtrée ; cliquer un filtre met l'adresse et le titre de l'onglet à jour (history.replaceState, sans recharger).
+   2) Sur chaque brève, l'étiquette de thème devient un lien qui filtre la page sur ce thème.
+   3) Accueil, « L'actualité en thèmes » : chaque thème déplié se termine par « Voir les N brèves du thème » (maillage interne).
+   Titre de page : « Actualités : <thème> — SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH ». */
+(function () {
+  const BRAND = "SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH";
+  const LAB = { politiques: "Politiques publiques", agriculture: "Agriculture et filières", genre: "Genre", numerique: "Numérique", finance: "Finance et inclusion", emploi: "Emploi", entrepreneuriat: "Entrepreneuriat", "programmes sociaux": "Programmes sociaux", regional: "Intégration régionale", industrie: "Industrie", foncier: "Foncier", informel: "Économie informelle", education: "Éducation et formation", prix: "Prix", sante: "Santé" };
+  const lab = t => LAB[t] || (t ? t.charAt(0).toUpperCase() + t.slice(1) : "Divers");
+  const tslug = t => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const themes = () => { const S2 = new Set(); ((ACTU || {}).items || []).forEach(i => S2.add(String(i.theme || "divers").toLowerCase())); return [...S2]; };
+  const fromSlug = s => s ? themes().find(t => tslug(t) === s) || "" : "";
+  const setTitle = t => { document.title = (t ? "Actualités : " + lab(t) : "Actualités socio-économiques de la Côte d'Ivoire") + " — " + BRAND; };
+
+  const BPT = pageTitle;
+  pageTitle = function (b, a) { if (b === "actualites" && a) { const t = fromSlug(a); if (t) { BPT(b, ""); return "Actualités : " + lab(t); } } return BPT(b, a); };
+
+  const prev = AFTER.actualites;
+  AFTER.actualites = (a) => { if (prev) prev(a);
+    try {
+      const btns = $$(".ac-b"); if (!btns.length) return;
+      /* l'étiquette de thème de chaque brève devient un lien de filtre */
+      $$(".ac-it").forEach(li => { const c = li.querySelector(".chip"); if (!c || c.tagName === "A") return; const t = li.dataset.t;
+        const l = document.createElement("a"); l.className = "chip ac-chip"; l.href = "#actualites-" + tslug(t); l.textContent = c.textContent;
+        l.setAttribute("aria-label", "Voir toutes les actualités du thème « " + c.textContent + " »"); c.replaceWith(l);
+        l.addEventListener("click", e => { const b = btns.find(x => x.dataset.t === t); if (!b) return; e.preventDefault(); b.click(); const f = $(".ac-f"); if (f) f.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); b.focus({ preventScroll: true }); }); });
+      /* adresse et titre suivent le filtre choisi */
+      btns.forEach(b => b.addEventListener("click", () => { const t = b.dataset.t;
+        try { history.replaceState(null, "", "#actualites" + (t ? "-" + tslug(t) : "")); } catch (e) {}
+        setTitle(t); }));
+      /* ouverture directe sur un thème */
+      const t0 = fromSlug(a); if (t0) { const b = btns.find(x => x.dataset.t === t0); if (b) b.click(); }
+    } catch (e) {}
+  };
+
+  /* Accueil : lien « Voir les N brèves du thème » sous chaque thème déplié */
+  const accA = AFTER.accueil;
+  AFTER.accueil = (a) => { accA(a);
+    try { $$(".th-list .th-r").forEach(d => { if (d.querySelector(".th-more")) return;
+      const L = d.querySelector(".th-l"), ul = d.querySelector("ul"); if (!L || !ul) return;
+      const name = L.textContent.trim(); const t = themes().find(x => lab(x) === name); if (!t) return;
+      const n = ul.children.length; const p = document.createElement("p"); p.className = "th-more";
+      p.innerHTML = `<a href="#actualites-${tslug(t)}">Voir ${n > 1 ? "les " + n + " brèves" : "la brève"} du thème « ${esc(name)} » sur la page Actualités →</a>`;
+      ul.after(p); }); } catch (e) {}
+  };
+})();

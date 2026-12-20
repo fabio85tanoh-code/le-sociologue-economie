@@ -1421,11 +1421,11 @@
    {
     "type": "stat",
     "titre": "Le développement humain progresse",
-    "valeur": "0,582",
-    "label": "IDH de la Côte d'Ivoire en 2023, 157e sur 193",
-    "source": "PNUD, Rapport sur le développement humain 2025",
-    "commentaire": "Le pays gagne cinq places et affiche l'une des plus fortes progressions mondiales, mais reste dans le groupe à développement humain moyen.",
-    "notes": "L'indice de développement humain du PNUD combine trois dimensions : santé, mesurée par l'espérance de vie, éducation, et niveau de vie. Selon le Rapport 2025, la Côte d'Ivoire atteint 0,582 en 2023 et se classe 157e sur 193 pays, en progression de cinq places. Le PNUD souligne l'une des plus fortes progressions mondiales sur un an. C'est un signal positif, lié à la croissance et aux investissements sociaux. Mais l'IDH est une moyenne nationale : il ne dit rien des écarts entre Abidjan et le Nord, entre femmes et hommes. Pour cela, le PNUD propose des indices ajustés aux inégalités, que nous examinerons en TD."
+    "valeur": "0,590",
+    "label": "IDH de la Côte d'Ivoire, 158e sur 193 (Rapport 2026)",
+    "source": "PNUD, Rapport sur le développement humain 2026, rapporté par l'AIP (4 décembre 2026)",
+    "commentaire": "Niveau le plus élevé depuis 1990, au-dessus de la moyenne subsaharienne (0,578), mais toujours dans le groupe à développement humain moyen.",
+    "notes": "L'indice de développement humain du PNUD combine trois dimensions : santé, mesurée par l'espérance de vie, éducation, et niveau de vie. Selon le Rapport 2026, lancé à Bonn le 4 décembre 2026, la Côte d'Ivoire atteint 0,590, son plus haut niveau depuis 1990, et se classe 158e sur 193 pays, soit sept places gagnées depuis 2020. Elle dépasse la moyenne de l'Afrique subsaharienne, 0,578. Attention : les rangs d'une édition à l'autre ne se comparent pas directement, car le PNUD révise ses séries. Surtout, l'IDH est une moyenne nationale : il ne dit rien des écarts entre Abidjan et le Nord, entre femmes et hommes. Les indices ajustés aux inégalités seront examinés en TD."
    },
    {
     "type": "stat",
@@ -1435,24 +1435,6 @@
     "source": "Psacharopoulos et Patrinos, 2018",
     "commentaire": "Moyenne mondiale tirée de plus de 1 000 estimations ; en contexte de forte informalité, le rendement dépend aussi de l'accès aux emplois formels.",
     "notes": "George Psacharopoulos et Harry Patrinos ont compilé en 2018 plus de mille estimations du rendement de l'éducation dans 139 pays. Leur conclusion : en moyenne, une année d'étude supplémentaire augmente le revenu d'environ 9 %. C'est l'application directe de l'équation de Mincer. Mais en Côte d'Ivoire, prudence : ces estimations portent surtout sur les salariés. Quand la grande majorité des emplois sont informels, le rendement du diplôme dépend de l'accès aux rares emplois formels, et donc aussi du capital social. Les théories du filtre, comme celle de Spence, rappellent en outre que le diplôme peut signaler des aptitudes plutôt que les produire."
-   },
-   {
-    "type": "cas_ci",
-    "titre": "Diplôme, réseaux et informalité",
-    "contexte": "Dans une économie où l'emploi est massivement informel, l'accès aux rares emplois salariés protégés passe souvent par les relations familiales, communautaires ou politiques.",
-    "chiffres": [
-     {
-      "valeur": "89,2 %",
-      "label": "taux d'emploi informel",
-      "source": "ENE 2019 (MEPS)"
-     }
-    ],
-    "analyse": [
-     "Le diplôme ouvre la file d'attente, le réseau fait souvent passer",
-     "Liens faibles et parrainages orientent vers stages et concours",
-     "Le capital social peut aussi exclure ceux qui en manquent"
-    ],
-    "notes": "Croisons maintenant les deux théories. Avec près de neuf emplois sur dix informels selon l'ENE 2019, les postes salariés formels sont rares et très demandés. Dans cette compétition, le diplôme est une condition nécessaire, mais souvent pas suffisante. Les relations, un oncle dans une administration, un ancien camarade dans une entreprise, un responsable associatif, jouent un rôle d'information et de recommandation. Granovetter a montré que les liens faibles, c'est-à-dire les connaissances éloignées, apportent des informations nouvelles. Mais Bourdieu nous rappelle le revers : le capital social est inégalement réparti et peut reproduire les inégalités. Le jeune diplômé sans réseau subit une double peine."
    },
    {
     "type": "monde",
@@ -1537,7 +1519,7 @@
      }
     ],
     "unite": "années (espérance de vie à la naissance)",
-    "source": "Banque mondiale, WDI (estimations ONU, World Population Prospects), indicateur SP.DYN.LE00.IN, mise à jour du 11/11/2026, consultée le 08/12/2026",
+    "source": "Banque mondiale, WDI, indicateur SP.DYN.LE00.IN ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SP.DYN.LE00.IN?format=json&per_page=200",
     "maj": "2026-12",
     "lecture": "L'espérance de vie ivoirienne passe de 51,4 ans en 2000 à 62,1 ans en 2024, soit près de onze ans gagnés, mais reste inférieure à celles du Ghana (65,7) et du Sénégal (68,9), proche de la moyenne subsaharienne.",
@@ -1580,7 +1562,7 @@
      }
     ],
     "unite": "% (taux brut de scolarisation)",
-    "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR (scolarisation dans le secondaire, % brut), mise à jour du 11/11/2026 ; valeurs revérifiées le 08/12/2026 (inchangées)",
+    "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SE.SEC.ENRR?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "Le taux brut de scolarisation secondaire ivoirien passe de 40,5 % en 2014 à 65,3 % en 2024 et dépasse nettement la moyenne subsaharienne. L'accès progresse ; la qualité et les débouchés restent à interroger.",
@@ -1634,11 +1616,76 @@
      }
     ],
     "unite": "% (taux brut de scolarisation dans le supérieur)",
-    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.TER.ENRR, mise à jour du 11/11/2026, consultée le 28/11/2026, revérifiée le 08/12/2026 (inchangée)",
+    "source": "Banque mondiale, WDI, indicateur SE.TER.ENRR (données UNESCO-ISU) ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SE.TER.ENRR?format=json&per_page=200",
     "maj": "2026-12",
     "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 8,5 % en 2015 à 12,3 % en 2024, mais reste inférieur à ceux du Ghana (21,3 %) et du Sénégal (15,3 %). Le diplôme supérieur demeure un bien rare et socialement sélectif.",
     "notes": "Ce graphique complète celui du secondaire. Dans le supérieur, la Côte d'Ivoire progresse aussi, de 8,5 % en 2015 à 12,3 % en 2024, mais elle reste derrière le Ghana, à 21,3 %, et le Sénégal, à 15,3 %. Le taux brut rapporte les inscrits à la population en âge d'étudier, sans tenir compte de la réussite. Pour la théorie du capital humain, c'est un stock d'investissement encore limité. Pour Bourdieu, la rareté rend le diplôme distinctif : qui accède au supérieur ? Les enfants d'Abidjan, de familles diplômées ? Rapprochez ce graphique du chômage des diplômés : rareté du titre et rareté des emplois qualifiés coexistent."
+   },
+   {
+    "type": "graphique",
+    "titre": "Combien l'État investit-il dans l'école ?",
+    "kind": "line",
+    "labels": [
+     "2012",
+     "2014",
+     "2016",
+     "2018",
+     "2020",
+     "2022"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       3.43,
+       3.31,
+       3.94,
+       3.21,
+       3.79,
+       3.47
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       7.92,
+       4.4,
+       4.39,
+       3.89,
+       3.41,
+       2.91
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       4.78,
+       5.73,
+       5.11,
+       5.11,
+       5.69,
+       5.95
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       3.28,
+       3.33,
+       3.28,
+       3.39,
+       3.4,
+       3.1
+      ]
+     }
+    ],
+    "unite": "% du PIB (dépenses publiques d'éducation)",
+    "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS, mise à jour du 16/12/2026, consultée le 19/12/2026 via l'API Data360",
+    "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SE_XPD_TOTL_GD_ZS&REF_AREA=CIV",
+    "maj": "2026-12",
+    "lecture": "La Côte d'Ivoire consacre environ 3,5 % de son PIB à l'éducation publique, proche de la moyenne subsaharienne mais loin du Sénégal (5,95 % en 2022). L'effort public reste modeste au regard de l'expansion scolaire.",
+    "notes": "Pour Schultz et Becker, l'éducation est un investissement : qui le finance ? Ce graphique montre la dépense publique d'éducation en pourcentage du PIB. La Côte d'Ivoire oscille autour de 3,5 %, 3,47 % en 2022 et 3,61 % en 2024, au niveau de la moyenne subsaharienne. Le Sénégal investit davantage, près de 6 %, tandis que le Ghana recule nettement depuis 2012. Prudence : un pourcentage du PIB ne dit rien de l'efficacité de la dépense ni de sa répartition entre primaire et supérieur. Lecture sociologique : quand l'État finance peu, les familles complètent par les frais, les cours de répétition et l'école privée, ce qui accentue les inégalités d'accès au capital humain."
    },
    {
     "type": "graphique",
@@ -1680,7 +1727,7 @@
      }
     ],
     "unite": "% de la population active de chaque niveau d'instruction",
-    "source": "Banque mondiale, WDI (données OIT, ILOSTAT), indicateurs SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS, mise à jour du 11/11/2026 ; valeurs revérifiées le 08/12/2026 (inchangées)",
+    "source": "Banque mondiale, WDI, indicateur SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS (données OIT, ILOSTAT) ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.UEM.ADVN.ZS?format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "En Côte d'Ivoire, le chômage au sens strict touche davantage les diplômés du supérieur (10,5 % en 2022) que les actifs peu instruits (2,2 %). Le diplôme ne se convertit pas automatiquement en emploi.",
@@ -1713,7 +1760,7 @@
      }
     ],
     "lecture": "Capital humain et capital social se combinent : le diplôme rend éligible, le réseau transforme l'éligibilité en embauche effective.",
-    "notes": "Ce schéma répond à la question d'ouverture : un diplôme suffit-il pour trouver un emploi à Abidjan ? Deux flux convergent. Le capital humain, mesuré par les années d'étude, rend le candidat éligible. Le capital social, au sens de Bourdieu et de Granovetter, fournit l'information sur les postes vacants et la recommandation qui rassure l'employeur. Rappelez la force des liens faibles : les connaissances éloignées apportent souvent des informations nouvelles. Discutez aussi de l'effet inégalitaire : les jeunes issus de familles sans réseau dans le salariat sont doublement pénalisés. Demandez aux étudiants de situer leur propre parcours sur ce schéma."
+    "notes": "Ce schéma répond à la question d'ouverture : un diplôme suffit-il pour trouver un emploi à Abidjan ? Selon l'ANStat, l'emploi informel recule de 91,9 % en 2018 à 82,4 % en 2025 : les postes salariés protégés restent rares et très disputés. Le capital humain rend le candidat éligible ; le capital social, au sens de Bourdieu et de Granovetter, fournit l'information sur les postes vacants et la recommandation qui rassure l'employeur. Rappelez la force des liens faibles, mais aussi l'effet inégalitaire : les jeunes sans réseau dans le salariat sont doublement pénalisés. Demandez aux étudiants de situer leur propre parcours sur ce schéma."
    },
    {
     "type": "exercice",
@@ -1914,7 +1961,7 @@
    ]
   },
   "id": "theorie-du-capital-humain-et-social",
-  "maj_densification": "2026-12-08"
+  "maj_densification": "2026-12-19"
  },
  {
   "titre": "Théories de l'économie sociale",
@@ -1973,7 +2020,7 @@
       "idee": "La forme de propriété optimale dépend des coûts de contrat et de propriété"
      }
     ],
-    "notes": "Quatre repères. En 1844, en Angleterre, des tisserands fondent à Rochdale une coopérative de consommation dont les règles, adhésion libre, contrôle démocratique, ristourne au prorata des achats, inspirent encore l'Alliance coopérative internationale. Polanyi fournit un cadre théorique en montrant que réciprocité et redistribution sont des principes économiques à part entière. Elinor Ostrom, prix Nobel 2009, démontre en 1990 que des communautés peuvent gérer durablement des pâturages, des pêcheries ou des forêts sans État ni marché. Henry Hansmann, enfin, explique en 1996 pourquoi, selon les secteurs, il est efficace que l'entreprise appartienne aux clients, aux producteurs ou aux travailleurs."
+    "notes": "Quatre repères. En 1844, à Rochdale, des tisserands fondent une coopérative de consommation dont les règles, adhésion libre, contrôle démocratique, ristourne au prorata des achats, inspirent encore l'Alliance coopérative internationale. Polanyi montre que réciprocité et redistribution sont des principes économiques à part entière. Elinor Ostrom, prix Nobel 2009, établit en 1990 que des communautés gèrent durablement pâturages, pêcheries ou forêts par des règles qu'elles se donnent, sans État ni marché : pensez aux bas-fonds rizicoles ou aux points d'eau pastoraux du Nord. Henry Hansmann explique en 1996 pourquoi l'entreprise appartient, selon les secteurs, aux clients, aux producteurs ou aux travailleurs."
    },
    {
     "type": "comparaison",
@@ -2025,21 +2072,26 @@
     "contexte": "La Couverture maladie universelle, gérée par la CNAM, cherche à couvrir toute la population, y compris les travailleurs informels, aux côtés des mutuelles professionnelles et communautaires.",
     "chiffres": [
      {
-      "valeur": "> 26 millions",
-      "label": "personnes enrôlées à la CMU (août 2026)",
-      "source": "CNAM, rapporté par l'AIP, 25 août 2026"
+      "valeur": "27,4 millions",
+      "label": "personnes enrôlées à la CMU (6 déc. 2026)",
+      "source": "CNAM, rapporté par l'AIP, 11 décembre 2026"
      },
      {
-      "valeur": "89,2 %",
-      "label": "d'emplois informels",
-      "source": "ENE 2019 (MEPS)"
+      "valeur": "15,6 millions",
+      "label": "cartes CMU distribuées",
+      "source": "CNAM, rapporté par l'AIP, 11 décembre 2026"
+     },
+     {
+      "valeur": "82,4 %",
+      "label": "d'emplois informels en 2025",
+      "source": "ANStat, rapporté par KOACI et Fraternité Matin, 11 novembre 2026"
      }
     ],
     "analyse": [
-     "Enrôler n'est pas couvrir : cotisation et usage effectif restent des défis",
+     "Enrôler n'est pas couvrir : carte, cotisation et usage effectif restent des défis",
      "Les mutuelles peuvent relayer la CMU auprès des informels"
     ],
-    "notes": "La protection sociale est un domaine historique de l'économie sociale, à travers les mutuelles. En Côte d'Ivoire, selon la CNAM, plus de 26 millions de personnes étaient enrôlées à la CMU au 17 août 2026, contre 23 millions en décembre 2025. C'est considérable, mais il faut distinguer l'enrôlement, la cotisation régulière et l'utilisation effective des soins. Dans un pays où près de neuf emplois sur dix sont informels, collecter des cotisations est difficile. Les mutuelles de commerçants, de transporteurs ou de ressortissants peuvent jouer un rôle d'intermédiaire. On retrouve ici l'idée d'hybridation : ressources publiques, cotisations et solidarités de proximité."
+    "notes": "La protection sociale est un domaine historique de l'économie sociale, à travers les mutuelles. Selon la CNAM, 27 428 257 personnes étaient enrôlées à la CMU au 6 décembre 2026, soit 84 % de la population, contre 23 millions en décembre 2025 ; mais seulement 15,6 millions de cartes avaient été distribuées. Il faut donc distinguer l'enrôlement, la carte, la cotisation régulière et l'usage effectif des soins. Avec 82,4 % d'emplois informels en 2025 selon l'ANStat, collecter des cotisations reste difficile. Les mutuelles de commerçants, de transporteurs ou de ressortissants peuvent servir d'intermédiaires : c'est l'hybridation entre ressources publiques, cotisations et solidarités de proximité."
    },
    {
     "type": "stat",
@@ -2068,13 +2120,6 @@
      }
     ],
     "notes": "Trois expériences internationales souvent étudiées. Au Pays basque espagnol, le groupe Mondragon montre que des coopératives de travailleurs peuvent devenir de grandes entreprises industrielles, tout en affrontant des tensions entre démocratie et compétitivité. Au Bangladesh, la Grameen Bank, fondée par Muhammad Yunus, a popularisé le microcrédit par groupes solidaires et reçu avec lui le prix Nobel de la paix en 2006 ; son modèle a aussi fait l'objet de vives critiques sur le surendettement. Au Québec, le Chantier de l'économie sociale illustre une co-construction des politiques publiques entre État et acteurs. À l'échelle mondiale, l'Alliance coopérative internationale estime que plus de 12 % de l'humanité est coopératrice, dans environ 3 millions de coopératives."
-   },
-   {
-    "type": "citation",
-    "titre": "Gouverner les communs",
-    "texte": "Idée : ni l'État ni le marché ne sont seuls capables de gérer durablement les ressources communes ; des communautés y parviennent par des règles qu'elles se donnent.",
-    "auteur": "Elinor Ostrom, Governing the Commons, 1990",
-    "notes": "Cette idée d'Ostrom, ici paraphrasée, est précieuse pour l'Afrique. Elle répond à la thèse de la tragédie des communs, selon laquelle une ressource partagée serait forcément surexploitée. Ostrom montre, à partir de nombreux cas, que des communautés établissent des règles d'accès, des systèmes de surveillance et des sanctions graduées. En Côte d'Ivoire, pensez à la gestion des bas-fonds rizicoles, des points d'eau pastoraux dans le Nord ou des forêts sacrées. Ces dispositifs relèvent d'une économie de la réciprocité, souvent invisible pour les politiques publiques. L'ESS peut-elle les reconnaître sans les bureaucratiser ? C'est une question ouverte."
    },
    {
     "type": "graphique",
@@ -2111,6 +2156,71 @@
     "maj": "2026-12",
     "lecture": "En 2022, seuls 12,1 % des Ivoiriens bénéficient d'au moins une prestation de protection sociale ; environ un pauvre sur quinze reçoit une assistance. Ce vide explique la place des mutuelles et solidarités.",
     "notes": "Ces données de l'OIT mesurent la couverture effective de la protection sociale en 2022, risque par risque. Chaque barre se lit par rapport à sa population cible : par exemple, 16,2 % des personnes ayant dépassé l'âge de la retraite touchent une pension, et 6,7 % des personnes pauvres reçoivent une assistance sociale. Aucun chômeur n'est indemnisé. Lecture sociologique : là où l'État et le marché couvrent peu, l'économie sociale et solidaire occupe l'espace, par les mutuelles de santé, les caisses de solidarité et les tontines. La Couverture maladie universelle, montée en charge après 2019, devrait modifier ces chiffres : invitez les étudiants à suivre les prochaines mises à jour."
+   },
+   {
+    "type": "graphique",
+    "titre": "Se soigner en payant de sa poche",
+    "kind": "line",
+    "labels": [
+     "2010",
+     "2013",
+     "2016",
+     "2019",
+     "2021",
+     "2023"
+    ],
+    "series": [
+     {
+      "nom": "Côte d'Ivoire",
+      "valeurs": [
+       56.48,
+       56.16,
+       40.01,
+       37.26,
+       28.37,
+       31.99
+      ]
+     },
+     {
+      "nom": "Ghana",
+      "valeurs": [
+       34.3,
+       38.88,
+       37.82,
+       28.98,
+       26.5,
+       26.68
+      ]
+     },
+     {
+      "nom": "Sénégal",
+      "valeurs": [
+       48.68,
+       55.24,
+       51.14,
+       48.75,
+       46.88,
+       44.33
+      ]
+     },
+     {
+      "nom": "Afrique subsaharienne",
+      "valeurs": [
+       31.17,
+       33.33,
+       33.98,
+       29.35,
+       30.46,
+       30.36
+      ]
+     }
+    ],
+    "unite": "% des dépenses courantes de santé",
+    "source": "Banque mondiale, WDI (données OMS, Global Health Expenditure Database), indicateur SH.XPD.OOPC.CH.ZS, mise à jour du 16/12/2026, consultée le 19/12/2026 via l'API Data360",
+    "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SH_XPD_OOPC_CH_ZS&REF_AREA=CIV",
+    "maj": "2026-12",
+    "lecture": "La part des dépenses de santé payées directement par les ménages ivoiriens recule de 56,5 % en 2010 à 32,0 % en 2023, proche de la moyenne subsaharienne. Le reste à charge pèse encore lourd sur les familles.",
+    "notes": "Ce graphique mesure le paiement direct : la part des dépenses de santé réglée par les ménages au moment des soins, sans assurance ni mutuelle. En Côte d'Ivoire, elle passe de 56,5 % en 2010 à 32,0 % en 2023, après un point bas de 28,4 % en 2021, et rejoint la moyenne subsaharienne. Le Sénégal reste au-dessus de 44 %. Prudence : la baisse peut refléter la hausse des financements publics et extérieurs autant que la mutualisation. Lecture sociologique : quand les ménages paient de leur poche, la maladie devient un risque économique, ce qui explique les mutuelles, les cotisations solidaires et la montée en charge de la CMU, dont l'effet sera visible dans les prochaines données."
    },
    {
     "type": "graphique",
@@ -2152,7 +2262,7 @@
      }
     ],
     "unite": "% des 15 ans et plus",
-    "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille), mise à jour du 06/10/2025 ; valeurs revérifiées le 08/12/2026 (inchangées)",
+    "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille) ; revérifié le 19/12/2026 dans la base WB_FINDEX de Data360 (valeurs inchangées)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/fin17c?source=28&format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "En 2024, 26,7 % des Ivoiriens adultes épargnent via une tontine ou une personne hors de la famille, contre 17,3 % en 2021. Le Mobile Money n'a pas fait disparaître l'épargne solidaire.",
@@ -2189,7 +2299,7 @@
      }
     ],
     "unite": "% des 15 ans et plus, 2024",
-    "source": "Banque mondiale, Global Findex 2025, indicateurs fin22b (a emprunté à la famille ou à des amis) et fin22c (a emprunté à un groupe d'épargne), mise à jour du 06/10/2025, consultée le 28/11/2026, revérifiée le 08/12/2026 (inchangée)",
+    "source": "Banque mondiale, Global Findex 2025, indicateurs fin22b (a emprunté à la famille ou à des amis) et fin22c (a emprunté à un groupe d'épargne), série WDI (source 28) consultée le 28/11/2026 ; fin22b revérifié le 19/12/2026 (inchangé)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA;BFA/indicator/fin22c?source=28&format=json&per_page=100",
     "maj": "2026-12",
     "lecture": "En 2024, 39,0 % des adultes ivoiriens ont emprunté à des proches et 12,7 % à un groupe d'épargne, contre 4,3 % en 2021. Le crédit solidaire reste un pilier de la finance populaire, au côté des banques.",
@@ -2455,7 +2565,7 @@
    ]
   },
   "id": "theories-de-l-economie-sociale",
-  "maj_densification": "2026-12-08"
+  "maj_densification": "2026-12-19"
  },
  {
   "titre": "Culture entrepreneuriale et développement personnel",

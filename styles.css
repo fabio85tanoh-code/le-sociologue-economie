@@ -824,3 +824,14 @@ section.cocoa .cc-src a{display:inline!important}
 [data-theme="dark"] .obs-lr{background:rgba(255,255,255,.04)}
 [data-theme="dark"] .obs-dt summary{color:#8EC1F0}
 @media print{.obs-dt{display:block}.obs-dt-w{max-height:none;overflow:visible}}
+
+/* ===== Agent Interface 20/12/2026 — liens par thème (#actualites-<thème>) ===== */
+a.ac-chip{text-decoration:none;transition:background .15s,color .15s,box-shadow .15s}
+a.ac-chip:hover{background:var(--blue-2);color:#fff}
+a.ac-chip:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+[data-theme="dark"] a.ac-chip:hover{background:#F77F00;color:#1A1205}
+.th-more{margin:0;padding:0 18px 14px 38px;font-size:.88rem;font-weight:600}
+.th-more a{color:var(--orange-d);text-underline-offset:3px}
+[data-theme="dark"] .th-more a{color:#FFB25C}
+@media (max-width:640px){.th-more{padding:0 12px 12px 30px;font-size:.85rem}}
+@media print{.th-more{display:none}}

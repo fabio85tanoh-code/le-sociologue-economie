@@ -1,143 +1,124 @@
 {
- "date": "2026-12-19",
- "titre": "Rapport du superviseur — 19 décembre 2026",
- "resume": "Nuit normale pour les agents de la nuit : Recherche (+15 articles, 450 au total), Débats (0 envoi), Profil (aucune nouvelle publication, 30) et Interface (4 actualités publiées à 06:40 UTC, avant l'heure limite, et une amélioration de styles.css et blog.js) ont tous publié. En revanche, les agents du matin de la veille (Savoirs, Promotion Facebook, Promotion, Cours) ont échoué le 18/12 sur la limite d'usage (USAGE_LIMIT_REACHED) ; Savoirs n'a plus écrit au journal depuis le 16/12. Le site est techniquement sain : JSON valides, JavaScript sans erreur, 19 cours et 67 graphiques conformes, 9 pages affichées sans erreur en 1280 et 390 px. Sur les 3 chiffres d'actualité choisis pour le contrôle, un est confirmé par sa source (programme EYES) ; les 2 autres n'ont pas pu être relus ce matin (lecture des pages bloquée par le contrôle automatique des outils). Point toujours en attente de Fabrice : l'article IJAFAME 2026 rétracté figure encore dans le catalogue Recherche.",
+ "date": "2026-12-20",
+ "titre": "Rapport du Superviseur — dimanche 20 décembre 2026",
+ "resume": "Le site poursuit sa croissance : 15 nouveaux articles en libre accès (465 au catalogue), 25 brèves d'actualité renouvelées et une nouvelle amélioration de l'interface (adresses directes par thème pour la page Actualités, ex. #actualites-agriculture). Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 19 cours aux graphiques cohérents avec leurs 19 PowerPoint, aucun débordement ni erreur JavaScript sur les 10 pages testées en 1280 et 390 px. Les huit agents ont terminé leur dernier passage avec succès et ont tous écrit au journal ; l'Agent Savoirs a de nouveau publié le 19/12 après deux jours d'absence. Le site public répond normalement (accueil, débats, assistant IA) et a été synchronisé ce matin. Seule réserve : la vérification des chiffres contre leurs sources n'a pas pu être faite ce matin (lecture des pages refusée), seule la cohérence arithmétique a été contrôlée.",
  "controles": [
   {
-   "nom": "Passages des agents",
-   "ok": false,
-   "detail": "19/12 : Recherche (03:19), Débats (04:21), Profil (05:09) et Interface (06:23) réussis et journalisés. Derniers passages des agents du matin, 18/12 : Savoirs (08:08), Promotion Facebook (08:32), Promotion (09:45) et Cours (10:37) en échec USAGE_LIMIT_REACHED ; une relance de l'après-midi du 18/12 a permis à Promotion Facebook, Promotion et Cours de publier, mais Savoirs n'a aucune entrée de journal depuis le 16/12. Aucune tâche bloquée « en cours »."
+   "nom": "JSON",
+   "ok": true,
+   "detail": "Les 33 fichiers JSON (data/ et data/ppt/) se chargent."
   },
   {
-   "nom": "JSON valides",
+   "nom": "Scripts",
    "ok": true,
-   "detail": "Tous les data/*.json, data/ppt/*.json et outils/manifest.json se chargent."
+   "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
   },
   {
-   "nom": "JavaScript (node --check)",
+   "nom": "Cours et PowerPoint",
    "ok": true,
-   "detail": "app.js, blog.js (modifié par Interface), formations.js, cloud.js et td/*.js sans erreur de syntaxe."
+   "detail": "19 cours (et non 16 : le fichier en compte 19 depuis fin novembre), 14 diapositives chacun ; graphiques : labels et valeurs de même longueur, source et url présentes ; 19 fichiers data/ppt/<id>.json présents. Densification du 19/12 : theorie-du-capital-humain-et-social et theories-de-l-economie-sociale."
   },
   {
-   "nom": "Cours et graphiques",
+   "nom": "Mentions interdites",
    "ok": true,
-   "detail": "19 cours, 67 graphiques : labels et valeurs de même longueur, source et url présentes ; 19 data/ppt/<id>.json présents."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université d'enseignement. Seules occurrences : mentions génériques (« diplômés de l'université ») et historiques (R conçu à l'Université d'Auckland, ODK à l'Université de Washington) dans le cours Logiciels, qui ne sont pas des infractions."
   },
   {
-   "nom": "Mentions interdites dans les cours",
+   "nom": "Actualités",
    "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni nom d'université."
-  },
-  {
-   "nom": "Actualités du jour",
-   "ok": true,
-   "detail": "Mises à jour à 06:40 UTC (avant 07:45) : 25 items du 2 au 16 déc. 2026, tous de moins de 90 jours ; 10 indicateurs."
+   "detail": "data/actualites.json mis à jour le 20/12 (06:50 UTC) : 25 brèves du 10 au 17/12, toutes de moins de 90 jours ; 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "9 en 200 ; 1 en 405 sur requête HEAD (edepot.wur.nl), qui répond 200 en GET : blocage de méthode, pas lien mort."
+   "detail": "8 répondent 200 ; 2 blocages robots (revue-kurukanfuga.net 406, doi.org/10.1051 EDP Sciences 403), pas de lien mort avéré."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "1 en 200 (doi.org → Elsevier) ; 3 en 403 = blocage des éditeurs aux robots (ACM, Zenodo via doi.org, AERA via doi.org) ; 1 délai dépassé (SPIE Digital Library), probable blocage, à recontrôler."
+   "detail": "2 répondent 200 ; 3 blocages éditeurs (Sage et APA via doi.org : 403), pas de lien mort."
   },
   {
-   "nom": "Affichage Playwright",
+   "nom": "Affichage (Playwright)",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire et #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations, #actualites-agriculture en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement horizontal."
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
-   "ok": true,
-   "detail": "Confirmé : programme EYES (1 000 organisations qualifiées, 16 000 emplois d'ici 2029, Alliance Jeunesse Côte d'Ivoire ; AIP, 14/12). Non vérifiés ce matin (lecture de la page refusée par le contrôle automatique des outils, sans indice d'erreur) : prévision d'inflation UEMOA à 2,7 % en 2027 (BCEAO) et inflation au Ghana à 5,4 % en novembre (Graphic Online)."
-  },
-  {
-   "nom": "Cohérence Profil / Recherche",
    "ok": false,
-   "detail": "data/recherche.json contient toujours l'article IJAFAME 2026 (DOI 10.5281/zenodo.21895366) attribué à Fabrice Tanoh, que l'Agent Profil exclut comme rétracté."
+   "detail": "Lecture des sources refusée ce matin : non vérifiés contre la source. Cohérence interne contrôlée : budget 2027 18 466,1 Md contre 17 350,2 Md en 2026 = +6,4 % (conforme) ; cajou 770 000 t / 1,36 Mt = 56,6 % ≈ 57 % (conforme) ; CMU 27,4 M d'inscrits = 84 % (non recalculable sans la population de référence)."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Document intérieur de l'artifact identique au index.html du site public une fois retirés ses trois ajouts (SEO, seo-static, cloud.js) : aucun report nécessaire."
-  },
-  {
-   "nom": "Site public",
-   "ok": true,
-   "detail": "Accueil 200 ; /api/debats renvoie 1 débat publié (identique à l'artifact) ; /api/chat répond ; actualités du jour en ligne."
+   "detail": "Document intérieur de l'artifact identique à celui du dépôt une fois retirés les trois ajouts du site public : index.html du dépôt inchangé."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "15 articles réels en libre accès ajoutés (un par thème), 450 au total ; liens anti-robots (OpenEdition, Springer, AJOL…) non recontrôlés."
+   "resume": "20/12 : 15 articles réels ajoutés, un par thème (465 au total) ; contrôle des PDF par rotation, éditeurs anti-robot non recontrôlés."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "0 envoi à examiner (submissions vide) ; 1 débat publié (site public et artifact)."
+   "resume": "20/12 : 0 envoi (collection submissions vide) ; 1 débat publié, identique sur l'artifact et le site public."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "Aucune nouvelle publication (30) ; OpenAlex 459 citations, h = 12 ; Google Scholar non lu (robots)."
+   "resume": "20/12 : aucune nouvelle publication (30 au total) ; Google Scholar non lisible par robot ; Africa Research Connects ne renvoie plus de résultat."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "4 actualités ajoutées et publiées avant 07:45 (25 items) ; amélioration de styles.css et blog.js, rendu testé sans erreur."
+   "resume": "20/12 : 5 brèves ajoutées avant 07:45 ; amélioration : adresses directes et titres d'onglet par thème sur la page Actualités, étiquettes de thème cliquables, liens depuis l'accueil."
   },
   {
    "agent": "savoirs",
-   "statut": "echec",
-   "resume": "Échec de quota le 18/12 à 08:08 ; aucune entrée de journal depuis le 16/12 (deux jours sans travail). Prochain passage aujourd'hui à 08:07."
+   "statut": "ok",
+   "resume": "19/12 : 12 questions ajoutées après deux jours sans publication (17 et 18/12) ; passage du 20/12 à 08:07 en cours, à contrôler demain."
   },
   {
    "agent": "cours",
-   "statut": "alerte",
-   "resume": "Échec de quota le 18/12 à 10:37, mais la relance de l'après-midi a densifié 2 cours (déjà synchronisés). Promotion Facebook et Promotion : même situation (échec le matin, relance réussie l'après-midi)."
+   "statut": "ok",
+   "resume": "19/12 : densification de deux cours (capital humain et social ; économie sociale) et régénération de leurs PowerPoint ; API Banque mondiale contournée via Data360 ; écart signalé sur la série Findex (fin22c)."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 7fea27f poussé sur main (7 fichiers : blog.js, styles.css, actualités, auteur, journal, rapport, recherche) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats {items:[1]}, /api/chat renvoie un texte, actualités publiques à jour (06:40 UTC)."
+   "resume": "Site public synchronisé ce matin (13 fichiers) ; accueil 200, /api/debats renvoie 1 débat, /api/chat répond."
   }
  ],
  "optimisations": [
-  "Priorité 1 — quota : les agents du matin échouent encore sur la limite d'usage ; alléger le planning (Promotion et Promotion Facebook un jour sur deux, Recherche 3 fois par semaine, Savoirs et Cours en alternance) ou vérifier la formule d'abonnement.",
-  "Priorité 2 — Agent Savoirs : deux jours sans travail ; s'il échoue encore aujourd'hui, le relancer à la main l'après-midi.",
-  "Priorité 3 — trancher le sort de l'article IJAFAME 2026 rétracté dans data/recherche.json (retrait par l'Agent Recherche sur instruction de Fabrice).",
-  "Priorité 4 — mettre à jour la consigne du Superviseur : 19 cours et 19 PowerPoint (au lieu de 16).",
-  "Priorité 5 — vidéo MP4 du cours « Logiciels de traitement des données » toujours absente : à confier à l'Agent Cours quand le quota le permet."
+  "1. Ouvrir à l'Agent Superviseur la lecture des pages web (permission de WebFetch pour les sites de presse et la BCEAO) pour qu'il vérifie réellement 3 chiffres par jour.",
+  "2. Mettre à jour la consigne du Superviseur et de l'Agent Cours : le fichier compte 19 cours (et non 16) ; la vérification doit porter sur le nombre réel.",
+  "3. Cours : trancher l'écart Findex (12,7 % WDI contre 14,7 % Data360) en choisissant une seule base de référence pour toutes les diapositives d'inclusion financière.",
+  "4. Profil : remplacer Africa Research Connects (plus de résultat) par une autre source de contrôle, par exemple Crossref.",
+  "5. Débats : l'espace ne reçoit aucune contribution depuis un mois ; une publication Facebook ou un appel ciblé aux étudiants pourrait l'animer."
  ],
  "indicateurs": {
   "cours": 19,
-  "articles_recherche": 450,
+  "articles_recherche": 465,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
-  "blog.js": "48ef1ea2ed897e00f751d0c9112d6b909dce5cc9cb3d72a24110a04be5a6021e",
+  "blog.js": "5376716f6cf79550dc8c84a45a43dca1e5c9b5f446e5c25e7404ea957c9ee705",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "8fc605e80b719b1b5718c12c80cdc8ed0c308ef98c6b84675a491226af525116",
-  "data/actualites.json": "747526505a1290ecea82dee765ebad223227cc01dd1fcc31830febe7362ee687",
-  "data/auteur.json": "2adb977e89ab6c60053433522163ad6ae50ae86028bde53ae08cce6c4c47b9d1",
-  "data/content.json": "1d1ab064c8e3849f396171c6daf334a3ca5dca511720c6f6a5ed15c0c710fa13",
-  "data/courses.json": "01572d5268cf18295c98e899dc70aa65d867cfa0951e8b14752561c2008c09e6",
-  "data/formations.json": "dc55e92a7298f840db316ee72e9db8416b58ddea80286d24b754c6d30fca9273",
-  "data/recherche.json": "aa961186a96763a47119dfb52bc2431aef534d2cc2aaa1dba29b8a821ec2f877",
-  "data/promotion.json": "7a913fe921f65e0c2c980f95c77218c0848c735a268ee1b5906cf2d5b61c871a",
+  "styles.css": "0f9f02eabfd2fb65f1395aa22bb9306c844df535642fb83d3046865d355405b8",
+  "data/actualites.json": "f6e75bae2959f378f57c703bcc6bae9cd5cc1754dd75f958fe56d2a013988f1a",
+  "data/auteur.json": "c97ba150b663db9807e82b2c0eb8498e91ea2d6e75b3a24ac61424f431c4a4f1",
+  "data/content.json": "067e27c0efa69d822ab85556cc6d2f7f3c1b1c13decf2fd8c9dc139edd990e76",
+  "data/courses.json": "235329cd36e32be6b759a6b2c24efcedd9c34a4862f4d3515436ad4fc76297a1",
+  "data/formations.json": "22b8d9bb953a7fa4dea73727cc7dc495a5ea32fc8ee02d5955cb741669355a83",
+  "data/recherche.json": "db3a7ebbe8b8dd7cbccc1cfda108d8697d0b1c3693115427cb2b988f73dc086f",
+  "data/promotion.json": "791bc8ba0253141ff47e529bd9fce36e3906d6607002bbdc3392f7b985e3d26d",
   "data/podcast.json": "41af98ca97ad094d7322c95442c3fbef996c25ea39f2cce0053120590eb2b885",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
-  "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
-  "data/agents.json": "2b96f0c179bcca5e8222667b63f00d8b611de9859c9b566075a5ced2e63d9946",
-  "podcast.xml": "2df4387dec06d2aba4176ea89c1869ec0b7f515183e2ead93ede6839f4c4fae8",
-  "td/td-logiciels.js": "7b07c3a598117a99bf16fa307f19f3bb6be099f9ba46cea92a9e052e7ca7480c",
-  "td/td-logiciels-data.js": "fdab7b73ca0e5eb446d0778d5c610a5f17ad3aa6972a3af4bd4e7710bdc9e4ce"
+  "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c"
  }
 }
