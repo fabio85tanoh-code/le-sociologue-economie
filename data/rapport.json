@@ -93,7 +93,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Synchronisation prévue après publication de ce rapport (voir journal)."
+   "resume": "21/12 : 12 fichiers synchronisés vers le dépôt public (commit c81a66f : blog.js, styles.css, actualités, profil, contenus, cours, formations, promotion, journal, rapport et 2 PowerPoint) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats renvoie 1 débat publié (1 aussi dans l'artifact), /api/chat répond (définition de l'encastrement)."
   }
  ],
  "optimisations": [
