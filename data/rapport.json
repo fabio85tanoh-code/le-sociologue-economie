@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
- "titre": "Rapport du Superviseur — dimanche 20 décembre 2026",
- "resume": "Le site poursuit sa croissance : 15 nouveaux articles en libre accès (465 au catalogue), 25 brèves d'actualité renouvelées et une nouvelle amélioration de l'interface (adresses directes par thème pour la page Actualités, ex. #actualites-agriculture). Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 19 cours aux graphiques cohérents avec leurs 19 PowerPoint, aucun débordement ni erreur JavaScript sur les 10 pages testées en 1280 et 390 px. Les huit agents ont terminé leur dernier passage avec succès et ont tous écrit au journal ; l'Agent Savoirs a de nouveau publié le 19/12 après deux jours d'absence. Le site public répond normalement (accueil, débats, assistant IA) et a été synchronisé ce matin. Seule réserve : la vérification des chiffres contre leurs sources n'a pas pu être faite ce matin (lecture des pages refusée), seule la cohérence arithmétique a été contrôlée.",
+ "date": "2026-12-21",
+ "titre": "Rapport du Superviseur — lundi 21 décembre 2026",
+ "resume": "Le site continue de s'enrichir : 25 brèves d'actualité renouvelées ce matin (5 nouveautés, dont la suspension de la participation des exportateurs nationaux de cacao à l'OIA), une nouvelle visualisation animée sur l'accueil (« Une société qui change d'échelle », d'après les recensements), deux cours densifiés la veille (Culture entrepreneuriale, Organisation coopérative et OPA, avec un schéma du quadrilatère coopératif de Desroche) et 12 nouvelles questions et 2 concepts dans les formations. Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 19 cours cohérents avec leurs 19 PowerPoint, aucune erreur JavaScript ni débordement sur les 9 pages testées en 1280 et 390 px. Les huit agents ont terminé leur dernier passage avec succès et ont tous écrit au journal. Les trois chiffres contrôlés (CMU, BRVM, budget 2027) sont confirmés par leurs sources. Aucune contribution en attente dans l'espace Débats de l'artifact.",
  "controles": [
   {
    "nom": "JSON",
@@ -16,37 +16,37 @@
   {
    "nom": "Cours et PowerPoint",
    "ok": true,
-   "detail": "19 cours (et non 16 : le fichier en compte 19 depuis fin novembre), 14 diapositives chacun ; graphiques : labels et valeurs de même longueur, source et url présentes ; 19 fichiers data/ppt/<id>.json présents. Densification du 19/12 : theorie-du-capital-humain-et-social et theories-de-l-economie-sociale."
+   "detail": "19 cours ; graphiques : labels et valeurs de même longueur, source et url présentes ; 19 fichiers data/ppt/<id>.json présents et non vides. Densification du 20/12 : culture-entrepreneuriale-et-developpement-personnel et organisation-cooperative-et-opa (PowerPoint régénérés)."
   },
   {
    "nom": "Mentions interdites",
    "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université d'enseignement. Seules occurrences : mentions génériques (« diplômés de l'université ») et historiques (R conçu à l'Université d'Auckland, ODK à l'Université de Washington) dans le cours Logiciels, qui ne sont pas des infractions."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université d'enseignement détecté dans data/courses.json."
   },
   {
    "nom": "Actualités",
    "ok": true,
-   "detail": "data/actualites.json mis à jour le 20/12 (06:50 UTC) : 25 brèves du 10 au 17/12, toutes de moins de 90 jours ; 10 indicateurs."
+   "detail": "data/actualites.json mis à jour aujourd'hui (21/12, 06:40 UTC) : 25 brèves du 11 au 19/12, toutes de moins de 90 jours ; 10 indicateurs."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "8 répondent 200 ; 2 blocages robots (revue-kurukanfuga.net 406, doi.org/10.1051 EDP Sciences 403), pas de lien mort avéré."
+   "detail": "8 répondent 200 ; 2 blocages robots (Zenodo 403, AJOL 202), pas de lien mort avéré."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "2 répondent 200 ; 3 blocages éditeurs (Sage et APA via doi.org : 403), pas de lien mort."
+   "detail": "2 répondent 200 (PMC, OSF) ; 3 blocages éditeurs (ACM, Sage via doi.org, Wiley : 403), pas de lien mort."
   },
   {
    "nom": "Affichage (Playwright)",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations, #actualites-agriculture en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement horizontal."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement horizontal."
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
-   "ok": false,
-   "detail": "Lecture des sources refusée ce matin : non vérifiés contre la source. Cohérence interne contrôlée : budget 2027 18 466,1 Md contre 17 350,2 Md en 2026 = +6,4 % (conforme) ; cajou 770 000 t / 1,36 Mt = 56,6 % ≈ 57 % (conforme) ; CMU 27,4 M d'inscrits = 84 % (non recalculable sans la population de référence)."
+   "ok": true,
+   "detail": "Confirmés sur la source : CMU 27 428 257 inscrits, 84 % de la population (Le360 Afrique, 14/12/2026) ; BRVM 48 sociétés, 19 157 Mds FCFA au 4/12/2026, 211 lignes obligataires pour 13 442 Mds (Sika Finance) ; budget 2027 18 466,1 Mds FCFA, +6,4 % sur 2026 (Le360 Afrique, 13/12/2026)."
   },
   {
    "nom": "index.html",
@@ -58,45 +58,50 @@
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "20/12 : 15 articles réels ajoutés, un par thème (465 au total) ; contrôle des PDF par rotation, éditeurs anti-robot non recontrôlés."
+   "resume": "20/12 : 15 articles réels ajoutés (465 au catalogue, 31 par thème) ; rotation de 150 liens PDF, aucun lien mort. Prochain passage mardi 22/12."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "20/12 : 0 envoi (collection submissions vide) ; 1 débat publié, identique sur l'artifact et le site public."
+   "resume": "21/12 : aucun envoi dans la base de l'artifact ; contrôle hebdomadaire du lundi effectué (1 débat publié, aucune réplique à retirer)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "20/12 : aucune nouvelle publication (30 au total) ; Google Scholar non lisible par robot ; Africa Research Connects ne renvoie plus de résultat."
+   "resume": "21/12 : aucune nouvelle publication ; métriques OpenAlex 479 citations, h-index 12 ; Google Scholar toujours illisible pour les robots (494 citations au 13/12)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "20/12 : 5 brèves ajoutées avant 07:45 ; amélioration : adresses directes et titres d'onglet par thème sur la page Actualités, étiquettes de thème cliquables, liens depuis l'accueil."
+   "resume": "21/12 : actualités publiées à 06:40 UTC (5 nouveautés, 5 retraits) puis nouvelle visualisation animée « Une société qui change d'échelle » sur l'accueil (accessible, désactivée si animations réduites)."
   },
   {
    "agent": "savoirs",
    "statut": "ok",
-   "resume": "19/12 : 12 questions ajoutées après deux jours sans publication (17 et 18/12) ; passage du 20/12 à 08:07 en cours, à contrôler demain."
+   "resume": "20/12 : 12 questions ajoutées, leçon p04-m1 « Économie politique de la rente », 2 concepts (économie d'affection, action collective ; 47 au glossaire) ; 5 parcours ouverts (68 à 72 questions chacun). Passage du jour à 08:07."
   },
   {
    "agent": "cours",
    "statut": "ok",
-   "resume": "19/12 : densification de deux cours (capital humain et social ; économie sociale) et régénération de leurs PowerPoint ; API Banque mondiale contournée via Data360 ; écart signalé sur la série Findex (fin22c)."
+   "resume": "20/12 : densification de Culture entrepreneuriale (informalité 82,4 % en 2025) et Organisation coopérative et OPA (schéma de Desroche) ; PowerPoint régénérés. Réserve : le 82,4 % provient de communications gouvernementales, pas du rapport ANStat."
+  },
+  {
+   "agent": "promotion",
+   "statut": "ok",
+   "resume": "Promotion & vulgarisation 19/12 : 2 brouillons Gmail (RFSE, CERDI), 2 textes réseaux ; passage du jour à 09:43 (épisode de podcast attendu, lundi). Promotion Facebook 20/12 : 1 publication et 2 programmées."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Site public synchronisé ce matin (13 fichiers) ; accueil 200, /api/debats renvoie 1 débat, /api/chat répond."
+   "resume": "Synchronisation prévue après publication de ce rapport (voir journal)."
   }
  ],
  "optimisations": [
-  "1. Ouvrir à l'Agent Superviseur la lecture des pages web (permission de WebFetch pour les sites de presse et la BCEAO) pour qu'il vérifie réellement 3 chiffres par jour.",
-  "2. Mettre à jour la consigne du Superviseur et de l'Agent Cours : le fichier compte 19 cours (et non 16) ; la vérification doit porter sur le nombre réel.",
-  "3. Cours : trancher l'écart Findex (12,7 % WDI contre 14,7 % Data360) en choisissant une seule base de référence pour toutes les diapositives d'inclusion financière.",
-  "4. Profil : remplacer Africa Research Connects (plus de résultat) par une autre source de contrôle, par exemple Crossref.",
-  "5. Débats : l'espace ne reçoit aucune contribution depuis un mois ; une publication Facebook ou un appel ciblé aux étudiants pourrait l'animer."
+  "Priorité 1 — Agent Cours : retrouver la publication primaire de l'ANStat pour le taux d'informalité 2025 (82,4 %), désormais utilisé dans plusieurs cours et dans les actualités, et citer ce document plutôt que des relais de presse.",
+  "Priorité 2 — Agent Interface : la page #formations affiche peu de texte avant interaction (≈ 2 300 caractères) ; ajouter un court bandeau de présentation des 5 parcours ouverts (nombre de questions, durée, attestation gratuite) améliorerait l'accueil et le référencement de /formations/.",
+  "Priorité 3 — Agent Recherche : plusieurs PDF hébergés sur Zenodo et AJOL renvoient 403/202 aux robots ; ajouter pour ces articles un lien de page d'atterrissage (\"url\") toujours valide en plus du lien PDF direct.",
+  "Priorité 4 — Agent Profil : Google Scholar reste illisible pour les robots depuis plus d'une semaine ; afficher sur la page du chercheur la date de la dernière lecture des métriques Scholar pour éviter un chiffre perçu comme figé.",
+  "Priorité 5 — Débats : l'espace reste peu alimenté (1 débat publié) ; l'Agent Promotion pourrait consacrer un texte réseaux par semaine à un appel à contributions ciblé (étudiants de master, doctorants)."
  ],
  "indicateurs": {
   "cours": 19,
@@ -107,16 +112,16 @@
  },
  "empreintes": {
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
-  "blog.js": "5376716f6cf79550dc8c84a45a43dca1e5c9b5f446e5c25e7404ea957c9ee705",
+  "blog.js": "98377d10d0dc8a8094db59ab89a635844ea8df16892f50e16428f8d68f8731e9",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "0f9f02eabfd2fb65f1395aa22bb9306c844df535642fb83d3046865d355405b8",
-  "data/actualites.json": "f6e75bae2959f378f57c703bcc6bae9cd5cc1754dd75f958fe56d2a013988f1a",
-  "data/auteur.json": "c97ba150b663db9807e82b2c0eb8498e91ea2d6e75b3a24ac61424f431c4a4f1",
-  "data/content.json": "067e27c0efa69d822ab85556cc6d2f7f3c1b1c13decf2fd8c9dc139edd990e76",
-  "data/courses.json": "235329cd36e32be6b759a6b2c24efcedd9c34a4862f4d3515436ad4fc76297a1",
-  "data/formations.json": "22b8d9bb953a7fa4dea73727cc7dc495a5ea32fc8ee02d5955cb741669355a83",
+  "styles.css": "6b66ba1e7d06dcbb78d7dde00f78e9aff17f1bd83ed664cc0c21b485c8430fe1",
+  "data/actualites.json": "46573e8d0ed3687eb58ebeb703a2e933d7552abe1511876959279d75804582d8",
+  "data/auteur.json": "2d35f2ffe98c1d1ad668b95c66160eb4d5d4cb61519547680403fed85887bd71",
+  "data/content.json": "8790255e52c4cfc0c2d2b4bfa0d07895e09d5a26b60abacce6e9cda9be591853",
+  "data/courses.json": "9b18918f126d8792811daee54add4f2fef5a86840d1bae76eb1e4d068464b02c",
+  "data/formations.json": "a4001c7565f8c8bdf99d5422cb2bcf3fed60702e64a81f780c9e88d0b52f9616",
   "data/recherche.json": "db3a7ebbe8b8dd7cbccc1cfda108d8697d0b1c3693115427cb2b988f73dc086f",
-  "data/promotion.json": "791bc8ba0253141ff47e529bd9fce36e3906d6607002bbdc3392f7b985e3d26d",
+  "data/promotion.json": "e8ed1cf73f6ed9d133cecf59e774e67041b75f52cfccf28e94f909d87fe8d1e7",
   "data/podcast.json": "41af98ca97ad094d7322c95442c3fbef996c25ea39f2cce0053120590eb2b885",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
   "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c"

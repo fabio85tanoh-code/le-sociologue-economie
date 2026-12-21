@@ -835,3 +835,37 @@ a.ac-chip:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
 [data-theme="dark"] .th-more a{color:#FFB25C}
 @media (max-width:640px){.th-more{padding:0 12px 12px 30px;font-size:.85rem}}
 @media print{.th-more{display:none}}
+
+/* ===== Agent Interface 21/12/2026 — ACCUEIL : « Une société qui change d'échelle » (population RGPH + pauvreté) ===== */
+.pop-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.pop-cols{list-style:none;margin:0;padding:0;display:flex;align-items:flex-end;gap:14px;height:240px;border-bottom:2px solid var(--line)}
+.pop-c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0;position:relative}
+.pop-v{display:flex;flex-direction:column;align-items:center;font-variant-numeric:tabular-nums;line-height:1.15;margin-bottom:6px;opacity:0;transition:opacity .4s ease calc(var(--d,0ms) + .6s)}
+.pop-v b{color:var(--blue);font-size:1rem;white-space:nowrap}
+.pop-v small{font-size:.72rem;font-weight:700;color:var(--green-d);white-space:nowrap}
+.pop-bar{position:relative;width:100%;max-width:72px;flex:1;display:flex;align-items:flex-end}
+.pop-bar i{display:block;width:100%;height:var(--h);border-radius:10px 10px 3px 3px;background:linear-gradient(180deg,var(--blue-3),var(--blue));transform-origin:bottom;transform:scaleY(0);transition:transform 1s cubic-bezier(.3,.7,.2,1) var(--d,0ms)}
+.pop-c:last-child .pop-bar i{background:linear-gradient(180deg,var(--orange),var(--orange-d))}
+.pop-y{position:absolute;bottom:-26px;font-size:.8rem;color:var(--muted)}
+section.popu.in .pop-bar i{transform:scaleY(1)}
+section.popu.in .pop-v{opacity:1}
+.pop-chart .cc-src{margin-top:38px}
+.pv-card{margin:0;background:var(--ice);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.pv-card figcaption{font-size:.92rem;color:var(--text)}
+.pv-big{margin:0;font-family:var(--serif);font-size:1rem;color:var(--muted)}
+.pv-big b{font-size:2.2rem;color:var(--orange-d);margin-right:6px}
+.pv-row{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;max-width:360px}
+.pv-m{display:block;aspect-ratio:1/2.2;background:var(--line);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 44'%3E%3Ccircle cx='10' cy='6' r='5.5'/%3E%3Cpath d='M3 14h14a2 2 0 0 1 2 2v12h-4v16H5V28H1V16a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 44'%3E%3Ccircle cx='10' cy='6' r='5.5'/%3E%3Cpath d='M3 14h14a2 2 0 0 1 2 2v12h-4v16H5V28H1V16a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") center/contain no-repeat;transition:background-color .5s ease calc(var(--d,0ms) + .3s)}
+section.popu.in .pv-m.on{background:var(--orange)}
+.pv-txt{margin:0;font-size:.9rem;color:var(--text)}
+section.popu .cc-src a{display:inline!important}
+[data-theme="dark"] .pop-v b{color:#8EC5FF}
+[data-theme="dark"] .pop-v small{color:#4ED19A}
+[data-theme="dark"] .pop-bar i{background:linear-gradient(180deg,#5A9BE0,var(--blue-3))}
+[data-theme="dark"] .pv-big b{color:#FFB25C}
+[data-theme="dark"] .pv-m{background:#3A4D66}
+@media (max-width:760px){.pop-grid{grid-template-columns:1fr}.pop-cols{height:200px;gap:6px}.pop-v b{font-size:.82rem}.pop-v small{font-size:.64rem}.pop-y{font-size:.72rem}.pv-card{padding:14px 12px}}
+@media (prefers-reduced-motion:reduce){.pop-bar i,.pop-v,.pv-m{transition:none!important}}
+@media print{.pop-bar i{transform:none!important}.pop-v{opacity:1!important}.pv-m.on{background:var(--orange)!important}.pop-grid{grid-template-columns:1fr}}
+.pop-grid>*{min-width:0}
+@media (max-width:760px){.pop-v small{white-space:normal;text-align:center;line-height:1.1}.pop-v small{font-size:.6rem}.pop-cols{gap:4px}.pv-row{gap:4px}}

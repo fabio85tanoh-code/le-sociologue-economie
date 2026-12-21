@@ -1,6 +1,38 @@
 {
- "maj": "2026-12-20T06:50:00Z",
+ "maj": "2026-12-21T06:40:00Z",
  "items": [
+  {
+   "date": "2026-12-19",
+   "theme": "agriculture",
+   "titre": "Cacao : les exportateurs nationaux suspendent leur participation à l'OIA",
+   "texte": "Le GNI et la C.UCOOPEXCI dénoncent la gestion du stock résiduel 2025-2026 : environ 28 000 t restent bloquées, soit près de 44,8 Mds FCFA de reçus impayés.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/19/cote-divoire/economie/cote-divoire-crise-de-gouvernance-dans-la-filiere-cacao-les-exportateurs-nationaux-suspendent-leur-participation-aux-activites-de-loia_203841.html"
+  },
+  {
+   "date": "2026-12-19",
+   "theme": "programmes sociaux",
+   "titre": "Accidents de la route : le FGA veut étendre la prise en charge gratuite",
+   "texte": "Le Fonds de garantie automobile, passé de 2 à 22 bureaux régionaux depuis 2014, en vise 30 en 2027 ; soigner un traumatisme crânien peut coûter jusqu'à 3 M FCFA.",
+   "source": "AIP",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-fga-veut-etendre-la-prise-en-charge-gratuite-des-accidentes-de-la-route-a-davantage-de-centres-de-sante/"
+  },
+  {
+   "date": "2026-12-18",
+   "theme": "finance",
+   "titre": "La BRVM fête ses 30 ans avec 48 sociétés cotées",
+   "texte": "Au 4 décembre 2026, le marché des actions pesait 19 157 Mds FCFA (836 Mds en 1998) et le compartiment obligataire 211 lignes pour 13 442 Mds FCFA.",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/a-30-ans-la-brvm-veut-faire-de-lepargne-ouest-africaine-un-capital-de-long-terme_66460"
+  },
+  {
+   "date": "2026-12-18",
+   "theme": "politiques",
+   "titre": "PND 2026-2030 : première session du Conseil présidentiel de suivi",
+   "texte": "Réuni le 17 décembre à Abidjan sous la présidence du vice-président, le Conseil suit un programme d'investissement estimé à environ 114 838 Mds FCFA sur 2026-2030.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/18/cote-divoire/economie/cote-divoire-pnd-2026-2030-tiemoko-meyliet-kone-a-preside-la-1ere-session-du-conseil-presidentiel-dorientation-et-de-suivi_203800.html"
+  },
   {
    "date": "2026-12-17",
    "theme": "agriculture",
@@ -48,6 +80,14 @@
    "texte": "Décret du 16 décembre 2026 : le Centre de promotion des investissements est dissous, dans une refonte de la mobilisation des capitaux privés pour le PND 2026-2030.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
+  },
+  {
+   "date": "2026-12-15",
+   "theme": "regional",
+   "titre": "Nigeria : l'inflation recule à 13,92 % en novembre 2026",
+   "texte": "Sixième baisse mensuelle consécutive selon le NBS (14,06 % en octobre, 17,33 % un an plus tôt), mais l'inflation alimentaire atteint 17,94 % sur un an.",
+   "source": "Daily Trust (NBS)",
+   "url": "https://dailytrust.com/inflation-drops-to-13-92-nbs"
   },
   {
    "date": "2026-12-15",
@@ -160,46 +200,6 @@
    "texte": "215 000 t reçues à Abidjan et San Pedro en nov. 2026, contre 414 000 t un an plus tôt ; la grande campagne ne dépasserait pas 1 million de t d'ici fév. 2027.",
    "source": "Ecomatin",
    "url": "https://ecomatin.net/cacao-en-cote-divoire-el-nino-ravive-les-craintes-sur-loffre-mondiale"
-  },
-  {
-   "date": "2026-12-11",
-   "theme": "programmes sociaux",
-   "titre": "Filets sociaux productifs : 21 253 ménages appuyés dans le Cavally en 2026",
-   "texte": "Bilan présenté le 10 déc. 2026 à Guiglo : 36 000 FCFA par trimestre pendant trois ans, puis 120 000 FCFA par ménage pour lancer une activité génératrice de revenus.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-solidarite-21-253-menages-beneficient-des-filets-sociaux-dans-le-cavally-en-2026/"
-  },
-  {
-   "date": "2026-12-11",
-   "theme": "agriculture",
-   "titre": "Cacao : le ministre promet des sanctions en cas d'irrégularités sur le stock résiduel",
-   "texte": "Le retrait de 100 000 t de cacao invendu de la campagne 2025-2026 visait les seules coopératives agréées et des stocks inventoriés, selon Bruno Koné (11 déc. 2026).",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/11/cote-divoire/economie/cote-divoire-stock-residuel-des-100-000-tonnes-du-cacao-bruno-kone-si-des-irregularites-sont-etablies-des-sanctions-seront-prises_203565.html"
-  },
-  {
-   "date": "2026-12-11",
-   "theme": "emploi",
-   "titre": "Orange Corners : l'État veut démultiplier le financement des jeunes entrepreneurs",
-   "texte": "En 2026, 12 des 20 start-up visées ont reçu 280 millions FCFA ; depuis 2019, plus de 350 entrepreneurs appuyés et plus de 3 000 emplois créés.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/11/cote-divoire/economie/cote-divoire-entrepreneuriat-des-jeunes-mamadou-toure-veut-quadrupler-les-capacites-de-financement-du-programme-orange-corners_203570.html"
-  },
-  {
-   "date": "2026-12-10",
-   "theme": "agriculture",
-   "titre": "Cajou : 57 % de la production ivoirienne transformée localement en 2026",
-   "texte": "Environ 770 000 t de noix transformées sur une production de 1,36 million de t en 2026 ; l'expérience ivoirienne a été partagée à Bissau le 9 déc.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/aip-filiere-cajou-la-cote-divoire-partage-son-expertise-avec-la-guinee-bissau/"
-  },
-  {
-   "date": "2026-12-10",
-   "theme": "foncier",
-   "titre": "Logement social et foncier : l'État veut renforcer son rôle",
-   "texte": "Annonce du 10 déc. 2026 ; le ministère de l'Urbanisme et du Logement dispose d'un budget 2027 de 198 Mds FCFA (adopté en commission en nov. 2026).",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-le-gouvernement-veut-renforcer-son-role-dans-la-realisation-des-logements-sociaux-et-la-securisation-fonciere/"
   }
  ],
  "indicateurs": [

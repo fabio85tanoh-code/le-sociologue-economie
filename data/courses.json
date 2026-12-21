@@ -2650,12 +2650,12 @@
    {
     "type": "cas_ci",
     "titre": "Entreprendre dans un marché très informel",
-    "contexte": "En Côte d'Ivoire, le chômage mesuré est faible, mais l'emploi est presque entièrement informel. Beaucoup d'actifs sont de fait des entrepreneurs, souvent sans statut ni protection sociale.",
+    "contexte": "En Côte d'Ivoire, le chômage mesuré est faible, mais l'emploi reste très majoritairement informel. Beaucoup d'actifs sont de fait des entrepreneurs, souvent sans statut ni protection sociale.",
     "chiffres": [
      {
-      "valeur": "89,2 %",
-      "label": "taux d'emploi informel",
-      "source": "MEPS, ENE 2019"
+      "valeur": "82,4 %",
+      "label": "taux d'emploi informel en 2025",
+      "source": "ANStat 2025, repris par le Gouvernement (PNRI, bilan.gouv.ci, 24/11/2026)"
      },
      {
       "valeur": "2,3 %",
@@ -2673,7 +2673,7 @@
      "L'auto-emploi informel est la norme, pas une exception",
      "La formalisation progresse mais reste minoritaire face à l'informel"
     ],
-    "notes": "Selon l'Enquête nationale sur l'emploi de 2019, près de neuf emplois sur dix sont informels, alors que le chômage au sens du BIT ne touche que 2,3 % des actifs en 2022, selon l'estimation du BIT tirée de l'enquête EHCVM 2021-2022 ; les résultats de la nouvelle enquête nationale sur l'emploi lancée en 2024 restent attendus. Comment est-ce possible ? Parce que, sans allocation chômage, presque personne ne peut rester inactif : on se débrouille, on crée une petite activité. Le CEPICI annonce 26 948 entreprises créées en 2025, soit 6 % de plus qu'en 2024 : la dynamique de formalisation est réelle. Mais rapportées à la masse des activités informelles, ces créations restent minoritaires. L'entrepreneuriat ivoirien est donc d'abord une stratégie sociale de survie et d'insertion."
+    "notes": "Selon les données de l'ANStat reprises par le Gouvernement en novembre 2026, 82,4 % des emplois restent informels en 2025 ; l'Enquête nationale sur l'emploi de 2019 en comptait 89,2 %, mais les deux enquêtes ne sont pas strictement comparables. Le chômage au sens du BIT ne touchait que 2,3 % des actifs en 2022. Comment est-ce possible ? Sans allocation chômage, presque personne ne peut rester inactif : on se débrouille, on crée une petite activité. Le CEPICI annonce 26 948 entreprises créées en 2025, soit 6 % de plus qu'en 2024 : la formalisation est réelle, mais minoritaire. Le Gouvernement vise d'ailleurs 73,85 % d'informalité en 2030. L'entrepreneuriat ivoirien reste d'abord une stratégie sociale de survie et d'insertion."
    },
    {
     "type": "graphique",
@@ -2735,20 +2735,11 @@
      }
     ],
     "unite": "nouvelles sociétés enregistrées pour 1 000 personnes de 15-64 ans",
-    "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de création d'entreprises, Entrepreneurship Database), mise à jour du 11/11/2026",
+    "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de création d'entreprises, Entrepreneurship Database), mise à jour du 16/12/2026",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/IC.BUS.NDNS.ZS?format=json&per_page=300&date=2016:2024",
     "maj": "2026-12",
     "lecture": "Les immatriculations de sociétés pour 1 000 adultes passent de 3,1 à 8,3 entre 2016 et 2024, bien au-dessus du Sénégal et du Ghana. Une formalisation en hausse, qui reste toutefois marginale face à l'auto-emploi informel.",
     "notes": "Ce graphique mesure la densité de création d'entreprises formelles : le nombre de sociétés à responsabilité limitée nouvellement enregistrées pour 1 000 personnes âgées de 15 à 64 ans. La Côte d'Ivoire passe de 3,1 en 2016 à 8,3 en 2024, avec un saut en 2022. Le guichet unique et la simplification des formalités y ont sans doute contribué, mais la comparaison entre pays reste délicate, car les registres et les formes juridiques comptées diffèrent. Lecture sociologique prudente : la formalisation progresse, mais elle concerne une minorité diplômée et urbaine. Demandez aux étudiants qui, dans leur entourage, a immatriculé son activité, et pourquoi les autres ne l'ont pas fait."
-   },
-   {
-    "type": "stat",
-    "titre": "Les femmes, premières entrepreneures informelles",
-    "valeur": "94,5 %",
-    "label": "des femmes en emploi occupent un emploi informel",
-    "source": "MEPS, ENE 2019",
-    "commentaire": "Contre 85,5 % des hommes : commerce vivrier, restauration et transformation reposent largement sur des femmes peu protégées et peu financées.",
-    "notes": "Ce chiffre rappelle que la culture entrepreneuriale est aussi genrée. Les femmes ivoiriennes dominent les marchés vivriers, la restauration de rue, la transformation du manioc ou du poisson. Elles sont pourtant plus nombreuses dans l'informel que les hommes, avec moins d'accès au crédit bancaire, au foncier et aux réseaux institutionnels. Les tontines et les associations féminines compensent partiellement ces manques. En TD, demandez-vous pourquoi l'image dominante de l'entrepreneur reste masculine, jeune, urbaine et connectée, alors que l'entrepreneuriat réel du pays est en grande partie féminin. Cette question relie sociologie économique et sociologie du genre."
    },
    {
     "type": "concept",
@@ -2825,34 +2816,71 @@
      {
       "nom": "Femmes",
       "valeurs": [
-       92.3,
-       91.5,
-       89.8,
-       85.1,
+       92.28,
+       91.47,
+       89.79,
+       85.13,
        82.9,
-       81.2,
-       80.9
+       81.22,
+       80.91
       ]
      },
      {
       "nom": "Hommes",
       "valeurs": [
-       74.3,
-       73.8,
-       71.5,
-       67.1,
-       67.3,
-       63.8,
-       63.4
+       74.26,
+       73.81,
+       71.51,
+       67.11,
+       67.34,
+       63.79,
+       63.39
       ]
      }
     ],
     "unite": "% de l'emploi de chaque sexe",
-    "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateurs SL.EMP.SELF.FE.ZS et SL.EMP.SELF.MA.ZS (travailleurs indépendants, % de l'emploi féminin et masculin, estimations modélisées OIT)",
+    "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateurs SL.EMP.SELF.FE.ZS et SL.EMP.SELF.MA.ZS (travailleurs indépendants, % de l'emploi féminin et masculin, estimations modélisées OIT)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.SELF.FE.ZS;SL.EMP.SELF.MA.ZS?format=json&per_page=100&source=2",
     "maj": "2026-12",
     "lecture": "En 2025, selon les estimations de l'OIT, 80,9 % des femmes en emploi travaillent à leur compte, contre 63,4 % des hommes. L'indépendance recule lentement mais reste la norme, surtout pour les femmes.",
-    "notes": "Ce graphique montre la part des travailleurs indépendants, c'est-à-dire à leur compte ou aidant familial, dans l'emploi de chaque sexe. En Côte d'Ivoire, cette part baisse depuis 2000, mais reste très élevée : 80,9 % des femmes et 63,4 % des hommes en 2025 (81,2 % et 63,8 % en 2024). Il s'agit d'estimations modélisées par l'OIT, la valeur 2025 étant la plus récente publiée le 11 novembre 2026, à lire comme des ordres de grandeur. Le point clé pour notre cours : beaucoup d'« entrepreneurs » le sont par nécessité, faute d'emploi salarié. Demandez aux étudiants si une vendeuse de vivriers relève de la culture entrepreneuriale au même titre qu'un créateur de start-up, et ce que l'écart femmes-hommes révèle des contraintes d'accès au salariat."
+    "notes": "Ce graphique montre la part des travailleurs indépendants, à leur compte ou aidants familiaux, dans l'emploi de chaque sexe. Cette part baisse depuis 2000 mais reste très élevée : 80,9 % des femmes et 63,4 % des hommes en 2025, selon des estimations modélisées de l'OIT, à lire comme des ordres de grandeur. L'Enquête nationale sur l'emploi de 2019 allait dans le même sens : 94,5 % des femmes en emploi occupaient un emploi informel, contre 85,5 % des hommes. Commerce vivrier, restauration et transformation reposent sur des femmes peu protégées et peu financées. Demandez aux étudiants pourquoi l'image dominante de l'entrepreneur reste masculine, alors que l'entrepreneuriat réel du pays est largement féminin."
+   },
+   {
+    "type": "graphique",
+    "titre": "Entreprises formelles : où sont les femmes ?",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire 2016",
+     "Côte d'Ivoire 2023",
+     "Ghana 2023",
+     "Sénégal 2024"
+    ],
+    "series": [
+     {
+      "nom": "Femmes parmi les propriétaires",
+      "valeurs": [
+       24.37,
+       22.49,
+       35.04,
+       20.65
+      ]
+     },
+     {
+      "nom": "Femme à la direction générale",
+      "valeurs": [
+       14.3,
+       11.56,
+       19.82,
+       15.78
+      ]
+     }
+    ],
+    "unite": "% des entreprises formelles enquêtées",
+    "source": "Banque mondiale, Enterprise Surveys, via WDI (mise à jour du 16/12/2026), indicateurs IC.FRM.FEMO.ZS et IC.FRM.FEMM.ZS, consultés le 20/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/IC.FRM.FEMO.ZS?format=json&per_page=100",
+    "maj": "2026-12",
+    "lecture": "En 2023, 22,5 % des entreprises formelles ivoiriennes enquêtées comptent une femme parmi leurs propriétaires et 11,6 % sont dirigées par une femme. Majoritaires dans l'auto-emploi, les femmes restent minoritaires dans l'entreprise formelle.",
+    "notes": "Ce graphique vient des enquêtes de la Banque mondiale auprès des entreprises formelles, en général de cinq salariés et plus. En Côte d'Ivoire, la part des entreprises comptant une femme parmi les propriétaires passe de 24,4 % en 2016 à 22,5 % en 2023, et celle des entreprises dirigées par une femme de 14,3 % à 11,6 %. Le Ghana fait mieux, le Sénégal est proche. Prudence : il s'agit d'échantillons, les années diffèrent selon les pays et l'écart entre 2016 et 2023 reste faible. Lecture sociologique : les femmes, très présentes dans l'auto-emploi, accèdent peu à l'entreprise formelle. Demandez aux étudiants quels obstacles, crédit, foncier, réseaux ou charges familiales, expliquent ce plafond."
    },
    {
     "type": "graphique",
@@ -2887,12 +2915,12 @@
       "valeurs": [
        15.63,
        21.31,
-       27.3,
-       29.31,
-       32.18,
-       31.45,
-       29.81,
-       30.88
+       22.77,
+       26.0,
+       29.05,
+       27.5,
+       25.57,
+       26.9
       ]
      },
      {
@@ -2910,11 +2938,11 @@
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB, données FMI)",
+    "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB, données FMI)",
     "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=300&date=2005:2025",
     "maj": "2026-12",
-    "lecture": "Le crédit au secteur privé passe de 8,9 % à 22,7 % du PIB ivoirien entre 2005 et 2025, sous le niveau sénégalais (30,9 %). Un financement bancaire rare, qui renvoie les créateurs vers l'épargne, la famille et les tontines.",
-    "notes": "Ce graphique mesure le volume total des crédits accordés par les banques et institutions financières aux entreprises et aux ménages, rapporté au PIB. En Côte d'Ivoire, il a plus que doublé en vingt ans, pour atteindre 22,7 % du PIB en 2025, mais reste inférieur au Sénégal, tandis que le Ghana recule fortement depuis sa crise de la dette. C'est un indicateur macroéconomique : il ne dit pas qui obtient ces crédits, et l'on sait qu'ils vont surtout aux grandes entreprises. Lecture prudente : pour la plupart des créateurs, le capital de départ vient d'abord de l'épargne personnelle, des proches et des tontines. Demandez aux étudiants comment ils financeraient leur propre projet."
+    "lecture": "Le crédit au secteur privé passe de 8,9 % à 22,7 % du PIB ivoirien entre 2005 et 2025, sous le niveau sénégalais (26,9 %). Un financement bancaire rare, qui renvoie les créateurs vers l'épargne, la famille et les tontines.",
+    "notes": "Ce graphique mesure le volume des crédits accordés par les banques et institutions financières aux entreprises et aux ménages, rapporté au PIB. En Côte d'Ivoire, il a plus que doublé en vingt ans, pour atteindre 22,7 % du PIB en 2025, mais reste inférieur au Sénégal (26,9 %, série révisée par la Banque mondiale en décembre 2026), tandis que le Ghana recule fortement depuis sa crise de la dette. C'est un indicateur macroéconomique : il ne dit pas qui obtient ces crédits, qui vont surtout aux grandes entreprises. Lecture prudente : pour la plupart des créateurs, le capital de départ vient d'abord de l'épargne personnelle, des proches et des tontines. Demandez aux étudiants comment ils financeraient leur propre projet."
    },
    {
     "type": "graphique",
@@ -3020,7 +3048,7 @@
      "Près de neuf emplois sur dix"
     ],
     "bonne": 3,
-    "explication": "L'Enquête nationale sur l'emploi de 2019 estime le taux d'emploi informel à 89,2 %, soit près de neuf emplois sur dix."
+    "explication": "L'Enquête nationale sur l'emploi de 2019 estime le taux d'emploi informel à 89,2 %, soit près de neuf emplois sur dix ; selon l'ANStat, il est encore de 82,4 % en 2025."
    },
    {
     "q": "Que désigne le capital social chez Bourdieu ?",
@@ -3189,7 +3217,7 @@
    ]
   },
   "id": "culture-entrepreneuriale-et-developpement-personnel",
-  "maj_densification": "2026-12-09"
+  "maj_densification": "2026-12-20"
  },
  {
   "titre": "Organisation coopérative et OPA",
@@ -3295,6 +3323,31 @@
     "notes": "L'Acte uniforme propose deux formes. La société coopérative simplifiée, ou SCOOPS, peut être créée avec cinq membres et fonctionne avec un comité de gestion : elle convient à un groupement de femmes transformatrices de karité ou à un petit groupe de maraîchers. La société coopérative avec conseil d'administration, ou COOPCA, exige au moins quinze membres et une gouvernance plus lourde : elle convient aux grandes coopératives de cacao qui manipulent des milliers de tonnes. Dans les deux cas, la règle « un membre, une voix » s'applique. Retenez surtout le passage de l'agrément à la déclaration : l'État contrôle moins l'entrée, mais la qualité de la gouvernance devient la question centrale."
    },
    {
+    "type": "schema",
+    "titre": "Le quadrilatère coopératif de Desroche",
+    "kind": "cycle",
+    "noeuds": [
+     {
+      "label": "Membres",
+      "texte": "Planteurs sociétaires : apportent la production et élisent les administrateurs"
+     },
+     {
+      "label": "Administrateurs élus",
+      "texte": "Conseil ou comité de gestion : fixent les orientations au nom des membres"
+     },
+     {
+      "label": "Gérant",
+      "texte": "Professionnel recruté : gère la collecte, les comptes et les acheteurs"
+     },
+     {
+      "label": "Salariés",
+      "texte": "Peseurs, magasiniers, chauffeurs : exécutent et attendent salaire et stabilité"
+     }
+    ],
+    "lecture": "Chaque pôle a ses intérêts et ses informations ; la démocratie coopérative tient tant que les membres contrôlent les élus, et les élus le gérant.",
+    "notes": "Henri Desroche décrit la coopérative comme un quadrilatère : les membres, les administrateurs qu'ils élisent, le gérant que ces administrateurs recrutent et les salariés. Chaque relation peut se dérégler. Le gérant, qui connaît les prix et les acheteurs, peut dominer des administrateurs peu formés ; des administrateurs notables peuvent se couper des membres ; les membres eux-mêmes peuvent se comporter en simples clients. Dans une coopérative de cacao, demandez qui détient l'information sur les pesées, les primes et les contrats. Ce schéma prolonge la comparaison SCOOPS-COOPCA : la forme juridique fixe les organes, mais les rapports de force réels décident. Il servira de grille pour l'exercice final."
+   },
+   {
     "type": "cas_ci",
     "titre": "Coopératives de cacao sous régulation",
     "contexte": "Premier producteur mondial de cacao, la Côte d'Ivoire organise la collecte via coopératives et acheteurs agréés, sous la régulation du Conseil du Café-Cacao créé par la réforme de 2011.",
@@ -3376,7 +3429,7 @@
      "La transformation locale progresse vite et crée des emplois, surtout féminins, autour de Korhogo",
      "Le manque de fonds de roulement fragilise les coopératives en début de campagne"
     ],
-    "notes": "Dans le Nord ivoirien, l'anacarde est un terrain d'observation de proximité. Selon le directeur général du Conseil coton-anacarde-karité, cité par allAfrica le 20 janvier 2026, la campagne 2025 a atteint un record de 1,549 million de tonnes commercialisées, contre 944 673 tonnes en 2024. Le taux de transformation locale aurait atteint 43 %, avec 659 579 tonnes livrées aux usiniers nationaux, contre 21 % en 2023. Plus de 860 000 tonnes restent pourtant exportées brutes. Les coopératives jouent un rôle clé dans la collecte, mais manquent souvent de fonds de roulement pour acheter au comptant ; les pisteurs liés aux exportateurs prennent alors l'avantage. La question sociologique reste celle du rapport de force dans la chaîne de valeur."
+    "notes": "Dans le Nord ivoirien, l'anacarde est un terrain d'observation de proximité. Selon le Conseil coton-anacarde-karité, la campagne 2025 a atteint un record de 1,549 million de tonnes commercialisées, contre 944 673 tonnes en 2024, et 43 % de la récolte a été transformée localement, contre 21 % en 2023. Le 26 novembre 2026, le ministre de l'Agriculture annonçait plus de 760 000 tonnes à transformer en 2026, environ 20 000 emplois directs, dont deux sur trois occupés par des femmes, et citait le financement des coopératives parmi ses leviers (Madis Invest, 27/11/2026). Plus de 860 000 tonnes restent pourtant exportées brutes. Faute de fonds de roulement, les coopératives cèdent souvent du terrain aux pisteurs des exportateurs."
    },
    {
     "type": "graphique",
@@ -3469,64 +3522,6 @@
    },
    {
     "type": "graphique",
-    "titre": "L'agriculture, premier employeur",
-    "kind": "line",
-    "labels": [
-     "2000",
-     "2005",
-     "2010",
-     "2015",
-     "2020",
-     "2024",
-     "2025"
-    ],
-    "series": [
-     {
-      "nom": "Côte d'Ivoire",
-      "valeurs": [
-       47.9,
-       48.0,
-       46.6,
-       50.5,
-       47.7,
-       46.3,
-       45.4
-      ]
-     },
-     {
-      "nom": "Afrique subsaharienne",
-      "valeurs": [
-       59.8,
-       58.8,
-       56.1,
-       53.3,
-       52.1,
-       49.8,
-       49.3
-      ]
-     },
-     {
-      "nom": "Ghana",
-      "valeurs": [
-       64.0,
-       61.3,
-       48.8,
-       43.4,
-       37.4,
-       35.2,
-       34.6
-      ]
-     }
-    ],
-    "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur SL.AGR.EMPL.ZS (emploi dans l'agriculture, % de l'emploi total, estimations modélisées OIT)",
-    "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SL.AGR.EMPL.ZS?format=json&per_page=100",
-    "maj": "2026-12",
-    "lecture": "Près d'un actif ivoirien sur deux travaille dans l'agriculture (45,4 % en 2025, estimation OIT), une part stable depuis 2000, quand le Ghana passe de 64,0 % à 34,6 %. Les organisations paysannes concernent une population immense.",
-    "notes": "Ce graphique situe l'enjeu des coopératives : en Côte d'Ivoire, l'agriculture occupe 45,4 % des actifs en 2025 selon les dernières estimations de l'OIT, une part remarquablement stable depuis vingt ans. La moyenne subsaharienne baisse régulièrement, et le Ghana connaît une transformation beaucoup plus rapide, de 64,0 % à 34,6 %. Ce sont des estimations modélisées par l'OIT : retenez les tendances plutôt que chaque point. Pour notre cours, le message est clair : coopératives et organisations professionnelles agricoles touchent directement près de la moitié des travailleurs. Leur qualité de gouvernance pèse donc sur les revenus de millions de ménages. Demandez aux étudiants quelles filières dominent dans leur région."
-   },
-   {
-    "type": "graphique",
     "titre": "Agriculture : beaucoup d'emplois, peu de valeur",
     "kind": "line",
     "labels": [
@@ -3556,14 +3551,14 @@
      {
       "nom": "Afrique subsaharienne",
       "valeurs": [
-       15.41,
-       15.05,
-       15.84,
-       16.31,
-       20.15,
+       15.29,
+       15.25,
+       16.0,
+       16.45,
+       20.09,
        19.3,
-       17.97,
-       17.91
+       17.99,
+       18.03
       ]
      },
      {
@@ -3585,20 +3580,20 @@
        16.44,
        15.18,
        15.95,
-       14.28,
-       16.15,
-       17.41,
-       15.57,
-       17.08
+       14.51,
+       15.95,
+       16.48,
+       14.95,
+       16.12
       ]
      }
     ],
     "unite": "% du PIB",
-    "source": "Banque mondiale, WDI (mise à jour du 11/11/2026), indicateur NV.AGR.TOTL.ZS (agriculture, sylviculture et pêche, valeur ajoutée, % du PIB)",
+    "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateur NV.AGR.TOTL.ZS (agriculture, sylviculture et pêche, valeur ajoutée, % du PIB) ; emploi agricole : SL.AGR.EMPL.ZS (estimations modélisées OIT)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;SEN/indicator/NV.AGR.TOTL.ZS?format=json&per_page=300&date=2000:2025",
     "maj": "2026-12",
-    "lecture": "L'agriculture produit 16,8 % du PIB ivoirien en 2025, alors qu'elle occupe environ 45 % des actifs. Ce décalage signale une faible valeur captée par actif agricole, enjeu central pour les coopératives.",
-    "notes": "Mettez ce graphique en regard du précédent. L'agriculture ivoirienne pèse environ 16 à 18 % du PIB depuis 2000, soit 16,8 % en 2025, alors qu'elle emploie près de la moitié des actifs selon les estimations de l'OIT. Les deux indicateurs viennent de sources différentes : la comparaison donne un ordre de grandeur, pas une mesure exacte de la productivité. Elle suggère néanmoins qu'une grande partie de la valeur des filières se forme en aval, dans le négoce, la transformation et l'exportation. C'est précisément là que se joue l'utilité des coopératives : regrouper l'offre, négocier, transformer. Demandez aux étudiants quels maillons une coopérative de leur région pourrait reconquérir."
+    "lecture": "L'agriculture produit 16,8 % du PIB ivoirien en 2025, alors qu'elle occupe 45,4 % des actifs (estimation OIT). Ce décalage signale une faible valeur captée par actif agricole, enjeu central pour les coopératives.",
+    "notes": "L'agriculture ivoirienne pèse 16 à 18 % du PIB depuis 2000, soit 16,8 % en 2025. Or, selon les estimations modélisées de l'OIT, elle occupe 45,4 % des actifs en 2025, une part presque stable depuis 2000 (47,9 %), alors que le Ghana est passé de 64,0 % à 34,6 %. Les deux indicateurs ont des sources différentes : leur rapprochement donne un ordre de grandeur, pas une mesure exacte de la productivité. Il suggère qu'une grande partie de la valeur se forme en aval, dans le négoce, la transformation et l'exportation. C'est là que se joue l'utilité des coopératives : regrouper l'offre, négocier, transformer. Demandez aux étudiants quels maillons une coopérative de leur région pourrait reconquérir."
    },
    {
     "type": "schema",
@@ -3831,7 +3826,7 @@
    ]
   },
   "id": "organisation-cooperative-et-opa",
-  "maj_densification": "2026-12-09"
+  "maj_densification": "2026-12-20"
  },
  {
   "titre": "Sociologie du travail",

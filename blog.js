@@ -1215,3 +1215,58 @@ AFTER.podcast = (arg) => {
       ul.after(p); }); } catch (e) {}
   };
 })();
+
+/* ===== Agent Interface 21/12/2026 — ACCUEIL : « Une société qui change d'échelle » =====
+   Nouvelle visualisation animée tirée de data/observatoire.json (séries « population-rgph » et « pauvrete-nationale ») :
+   1) colonnes animées des cinq recensements (RGPH 1975-2021) avec le taux de croissance annuel moyen
+      calculé entre deux recensements ; 2) pictogramme de 10 silhouettes : sur 10 habitants, combien vivent sous
+      le seuil national de pauvreté (dernière enquête), comparé à la première année de la série.
+   Valeurs en texte pour les lecteurs d'écran (liste ordonnée, phrase de synthèse), animation à l'apparition
+   désactivée si l'utilisateur réduit les animations, couleurs adaptées au mode sombre et à l'impression.
+   Aucune valeur inventée : un point à null est ignoré, le bloc ne s'affiche pas sans données. */
+(() => {
+  const nf = v => Math.round(v).toLocaleString("fr-FR").replace(/[\u202f\u00a0]/g, " ");
+  const n1 = v => (Math.round(v * 10) / 10).toFixed(1).replace(".", ",");
+  const mil = v => n1(v / 1e6).replace(/,0$/, "") + " M";
+  function block() {
+    const SS = ((OBS || {}).series) || [];
+    const P = SS.find(s => s.id === "population-rgph"), Q = SS.find(s => s.id === "pauvrete-nationale");
+    const pts = ((P && P.points) || []).filter(p => p && typeof p.annee === "number" && typeof p.valeur === "number" && p.valeur > 0).sort((a, b) => a.annee - b.annee);
+    if (pts.length < 2) return "";
+    const max = Math.max(...pts.map(p => p.valeur)) * 1.1; let prev = null;
+    const cols = pts.map((p, k) => {
+      const g = prev ? (Math.pow(p.valeur / prev.valeur, 1 / (p.annee - prev.annee)) - 1) * 100 : null;
+      const gs = g == null ? "" : `<small title="Croissance annuelle moyenne depuis ${prev.annee}">+${n1(g)} %/an</small>`;
+      const sr = `RGPH ${p.annee} : ${nf(p.valeur)} habitants${g == null ? "" : `, soit une croissance annuelle moyenne de ${n1(g)} % depuis ${prev.annee}`}.`;
+      prev = p;
+      return `<li class="pop-c" style="--d:${k * 110}ms"><span class="pop-v" aria-hidden="true"><b>${mil(p.valeur)}</b>${gs}</span><span class="pop-bar" aria-hidden="true"><i style="--h:${(p.valeur / max * 100).toFixed(1)}%"></i></span><span class="pop-y" aria-hidden="true">${p.annee}</span><span class="cc-sr">${sr}</span></li>`;
+    }).join("");
+    const f = pts[0], l = pts[pts.length - 1], mult = l.valeur / f.valeur;
+    const qp = ((Q && Q.points) || []).filter(p => p && typeof p.annee === "number" && typeof p.valeur === "number").sort((a, b) => a.annee - b.annee);
+    let pov = "";
+    if (qp.length) {
+      const q0 = qp[0], q1 = qp[qp.length - 1], on = Math.round(q1.valeur / 10);
+      const men = Array.from({ length: 10 }, (_, i) => `<i class="pv-m${i < on ? " on" : ""}" style="--d:${i * 80}ms"></i>`).join("");
+      pov = `<figure class="pv-card"><figcaption><b>${esc(Q.titre)}</b> (${esc(Q.unite)})</figcaption>
+        <p class="pv-big"><b>${n1(q1.valeur)} %</b> en ${q1.annee}</p>
+        <div class="pv-row" role="img" aria-label="Sur 10 habitants, environ ${on} vivent sous le seuil national de pauvreté en ${q1.annee} (${n1(q1.valeur)} %).">${men}</div>
+        <p class="pv-txt">Sur 10 habitants, environ <b>${on}</b> vivent sous le seuil national de pauvreté${q0 !== q1 ? `, contre ${n1(q0.valeur)} % en ${q0.annee} (comparaison indicative : méthodes d'enquête différentes)` : ""}.</p>
+        <p class="cc-src">Source : <a href="${esc(Q.url)}" target="_blank" rel="noopener">${esc(Q.source)}</a>.</p></figure>`;
+    }
+    return `<section class="s popu" aria-labelledby="popH"><div class="wrap"><div class="sh"><div><div class="kicker">Démographie et conditions de vie</div><h2 id="popH">Une société qui change d'échelle</h2><p>De ${f.annee} à ${l.annee}, la population recensée a été multipliée par ${n1(mult)}. Une croissance rapide qui pèse sur l'emploi, l'école, le logement et la lutte contre la pauvreté.</p></div><a href="#observatoire">L'observatoire →</a></div>
+      <div class="pop-grid"><figure class="cc-chart pop-chart"><figcaption><b>${esc(P.titre)}</b>, en millions d'habitants, et croissance annuelle moyenne entre deux recensements</figcaption><ol class="pop-cols" aria-label="Population recensée par recensement">${cols}</ol><p class="cc-src">Source : <a href="${esc(P.url)}" target="_blank" rel="noopener">${esc(P.source)}</a>. Croissance annuelle moyenne calculée entre deux recensements.</p></figure>${pov}</div></div></section>`;
+  }
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); let b = ""; try { b = block(); } catch (e) { b = ""; } if (!b) return h;
+    for (const re of [/(<section class="s cocoa[\s\S]*?<\/section>)/, /(<section class="s dist[\s\S]*?<\/section>)/, /(<section class="s trend[\s\S]*?<\/section>)/]) if (re.test(h)) return h.replace(re, "$1" + b);
+    return h + b; };
+  const accA = AFTER.accueil;
+  AFTER.accueil = (a) => { accA(a);
+    const sec = document.querySelector("section.popu"); if (!sec) return;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const play = () => { if (reduce) { sec.classList.add("in"); return; } requestAnimationFrame(() => requestAnimationFrame(() => sec.classList.add("in"))); };
+    if (reduce || !("IntersectionObserver" in window)) { play(); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { play(); io.disconnect(); } }), { threshold: .2 });
+    io.observe(sec);
+  };
+})();
