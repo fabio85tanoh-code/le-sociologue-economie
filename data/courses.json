@@ -3949,15 +3949,6 @@
     "notes": "Voici la réalité statistique du travail ivoirien. En 2019, 89,2 % des emplois sont informels, et la proportion monte à 94,5 % chez les femmes, contre 85,5 % chez les hommes. Le chômage, lui, n'est que de 2,9 %. Ce paradoxe s'explique sociologiquement : sans assurance chômage, ne pas travailler est un luxe. Les actifs acceptent donc des activités faiblement rémunérées, irrégulières, sans protection. C'est pourquoi les économistes et sociologues insistent sur le sous-emploi et la qualité de l'emploi plutôt que sur le seul chômage. Retenez que la norme du salariat protégé, centrale dans les manuels européens, est ici l'exception. Actualisation : selon l'ANStat, citée par KOACI le 11 novembre 2026, le taux d'informalité serait passé de 91,9 % en 2018 à 82,4 % en 2025 ; la définition exacte et l'enquête de référence ne sont pas précisées, ces chiffres ne se comparent donc pas directement à ceux de l'ENE 2019."
    },
    {
-    "type": "stat",
-    "titre": "Le salaire minimum, une norme partielle",
-    "valeur": "75 000 FCFA",
-    "label": "SMIG mensuel en vigueur depuis janvier 2023",
-    "source": "Gouvernement de Côte d'Ivoire, Conseil des ministres, 2022",
-    "commentaire": "Relevé de 60 000 à 75 000 FCFA, le SMIG protège surtout les salariés déclarés ; la grande majorité des travailleurs informels n'en bénéficie pas.",
-    "notes": "Le salaire minimum interprofessionnel garanti est passé de 60 000 à 75 000 francs CFA par mois en janvier 2023, soit une hausse de 25 %. C'est une avancée issue du dialogue entre gouvernement, patronat et syndicats. Mais, du point de vue sociologique, il faut se demander à qui s'applique cette norme. Elle concerne les salariés déclarés, dans le cadre du Code du travail de 2015. La vendeuse de pagnes, l'apprenti tailleur ou le manœuvre agricole payé à la journée échappent largement à ce dispositif. Le SMIG fonctionne alors comme une référence, parfois invoquée dans les négociations, mais il révèle surtout la frontière entre travailleurs protégés et non protégés."
-   },
-   {
     "type": "processus",
     "titre": "Les zones de la question sociale",
     "etapes": [
@@ -4033,7 +4024,7 @@
      }
     ],
     "unite": "% de l'emploi de chaque sexe",
-    "source": "OIT, ILOSTAT, indicateur EMP_NIFL_SEX_RT (taux d'emploi informel, ODD 8.3.1, données d'enquêtes nationales harmonisées, dernière année disponible par pays), consulté le 10/12/2026",
+    "source": "OIT, ILOSTAT, indicateur EMP_NIFL_SEX_RT (taux d'emploi informel, ODD 8.3.1, données d'enquêtes nationales harmonisées, dernière année disponible par pays), consulté le 21/12/2026, sans changement",
     "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_NIFL_SEX_RT_A&ref_area=CIV+GHA+SEN+BFA+MLI&format=.csv",
     "maj": "2026-12",
     "lecture": "Partout, plus de neuf emplois féminins sur dix sont informels, et l'écart avec les hommes atteint 4 à 6 points. L'informalité est la norme régionale, mais elle pèse davantage sur les femmes.",
@@ -4079,11 +4070,11 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateur SL.EMP.WORK.ZS et SL.EMP.VULN.ZS (salariés ; emploi vulnérable : indépendants et aides familiaux, % de l'emploi total, estimations modélisées OIT, vérifiées le 10/12/2026, base mise à jour le 11/11/2026)",
+    "source": "Banque mondiale, WDI, indicateur SL.EMP.WORK.ZS et SL.EMP.VULN.ZS (salariés ; emploi vulnérable : indépendants et aides familiaux, % de l'emploi total, estimations modélisées OIT, vérifiées le 21/12/2026, base mise à jour le 16/12/2026)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.WORK.ZS;SL.EMP.VULN.ZS?format=json&per_page=100&source=2",
     "maj": "2026-12",
     "lecture": "Le salariat progresse de 18,9 % à 29,0 % de l'emploi entre 2000 et 2025, mais l'emploi vulnérable concerne encore 69,4 % des travailleurs. Le salariat reste minoritaire.",
-    "notes": "Ce graphique met en regard deux formes d'emploi. Les salariés, qui reçoivent une rémunération d'un employeur, passent de 18,9 % à 29,0 % de l'emploi en Côte d'Ivoire entre 2000 et 2025. L'emploi vulnérable, qui regroupe les travailleurs à leur compte et les aides familiaux, recule de 80,1 % à 69,4 %. Précisez que ce sont des estimations modélisées par l'OIT et que salariat ne signifie pas forcément contrat ou protection sociale. Faites le lien avec Castel (1995) : la société salariale, qui a lié le travail à des protections collectives, reste ici une expérience minoritaire. Demandez aux étudiants où se situeraient l'apprenti gbaka, la vendeuse d'Adjamé et le cadre du Plateau sur ce graphique."
+    "notes": "Ce graphique met en regard deux formes d'emploi. Les salariés passent de 18,9 % à 29,0 % de l'emploi entre 2000 et 2025 ; l'emploi vulnérable, qui regroupe indépendants et aides familiaux, recule de 80,1 % à 69,4 %. Ce sont des estimations modélisées par l'OIT, et salariat ne signifie pas forcément contrat ni protection. Le SMIG, relevé de 60 000 à 75 000 FCFA par mois en janvier 2023, ne protège en pratique que les salariés déclarés : la vendeuse d'Adjamé ou le manœuvre payé à la journée y échappent. Avec Castel (1995), on voit que la société salariale reste ici minoritaire. Demandez où se situent l'apprenti gbaka et le cadre du Plateau."
    },
    {
     "type": "graphique",
@@ -4119,11 +4110,51 @@
      }
     ],
     "unite": "% de l'emploi de chaque sexe",
-    "source": "Banque mondiale, WDI, indicateurs SL.EMP.WORK.FE.ZS et SL.EMP.WORK.MA.ZS (salariés, % de l'emploi féminin et masculin, estimations modélisées OIT, 2025, vérifiées le 10/12/2026)",
+    "source": "Banque mondiale, WDI, indicateurs SL.EMP.WORK.FE.ZS et SL.EMP.WORK.MA.ZS (salariés, % de l'emploi féminin et masculin, estimations modélisées OIT, 2025, vérifiées le 21/12/2026, base mise à jour le 16/12/2026, sans changement)",
     "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA;SEN;BFA/indicator/SL.EMP.WORK.FE.ZS?format=json&date=2025",
     "maj": "2026-12",
     "lecture": "En Côte d'Ivoire, 36,6 % des hommes occupés sont salariés contre 19,1 % des femmes. Partout, l'accès au salariat est genré : les femmes restent cantonnées au travail indépendant et familial.",
     "notes": "Ce graphique compare la part des salariés dans l'emploi des femmes et des hommes en 2025, d'après les estimations modélisées de l'OIT publiées par la Banque mondiale. La Côte d'Ivoire se situe au-dessus de la moyenne de l'Afrique subsaharienne mais en dessous du Ghana et du Sénégal. Surtout, l'écart entre les sexes y est d'environ 17 points. Faites le lien avec l'ENE 2019 : les femmes sont plus exposées à l'informalité. Lecture prudente : ces chiffres sont des modélisations, utiles pour les ordres de grandeur, et le salariat n'est pas toujours synonyme d'emploi protégé. Demandez aux étudiants quels mécanismes sociaux expliquent cet écart : scolarisation, charges domestiques, réseaux d'embauche."
+   },
+   {
+    "type": "graphique",
+    "titre": "Jeunes ni en emploi ni en formation",
+    "kind": "bar",
+    "labels": [
+     "Côte d'Ivoire (2022)",
+     "Ghana (2025)",
+     "Sénégal (2025)",
+     "Mali (2024)",
+     "Burkina Faso (2025)"
+    ],
+    "series": [
+     {
+      "nom": "Jeunes femmes",
+      "valeurs": [
+       24.6,
+       20.4,
+       43.4,
+       44.4,
+       28.9
+      ]
+     },
+     {
+      "nom": "Jeunes hommes",
+      "valeurs": [
+       12.9,
+       16.0,
+       25.6,
+       13.8,
+       18.9
+      ]
+     }
+    ],
+    "unite": "% des 15-24 ans de chaque sexe",
+    "source": "Banque mondiale, WDI, indicateurs SL.UEM.NEET.FE.ZS et SL.UEM.NEET.MA.ZS (part des jeunes de 15-24 ans ni en emploi, ni en études, ni en formation, d'après les enquêtes nationales compilées par l'OIT, dernière année disponible par pays), base mise à jour le 16/12/2026, consultée le 21/12/2026",
+    "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;MLI;BFA/indicator/SL.UEM.NEET.FE.ZS?format=json&date=2015:2025",
+    "maj": "2026-12",
+    "lecture": "En Côte d'Ivoire, 24,6 % des jeunes femmes sont hors emploi et hors formation, contre 12,9 % des jeunes hommes. Partout l'écart est défavorable aux femmes, mais années et enquêtes diffèrent : comparer avec prudence.",
+    "notes": "Le taux de NEET complète le taux de chômage, très bas en Côte d'Ivoire. Il compte les jeunes de 15 à 24 ans qui ne sont ni en emploi, ni à l'école, ni en formation. En 2022, c'est le cas de 24,6 % des jeunes Ivoiriennes contre 12,9 % des jeunes hommes. L'écart se retrouve au Sénégal et surtout au Mali. Interprétez avec prudence : les années et les enquêtes diffèrent, et la série ivoirienne varie fortement d'une enquête à l'autre. Sociologiquement, ces jeunes femmes ne sont pas inactives : mariage précoce, travail domestique et aide familiale non rémunérée échappent à la catégorie d'emploi. Reliez ce constat à la distinction travail et emploi de la première diapositive."
    },
    {
     "type": "graphique",
@@ -4173,7 +4204,7 @@
      }
     ],
     "unite": "% de l'emploi total",
-    "source": "Banque mondiale, WDI, indicateurs SL.AGR.EMPL.ZS, SL.IND.EMPL.ZS et SL.SRV.EMPL.ZS (emploi par secteur, % de l'emploi total, estimations modélisées OIT, vérifiées le 10/12/2026, sans changement)",
+    "source": "Banque mondiale, WDI, indicateurs SL.AGR.EMPL.ZS, SL.IND.EMPL.ZS et SL.SRV.EMPL.ZS (emploi par secteur, % de l'emploi total, estimations modélisées OIT, vérifiées le 21/12/2026, base mise à jour le 16/12/2026, sans changement)",
     "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.AGR.EMPL.ZS;SL.IND.EMPL.ZS;SL.SRV.EMPL.ZS?format=json&source=2&date=2000:2025",
     "maj": "2026-12",
     "lecture": "En 2025, l'agriculture occupe encore 45,4 % des travailleurs, les services 40,3 % et l'industrie 14,3 %. En vingt-cinq ans, la structure de l'emploi a peu bougé : pas d'exode massif vers l'usine.",
@@ -4410,7 +4441,7 @@
    ]
   },
   "id": "sociologie-du-travail",
-  "maj_densification": "2026-12-10"
+  "maj_densification": "2026-12-21"
  },
  {
   "titre": "Responsabilité sociale des entreprises",
@@ -4543,21 +4574,31 @@
    },
    {
     "type": "cas_ci",
-    "titre": "Mines et sites industriels : quels riverains",
-    "contexte": "L'essor de l'or et l'industrie pétrolière en zone urbaine, comme à Vridi et Port-Bouët, posent la question des relations avec les communautés riveraines et de la répartition des bénéfices.",
+    "titre": "Cacao : la traçabilité devient obligatoire",
+    "contexte": "Pour répondre au règlement européen contre la déforestation, applicable le 30 décembre 2026, la Côte d'Ivoire rend obligatoire depuis septembre 2026 son Système national de traçabilité : carte du producteur, terminal de paiement, scellés.",
     "chiffres": [
      {
-      "valeur": "2014",
-      "label": "nouveau Code minier, fonds de développement local",
-      "source": "Loi votée le 5 mars 2014"
+      "valeur": "≈ 90 %",
+      "label": "cartes de producteur distribuées fin août 2026",
+      "source": "Eco-TransContinentsAfrica, 25/11/2026"
+     },
+     {
+      "valeur": "48 %",
+      "label": "exportations 2024 rattachées à un département",
+      "source": "Trase, cité par Eco-TransContinentsAfrica, 2026"
+     },
+     {
+      "valeur": "≈ 107 €/t",
+      "label": "coût moyen de mise en conformité",
+      "source": "Basic, cité par AVSF et Ethiquable, 2026"
      }
     ],
     "analyse": [
-     "Le Code minier impose un fonds de développement local et la priorité à l'emploi ivoirien",
-     "Les plans de développement communautaire sont négociés avec les autorités locales",
-     "La sécurité industrielle et la consultation des riverains relèvent aussi de la RSE"
+     "La norme étrangère se traduit en dispositif national de contrôle des transactions",
+     "Le coût de la preuve pèse sur des coopératives aux marges étroites",
+     "Les planteurs hors coopérative risquent l'exclusion des circuits tracés"
     ],
-    "notes": "Le secteur minier illustre le passage d'une RSE volontaire à des obligations légales. Le Code minier voté en mars 2014 oblige les titulaires de permis d'exploitation à créer un fonds de développement local minier, dont les projets suivent un plan de développement communautaire élaboré avec les autorités administratives locales. Il impose aussi la priorité aux entreprises et au personnel ivoiriens. Les sites industriels urbains, comme la raffinerie de la SIR et les installations de la zone de Vridi, soulèvent d'autres enjeux : sécurité des riverains, emplois des jeunes du quartier, sous-traitance locale. Les consultants en environnement et social y jouent un rôle d'intermédiaires entre entreprises, bailleurs et communautés."
+    "notes": "Ce cas montre comment une obligation européenne transforme une filière ivoirienne. Depuis l'ouverture de la campagne 2026-2027, le Système national de traçabilité est obligatoire : sans carte du producteur, pas de transaction. Environ 90 % des cartes étaient distribuées fin août, sur quelque 1,1 million de producteurs visés. Mais, selon Trase, seules 48 % des exportations de 2024 pouvaient être rattachées à un département de production. Le coût moyen de conformité est estimé à 107 euros par tonne. Lecture sociologique prudente : la RSE devient une technologie de contrôle, qui peut sécuriser les planteurs organisés et marginaliser les plus isolés. Ces chiffres proviennent de la presse spécialisée et restent à confirmer par les bilans officiels."
    },
    {
     "type": "processus",
@@ -4599,7 +4640,7 @@
       "texte": "Les conflits du delta du Niger autour des pollutions pétrolières illustrent la crise de légitimité des multinationales."
      }
     ],
-    "notes": "La RSE se transforme sous nos yeux. La France a adopté en 2017 une loi sur le devoir de vigilance des sociétés mères et donneuses d'ordre. L'Union européenne a adopté en 2023 un règlement contre la déforestation importée, qui impose de prouver que le cacao vendu en Europe ne provient pas de terres déboisées : cela touche directement les coopératives ivoiriennes, qui doivent géolocaliser les parcelles. Au Nigeria, les pollutions pétrolières du delta du Niger ont provoqué des décennies de conflits et de procès. Ces exemples montrent un mouvement de juridicisation : ce qui relevait de la bonne volonté devient obligation, avec des effets à analyser sur les petits producteurs."
+    "notes": "La RSE se transforme sous nos yeux. La France a adopté en 2017 une loi sur le devoir de vigilance des sociétés mères et donneuses d'ordre. L'Union européenne a adopté en 2023 un règlement contre la déforestation importée, applicable aux grandes et moyennes entreprises le 30 décembre 2026 après deux reports, qui impose de prouver que le cacao vendu en Europe ne provient pas de terres déboisées : cela touche directement les coopératives ivoiriennes, qui doivent géolocaliser les parcelles. Au Nigeria, les pollutions pétrolières du delta du Niger ont provoqué des décennies de conflits et de procès. Ces exemples montrent un mouvement de juridicisation : ce qui relevait de la bonne volonté devient obligation, avec des effets à analyser sur les petits producteurs."
    },
    {
     "type": "graphique",
@@ -4644,7 +4685,7 @@
      }
     ],
     "unite": "% de la superficie terrestre",
-    "source": "Banque mondiale, WDI, indicateur AG.LND.FRST.ZS (superficie forestière, % du territoire, d'après FAO, Évaluation des ressources forestières mondiales, vérifiée le 10/12/2026, base mise à jour le 11/11/2026)",
+    "source": "Banque mondiale, WDI, indicateur AG.LND.FRST.ZS (superficie forestière, % du territoire, d'après FAO, Évaluation des ressources forestières mondiales, vérifiée le 21/12/2026, base mise à jour le 16/12/2026, sans changement)",
     "url": "https://api.worldbank.org/v2/country/CIV;GHA/indicator/AG.LND.FRST.ZS?format=json&per_page=500",
     "maj": "2026-12",
     "lecture": "La part du territoire ivoirien couverte de forêts passe de 26,1 % en 1990 à 12,1 % en 2024. Le Ghana affiche une hausse, mais la définition FAO inclut les plantations : prudence.",
@@ -4678,7 +4719,7 @@
      }
     ],
     "unite": "FCFA par kilogramme",
-    "source": "Conseil du Café-Cacao et Gouvernement de Côte d'Ivoire, annonces officielles rapportées par Financial Afrik (01/10/2021), KOACI (30/09/2022, 30/09/2023, 30/09/2024), APA (01/10/2025) et Le360 Afrique (02/09/2026), consultés le 10/12/2026",
+    "source": "Conseil du Café-Cacao et Gouvernement de Côte d'Ivoire, annonces officielles rapportées par Financial Afrik (01/10/2021), KOACI (30/09/2022, 30/09/2023, 30/09/2024), APA (01/10/2025) et Le360 Afrique (02/09/2026), consultés le 10/12/2026 ; prix 2026-27 reconfirmé le 21/12/2026 (Presse Côte d'Ivoire)",
     "url": "https://afrique.le360.ma/economie/cacao-ivoirien-le-prix-bord-champ-divise-par-23-en-un-an_754XBMN2BNE3ZHRSBGC4TVPFBI/",
     "maj": "2026-12",
     "lecture": "Le prix garanti passe de 1 000 à 2 800 FCFA/kg entre 2023-24 et 2025-26, puis retombe à 1 200 FCFA en 2026-27. Le revenu des planteurs reste suspendu aux cours mondiaux.",
@@ -4727,7 +4768,7 @@
      }
     ],
     "unite": "milliers de tonnes de fèves",
-    "source": "FAO, FAOSTAT (production de fèves de cacao, élément 5510), via Our World in Data, série « Cocoa bean production », mise à jour du 23/11/2026, vérifiée le 10/12/2026, sans changement",
+    "source": "FAO, FAOSTAT (production de fèves de cacao, élément 5510), via Our World in Data, série « Cocoa bean production », mise à jour du 23/11/2026, vérifiée le 21/12/2026, sans changement",
     "url": "https://ourworldindata.org/grapher/cocoa-bean-production",
     "maj": "2026-12",
     "lecture": "En 2024, la Côte d'Ivoire produit environ 1,89 million de tonnes de fèves, soit près de 36 % de la production mondiale (5,23 millions). Ghana compris, près de la moitié du cacao mondial vient de deux pays.",
@@ -4760,7 +4801,7 @@
      }
     ],
     "lecture": "La RSE progresse souvent par crises successives : la pression sociale transforme des engagements volontaires en obligations juridiques.",
-    "notes": "Ce schéma retrace une trajectoire fréquente de la RSE. Tout commence par une révélation : reportage sur le travail des enfants dans le cacao, scandale environnemental, accident industriel. L'entreprise subit alors une crise de légitimité, au sens de Suchman. Elle répond d'abord par des engagements volontaires : codes de conduite, certifications, programmes communautaires. Ces pratiques se standardisent ensuite en normes internationales. Enfin, le législateur les rend obligatoires, comme les lois sur le devoir de vigilance. Discutez avec les étudiants des limites : le volontariat peut servir d'écran, et les obligations ne valent que si elles sont contrôlées sur le terrain, jusqu'aux plantations."
+    "notes": "Ce schéma retrace une trajectoire fréquente de la RSE. Tout commence par une révélation : travail des enfants dans le cacao, scandale environnemental, accident industriel. L'entreprise subit une crise de légitimité, au sens de Suchman, et répond par des engagements volontaires, qui se standardisent en normes. Enfin, le législateur les rend obligatoires : devoir de vigilance, règlement européen sur la déforestation, mais aussi Code minier ivoirien de 2014, qui impose un fonds de développement local et un plan de développement communautaire négocié avec les autorités locales. Discutez des limites : le volontariat peut servir d'écran, et les obligations ne valent que si elles sont contrôlées sur le terrain."
    },
    {
     "type": "exercice",
@@ -4964,7 +5005,7 @@
    ]
   },
   "id": "responsabilite-sociale-des-entreprises",
-  "maj_densification": "2026-12-10"
+  "maj_densification": "2026-12-21"
  },
  {
   "titre": "Approche socioéconomique du monde rural",

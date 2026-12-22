@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-21T06:40:00Z",
+ "maj": "2026-12-22T06:50:00Z",
  "items": [
+  {
+   "date": "2026-12-21",
+   "theme": "finance",
+   "titre": "Coopération : la BADEA prévoit 1,42 milliard $ pour la Côte d'Ivoire sur 2027-2030",
+   "texte": "Protocole signé le 20 déc. 2026 à Riyad : 500 M$ pour le guichet public et 920 M$ pour le privé et le commerce, alignés sur le PND 2026-2030.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/economie/cote-divoire-a-riyad-abidjan-et-la-badea-concluent-un-protocole-daccord-de-142-milliard-de-dollars-pour-la-periode-2027-2030_203901.html"
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "agriculture",
+   "titre": "Cacao : des coopératives créent un comité de crise sur les 100 000 t de stocks résiduels",
+   "texte": "Réunis le 18 déc. 2026, OPA et coopératives réclament un audit de l'opération de rachat des stocks 2025-2026, financée à 291 Md FCFA par l'État.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/economie/cote-divoire-un-comite-de-crise-de-la-filiere-cafe-cacao-mis-en-place-pour-cinq-missions-principales_203881.html"
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "regional",
+   "titre": "ECO : la CEDEAO dément un désaccord Abidjan-Accra, billets physiques envisagés vers 2030",
+   "texte": "Communiqué du 17 déc. 2026 : lancement progressif de la monnaie unique à partir de 2027, émission de billets et pièces seulement vers 2030.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/economie/cote-divoire-pretendu-desaccord-entre-abidjan-et-accra-sur-le-lieu-dimpression-des-futurs-billets-de-leco-la-cedeao-dement-et-apporte-des-precisions_203894.html"
+  },
   {
    "date": "2026-12-19",
    "theme": "agriculture",
@@ -19,6 +43,14 @@
   },
   {
    "date": "2026-12-18",
+   "theme": "regional",
+   "titre": "Sénégal : les créanciers officiels soutiennent le programme FMI de 2,2 milliards $",
+   "texte": "Assurances de financement données le 18 déc. 2026 pour le programme 2026-2029 ; dernière étape : l'examen par le conseil du FMI, annoncé vers le 21-22 déc.",
+   "source": "Ndarinfo (Bloomberg)",
+   "url": "https://www.ndarinfo.com/tags/Cr%C3%A9anciers+officiels/"
+  },
+  {
+   "date": "2026-12-18",
    "theme": "finance",
    "titre": "La BRVM fête ses 30 ans avec 48 sociétés cotées",
    "texte": "Au 4 décembre 2026, le marché des actions pesait 19 157 Mds FCFA (836 Mds en 1998) et le compartiment obligataire 211 lignes pour 13 442 Mds FCFA.",
@@ -32,6 +64,14 @@
    "texte": "Réuni le 17 décembre à Abidjan sous la présidence du vice-président, le Conseil suit un programme d'investissement estimé à environ 114 838 Mds FCFA sur 2026-2030.",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/18/cote-divoire/economie/cote-divoire-pnd-2026-2030-tiemoko-meyliet-kone-a-preside-la-1ere-session-du-conseil-presidentiel-dorientation-et-de-suivi_203800.html"
+  },
+  {
+   "date": "2026-12-17",
+   "theme": "regional",
+   "titre": "UEMOA : le déficit budgétaire atteint 4 839,8 Md FCFA sur neuf mois en 2026",
+   "texte": "+17 % sur un an à fin septembre 2026 ; rapporté au PIB, le déficit (base engagements, dons compris) passe de 3,7 % à 4 %, selon le rapport de la BCEAO.",
+   "source": "Bénin Web TV (BCEAO)",
+   "url": "https://beninwebtv.bj/uemoa-deficit-budgetaire-neuf-mois-septembre-2026-bceao/"
   },
   {
    "date": "2026-12-17",
@@ -160,46 +200,6 @@
    "texte": "Fin de cycle le 13 déc. 2026 : 3,445 M FCFA d'épargne, 1 M FCFA de prêts accordés et 300 000 FCFA d'intérêts redistribués aux membres de l'AVEC « Espoir d'un artisan ».",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-pres-de-4-millions-fcfa-partages-entre-les-membres-de-lavec-espoir-dun-artisan-dagboville/"
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "politiques",
-   "titre": "Commerce : validation de l'annuaire statistique 2020-2025 du ministère",
-   "texte": "Atelier des 14 et 15 déc. 2026 à Abidjan pour valider six années de statistiques (2020-2025) du ministère du Commerce, de l'Industrie et de l'Artisanat, avec l'ANStat.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-annuaire-statistique-le-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/"
-  },
-  {
-   "date": "2026-12-13",
-   "theme": "politiques",
-   "titre": "Budget 2027 : le Sénat adopte à l'unanimité 18 466,1 milliards FCFA",
-   "texte": "Le budget de l'État pour 2027 et son annexe fiscale ont été adoptés par le Sénat à Yamoussoukro : 18 466,1 Mds FCFA, en hausse de 6,4 % par rapport à 2026.",
-   "source": "Le360 Afrique",
-   "url": "https://afrique.le360.ma/economie/cote-divoire-adoption-dun-budget-de-plus-de-2815-milliards-deuros-pour-2027_JCPABJPPXRCA7DMJVHOLNDZJS4/"
-  },
-  {
-   "date": "2026-12-12",
-   "theme": "regional",
-   "titre": "UMOA-Titres : le Sénégal lève 75,4 milliards FCFA le 11 décembre",
-   "texte": "Dakar a mobilisé 75,422 Md FCFA le 11 déc. 2026 pour 75 Md recherchés ; ses émissions cumulées depuis janvier 2026 dépassent 2 800 Md FCFA.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/12/umoa-titres-le-papier-senegalais-toujours-couru/"
-  },
-  {
-   "date": "2026-12-12",
-   "theme": "genre",
-   "titre": "Leadership féminin : un programme de 76 milliards FCFA lancé pour 2030",
-   "texte": "Le Programme d'appui au leadership féminin (PALF), lancé le 12 déc. 2026 à Abidjan par une ONG, vise les 31 régions d'ici 2030 avec 76 Mds FCFA annoncés.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/index.php/article/2026/12/12/cote-divoire/politique/cote-divoire-leadership-feminin-rebecca-yao-lance-le-palf-pour-propulser-les-femmes-aux-postes-de-decision_203624.html"
-  },
-  {
-   "date": "2026-12-11",
-   "theme": "agriculture",
-   "titre": "Cacao : les arrivages aux ports chutent de 48 % en novembre 2026",
-   "texte": "215 000 t reçues à Abidjan et San Pedro en nov. 2026, contre 414 000 t un an plus tôt ; la grande campagne ne dépasserait pas 1 million de t d'ici fév. 2027.",
-   "source": "Ecomatin",
-   "url": "https://ecomatin.net/cacao-en-cote-divoire-el-nino-ravive-les-craintes-sur-loffre-mondiale"
   }
  ],
  "indicateurs": [

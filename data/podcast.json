@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-21",
  "titre": "Socio-Éco, le podcast",
  "sous_titre": "La sociologie économique de la Côte d'Ivoire, racontée en quelques minutes",
  "presentation": "Chaque épisode part d'une question simple de la vie économique ivoirienne et la relit avec les outils de la sociologie : données publiques, enquêtes de terrain et travaux de recherche. Les épisodes s'appuient sur les cours, les études de cas et les publications présentés sur le blog, cités à la fin de chaque transcription.",
@@ -945,6 +945,127 @@
    "duree_s": 245,
    "audio": "media/podcast/ep09-foncier-femmes.mp3",
    "taille": 1963198
+  },
+  {
+   "id": "ep10-marches-confiance",
+   "numero": 10,
+   "titre": "Au marché, la confiance fait crédit",
+   "theme": "marches",
+   "date": "2026-12-21",
+   "resume": "Que se passe-t-il vraiment derrière les étals des marchés ivoiriens ? À partir de quatre articles en libre accès de la rubrique Marchés du catalogue Recherche (Ble 2026 sur les marchés de Bouaké ; Sylla 2026 sur le Lôgôdougou de Korhogo ; Seri-Yapi et Yao 2026 sur le commerce de l'attiéké à Toumodi ; Koffi 2025 sur le marché Gouro d'Abidjan) et du cours « Sociologie et anthropologie économique », cet épisode montre comment la confiance, le crédit informel, les tontines et l'entraide font tenir le commerce, et où se logent les inégalités entre femmes et hommes.",
+   "liens": [
+    {
+     "titre": "Cours : Sociologie et anthropologie économique (niveau débutant)",
+     "url": "#cours-sociologie-et-anthropologie-economique"
+    },
+    {
+     "titre": "Catalogue Recherche : rubrique Marchés",
+     "url": "#recherche"
+    },
+    {
+     "titre": "Épisode 3 : Tontines, quand la confiance remplace la caution",
+     "url": "#podcast-ep03-tontines"
+    }
+   ],
+   "sources": [
+    "Ble S. J. (2026), Les marchés urbains comme espaces d'innovation sociale : une analyse de sociologie économique de l'économie informelle et du développement territorial à Bouaké, Akofena, n° 20, vol. 3, DOI 10.48734/akofena.n020.vol.3.18.2026",
+    "Sylla F. (2026), Emprunter la route pour nourrir Korhogo : axes de collecte, circuits vivriers et logistique marchande féminine, African Scientific Journal, 3(37), 1-23, DOI 10.5281/zenodo.22336421",
+    "Seri-Yapi Z. S. C. et Yao K. K. A. J. (2026), Analyse genrée des facteurs sociodémographiques et économiques de la commercialisation de l'attiéké dans la ville de Toumodi (Côte d'Ivoire), African Scientific Journal, 3(35), DOI 10.5281/zenodo.20178986",
+    "Koffi K. V. (2025), From Mistrust to Trust: Reciprocity in the Sensitive Area of Money at the Gouro Market in Abidjan (Côte d'Ivoire), International Journal of Social Science Research and Review, 8(12), 220-231, DOI 10.47814/ijssrr.v8i12.3064",
+    "Polanyi K. (1944), The Great Transformation, Farrar & Rinehart",
+    "Mauss M. (1925), Essai sur le don. Forme et raison de l'échange dans les sociétés archaïques, L'Année sociologique, nouvelle série, 1",
+    "Granovetter M. (1985), Economic Action and Social Structure: The Problem of Embeddedness, American Journal of Sociology, 91(3), 481-510",
+    "Cours du blog « Sociologie et anthropologie économique » (niveau débutant)"
+   ],
+   "dialogue": [
+    [
+     "Aïcha",
+     "Bonjour et bienvenue dans Socio-Éco, le podcast du blog Sociologie de l'Économie. Marc, aujourd'hui on va au marché. Pas pour faire les courses, mais pour comprendre comment il fonctionne."
+    ],
+    [
+     "Marc",
+     "Bonne idée. On croit souvent qu'un marché, c'est simple : une offre, une demande, un prix. Mais quand on regarde de près les marchés ivoiriens, on découvre tout un tissu de relations."
+    ],
+    [
+     "Aïcha",
+     "C'est l'idée centrale du cours « Sociologie et anthropologie économique » du blog : l'économie n'est jamais séparée de la société. Les échanges, les prix et les crédits sont encastrés dans des relations sociales, des normes et des institutions. On retrouve là Polanyi, Mauss et Granovetter."
+    ],
+    [
+     "Marc",
+     "Et un article paru en 2026 dans la revue Akofena le montre très concrètement. Sogo Jacques Ble a enquêté auprès de commerçants du marché de Kôkô et du Grand Marché de Bouaké."
+    ],
+    [
+     "Aïcha",
+     "Qu'a-t-il observé ?"
+    ],
+    [
+     "Marc",
+     "Que ces marchés sont des espaces d'innovation sociale. Pour accéder aux ressources, les commerçants s'appuient sur la confiance, le crédit informel, les tontines et différentes formes d'entraide. Ces arrangements comblent l'insuffisance des dispositifs institutionnels."
+    ],
+    [
+     "Aïcha",
+     "Autrement dit, quand la banque est loin, c'est le réseau qui prête. On en avait parlé dans l'épisode trois, sur les tontines."
+    ],
+    [
+     "Marc",
+     "Exactement. Allons maintenant à Korhogo. Fanta Sylla, dans l'African Scientific Journal en 2026, étudie le Lôgôdougou, un marché vivrier mobile porté par des femmes, différent du Lôgôfiai, le marché fixe."
+    ],
+    [
+     "Aïcha",
+     "Un marché mobile ? Comment est-il organisé ?"
+    ],
+    [
+     "Marc",
+     "L'enquête repose sur 200 commerçantes, des entretiens et des récits de vie. Elle décrit des circuits de collecte en ville et à l'extérieur, avec une logistique adaptée à la distance : minibus, tricycles, motos. Et environ les trois quarts de ces femmes s'approvisionnent directement auprès des producteurs."
+    ],
+    [
+     "Aïcha",
+     "Avec un détail intéressant : cet approvisionnement passe parfois par délégation, grâce au mobile money. On envoie l'argent, quelqu'un de confiance achète pour vous."
+    ],
+    [
+     "Marc",
+     "Là encore, sans confiance, pas de commerce. La technologie ne remplace pas le lien social, elle s'appuie dessus."
+    ],
+    [
+     "Aïcha",
+     "Mais un marché, c'est aussi un lieu d'inégalités. Prenons l'attiéké, à Toumodi."
+    ],
+    [
+     "Marc",
+     "Sylvie Céline Seri-Yapi et Kouamé Yao ont interrogé 116 vendeurs d'attiéké : 85 femmes et 31 hommes. Les femmes représentent 73,3 % de ce commerce informel."
+    ],
+    [
+     "Aïcha",
+     "Et que disent leurs résultats ?"
+    ],
+    [
+     "Marc",
+     "Que le niveau d'instruction, la nationalité, les revenus et les sources de financement pèsent beaucoup. Les femmes financent surtout leur activité sur fonds propres et se concentrent dans les bas revenus. Les hommes accèdent plus facilement au crédit et gagnent davantage."
+    ],
+    [
+     "Aïcha",
+     "Donc la confiance ne circule pas de la même manière pour tout le monde. Le capital social a un genre."
+    ],
+    [
+     "Marc",
+     "Dernier détour, au marché Gouro d'Abidjan. Kra Valérie Koffi y a enquêté sur les usages sociaux de l'argent auprès des commerçantes. Son article de 2025 raconte comment elle a dû gagner leur confiance."
+    ],
+    [
+     "Aïcha",
+     "Parce que parler d'argent, c'est sensible."
+    ],
+    [
+     "Marc",
+     "Très. Elle montre qu'une réciprocité symbolique, notamment le don et le contre-don de services, a permis de dépasser la méfiance initiale et les écarts de statut. On retrouve Mauss jusque dans la méthode d'enquête."
+    ],
+    [
+     "Aïcha",
+     "Pour conclure : au marché, l'argent circule, mais c'est la confiance qui fait crédit. Les quatre articles sont en libre accès dans la rubrique Marchés du catalogue Recherche, et le cours est sur le blog. Merci de nous avoir écoutés, et à lundi prochain dans Socio-Éco !"
+    ]
+   ],
+   "duree_s": 217,
+   "audio": "media/podcast/ep10-marches-confiance.mp3",
+   "taille": 1737291
   }
  ],
  "invitations": [

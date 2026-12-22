@@ -869,3 +869,21 @@ section.popu .cc-src a{display:inline!important}
 @media print{.pop-bar i{transform:none!important}.pop-v{opacity:1!important}.pv-m.on{background:var(--orange)!important}.pop-grid{grid-template-columns:1fr}}
 .pop-grid>*{min-width:0}
 @media (max-width:760px){.pop-v small{white-space:normal;text-align:center;line-height:1.1}.pop-v small{font-size:.6rem}.pop-cols{gap:4px}.pv-row{gap:4px}}
+
+/* ===== Agent Interface 22/12/2026 — lisibilité mobile : hiérarchie typographique des petits textes (≤ 640 px) =====
+   Constat (audit à 390 px) : la règle du 18/12 « #main small,#main time{font-size:max(.8rem,1em)} » portait les petits textes
+   à la taille de leur parent (16 px) : sur les cartes d'indicateurs (#actualites), la source s'affichait plus grande que le
+   libellé de l'indicateur, et les dates/sources des listes perdaient leur rôle secondaire. On garde le plancher de 12,8 px
+   mais on revient à un léger retrait (0,86 em) ; les valeurs longues (« > 2 millions de t ») ne touchent plus le bord ;
+   les titres d'actualité deviennent des cibles tactiles d'au moins 24 px ; les tableaux de l'Observatoire tiennent en 390 px. */
+@media (max-width:640px){
+  #main small,#main time{font-size:max(.8rem,.86em);line-height:1.4}
+  #main h1 time,#main h2 time,#main h3 time{font-size:inherit}
+  .ac-ic small{font-size:.8rem;line-height:1.4}
+  .ac-lb{font-size:.86rem;line-height:1.3}
+  .ac-v{font-size:1.08rem;overflow-wrap:anywhere;hyphens:auto}
+  .ac-t{padding:3px 0;min-height:24px}
+  .obs-t{font-size:.82rem}
+  table.obs-t th,table.obs-t td{padding:6px 7px;min-width:0}
+  .obs-t caption{padding:8px 7px}
+}

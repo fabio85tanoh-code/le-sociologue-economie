@@ -1,111 +1,106 @@
 {
- "date": "2026-12-21",
- "titre": "Rapport du Superviseur — lundi 21 décembre 2026",
- "resume": "Le site continue de s'enrichir : 25 brèves d'actualité renouvelées ce matin (5 nouveautés, dont la suspension de la participation des exportateurs nationaux de cacao à l'OIA), une nouvelle visualisation animée sur l'accueil (« Une société qui change d'échelle », d'après les recensements), deux cours densifiés la veille (Culture entrepreneuriale, Organisation coopérative et OPA, avec un schéma du quadrilatère coopératif de Desroche) et 12 nouvelles questions et 2 concepts dans les formations. Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 19 cours cohérents avec leurs 19 PowerPoint, aucune erreur JavaScript ni débordement sur les 9 pages testées en 1280 et 390 px. Les huit agents ont terminé leur dernier passage avec succès et ont tous écrit au journal. Les trois chiffres contrôlés (CMU, BRVM, budget 2027) sont confirmés par leurs sources. Aucune contribution en attente dans l'espace Débats de l'artifact.",
+ "date": "2026-12-22",
+ "titre": "Rapport quotidien du Superviseur — mardi 22 décembre 2026",
+ "resume": "Le site poursuit sa croissance régulière : 15 nouveaux articles en libre accès portent le catalogue Recherche à 480 références, l'épisode 10 du podcast « Socio-Éco » (« Au marché, la confiance fait crédit ») est désormais en ligne, deux cours supplémentaires (Sociologie du travail, Responsabilité sociale des entreprises) ont été densifiés avec leurs PowerPoint régénérés, et 13 questions ont enrichi les parcours certifiants. L'état de santé est bon : tous les JSON se chargent, le JavaScript est valide, les 19 cours et leurs 19 PowerPoint sont cohérents, et les 9 pages testées s'affichent sans erreur ni débordement en 1280 et 390 px. Les actualités ont été publiées à 06:50 UTC, avant l'échéance de 07:45, avec 25 brèves de moins de 90 jours. Les trois chiffres contrôlés (BADEA, BRVM, comité de crise cacao) sont conformes à leurs sources. Aucune restauration n'a été nécessaire ; l'espace Débats reste peu alimenté (1 débat publié, aucun envoi en attente).",
  "controles": [
   {
-   "nom": "JSON",
+   "nom": "Validité des JSON",
    "ok": true,
-   "detail": "Les 33 fichiers JSON (data/ et data/ppt/) se chargent."
+   "detail": "33 fichiers JSON valides (data/, data/ppt/, outils/manifest.json)."
   },
   {
-   "nom": "Scripts",
+   "nom": "JavaScript (node --check)",
    "ok": true,
-   "detail": "node --check OK sur app.js, blog.js, formations.js et cloud.js."
+   "detail": "app.js, blog.js, formations.js et cloud.js valides."
   },
   {
-   "nom": "Cours et PowerPoint",
+   "nom": "Cours et diapositives",
    "ok": true,
-   "detail": "19 cours ; graphiques : labels et valeurs de même longueur, source et url présentes ; 19 fichiers data/ppt/<id>.json présents et non vides. Densification du 20/12 : culture-entrepreneuriale-et-developpement-personnel et organisation-cooperative-et-opa (PowerPoint régénérés)."
+   "detail": "19 cours, 14 diapositives chacun ; graphiques avec labels et valeurs de même longueur, source et URL présentes ; 19 fichiers data/ppt/<id>.json présents."
   },
   {
-   "nom": "Mentions interdites",
+   "nom": "Mentions interdites dans les cours",
    "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université d'enseignement détecté dans data/courses.json."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ou d'université détecté."
   },
   {
    "nom": "Actualités",
    "ok": true,
-   "detail": "data/actualites.json mis à jour aujourd'hui (21/12, 06:40 UTC) : 25 brèves du 11 au 19/12, toutes de moins de 90 jours ; 10 indicateurs."
+   "detail": "Mises à jour le 22/12/2026 à 06:50 UTC ; 25 brèves du 14 au 21/12/2026 (toutes de moins de 90 jours)."
   },
   {
    "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "8 répondent 200 ; 2 blocages robots (Zenodo 403, AJOL 202), pas de lien mort avéré."
+   "detail": "10/10 accessibles (un 500 transitoire de HAL sur hal-05253366, revérifié à 200)."
   },
   {
    "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "2 répondent 200 (PMC, OSF) ; 3 blocages éditeurs (ACM, Sage via doi.org, Wiley : 403), pas de lien mort."
+   "detail": "2 accessibles (Elsevier, africanscientificindex) ; 3 DOI APA/OUP/Wiley renvoient 403 aux robots : blocage éditeur, pas lien mort."
   },
   {
-   "nom": "Affichage (Playwright)",
+   "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, 0 px de débordement horizontal."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px, avec l'index de l'artifact et celui du site public : aucune erreur JavaScript, aucune page vide, aucun débordement horizontal."
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
    "ok": true,
-   "detail": "Confirmés sur la source : CMU 27 428 257 inscrits, 84 % de la population (Le360 Afrique, 14/12/2026) ; BRVM 48 sociétés, 19 157 Mds FCFA au 4/12/2026, 211 lignes obligataires pour 13 442 Mds (Sika Finance) ; budget 2027 18 466,1 Mds FCFA, +6,4 % sur 2026 (Le360 Afrique, 13/12/2026)."
+   "detail": "Conformes à la source : BADEA 1,42 Md$ dont 500 M$ public et 920 M$ privé/commerce (KOACI, 21/12) ; BRVM 48 sociétés, 19 157 Mds FCFA au 4/12, 211 lignes obligataires pour 13 442 Mds (836,2 Mds en 1998) (Sika Finance) ; comité de crise du 18/12, 100 000 t de stocks résiduels, rachat financé à 291 Mds FCFA (KOACI, 21/12)."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Document intérieur de l'artifact identique à celui du dépôt une fois retirés les trois ajouts du site public : index.html du dépôt inchangé."
+   "detail": "Document intérieur de l'artifact identique à celui du site public hors ajouts propres au site public (SEO, contenu statique, cloud.js) : aucun report nécessaire."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "20/12 : 15 articles réels ajoutés (465 au catalogue, 31 par thème) ; rotation de 150 liens PDF, aucun lien mort. Prochain passage mardi 22/12."
+   "resume": "22/12 : 15 articles réels ajoutés (480 au catalogue), un par thème ; PDF Zenodo et Kurukan Fuga écartés (anti-robot) ; quelques écarts de date signalés dans source_verification."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "21/12 : aucun envoi dans la base de l'artifact ; contrôle hebdomadaire du lundi effectué (1 débat publié, aucune réplique à retirer)."
+   "resume": "22/12 : aucun envoi dans la base de l'artifact (0 publié, 0 refusé, 0 à revoir)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "21/12 : aucune nouvelle publication ; métriques OpenAlex 479 citations, h-index 12 ; Google Scholar toujours illisible pour les robots (494 citations au 13/12)."
+   "resume": "22/12 : Google Scholar relu, aucune nouvelle publication (30) ; OpenAlex 479 citations ; la notice IJAFAME rétractée figure toujours sur ORCID (action de l'auteur)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "21/12 : actualités publiées à 06:40 UTC (5 nouveautés, 5 retraits) puis nouvelle visualisation animée « Une société qui change d'échelle » sur l'accueil (accessible, désactivée si animations réduites)."
+   "resume": "22/12 : actualités publiées à 06:50 UTC (5 nouveautés, 5 retraits), puis amélioration de lisibilité dans styles.css ; tests sans erreur."
   },
   {
    "agent": "savoirs",
    "statut": "ok",
-   "resume": "20/12 : 12 questions ajoutées, leçon p04-m1 « Économie politique de la rente », 2 concepts (économie d'affection, action collective ; 47 au glossaire) ; 5 parcours ouverts (68 à 72 questions chacun). Passage du jour à 08:07."
+   "resume": "21/12 : 13 questions ajoutées (priorité p05) ; passage long (08:08 → 14:09 UTC) mais réussi et journalisé. Passage du jour à 08:07."
   },
   {
    "agent": "cours",
    "statut": "ok",
-   "resume": "20/12 : densification de Culture entrepreneuriale (informalité 82,4 % en 2025) et Organisation coopérative et OPA (schéma de Desroche) ; PowerPoint régénérés. Réserve : le 82,4 % provient de communications gouvernementales, pas du rapport ANStat."
-  },
-  {
-   "agent": "promotion",
-   "statut": "ok",
-   "resume": "Promotion & vulgarisation 19/12 : 2 brouillons Gmail (RFSE, CERDI), 2 textes réseaux ; passage du jour à 09:43 (épisode de podcast attendu, lundi). Promotion Facebook 20/12 : 1 publication et 2 programmées."
+   "resume": "21/12 : Sociologie du travail et RSE densifiés, PowerPoint régénérés ; réserve : chiffres du cas RDUE issus de presse spécialisée, à remplacer par des sources primaires."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "21/12 : 12 fichiers synchronisés vers le dépôt public (commit c81a66f : blog.js, styles.css, actualités, profil, contenus, cours, formations, promotion, journal, rapport et 2 PowerPoint) ; index.html inchangé. Contrôle à +2 min : accueil 200, /api/debats renvoie 1 débat publié (1 aussi dans l'artifact), /api/chat répond (définition de l'encastrement)."
+   "resume": "22/12 : voir l'entrée du journal du Superviseur pour le commit et le contrôle du site public."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Agent Cours : retrouver la publication primaire de l'ANStat pour le taux d'informalité 2025 (82,4 %), désormais utilisé dans plusieurs cours et dans les actualités, et citer ce document plutôt que des relais de presse.",
-  "Priorité 2 — Agent Interface : la page #formations affiche peu de texte avant interaction (≈ 2 300 caractères) ; ajouter un court bandeau de présentation des 5 parcours ouverts (nombre de questions, durée, attestation gratuite) améliorerait l'accueil et le référencement de /formations/.",
-  "Priorité 3 — Agent Recherche : plusieurs PDF hébergés sur Zenodo et AJOL renvoient 403/202 aux robots ; ajouter pour ces articles un lien de page d'atterrissage (\"url\") toujours valide en plus du lien PDF direct.",
-  "Priorité 4 — Agent Profil : Google Scholar reste illisible pour les robots depuis plus d'une semaine ; afficher sur la page du chercheur la date de la dernière lecture des métriques Scholar pour éviter un chiffre perçu comme figé.",
-  "Priorité 5 — Débats : l'espace reste peu alimenté (1 débat publié) ; l'Agent Promotion pourrait consacrer un texte réseaux par semaine à un appel à contributions ciblé (étudiants de master, doctorants)."
+  "Priorité 1 — Agent Cours : remplacer les chiffres du cas RDUE (cours RSE) cités d'après la presse spécialisée par les sources primaires (Trase, rapport du Basic) ; même chantier pour le taux d'informalité 2025 (82,4 %) à rattacher au document ANStat.",
+  "Priorité 2 — Agent Savoirs : le passage du 21/12 a duré six heures ; limiter chaque passage à un module de questions et une leçon pour réduire le risque d'interruption et de conflit de version avec les autres agents.",
+  "Priorité 3 — Agent Interface : la page #formations n'affiche qu'environ 2 300 caractères avant interaction ; un bandeau de présentation des 5 parcours ouverts (questions, durée, attestation gratuite) améliorerait l'accueil et le référencement.",
+  "Priorité 4 — Agent Promotion : l'espace Débats ne compte qu'un débat publié ; consacrer chaque semaine un texte réseaux à un appel à contributions ciblé (étudiants de master, doctorants).",
+  "Priorité 5 — Agent Recherche : pour les articles dont le PDF est bloqué aux robots (OpenEdition, Wiley, Sage), garder systématiquement une URL de page d'atterrissage stable en plus du lien PDF."
  ],
  "indicateurs": {
   "cours": 19,
-  "articles_recherche": 465,
+  "articles_recherche": 480,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
@@ -114,16 +109,18 @@
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
   "blog.js": "98377d10d0dc8a8094db59ab89a635844ea8df16892f50e16428f8d68f8731e9",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "6b66ba1e7d06dcbb78d7dde00f78e9aff17f1bd83ed664cc0c21b485c8430fe1",
-  "data/actualites.json": "46573e8d0ed3687eb58ebeb703a2e933d7552abe1511876959279d75804582d8",
-  "data/auteur.json": "2d35f2ffe98c1d1ad668b95c66160eb4d5d4cb61519547680403fed85887bd71",
-  "data/content.json": "8790255e52c4cfc0c2d2b4bfa0d07895e09d5a26b60abacce6e9cda9be591853",
-  "data/courses.json": "9b18918f126d8792811daee54add4f2fef5a86840d1bae76eb1e4d068464b02c",
-  "data/formations.json": "a4001c7565f8c8bdf99d5422cb2bcf3fed60702e64a81f780c9e88d0b52f9616",
-  "data/recherche.json": "db3a7ebbe8b8dd7cbccc1cfda108d8697d0b1c3693115427cb2b988f73dc086f",
-  "data/promotion.json": "e8ed1cf73f6ed9d133cecf59e774e67041b75f52cfccf28e94f909d87fe8d1e7",
-  "data/podcast.json": "41af98ca97ad094d7322c95442c3fbef996c25ea39f2cce0053120590eb2b885",
+  "styles.css": "779f9aaff2cd8316c479e213cfde050b216a4314e618e35aa5716ee611bdfd2e",
+  "index.html (document intérieur)": "218110e02cede9408d493539de464740af06776701ae52d7d18238b5217c86cb",
+  "data/actualites.json": "e0620981d2d621f8a178868fc6250a3b75448e3e0262a4fb9290318aad714386",
+  "data/auteur.json": "451a388fae46b0f212afe55c39d67c187d71db922a813660367ebd9463ffe622",
+  "data/content.json": "99c5875efde268c79c3518cfdfbc9b2f1fb0a5e51f52e170e2dcd5336dd3b332",
+  "data/courses.json": "beb3d70170ebf0500a40acecb5541359bb6e998b65bea6db78df2d44373ddf39",
+  "data/formations.json": "1d8dca48faaeccf4f61aa3d00cc4bb1452febabb5887dbccfb42a9876b7a85ed",
+  "data/recherche.json": "832a0c3d29e764de241b411bf23285c3c3d6898525e436a1a4b671921e0044bb",
+  "data/promotion.json": "2934265a3a2fd33b82521d86849a96aafaa35abc9c3d09eda16f38a31b9f9df1",
+  "data/podcast.json": "89da2d1830c938a76a6be20c8f3fce29061155e62db608efb85e034adec7edef",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
-  "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c"
+  "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c",
+  "podcast.xml": "787437c483740904e434d09fc3327d3d4dbadef58d96dedb31b1bbc563d27246"
  }
 }

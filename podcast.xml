@@ -10,6 +10,18 @@
   <itunes:category text="Science"><itunes:category text="Social Sciences"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Au marché, la confiance fait crédit</title>
+    <link>https://le-sociologue-economie.pages.dev/#podcast-ep10-marches-confiance</link>
+    <guid isPermaLink="false">ep10-marches-confiance</guid>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Que se passe-t-il vraiment derrière les étals des marchés ivoiriens ? À partir de quatre articles en libre accès de la rubrique Marchés du catalogue Recherche (Ble 2026 sur les marchés de Bouaké ; Sylla 2026 sur le Lôgôdougou de Korhogo ; Seri-Yapi et Yao 2026 sur le commerce de l'attiéké à Toumodi ; Koffi 2025 sur le marché Gouro d'Abidjan) et du cours « Sociologie et anthropologie économique », cet épisode montre comment la confiance, le crédit informel, les tontines et l'entraide font tenir le commerce, et où se logent les inégalités entre femmes et hommes.
+
+Sources : Ble S. J. (2026), Les marchés urbains comme espaces d'innovation sociale : une analyse de sociologie économique de l'économie informelle et du développement territorial à Bouaké, Akofena, n° 20, vol. 3, DOI 10.48734/akofena.n020.vol.3.18.2026 ; Sylla F. (2026), Emprunter la route pour nourrir Korhogo : axes de collecte, circuits vivriers et logistique marchande féminine, African Scientific Journal, 3(37), 1-23, DOI 10.5281/zenodo.22336421 ; Seri-Yapi Z. S. C. et Yao K. K. A. J. (2026), Analyse genrée des facteurs sociodémographiques et économiques de la commercialisation de l'attiéké dans la ville de Toumodi (Côte d'Ivoire), African Scientific Journal, 3(35), DOI 10.5281/zenodo.20178986 ; Koffi K. V. (2025), From Mistrust to Trust: Reciprocity in the Sensitive Area of Money at the Gouro Market in Abidjan (Côte d'Ivoire), International Journal of Social Science Research and Review, 8(12), 220-231, DOI 10.47814/ijssrr.v8i12.3064 ; Polanyi K. (1944), The Great Transformation, Farrar &amp; Rinehart ; Mauss M. (1925), Essai sur le don. Forme et raison de l'échange dans les sociétés archaïques, L'Année sociologique, nouvelle série, 1 ; Granovetter M. (1985), Economic Action and Social Structure: The Problem of Embeddedness, American Journal of Sociology, 91(3), 481-510 ; Cours du blog « Sociologie et anthropologie économique » (niveau débutant)</description>
+    <enclosure url="https://le-sociologue-economie.pages.dev/media/podcast/ep10-marches-confiance.mp3" length="1737291" type="audio/mpeg"/>
+    <itunes:duration>217</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+  </item>
+  <item>
     <title>Femmes et foncier rural : cultiver la terre sans la posséder ?</title>
     <link>https://le-sociologue-economie.pages.dev/#podcast-ep09-foncier-femmes</link>
     <guid isPermaLink="false">ep09-foncier-femmes</guid>
