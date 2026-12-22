@@ -88,7 +88,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "22/12 : voir l'entrée du journal du Superviseur pour le commit et le contrôle du site public."
+   "resume": "22/12 : 15 fichiers synchronisés vers le dépôt public (commit 1e12575 : styles.css, podcast.xml, actualités, profil, contenus, cours, formations, journal, podcast, promotion, rapport, recherche, 2 PowerPoint et l'épisode 10 du podcast en MP3) ; index.html inchangé. Contrôle à +2 min : accueil 200, MP3 de l'épisode 10 en ligne (200), /api/debats renvoie 1 débat publié (1 aussi dans l'artifact), /api/chat répond (définition de l'encastrement)."
   }
  ],
  "optimisations": [

@@ -2749,7 +2749,8 @@
     "Contrôle des agents : derniers passages réussis pour Recherche, Débats, Profil, Interface (22/12), Savoirs, Promotion et Cours (21/12), Promotion Facebook (20/12), tous journalisés ; aucune tâche bloquée ni terminée sans trace (Savoirs du 21/12 long : 6 h).",
     "Contrôles techniques au vert : 33 JSON valides, node --check (app.js, blog.js, formations.js, cloud.js), 19 cours et 19 PowerPoint, aucune mention interdite, actualités du jour (25 brèves < 90 jours), 15 liens testés (aucun lien mort, 3 blocages éditeurs), Playwright 9 pages × 2 largeurs sans erreur ni débordement.",
     "Qualité éditoriale : 3 chiffres d'actualité (BADEA, BRVM, comité de crise cacao) conformes à leurs sources.",
-    "Rapport réécrit (data/rapport.json) ; data/agents.json inchangé (horaire Superviseur 08:00 confirmé). Synchronisation du site public à suivre."
+    "Rapport réécrit (data/rapport.json) ; data/agents.json inchangé (horaire Superviseur 08:00 confirmé).",
+    "Synchronisation du site public : commit 1e12575 (15 fichiers, dont l'épisode 10 du podcast) ; contrôle à +2 min : accueil 200, /api/debats = 1 débat publié, /api/chat répond."
    ],
    "problemes": []
   }
