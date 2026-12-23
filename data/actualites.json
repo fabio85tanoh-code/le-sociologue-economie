@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T06:50:00Z",
+ "maj": "2026-12-23T06:25:42Z",
  "items": [
   {
    "date": "2026-12-21",
@@ -24,6 +24,14 @@
    "texte": "Communiqué du 17 déc. 2026 : lancement progressif de la monnaie unique à partir de 2027, émission de billets et pièces seulement vers 2030.",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/economie/cote-divoire-pretendu-desaccord-entre-abidjan-et-accra-sur-le-lieu-dimpression-des-futurs-billets-de-leco-la-cedeao-dement-et-apporte-des-precisions_203894.html"
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "regional",
+   "titre": "Sénégal : le FMI approuve un programme de 2 milliards $ sur 36 mois",
+   "texte": "Le conseil d'administration du FMI a validé le 21 décembre 2026 une facilité élargie de crédit de 1 537,1 M DTS (≈ 2 Md $), avec un décaissement immédiat de 365,6 M$.",
+   "source": "Afrimag",
+   "url": "https://afrimag.net/senegal-fmi-programme-2-milliards-dollars/"
   },
   {
    "date": "2026-12-19",
@@ -64,6 +72,14 @@
    "texte": "Réuni le 17 décembre à Abidjan sous la présidence du vice-président, le Conseil suit un programme d'investissement estimé à environ 114 838 Mds FCFA sur 2026-2030.",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/18/cote-divoire/economie/cote-divoire-pnd-2026-2030-tiemoko-meyliet-kone-a-preside-la-1ere-session-du-conseil-presidentiel-dorientation-et-de-suivi_203800.html"
+  },
+  {
+   "date": "2026-12-18",
+   "theme": "agriculture",
+   "titre": "Cacao : des syndicats de producteurs demandent la suspension de l'OIA",
+   "texte": "Ils contestent la gestion d'un quota de plus de 63 000 t de stocks résiduels 2025-2026 (40 000 t puis 23 000 t) confié à l'interprofession café-cacao.",
+   "source": "Connectionivoirienne",
+   "url": "https://connectionivoirienne.net/2026/12/18/stocks-residuels-de-cacao-syndicats-et-associations-de-producteurs-demandent-au-ministre-bruno-kone-de-suspendre-loi/"
   },
   {
    "date": "2026-12-17",
@@ -163,14 +179,6 @@
   },
   {
    "date": "2026-12-14",
-   "theme": "regional",
-   "titre": "Sénégal : le budget 2027 en vigueur par décret, le FMI attendu les 21-22 décembre",
-   "texte": "Le décret n° 2026-2809 du 14 déc. 2026 met en vigueur le budget 2027 ; le conseil du FMI doit examiner le programme de 2,2 Md USD (1 245 Md FCFA) les 21 ou 22 déc.",
-   "source": "Afrique Sur 7",
-   "url": "https://afrique-sur7.fr/fmi-senegal-conseil-administration-21-22-decembre"
-  },
-  {
-   "date": "2026-12-14",
    "theme": "programmes sociaux",
    "titre": "Couverture maladie universelle : 27,4 millions d'inscrits, 84 % de la population",
    "texte": "En décembre 2026, 27 428 257 personnes sont inscrites à la CMU, soit 84 % de la population, selon le ministère de l'Emploi et de la Protection sociale.",
@@ -179,27 +187,19 @@
   },
   {
    "date": "2026-12-14",
-   "theme": "regional",
-   "titre": "Commerce intra-africain : Patrick Achi propose un « pacte législatif de Monrovia »",
-   "texte": "Le commerce intra-africain a atteint près de 214 Md USD en 2025 (+5,5 %), mais reste sous 15 % des échanges de biens africains (4e AG de la CoSPAL, 9-11 déc.).",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-integration-africaine-patrick-achi-propose-un-pacte-legislatif-pour-dynamiser-le-commerce-intra-africain/"
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "emploi",
-   "titre": "Anacarde : l'OIA achève la formation de 1 000 jeunes applicateurs phytosanitaires",
-   "texte": "Lancé en août 2026, le programme de formation et d'insertion de 1 000 jeunes a formé sa dernière cohorte du 27 au 29 nov. 2026 à Yamoussoukro (jeunes orientés par l'AEJ).",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-loia-anacarde-releve-le-defi-de-la-formation-de-1-000-jeunes-applicateurs-de-produits-phytosanitaires/"
-  },
-  {
-   "date": "2026-12-14",
    "theme": "finance",
    "titre": "Finance populaire : une AVEC d'artisans d'Agboville partage près de 3,8 M FCFA",
    "texte": "Fin de cycle le 13 déc. 2026 : 3,445 M FCFA d'épargne, 1 M FCFA de prêts accordés et 300 000 FCFA d'intérêts redistribués aux membres de l'AVEC « Espoir d'un artisan ».",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-pres-de-4-millions-fcfa-partages-entre-les-membres-de-lavec-espoir-dun-artisan-dagboville/"
+  },
+  {
+   "date": "2026-12-14",
+   "theme": "entrepreneuriat",
+   "titre": "PME : le gouvernement vise 30 % du PIB, contre près de 27 % aujourd'hui",
+   "texte": "Le 14 décembre 2026, le Premier ministre a fixé aux PME l'objectif de porter leur part à 30 % du PIB et de renforcer la transformation locale des matières premières.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/en/ivory-coast-government-aims-to-raise-smes-contribution-to-30-of-gdp/"
   }
  ],
  "indicateurs": [

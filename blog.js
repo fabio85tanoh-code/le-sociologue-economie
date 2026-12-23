@@ -1270,3 +1270,53 @@ AFTER.podcast = (arg) => {
     io.observe(sec);
   };
 })();
+
+/* ===== Agent Interface 23/12/2026 — page Actualités : recherche dans les brèves + repère « Non lu » =====
+   1) Un champ « Rechercher dans les brèves » filtre la liste par mot-clé (titre, résumé, source), sans tenir
+      compte des accents ni des majuscules, en se combinant avec le filtre de thème ; le nombre de résultats
+      est annoncé aux lecteurs d'écran ; touche Échap pour effacer.
+   2) Repère « Non lu » : les brèves apparues depuis la dernière visite de ce navigateur portent une étiquette
+      et un lien d'en-tête permet de les afficher seules. Mémoire locale facultative (localStorage, try/catch) :
+      sans elle, ou à la première visite, aucune étiquette n'est affichée. */
+(function () {
+  const KEY = "se-actu-vues";
+  const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’']/g, " ");
+  const idOf = li => { const t = li.querySelector(".ac-t"); const d = li.closest(".ac-day"); const tm = d && d.querySelector("time"); return ((tm && tm.getAttribute("datetime")) || "") + "|" + (t ? t.textContent.trim() : ""); };
+  const load = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || "null"); return Array.isArray(v) ? v : null; } catch (e) { return null; } };
+  const save = L => { try { localStorage.setItem(KEY, JSON.stringify(L.slice(0, 200))); } catch (e) {} };
+
+  const prev = AFTER.actualites;
+  AFTER.actualites = (a) => { if (prev) prev(a);
+    try {
+      const f = $(".ac-f"), st = $("#acSt"), lis = $$(".ac-it"); if (!f || !lis.length) return;
+      lis.forEach(li => { li.dataset.q = norm(li.textContent); });
+      /* repère « Nouveau » */
+      const seen = load(), ids = lis.map(idOf); let nNew = 0;
+      if (seen) { const S = new Set(seen); lis.forEach((li, i) => { if (!S.has(ids[i])) { li.classList.add("ac-unseen"); nNew++;
+        const c = li.querySelector(".ac-new") || li.querySelector(".chip"); const b = document.createElement("span"); b.className = "ac-nb"; b.textContent = "Non lu"; b.title = "Brève parue depuis votre dernière visite";
+        if (c) c.after(b); else li.prepend(b); } }); }
+      save(ids);
+      /* champ de recherche */
+      const box = document.createElement("div"); box.className = "ac-q";
+      box.innerHTML = `<label for="acQ">Rechercher dans les brèves</label><div class="ac-qr"><input id="acQ" type="search" autocomplete="off" placeholder="ex. cacao, BCEAO, emploi des jeunes…" aria-describedby="acQh"><button type="button" class="ac-qx" hidden aria-label="Effacer la recherche">×</button></div><small id="acQh">Le mot-clé s'ajoute au thème choisi.${nNew ? ` <a href="#" class="ac-nl">${nNew} brève${nNew > 1 ? "s" : ""} non lue${nNew > 1 ? "s" : ""} depuis votre dernière visite</a>` : ""}</small>`;
+      f.before(box);
+      const q = $("#acQ"), x = box.querySelector(".ac-qx"); let onlyNew = false;
+      const apply = (announce) => {
+        const pb = $(".ac-b[aria-pressed='true']"), t = pb ? pb.dataset.t : "";
+        const words = norm(q.value).split(/\s+/).filter(Boolean); let n = 0;
+        lis.forEach(li => { const on = (!t || li.dataset.t === t) && words.every(w => li.dataset.q.includes(w)) && (!onlyNew || li.classList.contains("ac-unseen")); li.hidden = !on; if (on) n++; });
+        $$(".ac-day").forEach(d => { d.hidden = !d.querySelector(".ac-it:not([hidden])"); });
+        x.hidden = !q.value;
+        let em = $(".ac-empty"); if (!n) { if (!em) { em = document.createElement("p"); em.className = "ac-empty"; f.after(em); } em.textContent = "Aucune brève ne correspond à cette recherche. Essayez un autre mot ou le thème « Tous »."; } else if (em) em.remove();
+        if (announce && st && (words.length || onlyNew)) st.textContent = n + " actualité" + (n > 1 ? "s" : "") + " correspond" + (n > 1 ? "ent" : "") + (words.length ? " à « " + q.value.trim() + " »" : "") + (onlyNew ? " (non lues uniquement)" : "") + (t ? " dans le thème choisi" : "") + ".";
+      };
+      let tm; q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => apply(true), 180); });
+      q.addEventListener("keydown", e => { if (e.key === "Escape" && q.value) { e.preventDefault(); q.value = ""; apply(true); } });
+      x.addEventListener("click", () => { q.value = ""; apply(true); q.focus(); });
+      const nl = box.querySelector(".ac-nl");
+      const nlTxt = () => nNew + " brève" + (nNew > 1 ? "s" : "") + " non lue" + (nNew > 1 ? "s" : "") + " depuis votre dernière visite";
+      $$(".ac-b").forEach(b => b.addEventListener("click", () => { const was = onlyNew; onlyNew = false; if (nl && was) { nl.textContent = nlTxt(); nl.setAttribute("aria-pressed", "false"); } if (q.value || was) apply(true); })); if (nl) nl.addEventListener("click", e => { e.preventDefault(); onlyNew = !onlyNew; nl.setAttribute("aria-pressed", String(onlyNew)); nl.textContent = onlyNew ? "Afficher toutes les brèves" : nlTxt(); apply(true); });
+      if (nl) nl.setAttribute("role", "button"), nl.setAttribute("aria-pressed", "false");
+    } catch (e) {}
+  };
+})();

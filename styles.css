@@ -887,3 +887,22 @@ section.popu .cc-src a{display:inline!important}
   table.obs-t th,table.obs-t td{padding:6px 7px;min-width:0}
   .obs-t caption{padding:8px 7px}
 }
+
+/* ===== Agent Interface 23/12/2026 — Actualités : recherche dans les brèves et repère « Non lu » ===== */
+.ac-q{margin:0 0 14px;max-width:560px}
+.ac-q label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px}
+.ac-qr{position:relative}
+.ac-q input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:11px 42px 11px 14px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--card);color:inherit;min-height:44px}
+.ac-q input:focus-visible{outline:3px solid var(--orange,#F18A1C);outline-offset:2px;border-color:transparent}
+.ac-q input::-webkit-search-cancel-button{display:none}
+.ac-qx{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:inherit;font-size:1.35rem;line-height:1;cursor:pointer}
+.ac-qx:hover{background:rgba(127,127,127,.15)}
+.ac-q small{display:block;margin-top:6px;color:var(--muted);font-size:.8rem}
+.ac-nl{font-weight:600}
+.ac-nb{display:inline-block;margin:0 0 6px 6px;padding:2px 8px;border-radius:999px;background:#0E7C4A;color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;vertical-align:middle}
+[data-theme="dark"] .ac-nb{background:#3FBF7F;color:#0B1420}
+.ac-it.ac-unseen{border-left:4px solid #0E7C4A}
+[data-theme="dark"] .ac-it.ac-unseen{border-left-color:#3FBF7F}
+.ac-empty{padding:14px 16px;border:1px dashed var(--line);border-radius:var(--r-s);color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.ac-it.ac-unseen{animation:acUnseen .6s ease both}@keyframes acUnseen{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+@media print{.ac-q{display:none}}
