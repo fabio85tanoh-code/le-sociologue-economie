@@ -2746,7 +2746,8 @@
     "Contrôle des agents : derniers passages réussis et journalisés pour Débats, Profil, Interface (23/12), Recherche et Cours (22/12), Promotion Facebook (22/12), Promotion (21/12) ; Agent Savoirs : passage du 22/12 bloqué depuis plus de 24 h en attente d'une autorisation de Fabrice, sans publication ni journal",
     "Contrôles techniques au vert : 33 JSON valides, node --check (app.js, blog.js, formations.js, cloud.js), 19 cours et 19 PowerPoint, 70 graphiques valides, aucune mention interdite, actualités du jour (25 brèves < 90 jours), 15 liens testés (aucun lien mort, 6 blocages aux robots), 10 pages × 2 largeurs sans erreur JS ni débordement",
     "Qualité éditoriale : eau potable 2024 et NEET 2022 conformes à l'API Banque mondiale ; brève FMI Sénégal : DTS confirmés, équivalent dollar arrondi à 2 Md $ alors que le FMI annonce environ 2,2 Md $ (signalé à l'Agent Interface)",
-    "Rapport du 23/12 publié ; data/agents.json inchangé (horaires conformes, Superviseur à 08:00)"
+    "Rapport du 23/12 publié ; data/agents.json inchangé (horaires conformes, Superviseur à 08:00)",
+    "Synchronisation du site public : Commit 6b98863 poussé sur main (10 fichiers : blog.js, styles.css, actualites, auteur, courses, journal, promotion, rapport, 2 PowerPoint) ; index.html inchangé ; après déploiement : accueil 200, /api/debats renvoie 1 débat, /api/chat répond, rapport du jour en ligne"
    ],
    "problemes": [
     "Agent Savoirs bloqué en attente d'autorisation depuis le 22/12 08:08"
