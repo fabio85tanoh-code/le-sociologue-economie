@@ -88,7 +88,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Synchronisation du site public en cours après la publication de ce rapport (12 fichiers modifiés depuis hier)."
+   "resume": "Commit e2bcbe0 poussé sur main (13 fichiers : blog.js, styles.css, actualités, auteur, content, courses, formations, journal, promotion, rapport, recherche, 2 PowerPoint) ; index.html inchangé. Après déploiement : accueil 200, rapport du jour en ligne, /api/debats renvoie 1 débat, /api/chat répond (définition de l'encastrement)."
   }
  ],
  "optimisations": [

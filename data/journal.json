@@ -2734,7 +2734,8 @@
     "Contrôles techniques au vert : 34 JSON valides, node --check (app.js, blog.js, formations.js, cloud.js), 19 cours et 19 PowerPoint, 71 graphiques valides, aucune mention interdite, actualités du jour (25 brèves < 90 jours), Playwright 9 pages × 2 largeurs sans erreur ni débordement.",
     "Liens : 9/10 liens Recherche en 200, 1 blocage 406 ; liens auteur : 1 en 200, 4 blocages anti-robots (OSF, Oxford, SPIE) ; aucun lien mort avéré.",
     "Qualité éditoriale : IC.FRM.CMPU.ZS 76,5 % (2023) et FS.AST.PRVT.GD.ZS 2023 (CI 21,9 %, Sénégal 27,5 %) conformes à l'API Banque mondiale ; brève BADEA (1,42 Md $, 500 M$ + 920 M$, 20/12 à Riyad) conforme à KOACI.",
-    "Rapport du 24/12 publié ; data/agents.json inchangé (horaires conformes, Superviseur à 08:00) ; index.html de l'artifact identique à celui du site public hors ajouts SEO."
+    "Rapport du 24/12 publié ; data/agents.json inchangé (horaires conformes, Superviseur à 08:00) ; index.html de l'artifact identique à celui du site public hors ajouts SEO.",
+    "Synchronisation du site public : commit e2bcbe0 (13 fichiers) ; site public vérifié après déploiement (accueil 200, /api/debats 1 débat, /api/chat OK)."
    ],
    "problemes": [
     "Tâche Savoirs sans approbation automatique : risque de nouveau blocage (cf. 22/12)."
