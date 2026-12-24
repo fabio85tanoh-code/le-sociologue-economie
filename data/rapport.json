@@ -1,141 +1,126 @@
 {
- "date": "2026-12-23",
- "titre": "Rapport du Superviseur — 23 décembre 2026",
- "resume": "Le site est en bonne santé : les 33 fichiers JSON se chargent, les quatre scripts passent node --check et les dix pages testées s'affichent sans erreur JavaScript ni débordement en 1280 et 390 px. Cette nuit, l'Agent Interface a publié 3 nouvelles brèves (25 au total, toutes de moins de 90 jours) et ajouté à la page Actualités une recherche dans les brèves et un repère « non lu » ; l'Agent Profil n'a trouvé aucune nouvelle publication (516 citations, h-index 12) ; l'Agent Débats n'a reçu aucun envoi. La veille, l'Agent Cours a densifié « Approche socioéconomique du monde rural » (nouveau graphique sur l'eau potable) et « Défis globaux en agroéconomie ». Point d'attention : le passage du 22/12 de l'Agent Savoirs est bloqué depuis plus de 24 heures en attente d'une autorisation de Fabrice, et n'a rien publié ni journalisé. Le site public a été synchronisé ce matin.",
+ "date": "2026-12-24",
+ "titre": "Rapport du Superviseur — 24 décembre 2026",
+ "resume": "Nuit complète et sans incident : tous les agents programmés ont terminé leur dernier passage avec succès et l'ont journalisé. Le catalogue Recherche passe à 495 articles en libre accès (+15, un par thème), deux cours de plus ont été densifiés (paradigmes de l'entrepreneuriat, socio-anthropologie du développement) avec de nouveaux graphiques sourcés, et les cinq parcours certifiants sont ouverts (377 questions au total). L'Agent Interface a publié les actualités avant 07:45 puis une amélioration d'accessibilité (noms accessibles, hiérarchie des titres). Tous les contrôles techniques sont au vert (JSON, JavaScript, 19 cours et 19 PowerPoint, 71 graphiques, affichage 1280/390 px sans erreur ni débordement) et les trois chiffres vérifiés sont conformes à leurs sources. Aucune restauration n'a été nécessaire ; l'espace Débats ne compte toujours qu'un débat publié.",
  "controles": [
+  {
+   "nom": "Statut des agents (list_triggers)",
+   "ok": true,
+   "detail": "Derniers passages SUCCEEDED : Recherche, Débats, Profil, Interface (24/12) ; Savoirs (23/12, 08:08–09:31), Promotion (23/12), Cours (23/12), Promotion Facebook (22/12). Aucune tâche en cours depuis plus de 2 h ; chaque passage a son entrée au journal. Le blocage de l'Agent Savoirs du 22/12 ne s'est pas reproduit."
+  },
   {
    "nom": "JSON valides",
    "ok": true,
-   "detail": "33 fichiers data/*.json chargés sans erreur"
+   "detail": "34 fichiers JSON (data/, data/ppt/, outils/) chargés sans erreur."
   },
   {
-   "nom": "Scripts (node --check)",
+   "nom": "JavaScript (node --check)",
    "ok": true,
-   "detail": "app.js, blog.js, formations.js, cloud.js : OK"
+   "detail": "app.js, blog.js, formations.js et cloud.js OK."
   },
   {
-   "nom": "Cours et diapositives",
+   "nom": "Cours et PowerPoint",
    "ok": true,
-   "detail": "19 cours de 14 diapositives ; 70 graphiques avec labels et valeurs de même longueur, source et URL présentes"
+   "detail": "19 cours dans data/courses.json, 19 data/ppt/<id>.json présents ; 71 graphiques avec labels et valeurs de même longueur, source et URL présentes."
   },
   {
-   "nom": "PowerPoint",
+   "nom": "Mentions interdites (UE/ECUE, enseignant, université)",
    "ok": true,
-   "detail": "19 fichiers data/ppt/<id>.json, un par cours"
-  },
-  {
-   "nom": "Mentions interdites dans les cours",
-   "ok": true,
-   "detail": "Aucun code UE/ECUE, nom d'enseignant ni affiliation ; seules mentions d'universités : l'origine historique des logiciels R (Auckland) et ODK (Washington) dans le cours Logiciels, qui ne sont pas des infractions"
+   "detail": "Aucune infraction. Deux mentions historiques dans « Logiciels de traitement des données » (R conçu à l'Université d'Auckland, ODK né à l'Université de Washington) : faits sur l'origine des logiciels, pas une affiliation de cours."
   },
   {
    "nom": "Actualités du jour",
    "ok": true,
-   "detail": "maj 2026-12-23T06:25Z, 25 brèves, la plus ancienne du 14/12/2026"
+   "detail": "data/actualites.json mis à jour le 24/12 à 06:45 UTC (avant 07:45) ; 25 brèves, la plus ancienne du 14/12 (< 90 jours) ; 10 indicateurs."
   },
   {
-   "nom": "Liens Recherche (10)",
+   "nom": "Liens recherche (10) et auteur (5)",
    "ok": true,
-   "detail": "8 répondent (200/204), 2 blocages aux robots (Cahiers Agricultures 403 ; Kurukanfuga 406 en HEAD mais 206 en GET) ; aucun lien mort"
-  },
-  {
-   "nom": "Liens Profil (5)",
-   "ok": true,
-   "detail": "1 répond 200 (BOLD Lab) ; 4 blocages aux robots (OSF x2, ACM, Wiley : 403), aucun lien mort avéré"
+   "detail": "Recherche : 9/10 répondent 200 ; 1 PDF Kurukanfuga renvoie 406 aux robots (blocage). Auteur : thèse HAL 200 ; OSF (×2) et DOI Oxford 403, SPIE sans réponse dans le délai : blocages anti-robots, pas de lien mort avéré."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations, #actualites en 1280 et 390 px : 0 erreur JS, aucune page vide, aucun débordement horizontal"
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
   },
   {
    "nom": "Qualité éditoriale (3 chiffres)",
    "ok": true,
-   "detail": "Eau potable 2024 (63,9 % rural / 88,7 % urbain, Ghana rural 76,3 %) et NEET 2022 (24,6 % jeunes femmes / 12,9 % jeunes hommes) conformes à l'API Banque mondiale ; FMI Sénégal : 1 537,1 M DTS confirmé par le communiqué du FMI, mais celui-ci évalue le programme à environ 2,2 Md $ (la brève écrit « ≈ 2 Md $ ») ; page Afrimag non lisible depuis l'environnement de contrôle"
+   "detail": "1) Cours Paradigmes de l'entrepreneuriat : 76,5 % des entreprises formelles ivoiriennes en concurrence avec l'informel (IC.FRM.CMPU.ZS, 2023) conforme à l'API Banque mondiale ; 2) crédit au secteur privé 2023 : Côte d'Ivoire 21,9 %, Sénégal 27,5 % du PIB (FS.AST.PRVT.GD.ZS) conformes ; 3) brève BADEA : 1,42 Md $ pour 2027-2030 (500 M$ public, 920 M$ privé et commerce), signé le 20/12/2026 à Riyad, conforme à KOACI."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Identique au site public hors des trois ajouts propres au site public (bloc SEO, contenu statique, cloud.js)"
-  },
-  {
-   "nom": "Agents",
-   "ok": false,
-   "detail": "Agent Savoirs : passage du 22/12 08:08 bloqué en attente d'autorisation (aucune publication ni journal) ; tous les autres derniers passages réussis et journalisés"
-  },
-  {
-   "nom": "Site public",
-   "ok": true,
-   "detail": "Commit 6b98863 poussé sur main (10 fichiers : blog.js, styles.css, actualites, auteur, courses, journal, promotion, rapport, 2 PowerPoint) ; index.html inchangé ; après déploiement : accueil 200, /api/debats renvoie 1 débat, /api/chat répond, rapport du jour en ligne"
+   "detail": "Document intérieur de l'artifact identique au index.html du site public, hors ajouts propres au site public (bloc SEO, contenu statique, cloud.js)."
   }
  ],
  "taches": [
   {
-   "agent": "cours",
-   "statut": "ok",
-   "resume": "22/12 : monde rural (graphique eau potable JMP) et agroéconomie densifiés, PowerPoint régénérés ; 19 cours à jour au 13/12 au plus tôt"
-  },
-  {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "22/12 : 15 articles ajoutés (480 au total), 128 liens PDF recontrôlés, aucun lien mort ; prochain passage le 24/12"
+   "resume": "24/12 : 15 articles réels en libre accès ajoutés (catalogue à 495) ; 132 liens PDF recontrôlés, aucun lien mort ; plusieurs éditeurs bloquent les robots (non recontrôlés)."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "23/12 : aucun envoi à examiner ; 1 débat publié (artifact et site public)"
+   "resume": "24/12 : 0 envoi à examiner dans la base de l'artifact ; 1 débat publié (artifact et site public)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "23/12 : aucune nouvelle publication ; métriques inchangées (516 citations, h-index 12)"
+   "resume": "24/12 : aucune nouvelle publication ; métriques inchangées (516 citations, h-index 12) ; IJAFAME rétracté toujours exclu."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "23/12 : 3 brèves ajoutées avant 07:45 ; recherche dans les brèves et repère « non lu » sur #actualites (blog.js, styles.css)"
+   "resume": "24/12 : actualités publiées à 06:45 UTC (3 nouveautés, 25 brèves) puis amélioration d'accessibilité dans blog.js et styles.css, testée sans erreur."
   },
   {
    "agent": "savoirs",
-   "statut": "alerte",
-   "resume": "Passage du 22/12 bloqué depuis plus de 24 h en attente d'une autorisation de Fabrice : aucune publication ni entrée de journal ; dernier travail publié le 21/12 (13 questions, une leçon, 2 concepts)"
+   "statut": "ok",
+   "resume": "23/12 : 12 questions, une leçon (p04 m3 Foncier, transport et régulation) et 2 concepts (pluralisme juridique, normes pratiques) ; 5 parcours ouverts, 377 questions."
+  },
+  {
+   "agent": "cours",
+   "statut": "ok",
+   "resume": "23/12 : densification de « Paradigmes de l'entrepreneuriat et des PME » et « Socio-anthropologie du développement » (nouveaux graphiques Enterprise Surveys et IDH ajusté aux inégalités), PowerPoint régénérés."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 6b98863 poussé sur main (10 fichiers : blog.js, styles.css, actualites, auteur, courses, journal, promotion, rapport, 2 PowerPoint) ; index.html inchangé ; après déploiement : accueil 200, /api/debats renvoie 1 débat, /api/chat répond, rapport du jour en ligne"
+   "resume": "Synchronisation du site public en cours après la publication de ce rapport (12 fichiers modifiés depuis hier)."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Fabrice : ouvrir la session bloquée de l'Agent Savoirs du 22/12 et répondre à la demande d'autorisation (ou l'arrêter), puis passer la tâche en approbation automatique pour éviter de nouveaux blocages.",
-  "Priorité 2 — Agent Interface : préciser l'équivalent en dollars des montants exprimés en DTS d'après la source primaire (FMI : environ 2,2 Md $ pour 1 537,1 M DTS) et citer le communiqué du FMI plutôt que la presse quand il existe.",
-  "Priorité 3 — Agent Cours : poursuivre le remplacement des chiffres issus de la presse (cas RDUE du cours RSE, informalité 2025) par les sources primaires (Trase, Basic, ANStat).",
-  "Priorité 4 — Agent Profil : pour les publications dont seul un lien OSF, ACM ou Wiley existe (bloqués aux robots), ajouter une URL de page d'atterrissage stable ou le DOI en lien principal.",
-  "Priorité 5 — Agent Promotion : l'espace Débats ne compte toujours qu'un débat publié ; prévoir un appel à contributions ciblé chaque semaine sur les réseaux."
+  "Priorité 1 — Fabrice : la tâche de l'Agent Savoirs n'est pas en approbation automatique (elle a déjà été bloquée le 22/12 en attendant une autorisation) ; activer « Approuver automatiquement » dans ses réglages pour éviter un nouveau blocage.",
+  "Priorité 2 — Agent Promotion : l'espace Débats ne compte qu'un débat publié depuis son ouverture ; préparer chaque semaine un appel à contributions ciblé (question ouverte liée à un cours) pour les réseaux et les brouillons institutionnels.",
+  "Priorité 3 — Agent Interface : privilégier les sources primaires (FMI, BCEAO, ANStat, Conseil café-cacao) aux dépêches de presse pour les chiffres des brèves, quand elles existent.",
+  "Priorité 4 — Agent Profil : pour les publications dont le lien principal est bloqué aux robots (OSF, Oxford, SPIE), mettre le DOI ou une page d'atterrissage stable en lien principal.",
+  "Priorité 5 — Agent Cours : les graphiques retirés pour tenir le plafond de 14 diapositives (production cacao CI/Ghana, transferts des migrants) pourraient être repris dans le glossaire ou l'Observatoire plutôt que perdus."
  ],
  "indicateurs": {
   "cours": 19,
-  "articles_recherche": 480,
+  "articles_recherche": 495,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
-  "blog.js": "7a7a4801527e1e12b0e11416ebd7963a8f8cd0adc6cb3bd7693ab7fb68ac5fc4",
+  "blog.js": "5a86dc06068e096504d416751044922d54e9d9f28dd4a5a3df057cb319f413f3",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "fcef5332281faa17ae606bed08af2ff9086b3e5b70dfc7e3c7b6774fdf244b07",
-  "index.html": "46beb043a8db2763b4740d237d3b3e4d24e3790f648a462cc851068e0c5c2a93 (artifact, enveloppé)",
-  "data/actualites.json": "184bf79e4664c83e884b1efd179c0cd7088a3563c5617e0ecc295bd1111da4b0",
-  "data/auteur.json": "d4c45a5b32bdd5f8bb12272d382101f92b32fbc89c1dc7417e31bf260fd52605",
-  "data/content.json": "99c5875efde268c79c3518cfdfbc9b2f1fb0a5e51f52e170e2dcd5336dd3b332",
-  "data/courses.json": "6e3221eaf17b7aca0cb431132ffc9993f0c642fa77c7c05a704cd85672d1f917",
-  "data/formations.json": "1d8dca48faaeccf4f61aa3d00cc4bb1452febabb5887dbccfb42a9876b7a85ed",
-  "data/recherche.json": "832a0c3d29e764de241b411bf23285c3c3d6898525e436a1a4b671921e0044bb",
+  "styles.css": "9589d6ceaed6895b8b5d3ca538e37696e185ca25127e9eb9ac28ce320ed29403",
+  "data/actualites.json": "aaa4a01a873b3370d0115d086df48b8caf53a1909f11fdc52b3e4a93e7260e9f",
+  "data/auteur.json": "b6349e41c2a845e930de0414d6a0781f48b77afa46133e8e04df85ebb69125af",
+  "data/content.json": "523deea8240a341dba0001c3326690296d697b1193ba0c1be815d05d373866d9",
+  "data/courses.json": "826f4f6eebb7eb000bfe932536a62b9beb3e9f43b395e90047f5488c7332bb81",
+  "data/formations.json": "e12bb5ea3652074883ee97dbfb50ad4b7d4d3a77ffaa867efaf71965e055a35a",
+  "data/recherche.json": "f51f960b98402efc0a8a32241414d8d177170d1df634c7c8b268df61fd5d7adb",
   "data/podcast.json": "89da2d1830c938a76a6be20c8f3fce29061155e62db608efb85e034adec7edef",
-  "data/promotion.json": "c9fc440423ad44a6dca1a6840cfd441963d4181f20287f7048af74d0f67d69f6",
+  "data/promotion.json": "f0e5ff4cdc4bfd4cd2dce20ad048fd032dac2436f18d1f483c686ba067828bb2",
   "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
-  "podcast.xml": "787437c483740904e434d09fc3327d3d4dbadef58d96dedb31b1bbc563d27246"
+  "podcast.xml": "787437c483740904e434d09fc3327d3d4dbadef58d96dedb31b1bbc563d27246",
+  "index.html": "218110e02cede9408d493539de464740af06776701ae52d7d18238b5217c86cb"
  }
 }

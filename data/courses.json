@@ -6443,15 +6443,6 @@
         "notes": "Ces chiffres dessinent une économie duale. Selon l'ANStat, relayée par Fraternité Matin en mai 2026, le taux d'informalité de l'emploi est d'environ 82 % en 2025, contre 91,9 % en 2018 ; l'Enquête nationale sur l'emploi de 2019 donnait 89,2 %. Ces enquêtes ne sont pas strictement comparables : retenez l'ordre de grandeur. Le gouvernement vise 73,5 % en 2030 avec le Programme national de réduction de l'informalité. Les PME représentent 98 % du tissu formel mais environ 20 % de la richesse nationale : c'est le « chaînon manquant ». Avec Keith Hart, qui a forgé la notion de secteur informel à Accra en 1973, on y lit des stratégies rationnelles dans un environnement contraignant."
       },
       {
-        "type": "stat",
-        "titre": "La création formelle d'entreprises progresse",
-        "valeur": "26 948",
-        "label": "entreprises créées au guichet unique du CEPICI en 2025",
-        "source": "CEPICI (Afrique-sur7, 2026)",
-        "commentaire": "Une hausse de 6 % par rapport à 2024. Mais une immatriculation ne dit rien de la survie ni de la croissance de l'entreprise.",
-        "notes": "Le CEPICI a enregistré 26 948 créations d'entreprises en 2025, soit une hausse de 6 % sur un an. Ce chiffre traduit les réformes du guichet unique et la simplification des formalités. Mais un sociologue doit le lire avec prudence : une création administrative n'est pas une entreprise viable. Combien survivent après trois ans ? Combien sont des entreprises individuelles créées pour accéder à un marché public ou à un financement ? Combien de projets restent informels faute d'intérêt perçu à la formalisation ? Ces questions sont autant de pistes de mémoire, à traiter par des enquêtes longitudinales ou des récits de vie d'entrepreneurs."
-      },
-      {
         "type": "cas_ci",
         "titre": "Une jeunesse sommée d'entreprendre",
         "contexte": "Face à une population très jeune, l'État fait de l'entrepreneuriat une réponse au sous-emploi, via l'Agence Emploi Jeunes et l'Agence Côte d'Ivoire PME.",
@@ -6568,11 +6559,41 @@
           }
         ],
         "unite": "nouvelles immatriculations pour 1 000 personnes de 15 à 64 ans",
-        "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de nouvelles entreprises : immatriculations de sociétés à responsabilité limitée pour 1 000 personnes de 15 à 64 ans), mise à jour du 11/11/2026, consultée le 13/12/2026",
+        "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de nouvelles entreprises : immatriculations de sociétés à responsabilité limitée pour 1 000 personnes de 15 à 64 ans), mise à jour du 16/12/2026, consultée le 23/12/2026 : 2024 reste la dernière année disponible ; créations 2025 : CEPICI (Afrique-sur7, 2026)",
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/IC.BUS.NDNS.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "La densité de nouvelles sociétés passe de 1,4 à 8,3 pour 1 000 adultes entre 2014 et 2024 (pic à 8,6 en 2023), loin devant le Ghana et le Sénégal. Elle ne mesure que l'entrepreneuriat formel.",
-        "notes": "Ce graphique mesure la création formelle d'entreprises : le nombre de nouvelles sociétés à responsabilité limitée immatriculées chaque année pour 1 000 personnes en âge de travailler. La Côte d'Ivoire passe de 1,4 en 2014 à 8,3 en 2024, après un pic à 8,6 en 2023, très au-dessus du Ghana et du Sénégal ; la dernière moyenne subsaharienne disponible est de 1,9 en 2022. Les réformes du guichet unique expliquent une partie de cette hausse. Rappelez les limites : l'indicateur ignore les entreprises individuelles et le secteur informel, et une immatriculation ne garantit ni activité réelle ni survie. Demandez quel paradigme de l'entrepreneuriat cet indicateur privilégie."
+        "notes": "Ce graphique mesure la création formelle d'entreprises : les nouvelles sociétés à responsabilité limitée immatriculées chaque année pour 1 000 personnes en âge de travailler. La Côte d'Ivoire passe de 1,4 en 2014 à 8,3 en 2024, après un pic à 8,6 en 2023, très au-dessus du Ghana et du Sénégal (moyenne subsaharienne : 1,9 en 2022). Le CEPICI a enregistré 26 948 créations à son guichet unique en 2025, en hausse de 6 % sur un an. Lisez ces chiffres avec prudence : une immatriculation ne dit rien de la survie de l'entreprise, ni des projets restés informels. Combien survivent après trois ans ? Voilà une piste de mémoire longitudinale."
+      },
+      {
+        "type": "graphique",
+        "titre": "Les entreprises formelles face à l'informel",
+        "kind": "bar",
+        "labels": [
+          "Côte d'Ivoire (2023)",
+          "Burkina Faso (2024)",
+          "Ghana (2023)",
+          "Sénégal (2024)",
+          "Afrique subsaharienne"
+        ],
+        "series": [
+          {
+            "nom": "Entreprises en concurrence avec des firmes informelles",
+            "valeurs": [
+              76.5,
+              71.6,
+              55.7,
+              55.2,
+              56.4
+            ]
+          }
+        ],
+        "unite": "% des entreprises formelles enquêtées",
+        "source": "Banque mondiale, Enterprise Surveys, via WDI, indicateur IC.FRM.CMPU.ZS (entreprises en concurrence avec des entreprises non enregistrées ou informelles, % des entreprises), mise à jour du 16/12/2026, consultée le 23/12/2026 ; moyenne subsaharienne : dernière valeur publiée",
+        "url": "https://api.worldbank.org/v2/country/CIV;BFA;GHA;SEN;SSF/indicator/IC.FRM.CMPU.ZS?format=json&per_page=200",
+        "maj": "2026-12",
+        "lecture": "En 2023, 76,5 % des entreprises formelles ivoiriennes déclarent affronter la concurrence de firmes informelles, contre environ 56 % en moyenne subsaharienne. Formel et informel partagent les mêmes marchés.",
+        "notes": "Ce graphique vient des Enterprise Surveys de la Banque mondiale, des enquêtes auprès d'entreprises formelles d'au moins cinq salariés. En Côte d'Ivoire, 76,5 % d'entre elles déclarent en 2023 être en concurrence avec des entreprises non enregistrées, contre 75,6 % en 2016 : la proportion reste très élevée, au-dessus du Ghana, du Sénégal et de la moyenne subsaharienne. Lecture prudente : c'est une perception de chefs d'entreprise, et les années d'enquête diffèrent selon les pays. Le point sociologique est fort : formel et informel ne sont pas deux mondes séparés, mais des acteurs qui se disputent les mêmes clients, à Adjamé comme à Treichville. Faites le lien avec Keith Hart."
       },
       {
         "type": "graphique",
@@ -6601,12 +6622,12 @@
           {
             "nom": "Afrique subsaharienne",
             "valeurs": [
-              51.1,
-              53.3,
-              50.4,
-              41.1,
-              32.9,
-              31.7
+              50.8,
+              52.9,
+              50.1,
+              40.8,
+              32.3,
+              30.9
             ]
           },
           {
@@ -6615,18 +6636,18 @@
               14.6,
               15.6,
               21.3,
-              27.3,
-              29.3,
-              31.5
+              22.8,
+              26.0,
+              27.5
             ]
           }
         ],
         "unite": "% du PIB",
-        "source": "Banque mondiale, WDI, indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB), mise à jour du 11/11/2026, consultée le 13/12/2026",
+        "source": "Banque mondiale, WDI, indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB), mise à jour du 16/12/2026, consultée le 23/12/2026 (séries du Sénégal et de l'Afrique subsaharienne révisées)",
         "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=100",
         "maj": "2026-12",
-        "lecture": "Le crédit au secteur privé ivoirien passe de 8,9 % du PIB en 2005 à 21,9 % en 2023 (22,7 % en 2025), sous le Sénégal. Le financement des projets passe largement par d'autres canaux.",
-        "notes": "Cet indicateur rapporte au PIB l'ensemble des crédits accordés aux entreprises et aux ménages par les institutions financières. En Côte d'Ivoire, il passe de 8,9 % du PIB en 2005 à 21,9 % en 2023, et 22,7 % en 2025 selon la même base, mais reste en dessous du Sénégal (31,5 % en 2023, 30,9 % en 2025). La moyenne subsaharienne est tirée vers le haut par quelques grands systèmes bancaires : comparez avec prudence. Pour le sociologue, ce faible crédit bancaire rend visibles les autres circuits : épargne familiale, tontines, microfinance, crédit fournisseur. Demandez aux étudiants comment un commerçant d'Adjamé finance concrètement son stock et ce que cela dit du rôle du capital social."
+        "lecture": "Le crédit au secteur privé ivoirien passe de 8,9 % du PIB en 2005 à 21,9 % en 2023 (22,7 % en 2025), sous le Sénégal (27,5 %). Le financement des projets passe largement par d'autres canaux.",
+        "notes": "Cet indicateur rapporte au PIB l'ensemble des crédits accordés aux entreprises et aux ménages par les institutions financières. En Côte d'Ivoire, il passe de 8,9 % du PIB en 2005 à 21,9 % en 2023, et 22,7 % en 2025, mais reste sous le Sénégal (27,5 % en 2023, 26,9 % en 2025 selon la série révisée en décembre 2026). La moyenne subsaharienne est tirée vers le haut par quelques grands systèmes bancaires, comme l'Afrique du Sud : comparez avec prudence. Pour le sociologue, ce faible crédit bancaire rend visibles les autres circuits : épargne familiale, tontines, microfinance, crédit fournisseur. Demandez aux étudiants comment un commerçant d'Adjamé finance concrètement son stock."
       },
       {
         "type": "graphique",
@@ -6680,7 +6701,7 @@
           }
         ],
         "unite": "% de l'emploi total",
-        "source": "Banque mondiale, WDI, indicateur SL.EMP.SELF.ZS (travailleurs indépendants : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 11/11/2026, consultée le 13/12/2026",
+        "source": "Banque mondiale, WDI, indicateur SL.EMP.SELF.ZS (travailleurs indépendants : employeurs, travailleurs à leur compte, membres de coopératives et aides familiaux, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 16/12/2026, consultée le 23/12/2026",
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SL.EMP.SELF.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "En 2025, 71,0 % des actifs ivoiriens travaillent à leur compte ou comme aides familiaux, contre 81,9 % en 1991 (moyenne subsaharienne : 77,7 %). Être « indépendant » ne signifie pas entreprendre par choix.",
@@ -6750,7 +6771,7 @@
           }
         ],
         "unite": "% de l'emploi total",
-        "source": "Banque mondiale, WDI, indicateur SL.EMP.MPYR.ZS (employeurs, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 11/11/2026, consultée le 13/12/2026",
+        "source": "Banque mondiale, WDI, indicateur SL.EMP.MPYR.ZS (employeurs, % de l'emploi total), estimations modélisées de l'OIT (ILOSTAT), mise à jour du 16/12/2026, consultée le 23/12/2026",
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SL.EMP.MPYR.ZS?format=json&per_page=500",
         "maj": "2026-12",
         "lecture": "En 2025, 1,5 % seulement des actifs ivoiriens sont employeurs, contre 71 % d'indépendants : l'immense majorité travaille seule ou en famille. Le Ghana (7,5 %) et la moyenne subsaharienne (6,7 %) comptent davantage d'employeurs.",
@@ -6958,7 +6979,7 @@
       ]
     },
     "id": "paradigmes-de-l-entrepreneuriat-et-des-pme",
-    "maj_densification": "2026-12-13"
+    "maj_densification": "2026-12-23"
   },
   {
     "titre": "Socio-anthropologie du développement",
@@ -7199,11 +7220,51 @@
           }
         ],
         "unite": "indice de développement humain (0 à 1)",
-        "source": "PNUD, Rapport sur le développement humain 2026 (série révisée 1990-2025), via Our World in Data (mise à jour du 07/12/2026), consulté le 13/12/2026 ; rang : AIP, 04/12/2026",
+        "source": "PNUD, Rapport sur le développement humain 2026 (série révisée 1990-2025), via Our World in Data (vérifié le 23/12/2026 : valeurs inchangées) ; rang : AIP, 04/12/2026",
         "url": "https://ourworldindata.org/grapher/human-development-index",
         "maj": "2026-12",
         "lecture": "L'IDH ivoirien passe de 0,368 en 1990 à 0,590 en 2025 (158e sur 193), au-dessus de la moyenne subsaharienne (0,578) mais sous le Ghana (0,640). La moyenne masque les inégalités internes.",
         "notes": "Ce graphique remplace le seul chiffre de 2023 par une trajectoire. Selon le Rapport sur le développement humain 2026 du PNUD, lancé le 4 décembre 2026, l'IDH ivoirien atteint 0,590 en 2025, son plus haut niveau depuis 1990, au 158e rang sur 193 pays, dans la catégorie « développement humain moyen ». Après la stagnation des années de crise, le rattrapage est net depuis 2010. Attention : chaque rapport révise toute la série, ainsi 2023 vaut désormais 0,581 contre 0,582 dans l'édition 2025 ; ne mélangez jamais deux éditions. Pour le socio-anthropologue, l'indice agrège santé, éducation et revenu : demandez ce qu'il ne dit pas des écarts entre Abidjan et le Nord rural, ou entre femmes et hommes."
+      },
+      {
+        "type": "graphique",
+        "titre": "Ce que les inégalités retirent au développement",
+        "kind": "bar",
+        "labels": [
+          "Côte d'Ivoire",
+          "Ghana",
+          "Sénégal",
+          "Burkina Faso",
+          "Afrique subsaharienne"
+        ],
+        "series": [
+          {
+            "nom": "IDH 2025",
+            "valeurs": [
+              0.59,
+              0.64,
+              0.543,
+              0.464,
+              0.578
+            ]
+          },
+          {
+            "nom": "IDH ajusté aux inégalités 2025",
+            "valeurs": [
+              0.344,
+              0.406,
+              0.355,
+              0.285,
+              0.388
+            ]
+          }
+        ],
+        "unite": "indice (0 à 1)",
+        "source": "PNUD, Rapport sur le développement humain 2026 : IDH et IDH ajusté aux inégalités (IDHI), année 2025, via Our World in Data (consulté le 23/12/2026)",
+        "url": "https://ourworldindata.org/grapher/inequality-adjusted-human-development-index",
+        "maj": "2026-12",
+        "lecture": "Corrigé des inégalités, l'IDH ivoirien tombe de 0,590 à 0,344 en 2025 : une perte d'environ 42 %, plus forte qu'au Ghana, au Sénégal ou en moyenne subsaharienne (≈ 33 %).",
+        "notes": "Ce graphique complète la trajectoire de l'IDH. Le PNUD calcule aussi un IDH ajusté aux inégalités : il retire de chaque dimension, santé, éducation, revenu, la part perdue du fait de leur répartition inégale. En 2025, l'IDH ivoirien vaut 0,590, mais seulement 0,344 une fois corrigé, soit une perte d'environ 42 %, contre près de 37 % au Ghana, 35 % au Sénégal et 33 % en moyenne subsaharienne. Le rattrapage moyen a donc peu profité à tous de la même façon. Pour le socio-anthropologue, la question devient : qui sont les « développés » des projets ? Demandez quels groupes, femmes rurales, jeunes du Nord, migrants, restent en marge."
       },
       {
         "type": "monde",
@@ -7267,18 +7328,18 @@
           }
         ],
         "unite": "% de la population",
-        "source": "Banque mondiale, WDI, indicateur SM.POP.TOTL.ZS (stock de migrants internationaux, % de la population), mise à jour du 11/11/2026, consultée le 13/12/2026 : 2024 reste la dernière année disponible",
+        "source": "Banque mondiale, WDI, indicateur SM.POP.TOTL.ZS (stock de migrants internationaux, % de la population), mise à jour du 16/12/2026, consultée le 23/12/2026 : 2024 reste la dernière année disponible ; transferts : indicateurs BX.TRF.PWKR.DT.GD.ZS et BM.TRF.PWKR.CD.DT",
         "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SM.POP.TOTL.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "Les migrants internationaux représentent 9,0 % de la population ivoirienne en 2024, contre 15,0 % en 1990, soit plus de quatre fois la moyenne subsaharienne (2,0 %). L'économie de plantation s'est construite avec eux.",
-        "notes": "Ce graphique mesure la part des personnes nées à l'étranger dans la population. En 1990, elles représentaient 15,0 % des habitants de la Côte d'Ivoire ; en 2024, encore 9,0 %, contre 2,0 % en moyenne en Afrique subsaharienne. La baisse relative s'explique notamment par la croissance démographique nationale et par les crises des années 2000. Précisez que ce stock ne compte pas les descendants de migrants nés en Côte d'Ivoire, pourtant au cœur des débats sur le foncier et la citoyenneté. Faites le lien avec le cas des migrations et de l'économie de plantation : les projets de développement interviennent dans des arènes locales marquées par ces mobilités."
+        "notes": "Ce graphique mesure la part des personnes nées à l'étranger dans la population : 15,0 % en 1990, encore 9,0 % en 2024, contre 2,0 % en Afrique subsaharienne. La baisse relative tient à la croissance démographique nationale et aux crises des années 2000. Ce stock ne compte pas les descendants de migrants nés en Côte d'Ivoire, pourtant au cœur des débats sur le foncier. Les flux d'argent le confirment : les transferts reçus ne pèsent que 2,0 % du PIB ivoirien en 2024, contre 9,3 % au Sénégal en 2023, tandis qu'environ 2 milliards de dollars sont envoyés depuis la Côte d'Ivoire en 2024 vers les pays d'origine. Les revenus du cacao financent aussi des maisons au Burkina Faso."
       },
       {
         "type": "graphique",
         "titre": "Le poids variable de l'aide",
         "kind": "line",
         "labels": [
-          "1990",
+          "1991",
           "1994",
           "2000",
           "2005",
@@ -7292,7 +7353,7 @@
           {
             "nom": "Côte d'Ivoire",
             "valeurs": [
-              7.5,
+              6.9,
               21.1,
               3.6,
               0.6,
@@ -7306,13 +7367,13 @@
           {
             "nom": "Afrique subsaharienne",
             "valeurs": [
-              4.3,
-              5.0,
-              2.8,
               3.9,
+              4.9,
+              2.8,
               3.8,
+              3.7,
+              2.8,
               2.9,
-              3.0,
               3.6,
               3.1
             ]
@@ -7320,78 +7381,24 @@
           {
             "nom": "Sénégal",
             "valeurs": [
-              11.3,
+              8.9,
               13.0,
               7.3,
               6.4,
               6.4,
               6.2,
-              3.9,
-              6.7,
-              6.3
+              3.3,
+              6.0,
+              5.5
             ]
           }
         ],
         "unite": "% du revenu national brut",
-        "source": "Banque mondiale, WDI, indicateur DT.ODA.ODAT.GN.ZS (aide publique au développement nette reçue, % du RNB), données OCDE-CAD, mise à jour du 11/11/2026, consultée le 13/12/2026",
+        "source": "Banque mondiale, WDI, indicateur DT.ODA.ODAT.GN.ZS (aide publique au développement nette reçue, % du RNB), données OCDE-CAD, mise à jour du 16/12/2026, consultée le 23/12/2026 : 2023 reste la dernière année ; série 1990 de l'Afrique subsaharienne retirée, d'où un départ en 1991",
         "url": "https://api.worldbank.org/v2/country/CIV;SSF;SEN/indicator/DT.ODA.ODAT.GN.ZS?format=json&per_page=100",
         "maj": "2026-12",
-        "lecture": "L'aide nette reçue par la Côte d'Ivoire oscille fortement : 21,1 % du RNB en 1994, 0,6 % en 2005, 3,1 % en 2023. Ces pics suivent des moments de crise et d'allègement de dette.",
-        "notes": "Ce graphique rapporte l'aide publique au développement nette reçue au revenu national brut. La série ivoirienne est très irrégulière : 21,1 % en 1994, année de la dévaluation du franc CFA, un creux à 0,6 % en 2005 pendant la crise politique, puis des pics en 2009 et 2012, années du point de décision et du point d'achèvement de l'initiative PPTE, car les annulations de dette sont comptées comme de l'aide. En 2023, elle représente 3,1 %, comme la moyenne subsaharienne et deux fois moins qu'au Sénégal. Lecture prudente : un faible poids macroéconomique de l'aide n'empêche pas les bailleurs de structurer localement des arènes de projets."
-      },
-      {
-        "type": "graphique",
-        "titre": "Transferts des migrants : trajectoires contrastées",
-        "kind": "line",
-        "labels": [
-          "2000",
-          "2005",
-          "2010",
-          "2015",
-          "2020",
-          "2023"
-        ],
-        "series": [
-          {
-            "nom": "Côte d'Ivoire",
-            "valeurs": [
-              0.7,
-              0.7,
-              1.1,
-              0.7,
-              0.5,
-              1.6
-            ]
-          },
-          {
-            "nom": "Sénégal",
-            "valeurs": [
-              3.9,
-              7.2,
-              9.2,
-              9.9,
-              10.6,
-              10.6
-            ]
-          },
-          {
-            "nom": "Burkina Faso",
-            "valeurs": [
-              2.3,
-              0.9,
-              1.2,
-              3.3,
-              3.0,
-              2.9
-            ]
-          }
-        ],
-        "unite": "% du PIB",
-        "source": "Banque mondiale, WDI, indicateur BX.TRF.PWKR.DT.GD.ZS (envois de fonds des travailleurs migrants reçus, % du PIB), mise à jour du 11/11/2026, consultée le 13/12/2026 ; montant envoyé depuis la Côte d'Ivoire : indicateur BM.TRF.PWKR.CD.DT",
-        "url": "https://api.worldbank.org/v2/country/CIV;SEN;BFA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=100",
-        "maj": "2026-12",
-        "lecture": "En 2023, les transferts reçus pèsent 10,6 % du PIB au Sénégal contre 1,6 % en Côte d'Ivoire (2,0 % en 2024). Pays d'accueil, la Côte d'Ivoire voit aussi partir environ 2 milliards de dollars en 2024.",
-        "notes": "Ce graphique compare le poids des envois de fonds des migrants dans trois économies. Au Sénégal, ils atteignent 10,6 % du PIB en 2023 : la migration est une ressource majeure pour les familles. En Côte d'Ivoire, ils restent faibles, 1,6 % en 2023, car le pays est surtout une terre d'accueil ; selon la même base, environ 2 milliards de dollars en sont sortis en 2024 vers les pays d'origine. Seuls les flux enregistrés sont comptés : les transferts informels échappent aux statistiques. Faites le lien avec le cas des plantations : les revenus du cacao financent aussi des maisons et des projets au Burkina Faso ou au Mali."
+        "lecture": "L'aide nette reçue par la Côte d'Ivoire oscille fortement : 21,1 % du RNB en 1994, 0,6 % en 2005, 3,1 % en 2023 (Sénégal : 5,5 %). Ces pics suivent des moments de crise et d'allègement de dette.",
+        "notes": "Ce graphique rapporte l'aide publique au développement nette reçue au revenu national brut. La série ivoirienne est très irrégulière : 21,1 % en 1994, année de la dévaluation du franc CFA, un creux à 0,6 % en 2005 pendant la crise politique, puis des pics en 2009 et 2012, années du point de décision et du point d'achèvement de l'initiative PPTE, car les annulations de dette sont comptées comme de l'aide. En 2023, elle représente 3,1 %, comme la moyenne subsaharienne, contre 5,5 % au Sénégal selon la série révisée. Lecture prudente : un faible poids macroéconomique de l'aide n'empêche pas les bailleurs de structurer localement des arènes de projets."
       },
       {
         "type": "schema",
@@ -7624,7 +7631,7 @@
       ]
     },
     "id": "socio-anthropologie-du-developpement",
-    "maj_densification": "2026-12-13"
+    "maj_densification": "2026-12-23"
   },
   {
     "titre": "Organisations, pauvreté et conflits",

@@ -890,7 +890,7 @@ AFTER.podcast = (arg) => {
       if (!ph || ph.querySelector(".pr-btn")) return;
       const b = document.createElement("button");
       b.type = "button"; b.className = "btn btn-g btn-s pr-btn";
-      b.setAttribute("aria-label", "Imprimer cette page ou l'enregistrer en PDF");
+      /* 24/12/2026 : nom accessible = texte visible « Imprimer / PDF » (critère WCAG 2.5.3) ; le détail reste dans title */
       b.title = "Imprimer ou enregistrer en PDF (version allégée, sans menus ni publicités)";
       b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>Imprimer / PDF</span>';
       b.addEventListener("click", () => window.print());
@@ -1319,4 +1319,41 @@ AFTER.podcast = (arg) => {
       if (nl) nl.setAttribute("role", "button"), nl.setAttribute("aria-pressed", "false");
     } catch (e) {}
   };
+})();
+
+/* ===== Agent Interface 24/12/2026 — accessibilité : noms accessibles et hiérarchie des titres =====
+   Audit axe-core (règles WCAG 2.1 A/AA) des pages #accueil, #auteur, #publications, #cours, #recherche,
+   #debats, #observatoire et #actualites en 1280 et 390 px. Corrections, sans changement visuel :
+   1) bouton « Poser une question » : nom accessible explicite (sur mobile, son libellé est masqué) ;
+   2) cartes de tendances de l'accueil : le nom lu commence par le texte visible (WCAG 2.5.3), le détail
+      « valeur de départ → valeur récente » est conservé dans un texte réservé aux lecteurs d'écran ;
+   3) titres : un niveau sauté (ex. h1 → h3 dans les listes de cartes, h4 du pied de page) est corrigé par
+      aria-level, sans toucher à la taille visible ; 4) fil d'Ariane : liens soulignés (styles.css). */
+(function () {
+  const fixCb = () => { const b = document.getElementById("cbBtn"); if (b && !b.getAttribute("aria-label")) b.setAttribute("aria-label", "Poser une question à l'assistant du blog"); };
+  const fixTrend = () => {
+    document.querySelectorAll("#main a.trend-c[aria-label]").forEach(a => {
+      const lab = a.getAttribute("aria-label"); a.removeAttribute("aria-label");
+      if (!a.querySelector(".ia-sr")) { const s = document.createElement("span"); s.className = "ia-sr"; s.textContent = " — " + lab; a.appendChild(s); }
+      const f = a.querySelector(".trend-f"); if (f) f.setAttribute("aria-hidden", "true");
+    });
+  };
+  const lvl = h => { const o = h.getAttribute("data-ia-orig"); if (o) return +o; const r = h.getAttribute("aria-level"); if (r) return +r; const m = /^H([1-6])$/.exec(h.tagName); return m ? +m[1] : 0; };
+  const fixHeadings = () => {
+    const hs = Array.from(document.querySelectorAll("#main h1,#main h2,#main h3,#main h4,#main h5,#main h6,#main [role=heading],footer h1,footer h2,footer h3,footer h4,footer h5,footer h6"))
+      .filter(h => !h.closest("[hidden],[aria-hidden='true'],.cb"));
+    let prev = 0;
+    hs.forEach(h => {
+      const orig = lvl(h); let L = orig;
+      if (prev && orig > prev + 1) L = prev + 1;
+      if (!prev && orig > 2) L = orig;                       // premier titre : on ne force rien
+      if (L !== orig) { if (!h.hasAttribute("data-ia-orig")) h.setAttribute("data-ia-orig", String(orig)); h.setAttribute("aria-level", String(L)); }
+      else if (h.hasAttribute("data-ia-orig")) { h.removeAttribute("aria-level"); h.removeAttribute("data-ia-orig"); }
+      prev = L;
+    });
+  };
+  const run = () => { try { fixCb(); fixTrend(); fixHeadings(); } catch (e) {} };
+  let t = 0; const later = () => { clearTimeout(t); t = setTimeout(run, 120); };
+  const start = () => { run(); const m = document.getElementById("main"); if (m && window.MutationObserver) new MutationObserver(later).observe(m, { childList: true, subtree: true }); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

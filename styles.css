@@ -906,3 +906,9 @@ section.popu .cc-src a{display:inline!important}
 .ac-empty{padding:14px 16px;border:1px dashed var(--line);border-radius:var(--r-s);color:var(--muted)}
 @media (prefers-reduced-motion:no-preference){.ac-it.ac-unseen{animation:acUnseen .6s ease both}@keyframes acUnseen{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 @media print{.ac-q{display:none}}
+
+/* ===== Agent Interface 24/12/2026 — accessibilité : texte réservé aux lecteurs d'écran + fil d'Ariane souligné ===== */
+.ia-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.trend-c{position:relative}
+.crumb a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.crumb a:hover,.crumb a:focus-visible{text-decoration-thickness:2px}

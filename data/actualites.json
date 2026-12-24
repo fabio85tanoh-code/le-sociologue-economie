@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T06:25:42Z",
+ "maj": "2026-12-24T06:45:00Z",
  "items": [
   {
    "date": "2026-12-21",
@@ -32,6 +32,22 @@
    "texte": "Le conseil d'administration du FMI a validé le 21 décembre 2026 une facilité élargie de crédit de 1 537,1 M DTS (≈ 2 Md $), avec un décaissement immédiat de 365,6 M$.",
    "source": "Afrimag",
    "url": "https://afrimag.net/senegal-fmi-programme-2-milliards-dollars/"
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "agriculture",
+   "titre": "Cacao : le cours new-yorkais grimpe à 5 761 $/t, au plus haut depuis huit semaines",
+   "texte": "Le cacao a atteint 5 761 $/t le 21 décembre 2026, son niveau le plus élevé depuis octobre : +8,6 % en quatre semaines, mais −2,3 % sur douze mois.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/cocoa/news/611543"
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "agriculture",
+   "titre": "Stocks résiduels de cacao : l'ultimatum des producteurs expire, 28 000 t toujours impayées",
+   "texte": "FOPCC et SYNAVICI réclament le paiement d'environ 28 000 t de cacao 2025-2026 (≈ 44,8 Md FCFA) et une revue des quotas de l'OIA ; leur ultimatum a expiré le 21/12.",
+   "source": "Afrique sur 7",
+   "url": "https://afrique-sur7.fr/stocks-residuels-de-cacao-ultimatum-21-decembre"
   },
   {
    "date": "2026-12-19",
@@ -138,6 +154,14 @@
    "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
   },
   {
+   "date": "2026-12-16",
+   "theme": "regional",
+   "titre": "UEMOA : déficit courant de 1 887,8 Md FCFA au 3e trimestre 2026",
+   "texte": "Au T3 2026, l'excédent commercial de l'Union atteint 721 Md FCFA, mais le déficit courant se creuse à 1 887,8 Md FCFA (4,5 % du PIB), contre 248 Md au T2.",
+   "source": "Bénin Web TV (BCEAO)",
+   "url": "https://beninwebtv.bj/uemoa-excedent-commercial-deficit-courant-troisieme-trimestre-2026/"
+  },
+  {
    "date": "2026-12-15",
    "theme": "regional",
    "titre": "Nigeria : l'inflation recule à 13,92 % en novembre 2026",
@@ -154,36 +178,12 @@
    "url": "https://tradingeconomics.com/commodity/cocoa/news/609913"
   },
   {
-   "date": "2026-12-15",
-   "theme": "finance",
-   "titre": "Marché de l'UMOA : la Côte d'Ivoire lève 110 milliards FCFA le 15 décembre",
-   "texte": "Émission simultanée de bons à 364 jours et d'obligations à 3, 5 et 7 ans le 15 déc. 2026 : 110 Md FCFA (environ 176 M USD) mobilisés pour le budget de l'État.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/16/la-cote-divoire-mobilise-110-milliards-fcfa-au-niveau-du-marche-financier-de-lumoa/"
-  },
-  {
-   "date": "2026-12-15",
-   "theme": "agriculture",
-   "titre": "Cacao : stocks ICE à 4,04 millions de sacs, au plus haut depuis près de 3 ans",
-   "texte": "Stocks certifiés ICE : 4 038 150 sacs au 14 déc. 2026. StoneX prévoit une production mondiale en recul de 9,6 % (4,74 Mt) en 2026-2027, avec un déficit de 64 000 t.",
-   "source": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/cocoa/news/609913"
-  },
-  {
    "date": "2026-12-14",
    "theme": "emploi",
    "titre": "Programme EYES 2027-2029 : 16 000 emplois visés pour les jeunes",
    "texte": "Lancé le 12 déc. 2026 par l'Alliance Jeunesse Côte d'Ivoire, il veut qualifier 1 000 organisations de jeunesse en hubs d'innovation et créer 16 000 emplois d'ici 2029.",
    "source": "AIP",
    "url": "https://www.aip.ci/cote-divoire-aip-le-programme-eyes-ambitionne-de-qualifier-1-000-organisations-et-de-creer-16-000-emplois-dici-2029/"
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "programmes sociaux",
-   "titre": "Couverture maladie universelle : 27,4 millions d'inscrits, 84 % de la population",
-   "texte": "En décembre 2026, 27 428 257 personnes sont inscrites à la CMU, soit 84 % de la population, selon le ministère de l'Emploi et de la Protection sociale.",
-   "source": "Le360 Afrique",
-   "url": "https://afrique.le360.ma/societe/cote-divoire-84-de-la-population-inscrite-a-la-couverture-maladie-universelle_EDXQL64TRVGO7DUYTTPY5ACD6U/"
   },
   {
    "date": "2026-12-14",
