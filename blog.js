@@ -1357,3 +1357,64 @@ AFTER.podcast = (arg) => {
   const start = () => { run(); const m = document.getElementById("main"); if (m && window.MutationObserver) new MutationObserver(later).observe(m, { childList: true, subtree: true }); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+
+/* ===== Agent Interface 26/12/2026 — ACCUEIL : « Travailler sans filet » (emploi informel et chômage) =====
+   Nouvelle visualisation animée tirée de data/observatoire.json (séries « emploi-informel » et « chomage-bit ») :
+   1) grille de 100 cases : sur 100 personnes en emploi, combien travaillent dans l'informel (dernière enquête),
+      les cases se remplissent à l'apparition ; écart femmes / hommes repris de la note de la série quand elle le donne ;
+   2) jauges comparées : taux d'emploi informel et taux de chômage BIT (dernière année) — le paradoxe d'un chômage
+      faible et d'une informalité massive ; 3) repère récent tiré de data/actualites.json (indicateur « informalité »),
+      présenté à part avec sa propre source, car la définition diffère.
+   Valeurs en texte pour les lecteurs d'écran, animation désactivée si l'utilisateur réduit les animations,
+   couleurs adaptées au mode sombre et à l'impression. Aucune valeur inventée : sans données, le bloc ne s'affiche pas. */
+(() => {
+  const n1 = v => (Math.round(v * 10) / 10).toFixed(1).replace(".", ",").replace(/,0$/, "");
+  const lastPt = s => ((s && s.points) || []).filter(p => p && typeof p.annee === "number" && typeof p.valeur === "number").sort((a, b) => a.annee - b.annee);
+  function block() {
+    const SS = ((OBS || {}).series) || [];
+    const I = SS.find(s => s.id === "emploi-informel"), U = SS.find(s => s.id === "chomage-bit");
+    const ip = lastPt(I); if (!ip.length) return "";
+    const i0 = ip[0], i1 = ip[ip.length - 1], on = Math.round(i1.valeur);
+    const cells = Array.from({ length: 100 }, (_, k) => `<i class="tsf-q${k < on ? " on" : ""}" style="--d:${Math.floor(k / 10) * 60 + (k % 10) * 12}ms"></i>`).join("");
+    /* écart femmes / hommes : seulement s'il figure dans la note de la série (« hommes 85,5 %, femmes 94,5 % ») */
+    let gap = "";
+    const note = String((I && I.note) || ""), mh = note.match(/hommes\s+(\d+(?:,\d+)?)\s*%/i), mf = note.match(/femmes\s+(\d+(?:,\d+)?)\s*%/i), my = note.match(/En\s+(\d{4})/);
+    if (mh && mf) {
+      const h = parseFloat(mh[1].replace(",", ".")), f = parseFloat(mf[1].replace(",", ".")), y = my ? my[1] : i1.annee;
+      gap = `<div class="tsf-gap" aria-label="Taux d'emploi informel en ${y} : femmes ${n1(f)} %, hommes ${n1(h)} %.">
+        <p class="tsf-gt">Femmes et hommes en ${esc(y)}</p>
+        <div class="tsf-gr"><span>Femmes</span><span class="tsf-gb" aria-hidden="true"><i style="--w:${f}%;--d:200ms"></i></span><b>${n1(f)} %</b></div>
+        <div class="tsf-gr"><span>Hommes</span><span class="tsf-gb" aria-hidden="true"><i class="h" style="--w:${h}%;--d:320ms"></i></span><b>${n1(h)} %</b></div></div>`;
+    }
+    const up = lastPt(U); const u1 = up.length ? up[up.length - 1] : null;
+    const gauge = (lab, v, y, cls, d, src) => `<div class="tsf-j"><div class="tsf-jh"><span>${esc(lab)}</span><b class="${cls}">${n1(v)} %</b></div><span class="tsf-jb" aria-hidden="true"><i class="${cls}" style="--w:${Math.max(v, .8)}%;--d:${d}ms"></i></span><small>${esc(y)} · ${src}</small></div>`;
+    const ind = (((ACTU || {}).indicateurs) || []).find(x => /informalit/i.test(String(x.label || "")));
+    const recent = ind ? `<p class="tsf-rec"><b>Repère récent :</b> ${esc(ind.label)} : <b>${esc(ind.valeur)}</b> (${esc(ind.periode || "")}) — <a href="${esc(ind.url)}" target="_blank" rel="noopener">${esc(ind.source)}</a>. Indicateur distinct (définition et champ différents), à ne pas comparer directement à la série ci-contre.</p>` : "";
+    const para = u1 ? `En ${u1.annee}, le chômage au sens du BIT ne touche que ${n1(u1.valeur)} % des actifs ; mais en ${i1.annee}, ${n1(i1.valeur)} % des personnes en emploi travaillaient dans l'informel. Sans assurance chômage, peu de gens peuvent rester sans activité : la précarité prend la forme du travail informel plutôt que du chômage.` : `En ${i1.annee}, ${n1(i1.valeur)} % des personnes en emploi travaillaient dans l'informel.`;
+    return `<section class="s tsf" aria-labelledby="tsfH"><div class="wrap"><div class="sh"><div><div class="kicker">Travail et protection sociale</div><h2 id="tsfH">Travailler sans filet</h2><p>${para}</p></div>${(((ACTU || {}).items) || []).some(x => String(x.theme || "").toLowerCase() === "emploi") ? `<a href="#actualites-emploi">Actualités de l'emploi →</a>` : `<a href="#actualites">Toutes les actualités →</a>`}</div>
+      <div class="tsf-grid">
+        <figure class="cc-chart tsf-card"><figcaption><b>${esc(I.titre)}</b> : sur 100 personnes en emploi en ${i1.annee}</figcaption>
+          <div class="tsf-w" role="img" aria-label="Sur 100 personnes en emploi en ${i1.annee}, environ ${on} travaillent dans l'informel (${n1(i1.valeur)} %)${ip.length > 1 ? `, contre ${n1(i0.valeur)} % en ${i0.annee}` : ""}.">${cells}</div>
+          <p class="tsf-leg"><span><i class="tsf-q on" aria-hidden="true"></i> emploi informel (${on})</span><span><i class="tsf-q" aria-hidden="true"></i> emploi formel (${100 - on})</span></p>
+          ${ip.length > 1 ? `<p class="tsf-evo">${ip.map(p => `<span><b>${n1(p.valeur)} %</b> ${p.annee}</span>`).join('<span aria-hidden="true">→</span>')}</p>` : ""}
+          <p class="cc-src">Source : <a href="${esc(I.url)}" target="_blank" rel="noopener">${esc(I.source)}</a>. Enquêtes aux plans de sondage différents : évolution indicative.</p></figure>
+        <figure class="cc-chart tsf-card"><figcaption><b>Le paradoxe ivoirien</b> : peu de chômeurs, beaucoup de travailleurs sans protection</figcaption>
+          <div class="tsf-js">${gauge("Emploi informel", i1.valeur, i1.annee, "inf", 100, "enquête ENE")}${u1 ? gauge("Chômage (BIT)", u1.valeur, u1.annee, "cho", 260, "estimation OIT") : ""}</div>
+          ${gap}${recent}
+          <p class="cc-src">${u1 ? `Chômage : <a href="${esc(U.url)}" target="_blank" rel="noopener">${esc(U.source)}</a>. ` : ""}<a href="#observatoire">Méthodologie et séries complètes dans l'observatoire →</a></p></figure>
+      </div></div></section>`;
+  }
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); let b = ""; try { b = block(); } catch (e) { b = ""; } if (!b) return h;
+    for (const re of [/(<section class="s popu[\s\S]*?<\/section>)/, /(<section class="s cocoa[\s\S]*?<\/section>)/, /(<section class="s dist[\s\S]*?<\/section>)/]) if (re.test(h)) return h.replace(re, "$1" + b);
+    return h + b; };
+  const accA = AFTER.accueil;
+  AFTER.accueil = (a) => { accA(a);
+    const sec = document.querySelector("section.tsf"); if (!sec) return;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const play = () => { if (reduce) { sec.classList.add("in"); return; } requestAnimationFrame(() => requestAnimationFrame(() => sec.classList.add("in"))); };
+    if (reduce || !("IntersectionObserver" in window)) { play(); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { play(); io.disconnect(); } }), { threshold: .2 });
+    io.observe(sec);
+  };
+})();

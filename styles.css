@@ -912,3 +912,41 @@ section.popu .cc-src a{display:inline!important}
 .trend-c{position:relative}
 .crumb a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .crumb a:hover,.crumb a:focus-visible{text-decoration-thickness:2px}
+
+/* ===== Agent Interface 26/12/2026 — ACCUEIL : « Travailler sans filet » (emploi informel et chômage, voir blog.js) ===== */
+.tsf-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.tsf-grid>*{min-width:0}
+.tsf-card{margin:0;display:flex;flex-direction:column;gap:12px}
+.tsf-w{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;max-width:340px}
+.tsf-q{display:block;aspect-ratio:1;border-radius:3px;background:var(--line);transition:background-color .35s ease var(--d,0ms),transform .35s ease var(--d,0ms)}
+section.tsf .tsf-w .tsf-q.on{transform:scale(.6)}
+section.tsf.in .tsf-w .tsf-q.on{background:var(--orange);transform:none}
+.tsf-leg{display:flex;flex-wrap:wrap;gap:14px;margin:0;font-size:.85rem;color:var(--muted)}
+.tsf-leg span{display:inline-flex;align-items:center;gap:6px}
+.tsf-leg .tsf-q{width:14px;transition:none}
+.tsf-leg .tsf-q.on{background:var(--orange)}
+.tsf-evo{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;font-size:.86rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.tsf-evo b{color:var(--text)}
+.tsf-js{display:flex;flex-direction:column;gap:16px}
+.tsf-jh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.92rem}
+.tsf-jh b{font-family:var(--serif);font-size:1.7rem;font-variant-numeric:tabular-nums}
+.tsf-jh b.inf{color:var(--orange-d)}.tsf-jh b.cho{color:var(--blue-3)}
+.tsf-jb,.tsf-gb{display:block;height:14px;border-radius:99px;background:var(--bg-2);border:1px solid var(--line);overflow:hidden}
+.tsf-jb i,.tsf-gb i{display:block;height:100%;width:var(--w);border-radius:99px;background:var(--orange);transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.3,.7,.2,1) var(--d,0ms)}
+.tsf-jb i.cho{background:var(--blue-3)}
+.tsf-gb i.h{background:var(--green)}
+section.tsf.in .tsf-jb i,section.tsf.in .tsf-gb i{transform:scaleX(1)}
+.tsf-j small{display:block;margin-top:4px;font-size:.78rem;color:var(--muted)}
+.tsf-gap{background:var(--ice);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.tsf-gt{margin:0;font-weight:700;font-size:.88rem}
+.tsf-gr{display:grid;grid-template-columns:70px minmax(0,1fr) 56px;align-items:center;gap:10px;font-size:.86rem}
+.tsf-gr b{text-align:right;font-variant-numeric:tabular-nums}
+.tsf-rec{margin:0;font-size:.86rem;line-height:1.45;color:var(--text);border-left:3px solid var(--orange);padding-left:10px}
+section.tsf .cc-src a,section.tsf .tsf-rec a{display:inline!important}
+[data-theme="dark"] .tsf-jh b.inf{color:#FFB25C}
+[data-theme="dark"] .tsf-jh b.cho{color:#8EC5FF}
+[data-theme="dark"] .tsf-q{background:#3A4D66}
+[data-theme="dark"] section.tsf.in .tsf-w .tsf-q.on,[data-theme="dark"] .tsf-leg .tsf-q.on{background:#FF9A3C}
+@media (max-width:760px){.tsf-grid{grid-template-columns:1fr}.tsf-w{max-width:100%;gap:3px}.tsf-jh b{font-size:1.4rem}.tsf-gr{grid-template-columns:62px minmax(0,1fr) 50px;gap:8px}}
+@media (prefers-reduced-motion:reduce){.tsf-q,.tsf-jb i,.tsf-gb i{transition:none!important}}
+@media print{.tsf-jb i,.tsf-gb i{transform:none!important}section.tsf .tsf-w .tsf-q.on{background:var(--orange)!important;transform:none!important}.tsf-grid{grid-template-columns:1fr}}

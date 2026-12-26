@@ -1,6 +1,54 @@
 {
- "maj": "2026-12-24T06:45:00Z",
+ "maj": "2026-12-26T06:50:00Z",
  "items": [
+  {
+   "date": "2026-12-25",
+   "theme": "agriculture",
+   "titre": "Cacao : le Conseil du Café-Cacao appelle au calme après des irrégularités sur 100 000 t",
+   "texte": "Sur les 100 000 t de stocks rachetés en 2025-2026, le CCC en a évacué 35 000 t lui-même ; il dit avoir signalé dès mars 2026 des irrégularités dans le reste des achats.",
+   "source": "Abidjan.net (communiqué du CCC, 25 déc. 2026)",
+   "url": "https://news.abidjan.net/articles/750588/cote-divoire-le-conseil-du-cafe-cacao-appelle-les-producteurs-au-calme-apres-des-irregularites-dans-le-rachat-de-100000-tonnes"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": "transport",
+   "titre": "Air Côte d'Ivoire reçoit deux Airbus A319 : la flotte passe de 14 à 16 avions",
+   "texte": "Financés à 80 % par la BOAD, les deux A319 de 118 sièges doivent relever la ponctualité régionale (81 % sur 12 mois contre 93 % sur Abidjan-Paris).",
+   "source": "Abidjan.net",
+   "url": "https://news.abidjan.net/articles/750583/transport-aerien-air-cote-divoire-receptionne-deux-airbus-a319-pour-fiabiliser-son-reseau-regional"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": "agriculture",
+   "titre": "Café-cacao : les torréfacteurs (ATC-CI) suspendent à leur tour leur participation à l'OIA",
+   "texte": "Communiqué du 21 déc. 2026 : l'ATC-CI pose cinq conditions de retour (transparence, stocks résiduels, place des transformateurs), après les exportateurs nationaux.",
+   "source": "Abidjan.net",
+   "url": "https://news.abidjan.net/articles/750572/cafe-cacao-lassociation-des-torrefacteurs-de-cafe-de-cote-divoire-atc-ci-suspend-provisoirement-sa-participation-aux-travaux-de-loia"
+  },
+  {
+   "date": "2026-12-23",
+   "theme": "finance",
+   "titre": "Microfinance : la CDC-CI accorde 7 milliards FCFA à cinq SFD",
+   "texte": "Le 23 déc. 2026, la Caisse des dépôts de Côte d'Ivoire a signé des conventions de financement de 7 milliards FCFA avec cinq systèmes financiers décentralisés.",
+   "source": "Abidjan.net",
+   "url": "https://news.abidjan.net/galeries/57774/inclusion-financiere-la-cdc-ci-renforce-son-soutien-aux-sfd-avec-une-enveloppe-de-7-milliards-de-fcfa"
+  },
+  {
+   "date": "2026-12-22",
+   "theme": "énergie",
+   "titre": "Électricité : le Compact régional MCC de 322,5 millions $ entre en vigueur",
+   "texte": "Entré en vigueur le 22 déc. 2026 (environ 198 Md FCFA), il ouvre cinq ans d'investissements dans le réseau ivoirien et les échanges régionaux d'électricité.",
+   "source": "Agence Ivoirienne de Presse (AIP)",
+   "url": "https://www.aip.ci/cote-divoire-aip-le-compact-regional-energie-entre-abidjan-et-washington-entre-en-vigueur-officiel/"
+  },
+  {
+   "date": "2026-12-22",
+   "theme": "agriculture",
+   "titre": "Cacao : New York grimpe à 5 846 $/t, Londres au plus haut depuis 3 mois et demi",
+   "texte": "Séance du 22 déc. 2026 : +2,4 % à New York et 4 789 £/t à Londres (+1,1 %), sur fond de craintes pour les récoltes ivoirienne, ghanéenne et équatorienne.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/amp/40454887"
+  },
   {
    "date": "2026-12-21",
    "theme": "finance",
@@ -152,54 +200,6 @@
    "texte": "Décret du 16 décembre 2026 : le Centre de promotion des investissements est dissous, dans une refonte de la mobilisation des capitaux privés pour le PND 2026-2030.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
-  },
-  {
-   "date": "2026-12-16",
-   "theme": "regional",
-   "titre": "UEMOA : déficit courant de 1 887,8 Md FCFA au 3e trimestre 2026",
-   "texte": "Au T3 2026, l'excédent commercial de l'Union atteint 721 Md FCFA, mais le déficit courant se creuse à 1 887,8 Md FCFA (4,5 % du PIB), contre 248 Md au T2.",
-   "source": "Bénin Web TV (BCEAO)",
-   "url": "https://beninwebtv.bj/uemoa-excedent-commercial-deficit-courant-troisieme-trimestre-2026/"
-  },
-  {
-   "date": "2026-12-15",
-   "theme": "regional",
-   "titre": "Nigeria : l'inflation recule à 13,92 % en novembre 2026",
-   "texte": "Sixième baisse mensuelle consécutive selon le NBS (14,06 % en octobre, 17,33 % un an plus tôt), mais l'inflation alimentaire atteint 17,94 % sur un an.",
-   "source": "Daily Trust (NBS)",
-   "url": "https://dailytrust.com/inflation-drops-to-13-92-nbs"
-  },
-  {
-   "date": "2026-12-15",
-   "theme": "agriculture",
-   "titre": "Cacao : StoneX prévoit un déficit mondial de 64 000 t en 2026/27",
-   "texte": "StoneX prévoit une production mondiale de cacao en recul de 9,6 %, à 4,74 Mt en 2026/27 : après un excédent de 494 000 t en 2025/26, un déficit de 64 000 t.",
-   "source": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/cocoa/news/609913"
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "emploi",
-   "titre": "Programme EYES 2027-2029 : 16 000 emplois visés pour les jeunes",
-   "texte": "Lancé le 12 déc. 2026 par l'Alliance Jeunesse Côte d'Ivoire, il veut qualifier 1 000 organisations de jeunesse en hubs d'innovation et créer 16 000 emplois d'ici 2029.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-le-programme-eyes-ambitionne-de-qualifier-1-000-organisations-et-de-creer-16-000-emplois-dici-2029/"
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "finance",
-   "titre": "Finance populaire : une AVEC d'artisans d'Agboville partage près de 3,8 M FCFA",
-   "texte": "Fin de cycle le 13 déc. 2026 : 3,445 M FCFA d'épargne, 1 M FCFA de prêts accordés et 300 000 FCFA d'intérêts redistribués aux membres de l'AVEC « Espoir d'un artisan ».",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-pres-de-4-millions-fcfa-partages-entre-les-membres-de-lavec-espoir-dun-artisan-dagboville/"
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "entrepreneuriat",
-   "titre": "PME : le gouvernement vise 30 % du PIB, contre près de 27 % aujourd'hui",
-   "texte": "Le 14 décembre 2026, le Premier ministre a fixé aux PME l'objectif de porter leur part à 30 % du PIB et de renforcer la transformation locale des matières premières.",
-   "source": "Bénin Web TV",
-   "url": "https://beninwebtv.bj/en/ivory-coast-government-aims-to-raise-smes-contribution-to-30-of-gdp/"
   }
  ],
  "indicateurs": [

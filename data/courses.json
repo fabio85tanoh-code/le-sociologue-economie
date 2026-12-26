@@ -7792,15 +7792,6 @@
         "notes": "L'orpaillage clandestin est une organisation au sens sociologique : division du travail, hiérarchie, règles de partage du minerai, mécanismes de protection. En mars 2025, une opération de l'État a démantelé 99 sites dans une dizaine de régions et conduit à 48 interpellations, selon l'Agence ivoirienne de presse. Pour les jeunes, c'est souvent la seule source de revenu rapide. Les conflits sont multiples : entre orpailleurs et planteurs dont les parcelles sont détruites, entre chefs coutumiers et jeunes, entre villages et État. Invitez les étudiants à identifier les zones d'incertitude que contrôle chaque acteur de la chaîne."
       },
       {
-        "type": "stat",
-        "titre": "Un travail massivement informel",
-        "valeur": "≈ 82 %",
-        "label": "des emplois relèvent de l'informel en Côte d'Ivoire (2025)",
-        "source": "ANStat, données 2025 relayées par KOACI (11/11/2026) et Africa24 (nov. 2026)",
-        "commentaire": "Contre 91,9 % en 2018 : sans contrat ni syndicat, les conflits de travail se règlent surtout par la parenté, la défection ou la rupture.",
-        "notes": "L'ANStat estime le taux d'informalité de l'emploi à 82,4 % en 2025, contre 91,9 % en 2018, selon les chiffres repris par la presse lors du lancement du Programme national de réduction de l'informalité, qui vise 73,5 % en 2030. Le chiffre de l'ENE 2019 (89,2 %) relevait d'une autre enquête : comparez avec prudence. L'essentiel est sociologique : plus de huit travailleurs sur dix n'ont ni contrat écrit ni accès aux procédures légales de règlement des différends. Les conflits de travail passent alors par la négociation interpersonnelle, l'intervention d'un aîné ou d'un leader communautaire, ou par le départ pur et simple. Demandez aux étudiants qui arbitre un conflit entre un patron de garage et son apprenti à Adjamé."
-      },
-      {
         "type": "monde",
         "titre": "Conflits et pauvreté ailleurs",
         "exemples": [
@@ -7886,6 +7877,46 @@
       },
       {
         "type": "graphique",
+        "titre": "Le partage de la consommation, 2021",
+        "kind": "bar",
+        "labels": [
+          "Côte d'Ivoire",
+          "Sénégal",
+          "Mali",
+          "Burkina Faso",
+          "Togo"
+        ],
+        "series": [
+          {
+            "nom": "10 % les plus aisés",
+            "valeurs": [
+              27.8,
+              28.8,
+              28.3,
+              30.2,
+              29.6
+            ]
+          },
+          {
+            "nom": "40 % les plus modestes",
+            "valeurs": [
+              19.2,
+              18.8,
+              19.1,
+              18.5,
+              17.8
+            ]
+          }
+        ],
+        "unite": "% de la consommation totale des ménages",
+        "source": "Banque mondiale, WDI, indicateurs SI.DST.10TH.10 (part des 10 % les plus aisés) et SI.DST.FRST.20 + SI.DST.02ND.20 (deux premiers quintiles additionnés), enquêtes harmonisées EHCVM 2021/2022 ; base du 16/12/2026",
+        "url": "https://api.worldbank.org/v2/country/CIV;SEN;MLI;BFA;TGO/indicator/SI.DST.10TH.10?format=json&date=2021",
+        "maj": "2026-12",
+        "lecture": "En 2021, les 10 % d'Ivoiriens les plus aisés réalisent 27,8 % de la consommation, plus que les 40 % les plus modestes (19,2 %). Un profil proche des voisins de l'UEMOA.",
+        "notes": "Ce graphique prolonge l'indice de Gini en le rendant concret. Il compare, pour la même vague d'enquêtes harmonisées EHCVM de 2021, la part de la consommation totale réalisée par les 10 % les plus aisés et par les 40 % les plus modestes ; cette seconde part additionne les deux premiers quintiles publiés par la Banque mondiale. En Côte d'Ivoire, le décile supérieur pèse 27,8 %, contre 19,2 % pour les quatre déciles inférieurs, un profil proche du Sénégal, du Mali, du Burkina Faso et du Togo. Lecture prudente : il s'agit de consommation, pas de patrimoine ni de terre, et les plus riches sont mal couverts par les enquêtes. Demandez aux étudiants comment cette asymétrie se rejoue à petite échelle, dans la répartition des primes d'une coopérative."
+      },
+      {
+        "type": "graphique",
         "titre": "Un emploi vulnérable qui recule lentement",
         "kind": "line",
         "labels": [
@@ -7940,7 +7971,7 @@
         "url": "https://api.worldbank.org/v2/country/CIV;SSF;GHA/indicator/SL.EMP.VULN.ZS?format=json&per_page=200",
         "maj": "2026-12",
         "lecture": "En 2025, près de sept actifs ivoiriens sur dix (69,4 %) occupent encore un emploi vulnérable, contre huit sur dix en 2001. Le recul est réel mais plus lent qu'au Ghana (60,0 %).",
-        "notes": "L'emploi vulnérable regroupe les travailleurs indépendants et les aides familiaux, c'est-à-dire ceux qui ont le moins de chances d'avoir un contrat ou une protection sociale. Selon les estimations modélisées de l'OIT reprises par la Banque mondiale (mise à jour de novembre 2026), la part passe en Côte d'Ivoire de 80,2 % en 2001 à 69,4 % en 2025, un niveau proche de la moyenne subsaharienne (71,0 %). Le Ghana recule plus vite, à 60,0 %. Pour notre cours, ce chiffre éclaire la forme des conflits : dans les ateliers, les gares ou les exploitations familiales, les tensions se règlent rarement par des procédures formelles, mais par la parenté, la défection ou la médiation communautaire. Prudence : ce sont des estimations modélisées, pas une enquête directe."
+        "notes": "L'emploi vulnérable regroupe les travailleurs indépendants et les aides familiaux, c'est-à-dire ceux qui ont le moins de chances d'avoir un contrat ou une protection sociale. Selon les estimations modélisées de l'OIT reprises par la Banque mondiale (mise à jour de novembre 2026), la part passe en Côte d'Ivoire de 80,2 % en 2001 à 69,4 % en 2025, un niveau proche de la moyenne subsaharienne (71,0 %). Le Ghana recule plus vite, à 60,0 %. Pour notre cours, ce chiffre éclaire la forme des conflits : dans les ateliers, les gares ou les exploitations familiales, les tensions se règlent rarement par des procédures formelles, mais par la parenté, la défection ou la médiation communautaire. Prudence : ce sont des estimations modélisées, pas une enquête directe. Complétez avec la mesure nationale de l'informalité : selon l'ANStat, 82,4 % des emplois étaient informels en 2025, contre 91,9 % en 2018 (chiffres relayés par KOACI et Africa24, novembre 2026), l'objectif national étant 73,5 % en 2030."
       },
       {
         "type": "graphique",
@@ -7982,7 +8013,7 @@
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SL.UEM.NEET.ZS?format=json&date=2022",
         "maj": "2026-12",
         "lecture": "En 2022, près d'un jeune Ivoirien sur cinq (18,8 %) n'est ni en emploi ni en formation ; près d'une jeune femme sur quatre (24,6 %). Ce vivier disponible n'explique pas à lui seul les conflits.",
-        "notes": "Ce graphique compare la part des 15-24 ans qui ne sont ni en emploi, ni en études, ni en formation, pour la même année 2022. La Côte d'Ivoire se situe sous le Ghana et le Sénégal, mais l'écart entre filles et garçons y est marqué : 24,6 % contre 12,9 %. Lecture prudente : ces jeunes ne sont pas inactifs au sens social, beaucoup aident en famille ou cherchent des petits boulots. Pour notre cours, ils forment un vivier mobilisable par des organisations informelles, sites d'orpaillage ou réseaux de transport, sans qu'on puisse en déduire un lien mécanique avec la violence. Attention : les séries nationales proviennent d'enquêtes différentes selon les années ; ne comparez pas 2017 et 2022."
+        "notes": "Ce graphique compare la part des 15-24 ans qui ne sont ni en emploi, ni en études, ni en formation, pour la même année 2022. La Côte d'Ivoire se situe sous le Ghana et le Sénégal, mais l'écart entre filles et garçons y est marqué : 24,6 % contre 12,9 %. Lecture prudente : ces jeunes ne sont pas inactifs au sens social, beaucoup aident en famille ou cherchent des petits boulots. Pour notre cours, ils forment un vivier mobilisable par des organisations informelles, sites d'orpaillage ou réseaux de transport, sans qu'on puisse en déduire un lien mécanique avec la violence. Attention : les séries nationales proviennent d'enquêtes différentes selon les années ; ne comparez pas 2017 et 2022. Les séries ghanéenne et sénégalaise vont désormais jusqu'en 2025 (18,2 % et 34,3 %), mais pas l'ivoirienne : on garde donc 2022 pour comparer à année égale."
       },
       {
         "type": "schema",
@@ -8216,7 +8247,7 @@
       ]
     },
     "id": "organisations-pauvrete-et-conflits",
-    "maj_densification": "2026-12-14"
+    "maj_densification": "2026-12-24"
   },
   {
     "titre": "Économie de l'environnement",
@@ -8507,65 +8538,7 @@
         "url": "https://api.worldbank.org/v2/country/CIV/indicator/EG.CFT.ACCS.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "En 2024, 79 % des citadins ivoiriens cuisinent avec un combustible propre, contre 11 % des ruraux. Le bois et le charbon restent la norme à la campagne, avec des effets sur la forêt et la santé.",
-        "notes": "Ce graphique relie l'environnement à la vie quotidienne des ménages. La part de la population ayant accès à des combustibles propres pour cuisiner passe de 20 % en 2000 à 48 % en 2024. Mais l'écart est saisissant : 79 % en ville contre 11 % en milieu rural. Le bois de chauffe et le charbon de bois pèsent donc encore sur les forêts, et la fumée domestique expose d'abord les femmes et les enfants, qui préparent les repas. Prudence : l'accès dépend du revenu, de la distribution du gaz et des habitudes, pas seulement des préférences. Demandez aux étudiants qui supporte le coût de cette externalité et quelle politique de prix du gaz serait équitable."
-      },
-      {
-        "type": "graphique",
-        "titre": "Énergies renouvelables : surtout du bois",
-        "kind": "line",
-        "labels": [
-          "1990",
-          "1995",
-          "2000",
-          "2005",
-          "2010",
-          "2015",
-          "2020"
-        ],
-        "series": [
-          {
-            "nom": "Côte d'Ivoire",
-            "valeurs": [
-              73.6,
-              74.9,
-              63.7,
-              77.9,
-              75.4,
-              64.5,
-              61.8
-            ]
-          },
-          {
-            "nom": "Ghana",
-            "valeurs": [
-              80.6,
-              79.8,
-              71.6,
-              61.4,
-              51.9,
-              44.0,
-              40.0
-            ]
-          },
-          {
-            "nom": "Afrique subsaharienne",
-            "valeurs": [
-              70.72,
-              73.31,
-              72.64,
-              70.52,
-              70.55,
-              68.03,
-              70.27
-            ]
-          }
-        ],
-        "unite": "% de la consommation finale d'énergie",
-        "source": "Banque mondiale, WDI, indicateur EG.FEC.RNEW.ZS (part des énergies renouvelables dans la consommation finale d'énergie, données AIE, IRENA, ONU et Banque mondiale ; base du 11/11/2026)",
-        "url": "https://api.worldbank.org/v2/country/CIV;GHA;SSF/indicator/EG.FEC.RNEW.ZS?format=json&per_page=200",
-        "maj": "2026-12",
-        "lecture": "Plus de 60 % de l'énergie consommée en Côte d'Ivoire est « renouvelable » en 2020, mais il s'agit surtout de bois et de charbon. Renouvelable ne veut pas dire durable : la biomasse pèse sur la forêt.",
-        "notes": "L'Afrique subsaharienne affiche une part d'énergies renouvelables très élevée, autour de 70 %, contre 21 % dans l'Union européenne (2020). Le Ghana, lui, passe de 80,6 % à 40,0 % en trente ans. La raison est sociale avant d'être technique : la biomasse traditionnelle, bois de feu et charbon de bois, domine la cuisson des ménages. En Côte d'Ivoire, la part recule de 79,1 % en 2011 à 58,2 % en 2021 avec la progression du gaz butane et de l'électricité thermique en ville. Comme pour la cuisson propre, un indicateur « vert » peut masquer une pression forte sur la forêt et la santé. Question aux étudiants : faut-il se réjouir de la baisse de cette part ?"
+        "notes": "Ce graphique relie l'environnement à la vie quotidienne des ménages. La part de la population ayant accès à des combustibles propres pour cuisiner passe de 20 % en 2000 à 48 % en 2024. Mais l'écart est saisissant : 79 % en ville contre 11 % en milieu rural. Le bois de chauffe et le charbon de bois pèsent donc encore sur les forêts, et la fumée domestique expose d'abord les femmes et les enfants, qui préparent les repas. Prudence : l'accès dépend du revenu, de la distribution du gaz et des habitudes, pas seulement des préférences. Demandez aux étudiants qui supporte le coût de cette externalité et quelle politique de prix du gaz serait équitable. Un autre indicateur confirme ce poids de la biomasse : selon la Banque mondiale (WDI EG.FEC.RNEW.ZS), les énergies renouvelables représentent 58,2 % de la consommation finale d'énergie ivoirienne en 2021, contre 79,1 % en 2011 ; il s'agit surtout de bois et de charbon. Renouvelable ne veut donc pas dire durable."
       },
       {
         "type": "graphique",
@@ -8588,7 +8561,7 @@
               0.77,
               0.7,
               4.69,
-              5.47
+              5.46
             ]
           }
         ],
@@ -8597,7 +8570,50 @@
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF;WLD;EUU/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&per_page=200",
         "maj": "2026-12",
         "lecture": "Un Ivoirien émet en moyenne 0,59 t de CO2 en 2024, environ huit fois moins que la moyenne mondiale et neuf fois moins qu'un Européen. L'indicateur exclut toutefois les émissions liées à la déforestation.",
-        "notes": "Ce graphique pose la question de la justice climatique. En 2024, les émissions de CO2 d'origine fossile et industrielle atteignent 0,59 tonne par Ivoirien, un niveau proche du Ghana et de la moyenne subsaharienne, contre 4,69 tonnes pour la moyenne mondiale et 5,47 tonnes dans l'Union européenne. Attention : l'indicateur exclut l'usage des terres et la forêt, donc les émissions dues au défrichement cacaoyer, qui sont importantes en Côte d'Ivoire. Ne concluez pas trop vite à une « innocence » climatique. Faites débattre les étudiants : qui doit financer la transition, les pays qui ont le plus émis historiquement ou ceux qui défrichent aujourd'hui ? Reliez la discussion au principe des responsabilités communes mais différenciées."
+        "notes": "Ce graphique pose la question de la justice climatique. En 2024, les émissions de CO2 d'origine fossile et industrielle atteignent 0,59 tonne par Ivoirien, un niveau proche du Ghana et de la moyenne subsaharienne, contre 4,69 tonnes pour la moyenne mondiale et 5,46 tonnes dans l'Union européenne. Attention : l'indicateur exclut l'usage des terres et la forêt, donc les émissions dues au défrichement cacaoyer, qui sont importantes en Côte d'Ivoire. Ne concluez pas trop vite à une « innocence » climatique. Faites débattre les étudiants : qui doit financer la transition, les pays qui ont le plus émis historiquement ou ceux qui défrichent aujourd'hui ? Reliez la discussion au principe des responsabilités communes mais différenciées."
+      },
+      {
+        "type": "graphique",
+        "titre": "Émissions : le poids caché des forêts",
+        "kind": "line",
+        "labels": [
+          "2000",
+          "2004",
+          "2008",
+          "2012",
+          "2016",
+          "2020"
+        ],
+        "series": [
+          {
+            "nom": "Usage des terres et forêts (CO2)",
+            "valeurs": [
+              71.5,
+              71.2,
+              73.6,
+              76.6,
+              64.0,
+              57.8
+            ]
+          },
+          {
+            "nom": "Énergie, industrie, agriculture, déchets",
+            "valeurs": [
+              16.3,
+              16.7,
+              19.0,
+              23.0,
+              27.5,
+              30.1
+            ]
+          }
+        ],
+        "unite": "millions de tonnes équivalent CO2",
+        "source": "Banque mondiale, WDI, indicateurs EN.GHG.CO2.LU.MT.CE.AR5 (flux nets de CO2 liés à l'usage des terres et à la forêt, Grassi et al., ESSD 2022) et EN.GHG.ALL.MT.CE.AR5 (gaz à effet de serre hors UTCATF, EDGAR) ; base du 16/12/2026",
+        "url": "https://api.worldbank.org/v2/country/CIV/indicator/EN.GHG.CO2.LU.MT.CE.AR5?format=json&per_page=100",
+        "maj": "2026-12",
+        "lecture": "En 2020, la forêt et l'usage des terres pèsent environ deux tiers des émissions ivoiriennes estimées (57,8 sur 87,9 Mt). La déforestation, absente de l'indicateur par habitant, domine le bilan.",
+        "notes": "Ce graphique corrige l'impression laissée par la diapositive précédente. Les émissions par habitant excluent l'usage des terres et la forêt ; or, en Côte d'Ivoire, c'est le poste principal. En 2020, les flux nets de CO2 liés à l'usage des terres sont estimés à 57,8 millions de tonnes, contre 30,1 millions pour l'énergie, l'industrie, l'agriculture et les déchets réunis. Les émissions hors forêt augmentent régulièrement avec l'urbanisation. Prudence : les flux forestiers sont très incertains et certaines années sont reconduites dans la base, d'où l'arrêt en 2020. Reliez au cycle de l'externalité : le défrichement cacaoyer a un coût climatique que ni le planteur ni le consommateur ne paient."
       },
       {
         "type": "schema",
@@ -8824,7 +8840,7 @@
       ]
     },
     "id": "economie-de-l-environnement",
-    "maj_densification": "2026-12-14"
+    "maj_densification": "2026-12-24"
   },
   {
     "titre": "Équité, vulnérabilité et développement",

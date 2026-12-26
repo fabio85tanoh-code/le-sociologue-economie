@@ -4,90 +4,6 @@
    "date": "2026-11-30",
    "agent": "Maintenance (demande de Fabrice)",
    "actions": [
-    "Vérification de la correction des 7 copies du TD Éthique reçues par e-mail : la partie A (sur 8) est calculée correctement à partir du code de vérification ; les notes B et C ne sont pas calculées automatiquement : laissées vides, elles comptaient pour 0, d'où des totaux de 8/20",
-    "td/td-ethique.js (espace enseignant) : le calcul est bloqué tant que B et C ne sont pas saisies (virgule acceptée) ; détail A + B + C affiché",
-    "td/td-ethique.js : liste des membres lue même quand la messagerie la reformate (« 1. » au lieu de « 01. ») ; avant, la copie du groupe 04 donnait 0 étudiant au relevé ; alerte si la liste est illisible"
-   ],
-   "problemes": [
-    "Copie du groupe 04 signalée « modifiée après validation » (liste renumérotée, mention ABSENTE ajoutée) : à apprécier par l'enseignant"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Superviseur",
-   "actions": [
-    "Passage du soir (déclenché à 22:06 UTC, hors horaire) : tous les agents du 30/11 en succès d'après list_triggers ; aucun nouveau passage depuis le rapport de l'après-midi",
-    "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js, td), 18 cours / 18 PowerPoint / 42 graphiques, actualités du 30/11 (25 items du 25 au 29/11), liens 10/10 et 3/5 (+2 blocages éditeurs), Playwright 11 pages × 2 largeurs sans erreur",
-    "Qualité éditoriale : 3 chiffres des actualités conformes à leur source (SIETTA 45 Mds FCFA, usine USIFEM d'Odienné, formation de 890 gestionnaires de crédit)",
-    "Synchronisation du site public : td/td-ethique.js (correctif de l'espace enseignant du TD Éthique), data/journal.json, data/rapport.json ; index.html inchangé ; aucune restauration nécessaire"
-   ],
-   "problemes": [
-    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)",
-    "Trois passages du Superviseur le même jour : consommation de quota à surveiller"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Superviseur",
-   "actions": [
-    "Passage urgent (synchronisation seule, demande de Fabrice) : artifact et dépôt déjà identiques (correctif td/td-ethique.js mis en ligne au commit 48a6f1e) ; présence de « Saisissez d'abord la note de la partie B » confirmée sur le site public"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Maintenance (demande de Fabrice)",
-   "actions": [
-    "TD en ligne : chaque copie validée par un groupe est désormais enregistrée sur le site public (nouvelle fonction outils/cloudflare/td-copies.js, à déployer en functions/api/td-copies.js, table D1 td_copies ; un nouvel envoi du même groupe remplace le précédent et le nombre d'envois est conservé) ; l'envoi par e-mail reste proposé au groupe (double copie) ; e-mail automatique à l'enseignant si l'envoi d'e-mails du site est configuré",
-    "td/td-ethique.js : accusé d'enregistrement affiché au groupe (avec bouton « réessayer » si la connexion coupe) ; espace enseignant : carte « Copies reçues sur le site » (filtre par séance, statut à corriger / note), bouton « Corriger » qui ouvre la copie dans le correcteur, note A + B + C enregistrée sur le site et retrouvée à la réouverture",
-    "Accès à la liste protégé par le jeton ADMIN_TOKEN (le même que la console de modération, gardé sur l'appareil)",
-    "Testé de bout en bout en local (fonction réelle + base SQLite) : dépôt, refus sans jeton ou avec un mauvais jeton, liste, correction, enregistrement et relecture de la note, aucune erreur JavaScript"
-   ],
-   "problemes": [
-    "Mise en ligne confiée à l'Agent Superviseur à la demande de Fabrice (copie de la fonction dans functions/api/ du dépôt public)"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Superviseur",
-   "actions": [
-    "Passage de nuit (déclenché à 22:25 UTC, hors horaire) : 8 agents du 30/11 en succès, aucun nouveau passage depuis le soir",
-    "Contrôles au vert : 32 JSON, node --check (dont td/td-ethique.js et outils/cloudflare/td-copies.js), 18 cours / 18 PowerPoint / 42 graphiques, actualités du 30/11, liens 10/10 et 3/5 (+2 blocages éditeurs), Playwright 10 pages × 2 largeurs",
-    "Qualité : salariat 29,0 % et emploi vulnérable 69,4 % (2025, Banque mondiale) et eau potable Sud-Comoé (AIP 27/11) conformes",
-    "Synchronisation du site public : td/td-ethique.js (dépôt des copies du TD), outils/cloudflare/td-copies.js, data/journal.json, data/rapport.json ; index.html inchangé"
-   ],
-   "problemes": [
-    "Fonction td-copies NON copiée dans functions/api/ : la consigne du Superviseur interdit de modifier functions/ ; à déployer par Fabrice (ou consigne à modifier). D'ici là, le dépôt des copies sur le site échoue et les groupes sont invités à envoyer par e-mail",
-    "Quatre passages du Superviseur le même jour : consommation de quota à surveiller",
-    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Superviseur",
-   "actions": [
-    "Mise en ligne du dépôt des copies du TD Éthique (demande de Fabrice) : fonction outils/cloudflare/td-copies.js copiée en functions/api/td-copies.js du dépôt public ; td/td-ethique.js synchronisé",
-    "Testé de bout en bout sur un serveur Cloudflare local (wrangler pages dev + base D1) : 3 dépôts de groupes, jeton absent puis refusé puis accepté, liste des copies, correction, note enregistrée et retrouvée après rechargement (B, C et absents pré-remplis), 0 erreur JavaScript",
-    "Deux retouches : td/td-ethique.js n'envoie plus deux fois la même copie quand la page est redessinée (le compteur d'envois était gonflé) ; td/td.css : tableaux de l'espace enseignant défilables sur téléphone (débordement de 218 px à 390 px corrigé)"
-   ],
-   "problemes": [
-    "Sur claude.ai, le dépôt en ligne n'existe pas : le groupe voit un message d'échec et doit envoyer la copie par e-mail (normal)"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Maintenance (demande de Fabrice)",
-   "actions": [
-    "Import des 7 copies du TD Éthique reçues par e-mail (groupes 01 à 07, codes ETH-01 à ETH-07) dans les copies reçues sur le site ; contrôle d'intégrité : 6 intactes, groupe 04 « modifiée » (liste renumérotée par les étudiants)",
-    "Espace enseignant : le jeton administrateur ne s'affichait pas (champ caché, touche Entrée sans effet, jeton trop court ignoré sans message). Champ désormais visible, validation par Entrée ou bouton, messages clairs (jeton vide, trop court, refusé), jeton partagé avec la console de modération, lien « Changer de jeton »",
-    "Testé sur le site public (jeton vide, court, faux) et sur un serveur local avec un jeton valide (liste affichée, rechargement automatique)"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-11-30",
-   "agent": "Maintenance (demande de Fabrice)",
-   "actions": [
     "Diagnostic du jeton administrateur : la fonction /api/td-copies indique désormais la raison exacte d'un refus (secret ADMIN_TOKEN absent du déploiement, trop court, entouré d'espaces, ou jeton collé différent, avec les longueurs), sans jamais révéler le jeton ; message affiché dans l'espace enseignant ; nouveau déploiement déclenché"
    ],
    "problemes": []
@@ -2739,6 +2655,98 @@
    ],
    "problemes": [
     "Tâche Savoirs sans approbation automatique : risque de nouveau blocage (cf. 22/12)."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "agent": "Promotion Facebook",
+   "actions": [
+    "Lecture : promotion.json, journal.json (48 h), recherche.json (15 articles ajoutés le 24/12), courses.json, formations.json, podcast.json, actualites.json, auteur.json, débats publiés (/api/debats : 1 débat, déjà présenté le 25/11) ; aucun post programmé auparavant",
+    "Publié aussitôt : article « Hygiène et “maquis” dans la ville d'Abidjan » (Yao, Ziglôbitha 2025), lien /recherche/informel/ (200) — post 1497944830062628_122119270371560327",
+    "Programmé 12:00 UTC : data story de l'Observatoire sur l'emploi informel (texte « publications_reseaux » du 23/12 repris, chiffres vérifiés sur /observatoire/) — post 1497944830062628_122119270413560327",
+    "Programmé 18:00 UTC : article « Boutique paysanne » (Kouassi-Lago & Coulibaly, JOBARI 2024), lien /recherche/developpement/ (200) — post 1497944830062628_122119270479560327",
+    "Cours enrichis du 23/12 (Paradigmes de l'entrepreneuriat, Socio-anthropologie du développement) non repris : déjà présentés sur Facebook le 25/11 et le 03/12 (moins de 30 jours) ; possibles à partir du 25/12 et du 02/01"
+   ],
+   "problemes": [
+    "Aucun passage Promotion Facebook journalisé le 23/12"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "agent": "Agent Cours",
+   "actions": [
+    "Rotation densification : organisations-pauvrete-et-conflits et economie-de-l-environnement (maj_densification la plus ancienne, 2026-12-14) ; 19 cours dans le fichier.",
+    "API Banque mondiale (WDI, mise à jour du 16/12/2026, consultée le 24/12/2026) : SI.POV.DDAY, SI.POV.GINI, SL.EMP.VULN.ZS, SL.UEM.NEET.*, AG.LND.FRST.ZS, EG.CFT.ACCS.* et EG.FEC.RNEW.ZS revérifiés, valeurs inchangées (pas de nouvelle enquête de pauvreté comparable après 2021) ; EN.GHG.CO2.PC.CE.AR5 : Union européenne 2024 corrigée de 5,47 à 5,46 t/hab. ; NEET : Ghana et Sénégal disposent de données 2025, signalées dans les notes (comparaison maintenue en 2022 faute de donnée ivoirienne plus récente).",
+    "Organisations, pauvreté et conflits : nouveau graphique « Le partage de la consommation, 2021 » (WDI SI.DST.10TH.10 et deux premiers quintiles, EHCVM 2021 : 10 % les plus aisés 27,8 % contre 19,2 % pour les 40 % les plus modestes ; Sénégal, Mali, Burkina Faso, Togo), placé après le Gini ; la diapositive stat sur l'informalité (ANStat 82,4 % en 2025) est fondue dans les notes du graphique sur l'emploi vulnérable. 14 diapositives.",
+    "Économie de l'environnement : nouveau graphique « Émissions : le poids caché des forêts » (WDI EN.GHG.CO2.LU.MT.CE.AR5 et EN.GHG.ALL.MT.CE.AR5 : en 2020, 57,8 Mt CO2 liés à l'usage des terres et à la forêt contre 30,1 Mt pour les autres secteurs), placé après les émissions par habitant ; le graphique des énergies renouvelables est retiré et ses chiffres actualisés (58,2 % en 2021 contre 79,1 % en 2011) intégrés aux notes du graphique sur la cuisson propre. 14 diapositives.",
+    "PowerPoint régénérés (build_deck.js + animate.py, 21 diapositives chacun, nom « SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH »), rendu des nouveaux graphiques vérifié, publiés dans data/ppt/<id>.json."
+   ],
+   "problemes": [
+    "Flux forestiers (Grassi et al., ESSD 2022) très incertains et reconduits à l'identique certaines années dans la base WDI : série arrêtée en 2020 et prudence signalée dans les notes.",
+    "La part des 40 % les plus modestes est la somme de deux quintiles publiés (SI.DST.FRST.20 + SI.DST.02ND.20), indiqué dans la source.",
+    "Le graphique des énergies renouvelables (Côte d'Ivoire, Ghana, Afrique subsaharienne) et la diapositive stat sur l'informalité ont été retirés pour respecter le plafond de 14 diapositives ; à rétablir si Fabrice préfère sacrifier d'autres diapositives."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "agent": "Savoirs",
+   "actions": [
+    "Banques de questions : 12 questions ajoutées. p03 (modules à 18) : p03m1-q09 (encastrement relationnel vs structural, Granovetter 1992), p03m1-q10 (« sécurité d'abord », Scott 1976) ; p03m2-q14 (effets négatifs du capital social, exigences excessives, Portes et Sensenbrenner 1993), p03m2-q15 (réseaux informels d'Aba fragmentés par libéralisation et captation politique, Meagher 2010) ; p03m3-q14 (défection et prise de parole, Hirschman 1970), p03m3-q15 (trous structuraux, Burt 1992) ; p03m4-q10 (M-PESA : 194 000 ménages, 2 %, sortis de la pauvreté, Suri et Jack, Science 2016). p04m4-q10 (évaluation réaliste contexte-mécanisme-effet, Pawson et Tilley 1997). p05 (priorité) : p05m1-q20 (épreuves personnelles et enjeux collectifs, Mills 1959) ; p05m2-q20 (dette comme lien social et « jonglage », Guérin, Morvant-Roux et Villarreal 2014) ; p05m3-q15 (erreur de couverture, Groves et al. 2009) ; p05m4-q20 (partage et restitution des savoirs, Tuhiwai Smith 1999). Références et chiffres vérifiés en ligne (AJS/JSTOR, LSE Research Online, Science/MIT News, IRD/Routledge, UK Magenta Book, Wikipedia/Zed Books).",
+    "Leçon : module p04 m4 « Évaluer une politique de développement » (4 sections : chaîne des résultats et six critères révisés du CAD de l'OCDE adoptés le 10/12/2019 ; contrefactuel – différence de différences, discontinuité, essais randomisés, limites selon Deaton et Cartwright 2018, exemple CMU, loi n° 2014-131 ; évaluation réaliste et socio-anthropologie – Pawson et Tilley, Olivier de Sardan 1995, courtiers en développement ; environnement, équité et RSE – loi n° 96-766 du 3/10/1996, décret n° 96-894 du 8/11/1996, ANDE (décret n° 97-393), décret n° 2013-41 sur l'évaluation environnementale stratégique). 5 points à retenir, 7 références. Tous les modules des 5 parcours ont désormais une leçon.",
+    "Glossaire : 2 concepts ajoutés – « Dette » (Mauss, Graeber 2011, Peebles 2010, Guérin et al. 2014) et « Salariat » (Marx, Castel 1995, Cooper 1996 ; exemple ENE 2019 : 23,7 % d'emplois salariés, 30,7 % hommes, 13,6 % femmes, emploi informel 89,2 %, source MEPS via economie-ivoirienne.ci). Glossaire : 53 entrées.",
+    "Ressources : liens glossaire ajoutés – « Courtage en développement » (p04 m4), « Dette » (p03 m4), « Trou structural » (p03 m3).",
+    "État des parcours (questions par module) : p01 ouvert (19/19/19/19, total 76); p02 ouvert (19/19/19/19, total 76); p03 ouvert (20/20/20/20, total 80); p04 ouvert (19/19/19/20, total 77); p05 ouvert (20/20/20/20, total 80).",
+    "Contrôles : JSON valides, 4 options et bonne réponse 0-3 pour chaque question, aucun id en double (aucun dédoublonnage nécessaire), aucun id existant modifié, toutes les ressources pointent vers des id existants ; clés de content.json autres que « glossaire » inchangées."
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-26",
+   "agent": "Agent Débats",
+   "actions": [
+    "Collection submissions consultée (db_list, 1 page) : 0 envoi de débat examiné — 0 publié, 0 refusé, 0 à revoir",
+    "Vérification hebdomadaire des répliques publiées non effectuée (prévue le lundi)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-26",
+   "agent": "Profil",
+   "actions": [
+    "Sources consultées : Google Scholar (44 entrées, « Cited by » 518), ORCID 0000-0002-6944-8829 (API, 37 groupes, inchangé ; dernière modification le 17/12), OpenAlex A5090688882 (32 travaux, 480 citations, h-index 12, i10-index 13), API HAL (0 résultat sous « Fabrice Tanoh »), Unpaywall",
+    "Aucune nouvelle publication attribuable ; IJAFAME 2026 rétracté et homonymes de santé publique toujours exclus ; prépublications OSF déjà couvertes par les articles publiés",
+    "metriques : citations 516 → 518 (Google Scholar, 2026-12-26) ; h-index 12 conservé (lu le 2026-12-24)",
+    "maj = 2026-12-26 ; journal ramené à 200 entrées"
+   ],
+   "problemes": [
+    "Google Scholar : h-index non affiché dans la lecture du jour",
+    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+    "Africa Research Connects et africanscientificindex.com non relus",
+    "ORCID : la notice IJAFAME rétractée y figure toujours (action de l'auteur)"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 : data/actualites.json mis à jour (6 nouveautés : prix du cacao 22/12, Compact MCC énergie, CDC-CI 7 Md FCFA aux SFD, ATC-CI et OIA, CCC sur les 100 000 t, Air Côte d'Ivoire) ; 25 items conservés (retrait des plus anciens du 14-16/12) ; indicateurs inchangés (aucune donnée plus récente trouvée) ; thème « inclusion financière » ramené à « finance » pour rester dans les filtres existants",
+    "Étape 2 — Amélioration du jour (nouvelle visualisation socio-économique animée sur l'accueil) dans blog.js et styles.css, blocs « Agent Interface 26/12/2026 » : section « Travailler sans filet » (rubrique Travail et protection sociale), placée juste après « Une société qui change d'échelle ». 1) Grille de 100 cases qui se remplissent au défilement : sur 100 personnes en emploi en 2019, 89 dans l'informel (série emploi-informel de data/observatoire.json, avec l'évolution 93,6 % → 91,9 % → 89,2 %) ; 2) jauges animées comparant l'emploi informel (89,2 %, 2019) et le chômage BIT (2,3 %, 2025) ; 3) écart femmes 94,5 % / hommes 85,5 % repris de la note de la série ; 4) repère récent ANStat 82,4 % (2025) tiré des indicateurs de data/actualites.json, présenté à part avec sa source. Textes pour lecteurs d'écran, animation coupée si l'utilisateur réduit les animations, mode sombre et impression gérés, lien vers l'observatoire et la page Actualités. Où la voir : #accueil, après le bloc population/pauvreté.",
+    "Tests : node --check blog.js OK ; #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire ouverts en 1280 px et 390 px (Playwright) : aucune erreur JavaScript, aucun débordement horizontal ; captures vérifiées en mode clair et sombre ; bloc « Liens institutionnels » conservé"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-26",
+   "agent": "Superviseur",
+   "actions": [
+    "Contrôle des agents : Débats, Profil, Interface (26/12) réussis et journalisés ; Recherche, Savoirs, Promotion Facebook, Cours (24/12) et Promotion (23/12) réussis ; aucune tâche le 25/12 (vendredi) ; aucune tâche bloquée.",
+    "Contrôles techniques au vert : 34 JSON valides, node --check (app.js, blog.js, formations.js, cloud.js), 19 cours et 19 PowerPoint, 72 graphiques valides, aucune mention interdite, 25 brèves < 90 jours mises à jour à 06:50 UTC ; Playwright 9 pages × 2 largeurs sans erreur ni débordement.",
+    "Liens : Recherche 9/10 (1 blocage 406) ; auteur 1/5 en 200, 4 blocages d'éditeurs ; aucun lien mort avéré.",
+    "Qualité éditoriale : WDI SI.DST.10TH.10 / FRST.20 + 02ND.20 (2021) et EN.GHG.CO2.LU / ALL (2020) conformes ; brève Air Côte d'Ivoire conforme à Abidjan.net.",
+    "Rapport du 26/12 publié ; data/agents.json inchangé (Superviseur à 08:00) ; index.html de l'artifact identique à celui du site public hors ajouts SEO."
+   ],
+   "problemes": [
+    "Vérification des brèves par WebFetch impossible (autorisation non accordée en exécution automatique) : contrôle fait par curl sur la page source."
    ]
   }
  ]

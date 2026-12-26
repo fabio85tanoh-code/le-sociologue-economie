@@ -1009,7 +1009,7 @@
   {
    "date": "2026-12-23",
    "reseau": "LinkedIn / Facebook / WhatsApp",
-   "statut": "à publier par Fabrice",
+   "statut": "programmé sur Facebook le 2026-12-24 (12:00 UTC)",
    "texte": "Neuf emplois sur dix hors des radars. En 2019, 89,2 % des personnes en emploi en Côte d'Ivoire travaillaient dans l'informel, selon l'Enquête nationale sur l'emploi (93,6 % en 2016). L'écart entre les sexes est net : 85,5 % des hommes, 94,5 % des femmes. La « data story » de l'Observatoire du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » lit ces chiffres en sociologue : réseaux de parenté, tontines, apprentissage sur le tas et crédit entre commerçants ; et un chômage BIT autour de 3 % qui ne dit presque rien de la qualité des emplois. Séries, sources et méthodologie en accès libre : https://le-sociologue-economie.pages.dev/observatoire/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #CôteDIvoire #Informel #Données"
   },
   {
@@ -2060,6 +2060,27 @@
     "sujet": "Concept du glossaire « Action collective » (Olson 1965 ; Hirschman 1970 ; Ostrom 1990 ; incitations sélectives dans une coopérative cacaoyère de la Nawa)",
     "post_id": "1497944830062628_122118537669560327",
     "programme_pour": "2026-12-22T18:00:00Z"
+   },
+   {
+    "date": "2026-12-24",
+    "cle": "10.60632/ziglobitha.n016.26.vol.1.2025",
+    "sujet": "Article : hygiène et « maquis » dans la ville d'Abidjan, enquête auprès de tenanciers et d'employés (Yao, Ziglôbitha 2025)",
+    "post_id": "1497944830062628_122119270371560327",
+    "programme_pour": "publié le 2026-12-24T08:35Z"
+   },
+   {
+    "date": "2026-12-24",
+    "cle": "observatoire-data-story-emploi-informel",
+    "sujet": "Data story de l'Observatoire sur l'emploi informel (ENE 2019 : 89,2 % ; 2016 : 93,6 % ; hommes 85,5 %, femmes 94,5 %) — texte « publications_reseaux » du 23/12 repris",
+    "post_id": "1497944830062628_122119270413560327",
+    "programme_pour": "2026-12-24T12:00:00Z"
+   },
+   {
+    "date": "2026-12-24",
+    "cle": "10.56557/jobari/2024/v30i68910",
+    "sujet": "Article : la « Boutique paysanne », espace commun de promotion des produits locaux et autonomisation des femmes transformatrices (Kouassi-Lago & Coulibaly, JOBARI 2024)",
+    "post_id": "1497944830062628_122119270479560327",
+    "programme_pour": "2026-12-24T18:00:00Z"
    }
   ],
   "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."
