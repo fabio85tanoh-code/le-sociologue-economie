@@ -2743,7 +2743,8 @@
     "Contrôles techniques au vert : 34 JSON valides, node --check (app.js, blog.js, formations.js, cloud.js), 19 cours et 19 PowerPoint, 72 graphiques valides, aucune mention interdite, 25 brèves < 90 jours mises à jour à 06:50 UTC ; Playwright 9 pages × 2 largeurs sans erreur ni débordement.",
     "Liens : Recherche 9/10 (1 blocage 406) ; auteur 1/5 en 200, 4 blocages d'éditeurs ; aucun lien mort avéré.",
     "Qualité éditoriale : WDI SI.DST.10TH.10 / FRST.20 + 02ND.20 (2021) et EN.GHG.CO2.LU / ALL (2020) conformes ; brève Air Côte d'Ivoire conforme à Abidjan.net.",
-    "Rapport du 26/12 publié ; data/agents.json inchangé (Superviseur à 08:00) ; index.html de l'artifact identique à celui du site public hors ajouts SEO."
+    "Rapport du 26/12 publié ; data/agents.json inchangé (Superviseur à 08:00) ; index.html de l'artifact identique à celui du site public hors ajouts SEO.",
+    "Synchronisation du site public : commit e4c057f (12 fichiers, index.html inchangé) ; site public vérifié après déploiement (accueil 200, /api/debats 1 débat, /api/chat OK)."
    ],
    "problemes": [
     "Vérification des brèves par WebFetch impossible (autorisation non accordée en exécution automatique) : contrôle fait par curl sur la page source."

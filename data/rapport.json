@@ -92,8 +92,8 @@
   },
   {
    "agent": "synchronisation",
-   "statut": "alerte",
-   "resume": "Synchronisation en cours au moment de la rédaction : 13 fichiers modifiés depuis le 24/12 (blog.js, styles.css, actualités, auteur, content, courses, formations, journal, promotion, rapport, 2 PowerPoint) ; résultat consigné au journal."
+   "statut": "ok",
+   "resume": "Commit e4c057f poussé sur main (12 fichiers : blog.js, styles.css, actualités, auteur, content, courses, formations, journal, promotion, rapport, 2 PowerPoint ; index.html inchangé). Site public vérifié après déploiement : accueil 200, rapport du 26/12 en ligne, nouvelle visualisation présente, /api/debats renvoie 1 débat, /api/chat répond (champ text non vide)."
   }
  ],
  "optimisations": [
