@@ -93,7 +93,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "À compléter après la synchronisation."
+   "resume": "Commit 6d8053f poussé sur main (10 fichiers : blog.js, actualités, auteur, cours, 2 PowerPoint, promotion, recherche, journal, rapport ; index.html inchangé). Contrôle à 08:15 UTC : accueil 200, /api/debats JSON (1 débat), /api/chat répond (texte non vide), blog.js et rapport du jour servis."
   }
  ],
  "optimisations": [
