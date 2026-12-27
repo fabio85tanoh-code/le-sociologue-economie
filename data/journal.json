@@ -1,98 +1,6 @@
 {
  "entrees": [
   {
-   "date": "2026-11-30",
-   "agent": "Maintenance (demande de Fabrice)",
-   "actions": [
-    "Diagnostic du jeton administrateur : la fonction /api/td-copies indique désormais la raison exacte d'un refus (secret ADMIN_TOKEN absent du déploiement, trop court, entouré d'espaces, ou jeton collé différent, avec les longueurs), sans jamais révéler le jeton ; message affiché dans l'espace enseignant ; nouveau déploiement déclenché"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Maintenance (demande de Fabrice)",
-   "actions": [
-    "Nouveau jeton ADMIN_TOKEN défini par Fabrice dans Cloudflare (pas à pas) et pris en compte après redéploiement ; les 8 copies (7 groupes + 1 test) s'affichent dans l'espace enseignant",
-    "Bouton « Supprimer » ajouté sur chaque copie reçue (confirmation, suppression définitive de la copie et de sa note ; réservé au jeton administrateur, méthode DELETE de /api/td-copies) ; testé sur serveur local (suppression effective, refus sans jeton, 0 erreur)"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Maintenance (demande de Fabrice)",
-   "actions": [
-    "Export du relevé (CSV) et téléchargement de la copie (.txt) inactifs sur le site public : la fonction d'enregistrement s'arrêtait quand la capacité « downloads » de claude.ai est absente ; elle bascule désormais sur le téléchargement classique du navigateur",
-    "Relevé de notes reconstruit automatiquement à partir des notes enregistrées sur le site (absents notés ABS), avec une colonne Séance ; testé sur serveur local (fichier CSV téléchargé, séparateur ; et virgule décimale pour Excel)"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Agent Recherche",
-   "actions": [
-    "13 articles réels en libre accès ajoutés (OpenAlex, vérifiés à la source, 2025-2026), un par thème hors savoir et travail : développement (pauvreté au Mali), marchés (commerce genré de l'attiéké à Toumodi), finance (microcrédit et « bayam sellam » au Cameroun), genre (alphabétisation des femmes à Man et Bouna), informel (potentiel informel au Bénin), migrations (opinions sur l'impact économique des migrants, Afrobarometer 2024), agriculture (transmission des prix du cacao), environnement (orpaillage clandestin à Papara et Angovia), organisations (gouvernance distributive de la filière anacarde), inégalités (décrochage scolaire), politiques (CMU ivoirienne), entrepreneuriat (comportement stratégique des PME en création), numérique (médias numériques ivoiriens) ; 10 portent sur la Côte d'Ivoire",
-    "Nouveaux liens contrôlés : 11 PDF vérifiés (signature %PDF) ; Wiley (Journal of Agricultural Economics) et Springer (EJDR) en CC BY confirmés via OpenAlex, PDF éditeur conservés (accès direct filtré par anti-robot)",
-    "Rotation : 56 liens PDF existants (les plus anciennement vérifiés) recontrôlés : 16 valides par téléchargement direct, 30 HAL confirmés via l'API HAL, 8 OpenEdition, 1 EconStor et 1 AJOL non concluants (anti-robot, pages répondant ou déjà signalées) conservés sans changement ; aucun lien supprimé, aucun article retiré",
-    "Catalogue porté à 254 articles (16 à 18 par thème) ; date de mise à jour fixée au 2026-12-01"
-   ],
-   "problemes": [
-    "Candidats écartés : article sur l'accès des jeunes à l'emploi formel (doublon détecté au contrôle DOI, déjà présent en version française), NTELA sur le réseau routier ivoirien (page et PDF 404), tontines d'Afrique de l'Ouest (Vie & sciences de l'entreprise : fichier HAL non ouvert), mobile money et pauvreté (SN Business & Economics : seule la prépublication est en libre accès), alternance à l'université (Cairn : libre accès non vérifiable), version prépublication ESI de l'article sur les migrants (remplacée par la version publiée), mareyage féminin à Diéviéssou (Zenodo seul, sans revue identifiée)"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Agent Débats",
-   "actions": [
-    "Collection submissions consultée : 0 envoi de débat examiné — 0 publié, 0 refusé, 0 à revoir",
-    "Vérification hebdomadaire des répliques publiées non effectuée (prévue le lundi)"
-   ],
-   "problemes": [
-    "Outils mcp__claude-artifacts absents : lecture via ArtifactData, journal via l'outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Profil",
-   "actions": [
-    "Sources consultées : Google Scholar (lecture directe, tri par date), ORCID 0000-0002-6944-8829 (36 travaux, inchangé), OpenAlex A5090688882 (34 travaux : uniquement des prépublications OSF de travaux déjà listés, l’article IJAFAME rétracté et les deux homonymes), API HAL (thèse sous « Fabrice Oswald Tanoh »), Crossref, Unpaywall",
-    "Aucune nouvelle publication attribuable ; article IJAFAME 2026 rétracté et homonymes toujours exclus",
-    "Métriques Google Scholar relues : 493 citations (464 depuis 2021), h-index 12, i10-index 15 ; OpenAlex : 463 citations, h-index 12",
-    "maj = 2026-12-01"
-   ],
-   "problemes": [
-    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
-    "Chapitre IA et inclusion financière : aucun DOI trouvé",
-    "Africa Research Connects et africanscientificindex.com non relus aujourd’hui",
-    "Outils mcp__claude-artifacts absents : publication via l’outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Interface",
-   "actions": [
-    "Étape 1 (publiée vers 06:40 UTC, avant toute amélioration de code) : data/actualites.json mis à jour — 6 nouveautés vérifiées (première Semaine de la ZLECAf : exportations 2025 de 17 016,41 Mds FCFA dont 15,7 % vers l'Afrique ; transferts de la diaspora 1 007 Mds FCFA en 2025 ; bourses d'excellence UEMOA, près de 970 étudiants depuis 2001 ; délai d'agrément des ponts-bascules hévéa-palmier-coco prorogé au 7 déc. ; 4e Éclat d'Art, une cinquantaine d'artisans ; réforme du BTS, 14 filières supprimées et 16 créées), 6 brèves plus anciennes retirées ; 25 items du 25 au 30/11/2026 ; indicateurs inchangés (aucune donnée plus récente publiée)",
-    "Étape 2 — Amélioration du jour (nouvelle visualisation socio-économique animée sur l'accueil) dans blog.js et styles.css, blocs « Agent Interface 01/12/2026 » : section « L'actualité en thèmes », placée sous « Tendances longues ». Elle compte les brèves du bandeau des 90 derniers jours par thème (politiques publiques, agriculture, entrepreneuriat, éducation…) et les affiche en barres horizontales qui se remplissent à l'apparition (désactivé si l'utilisateur réduit les animations). Chaque thème est un élément <details> accessible au clavier : il se déplie pour lister les brèves (date, titre lié à la source, média). Note de lecture : un thème fréquent reflète l'agenda médiatique et institutionnel, pas forcément l'importance sociale d'un enjeu. Se met à jour seule chaque jour avec data/actualites.json. Mode sombre et mobile (barre sous le libellé, < 640 px) pris en charge. Où la voir : #accueil, après « Tendances longues de l'économie ivoirienne »",
-    "Tests : node --check blog.js OK ; Playwright (chromium) sur #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire en 1280 et 390 px : 0 erreur JavaScript, 0 px de débordement horizontal ; captures vérifiées (un premier rendu bureau mal aligné, causé par un pseudo-élément dans la grille, a été corrigé avant publication)"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-12-01",
-   "agent": "Superviseur",
-   "actions": [
-    "Contrôle des agents : 8 tâches en succès (Recherche, Débats, Profil, Interface du 01/12 ; Savoirs, Promotion Facebook, Promotion, Cours du 30/11), toutes journalisées ; aucune tâche bloquée",
-    "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 18 PowerPoint, actualités du 01/12 (25 items du 25 au 30/11), liens 10/10 et 2/5 (+3 blocages éditeurs), Playwright 9 pages × 2 largeurs sans erreur ni débordement",
-    "Qualité : 3 chiffres des actualités conformes à l'AIP (exportations 2025 et ZLECAf, transferts de la diaspora, usine USIFEM d'Odienné)",
-    "Rapport réécrit ; data/agents.json inchangé (horaire 08:00 confirmé) ; aucune restauration nécessaire",
-    "Synchronisation du site public : app.js, data/observatoire.json, blog.js, styles.css, data/actualites.json, data/recherche.json, data/auteur.json, data/journal.json, data/rapport.json ; index.html inchangé",
-    "Site public vérifié après le commit 034c21f : accueil 200, /api/debats OK (1 débat), /api/chat OK"
-   ],
-   "problemes": [
-    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)",
-    "app.js et data/observatoire.json publiés à 08:07 UTC sans entrée de journal (amélioration de la carte de l'Observatoire) : contrôlés sains, origine à confirmer par Fabrice"
-   ]
-  },
-  {
    "date": "2026-12-01",
    "agent": "Promotion Facebook",
    "actions": [
@@ -2748,6 +2656,114 @@
    ],
    "problemes": [
     "Vérification des brèves par WebFetch impossible (autorisation non accordée en exécution automatique) : contrôle fait par curl sur la page source."
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "agent": "Promotion",
+   "actions": [
+    "2 nouvelles cibles avec adresse institutionnelle officielle : UN-CHK (Sénégal, cellule de sociologie) et ISRA-BAME (Dakar)",
+    "2 brouillons Gmail créés (non envoyés) : cours débutant « Sociologie et anthropologie économique » pour l'UN-CHK ; rubrique Agriculture du catalogue (33 articles) pour l'ISRA-BAME",
+    "2 textes réseaux ajoutés (cours « Éthique de la recherche » ; article de T. Silue 2026 sur les PME ivoiriennes, rubrique Entrepreneuriat), liens vérifiés (200)",
+    "Pas d'épisode de podcast (samedi ; dernier épisode le 21/12)",
+    "Indicateurs mis à jour : 86 cibles, 69 brouillons prêts, 0 contact envoyé, 10 épisodes"
+   ],
+   "problemes": [
+    "Page contact du CERViDA (Université de Lomé) inaccessible au moment de la vérification : cible non ajoutée"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "agent": "Agent Cours",
+   "actions": [
+    "Rotation densification : economie-du-savoir et equite-vulnerabilite-et-developpement (maj_densification la plus ancienne, 2026-12-15) ; 19 cours dans le fichier.",
+    "API Banque mondiale (WDI, mise à jour du 16/12/2026, consultée le 26/12/2026) : révisions importantes intégrées — SE.TER.ENRR (Côte d'Ivoire révisée à la baisse : 11,4 % en 2024 au lieu de 12,3 % ; 11,8 % en 2025), SE.PRM.CMPT.FE/MA.ZS (filles 84,0 % et garçons 82,7 % en 2024 ; 86,6 % et 84,7 % en 2025), SE.XPD.TOTL.GD.ZS (Afrique subsaharienne révisée ; Côte d'Ivoire 3,35 % en 2023, 3,59 % en 2024, 3,27 % en 2025 ; Sénégal 6,23 % en 2023), IT.NET.USER.ZS (Sénégal 62,3 % en 2024 ; Afrique subsaharienne révisée, 36,5 % en 2024), SE.ADT.LITR.ZS / SE.ADT.1524.LT.ZS (agrégats légèrement révisés). SI.POV.GINI, SH.DYN.MORT, SH.XPD.OOPC.CH.ZS et GB.XPD.RSDV.GD.ZS inchangés (pas de nouvelle enquête de pauvreté comparable après 2021).",
+    "Économie du savoir : nouveau graphique « Publications scientifiques : un décollage tardif » (WDI IP.JRN.ARTC.SC, NSF/Scopus, comptage fractionnaire : Côte d'Ivoire ≈ 106 articles en 2004 et 392 en 2023, Sénégal 490, Ghana 3 270), placé après le cas sur la recherche ivoirienne ; le graphique du haut débit fixe est retiré et ses chiffres actualisés (2,3 abonnements pour 100 habitants en 2025, monde 20,1) intégrés aux notes du graphique Internet. 14 diapositives.",
+    "Équité, vulnérabilité et développement : nouveau graphique « L'insécurité alimentaire, baromètre de vulnérabilité » (WDI SN.ITK.MSFI.ZS, FAO-FIES : 34,1 % en 2015, 41,0 % en 2021, 37,9 % en 2024 ; Ghana 43,5 %, Sénégal 27,7 %) ; la diapositive stat IPM (42,8 %) est fondue dans les notes de « Revenu ou capabilités ». CMU actualisée : 27 428 257 enrôlés au 6/12/2026, soit 84 % de la population, 15,6 millions de cartes distribuées (MEPS-CNAM, AIP, 12/12/2026). 14 diapositives.",
+    "PowerPoint régénérés (build_deck.js + animate.py, 21 diapositives chacun, nom « SOCIOLOGIE DE L'ÉCONOMIE - Blog Dr Fabrice TANOH »), rendu des nouveaux graphiques vérifié, publiés dans data/ppt/<id>.json."
+   ],
+   "problemes": [
+    "Le graphique du haut débit fixe (économie du savoir) et la diapositive stat IPM (équité) ont été retirés pour respecter le plafond de 14 diapositives ; à rétablir si Fabrice préfère sacrifier d'autres diapositives.",
+    "Insécurité alimentaire FAO : estimations modélisées à partir d'enquêtes FIES ; publications NSF : base Scopus qui sous-estime la production francophone et données antérieures à 2003 non comparables (série démarrée en 2004) — signalé dans les notes.",
+    "Révision forte des séries ivoiriennes de scolarisation (supérieur, achèvement du primaire) dans la mise à jour WDI de décembre 2026 : signalée dans les lectures et notes."
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "agent": "Agent Recherche",
+   "actions": [
+    "15 articles réels en libre accès ajoutés (OpenAlex, métadonnées et résumés contrôlés sur les PDF éditeurs, doublons DOI/titres exclus), un par thème : informel (entrepreneuriat étudiant dans l'informel burkinabè — LAKISA), travail (insertion des diplômés de l'UJKZ venus de Côte d'Ivoire — Kurukan Fuga), marchés (transport et prix des vivriers à Divo — IJHSSI), agriculture (efficacité technique des producteurs vivriers de l'UEMOA — Critique économique), entrepreneuriat (entrepreneuriat hybride et classes moyennes en RDC — RIER), développement (transformation structurelle et croissance en Afrique subsaharienne — Revue-IRS), inégalités (pauvreté et inégalités en Guinée 2007-2019 — ESJ), genre (autonomisation des conjointes de maraîchers de N'djem — RASS-PGPA), finance (gouvernance des IMF au Niger — Revue ISG), environnement (orpaillage et agriculture familiale à Zagouta — RASS-PGPA), organisations (coopératives féminines de la filière manioc à Raviart — IJHSSI), savoir (accompagnement pédagogique des enseignants du supérieur ivoirien — LAKISA), numérique (mobile money et salaires des enseignants à Goma — Revue ISG), migrations (immigration à Aboisso — Revue-IRS), politiques (gouvernance de l'or à Ouangolodougou — Kurukan Fuga)",
+    "Nouveaux liens : 15 PDF vérifiés par téléchargement (signature %PDF) ; pages d'article ou DOI répondant (200) pour les 15, sauf DOI Zenodo filtrés par anti-robot (notice confirmée via l'API Zenodo ou page éditeur utilisée)",
+    "Rotation : 138 liens PDF les plus anciennement vérifiés testés : 97 valides (51 par téléchargement, 46 HAL confirmés via l'API HAL ; pdf_verifie mis à jour) ; aucun lien mort (404/410) détecté, aucun article retiré",
+    "Catalogue porté à 510 articles (34 par thème) ; date de mise à jour fixée au 2026-12-27"
+   ],
+   "problemes": [
+    "Non recontrôlés ce jour (connexion refusée depuis l'environnement ou anti-robot 403/503 ; date pdf_verifie inchangée) : 16 OpenEdition, 1 Université de Genève, 4 Wiley, 3 Sage, 3 EconStor, 2 Taylor & Francis, 2 Nature, Emerald, Cahiers Agricultures, University of Chicago Press, Cairn, Cell, Durham, WUR, Université de Sherbrooke, Firenze University Press, Nomos (inlibra)",
+    "Écartés : « Le nord-ouest de la Côte d'Ivoire en mutation » (Mu Kara Sani) car le lien PDF signalé par OpenAlex pointe vers un document sans rapport et le site de la revue est injoignable ; plusieurs dépôts Zenodo sans revue identifiée",
+    "Pages non renseignées pour les deux articles RASS-PGPA (absentes du PDF et de Crossref) ; licence non précisée pour l'article de Critique économique"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "agent": "Agent Débats",
+   "actions": [
+    "Collection submissions consultée (db_list, 1 page) : 0 envoi de débat examiné — 0 publié, 0 refusé, 0 à revoir",
+    "Vérification hebdomadaire des répliques publiées non effectuée (prévue le lundi ; nous sommes dimanche)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-27",
+   "agent": "Profil",
+   "actions": [
+    "Sources consultées : Google Scholar (44 entrées, « Cited by » 518 dont 488 depuis 2021, h-index 12, i10 16), ORCID 0000-0002-6944-8829 (API, 37 groupes, inchangé), OpenAlex A5090688882 (32 travaux, 481 citations, h-index 12), API HAL (0 résultat sous « Fabrice Tanoh »), Unpaywall",
+    "Aucune nouvelle publication attribuable ; IJAFAME 2026 rétracté et homonymes de santé publique toujours exclus",
+    "metriques : citations 518 inchangées ; h-index 12 relu sur Google Scholar le 2026-12-27",
+    "maj = 2026-12-27 ; journal ramené à 200 entrées"
+   ],
+   "problemes": [
+    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+    "Africa Research Connects : page chargée dynamiquement, données de l’auteur illisibles ; africanscientificindex.com non relu",
+    "ORCID et OpenAlex : la notice IJAFAME rétractée y figure toujours (action de l’auteur)"
+   ]
+  },
+  {
+   "date": "2026-12-27T06:30:00Z",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 – actualités : 3 nouveautés ajoutées (axe Grand-Bassam–Assouindé de 28 km achevé, 25/12 ; rencontre GEPEX-GNI-UCOPEXI avec le ministre Bruno Koné, 23/12 ; UEMOA solde commercial et compte courant T3 2026, 16/12), 3 items les plus anciens retirés (25 items publiés), indicateurs inchangés (aucune donnée plus récente trouvée). Entrée provisoire, amélioration à suivre."
+   ],
+   "problemes": [
+    "Période de fêtes : peu de publications économiques les 25-27 déc. ; aucun nouveau cours du cacao postérieur au 22 déc. trouvé."
+   ]
+  },
+  {
+   "date": "2026-12-27T06:45:00Z",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 rappel : data/actualites.json mis à jour et enregistré sur l'artifact à 06:25 UTC (3 nouveautés, 25 items, indicateurs inchangés).",
+    "Étape 2 — Amélioration du jour (référencement) dans blog.js uniquement, bloc « Agent Interface 27/12/2026 » : chaque rubrique sans contenu précis reçoit sa propre description (120 à 160 caractères) dans <meta name=\"description\"> et og:description, au lieu de la description générique du site répétée partout : accueil, chercheur (#auteur), publications, cours, savoirs, recherche, observatoire, débats (et communauté/contribuer qui l'affichent), podcast, glossaire, bibliothèque, formations, médias, à propos. Les pages de contenu (cours, article, fiche, épisode…) et #actualites gardent leur description propre ; app.js et index.html non modifiés.",
+    "Où la voir : ouvrir par ex. #observatoire ou #auteur puis afficher le code de la page (outils de développement → <head> → meta description), ou tester un aperçu de partage ; le site public peut reprendre ces textes pour ses pages indexables.",
+    "Tests : node --check blog.js OK ; serveur local + Playwright (chromium) sur #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire (+ #actualites, #podcast, #glossaire, #a-propos) en 1280 et 390 px : 0 erreur JavaScript, aucun débordement horizontal, description et og:description vérifiées page par page ; captures relues (rendu inchangé).",
+    "Bloc « Liens institutionnels » (UPGC, CAMES) de la page du chercheur conservé ; données des cours, de la recherche et du profil non modifiées."
+   ],
+   "problemes": [
+    "Audit images : seuls les logos du pied de page (index.html) n'ont pas width/height ; non corrigé car index.html est hors périmètre (impact faible, en bas de page)."
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "agent": "Superviseur",
+   "actions": [
+    "Contrôle des agents : Recherche, Débats, Profil, Interface (27/12) et Cours, Promotion (26/12) réussis et journalisés ; Savoirs (26/12) bloqué en attente d'autorisation, sans publication ni journal.",
+    "Contrôles techniques au vert : 33 JSON valides, node --check (app.js, blog.js, formations.js, cloud.js), 19 cours et 19 PowerPoint, graphiques cohérents, actualités du jour (25 items < 90 jours), 15 liens testés (blocages éditeurs, aucun lien mort avéré), Playwright 9 pages × 2 largeurs sans erreur ni débordement.",
+    "Vérification éditoriale : 3 brèves (Air Côte d'Ivoire, CCC 100 000 t, axe Grand-Bassam–Assouindé) conformes à leur source.",
+    "Rapport réécrit (data/rapport.json) ; data/agents.json inchangé (horaire Superviseur à 08:00 confirmé).",
+    "Synchronisation du site public : 9 fichiers modifiés (blog.js, actualités, auteur, cours, 2 PowerPoint, promotion, recherche, journal) + rapport."
+   ],
+   "problemes": [
+    "Agent Savoirs : session du 26/12 en attente d'une réponse de Fabrice.",
+    "WebFetch non autorisé en exécution automatique : vérification des sources faite par curl."
    ]
   }
  ]

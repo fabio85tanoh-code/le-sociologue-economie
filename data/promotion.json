@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-26",
  "lien_public": "https://le-sociologue-economie.pages.dev",
  "principes": [
   "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -1003,9 +1003,45 @@
    "statut": "brouillon prêt",
    "date": "2026-12-23",
    "note": "Centre de recherche distinct de l'UFR SEG de la même université (déjà contactée via contact@uts.bf)."
+  },
+  {
+   "nom": "Université numérique Cheikh Hamidou Kane (UN-CHK), cellule de sociologie du Pôle Lettres, Sciences Humaines et de l'Éducation (LSHE)",
+   "type": "université publique numérique (cellule de sociologie)",
+   "pays": "Sénégal",
+   "public": "étudiants et tuteurs en sociologie (formation à distance)",
+   "angle": "Cours de niveau débutant « Sociologie et anthropologie économique »",
+   "url_contact": "https://www.unchk.sn/contact/",
+   "email_public": "contact@unchk.edu.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-26",
+   "note": "Adresse générale de l'université publiée sur sa page Contact (ex-Université virtuelle du Sénégal)."
+  },
+  {
+   "nom": "ISRA-BAME (Bureau d'analyses macro-économiques de l'Institut sénégalais de recherches agricoles), Dakar",
+   "type": "unité de recherche socio-économique (agriculture, filières, politiques agricoles)",
+   "pays": "Sénégal",
+   "public": "chercheurs et doctorants en économie et sociologie rurales",
+   "angle": "Catalogue Recherche, rubrique Agriculture (33 articles en libre accès)",
+   "url_contact": "https://www.isra-bame.sn/contactez-nous/",
+   "email_public": "contact@isra-bame.sn",
+   "statut": "brouillon prêt",
+   "date": "2026-12-26",
+   "note": "Adresse institutionnelle en @isra-bame.sn retenue ; l'adresse Gmail du secrétariat, aussi publiée, n'a pas été utilisée."
   }
  ],
  "publications_reseaux": [
+  {
+   "date": "2026-12-26",
+   "reseau": "Facebook / groupes d'étudiants / WhatsApp / X",
+   "statut": "à publier par Fabrice",
+   "texte": "Peut-on interroger une vendeuse d'Adjamé sur ses revenus sans lui demander vraiment son accord ? C'est la question d'ouverture du cours « Éthique de la recherche » (niveau intermédiaire) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». Il présente les trois principes du Rapport Belmont (respect des personnes, bienfaisance, justice) et leurs traductions sur le terrain : consentement éclairé, confidentialité, protection des populations vulnérables et réduction des risques, avec le cadre ivoirien (comité national d'éthique, loi sur les données personnelles). Diaporama, vidéo, quiz et une question de débat : l'observation dissimulée peut-elle être éthiquement justifiée en sociologie économique ? Idéal avant votre premier terrain de mémoire. En accès libre : https://le-sociologue-economie.pages.dev/cours/ethique-de-la-recherche/ #ÉthiqueDeLaRecherche #MéthodesDEnquête #SociologieÉconomique #CôteDIvoire"
+  },
+  {
+   "date": "2026-12-26",
+   "reseau": "LinkedIn / Facebook",
+   "statut": "à publier par Fabrice",
+   "texte": "Qu'est-ce qui distingue les PME ivoiriennes qui pratiquent l'intelligence économique ? À partir d'un questionnaire administré en face à face à 122 dirigeants de PME, Tidiane Silue (International Journal of Accounting, Finance, Auditing, Management and Economics, 2026, vol. 7, n° 10) relie ces pratiques aux caractéristiques organisationnelles et managériales des entreprises : celles qui la pratiquent se distinguent notamment par des ressources financières dédiées à la gestion de l'information. Un article en libre accès, recensé avec 32 autres dans la rubrique Entrepreneuriat du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/entrepreneuriat/ Suivez aussi la page Facebook du blog. #Entrepreneuriat #PME #CôteDIvoire #SociologieÉconomique"
+  },
   {
    "date": "2026-12-23",
    "reseau": "LinkedIn / Facebook / WhatsApp",
@@ -1173,18 +1209,6 @@
    "reseau": "LinkedIn / Facebook",
    "statut": "à publier par Fabrice",
    "texte": "La loi foncière de 1998 a-t-elle ouvert la terre aux femmes rurales ivoiriennes ? Le texte ne fixe aucune condition d'âge ni de sexe pour accéder à la propriété foncière. Pourtant, l'article d'Eric Pete (revue Pensées Genre, Penser Autrement, 2024, vol. 4, n° 1, p. 95-112) constate la persistance d'un faible accès des femmes à la terre, malgré l'espoir suscité par la loi. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur le genre, le foncier et l'économie : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #Foncier #CôteDIvoire #SociologieÉconomique"
-  },
-  {
-   "date": "2026-12-05",
-   "reseau": "LinkedIn / Facebook",
-   "statut": "à publier par Fabrice",
-   "texte": "Qui doit payer pour la forêt ivoirienne disparue : le planteur, le chocolatier ou le consommateur ? Le cours « Économie de l'environnement » (niveau avancé) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » présente les notions d'externalité et de bien commun, compare les solutions de Pigou, de Coase et d'Ostrom, puis les applique à la déforestation liée au cacao, à l'orpaillage et aux politiques de reboisement en Côte d'Ivoire. Diaporama, courte vidéo, quiz et une question de débat : faut-il taxer, payer, interdire ou confier la gestion de la forêt aux communautés locales ? https://le-sociologue-economie.pages.dev/cours/economie-de-l-environnement/ #ÉconomieDeLEnvironnement #SociologieÉconomique #CôteDIvoire"
-  },
-  {
-   "date": "2026-12-05",
-   "reseau": "Facebook / groupes d'étudiants / WhatsApp",
-   "statut": "à publier par Fabrice",
-   "texte": "Le commerce informel transfrontalier rend-il les femmes plus autonomes ? À partir d'entretiens avec 52 commerçantes de Dakola, à la frontière entre le Burkina Faso et le Ghana, Zalissa Wanga et Bowendsom Claudine Valérie Rouamba/Ouedraogo (revue Pensées Genre, Penser Autrement, 2025) montrent la contribution de ce commerce à l'autonomisation socio-économique des femmes, sans en cacher les contraintes. Un article en libre accès, recensé dans la rubrique Genre du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres lectures pour vos exposés et mémoires : https://le-sociologue-economie.pages.dev/recherche/genre/ #GenreEtÉconomie #ÉconomieInformelle #AfriqueDeLOuest #SociologieÉconomique"
   }
  ],
  "brouillons_email": [
@@ -1522,11 +1546,21 @@
    "date": "2026-12-23",
    "cible": "CEDRES (Université Thomas Sankara)",
    "objet": "À l'attention du CEDRES : 480 articles en libre accès de sociologie économique sur l'Afrique de l'Ouest"
+  },
+  {
+   "date": "2026-12-26",
+   "cible": "UN-CHK (Sénégal), cellule de sociologie",
+   "objet": "À l'attention de la cellule de sociologie de l'UN-CHK : un cours gratuit d'initiation à la sociologie économique"
+  },
+  {
+   "date": "2026-12-26",
+   "cible": "ISRA-BAME (Dakar)",
+   "objet": "À l'attention du BAME : 33 articles en libre accès sur les économies agricoles ouest-africaines"
   }
  ],
  "indicateurs": {
-  "cibles": 84,
-  "brouillons_prets": 67,
+  "cibles": 86,
+  "brouillons_prets": 69,
   "contacts_envoyes": 0,
   "episodes_podcast": 10
  },

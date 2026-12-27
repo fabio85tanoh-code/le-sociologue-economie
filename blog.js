@@ -1418,3 +1418,41 @@ AFTER.podcast = (arg) => {
     io.observe(sec);
   };
 })();
+
+/* ===== Agent Interface 27/12/2026 — référencement : description propre à chaque rubrique =====
+   Jusqu'ici, les rubriques sans contenu précis (#auteur, #cours, #recherche, #observatoire…) gardaient la description
+   générique du site dans <meta name="description"> et og:description : les moteurs et les aperçus de partage voyaient
+   le même texte partout. Chaque rubrique reçoit désormais un résumé de 120 à 160 caractères ; les pages de contenu
+   (cours, article, fiche, épisode…) et #actualites gardent leur propre description. */
+(() => {
+  const md = document.querySelector('meta[name="description"]'), ogd = document.querySelector('meta[property="og:description"]');
+  if (!md) return;
+  const D0 = md.content;
+  const DESC = {
+    accueil: "Sociologie économique de la Côte d'Ivoire par Dr Fabrice TANOH : cours gratuits, articles en libre accès, données, actualités sourcées et débats.",
+    auteur: "Dr Fabrice TANOH, maître-assistant en sociologie économique à l'Université Peleforo Gon Coulibaly (Korhogo) : parcours, projets, distinctions et galerie.",
+    publications: "Publications scientifiques de Dr Fabrice TANOH : articles, chapitres et communications sur la lecture, l'éducation, l'épargne et l'économie ivoirienne.",
+    cours: "Cours gratuits de sociologie économique en libre accès : supports, vidéos et exercices adaptés aux réalités de la Côte d'Ivoire, de la licence au master.",
+    savoirs: "Fiches de cours, parcours d'apprentissage, études de cas et quiz de sociologie économique appliqués à la Côte d'Ivoire, du niveau débutant à avancé.",
+    recherche: "Recherche en libre accès sur l'économie ivoirienne : articles, notes et rapports sur l'informel, le cacao, l'épargne, le travail et l'inclusion financière.",
+    observatoire: "Observatoire de l'économie ivoirienne : séries datées et sourcées sur l'emploi, l'informel, la pauvreté, le cacao et l'inclusion financière, avec cartes.",
+    debats: "Débats scientifiques de sociologie économique sur la Côte d'Ivoire : questions ouvertes, positions argumentées et contributions des lecteurs, modérées.",
+    podcast: "Socio-Éco, le podcast de sociologie économique : épisodes courts sur l'informel, l'épargne, les tontines, le cacao, le travail et la finance numérique.",
+    glossaire: "Glossaire de sociologie économique : capital social, informalité, encastrement, rente, précarité, inclusion financière… définis avec des exemples ivoiriens.",
+    bibliotheque: "Bibliothèque ouverte de sociologie économique : ouvrages, articles et rapports en accès libre, classés par thème, pour étudiants et chercheurs.",
+    formations: "Formations certifiantes gratuites en sociologie économique et méthodes d'enquête, avec attestation vérifiable, proposées par Dr Fabrice TANOH.",
+    medias: "Podcasts, vidéos et formats « 5 minutes pour comprendre » pour saisir l'économie ivoirienne : informel, cacao, mobile money, travail et genre.",
+    a: "À propos du blog SOCIOLOGIE DE L'ÉCONOMIE : mission, charte éditoriale, neutralité, transparence et contact de Dr Fabrice TANOH."
+  };
+  DESC.communaute = DESC.contribuer = DESC.debats;
+  const prev = pageTitle;
+  pageTitle = function (b, a) {
+    const t = prev(b, a);
+    try {
+      if (b !== "actualites" && (!a || b === "a" || b === "bibliotheque") && md.content === D0 && DESC[b]) {
+        md.content = DESC[b]; if (ogd) ogd.content = DESC[b];
+      }
+    } catch (e) {}
+    return t;
+  };
+})();

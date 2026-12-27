@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-26T06:50:00Z",
+ "maj": "2026-12-27T06:30:00Z",
  "items": [
+  {
+   "date": "2026-12-25",
+   "theme": "transport",
+   "titre": "Sud-Comoé : l'axe Grand-Bassam–Assouindé, 28 km en 2×2 voies, est achevé",
+   "texte": "Lancés en août 2022, les travaux de bitumage de cette route interurbaine d'environ 28 km (2×2 voies) sont terminés ; l'ouvrage doit faciliter la mobilité et le tourisme.",
+   "source": "Abidjan.net (25 déc. 2026)",
+   "url": "https://news.abidjan.net/articles/750586/bitumage-de-laxe-routier-grand-bassam-assouinde-une-infrastructure-cle-pour-ameliorer-la-mobilite-et-developper-le-tourisme-dans-le-sud-comoe"
+  },
   {
    "date": "2026-12-25",
    "theme": "agriculture",
@@ -24,6 +32,14 @@
    "texte": "Communiqué du 21 déc. 2026 : l'ATC-CI pose cinq conditions de retour (transparence, stocks résiduels, place des transformateurs), après les exportateurs nationaux.",
    "source": "Abidjan.net",
    "url": "https://news.abidjan.net/articles/750572/cafe-cacao-lassociation-des-torrefacteurs-de-cafe-de-cote-divoire-atc-ci-suspend-provisoirement-sa-participation-aux-travaux-de-loia"
+  },
+  {
+   "date": "2026-12-23",
+   "theme": "agriculture",
+   "titre": "Cacao : GEPEX, GNI et UCOPEXI reçus par le ministre Bruno Koné après leur retrait de l'OIA",
+   "texte": "Le 22 déc. 2026, trois organisations d'exportateurs ayant suspendu leur participation à l'OIA ont échangé avec le ministre de l'Agriculture sur la campagne en cours.",
+   "source": "KOACI",
+   "url": "https://www.koaci.com/article/2026/12/23/cote-divoire/economie/cote-divoire-apres-avoir-suspendu-leurs-activites-au-sein-de-loia-des-organisations-de-la-filiere-cacao-ont-rencontre-bruno-kone-la-commercialisation-en-cours-au-centre-des-echanges_203975.html"
   },
   {
    "date": "2026-12-23",
@@ -172,34 +188,18 @@
   {
    "date": "2026-12-16",
    "theme": "regional",
-   "titre": "Ghana : prix plancher du cajou fixé à 12 cedis/kg pour 2026/27",
-   "texte": "La TCDA fixe à GH¢12/kg le prix minimum de la noix de cajou brute pour 2026/27 et reporte de trois mois les exportations en début de saison, au profit des usines locales.",
-   "source": "Commodity Board",
-   "url": "https://commodity-board.com/prix-de-la-noix-de-cajou-stables-au-ghana-avec-le-nouveau-prix-plancher-et-le-report-des-exportations"
-  },
-  {
-   "date": "2026-12-16",
-   "theme": "finance",
-   "titre": "UEMOA : le crédit au secteur privé ralentit à +5,2 % à fin septembre",
-   "texte": "Selon le rapport de politique monétaire de déc. 2026, le crédit au privé croît de 5,2 % sur un an à fin sept. 2026 (6,6 % fin juin) ; croissance prévue : 5,8 % en 2027.",
-   "source": "BCEAO",
-   "url": "https://www.bceao.int/fr/publications/rapport-sur-la-politique-monetaire-dans-lumoa-decembre-2026"
+   "titre": "UEMOA : excédent commercial de 721 Md FCFA, mais déficit courant à 4,5 % du PIB au T3",
+   "texte": "Au 3e trimestre 2026, l'excédent commercial de l'Union atteint 721 Md FCFA ; le déficit courant (1 887,8 Md) passe de 0,6 % à 4,5 % du PIB, selon la BCEAO.",
+   "source": "Bénin Web TV (bulletin trimestriel BCEAO)",
+   "url": "https://beninwebtv.bj/uemoa-excedent-commercial-deficit-courant-troisieme-trimestre-2026/"
   },
   {
    "date": "2026-12-16",
    "theme": "regional",
-   "titre": "BCEAO : l'inflation de l'UEMOA attendue à 2,7 % en moyenne en 2027",
-   "texte": "Rapport de politique monétaire de décembre 2026 : croissance de l'Union prévue à 6,0 % en 2026 puis 5,8 % en 2027 ; inflation à 1,5 % au 3e trimestre 2026.",
-   "source": "BCEAO",
-   "url": "https://www.bceao.int/fr/publications/rapport-sur-la-politique-monetaire-dans-lumoa-decembre-2026"
-  },
-  {
-   "date": "2026-12-16",
-   "theme": "politiques",
-   "titre": "Investissements : le Conseil des ministres dissout le CEPICI",
-   "texte": "Décret du 16 décembre 2026 : le Centre de promotion des investissements est dissous, dans une refonte de la mobilisation des capitaux privés pour le PND 2026-2030.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
+   "titre": "Ghana : prix plancher du cajou fixé à 12 cedis/kg pour 2026/27",
+   "texte": "La TCDA fixe à GH¢12/kg le prix minimum de la noix de cajou brute pour 2026/27 et reporte de trois mois les exportations en début de saison, au profit des usines locales.",
+   "source": "Commodity Board",
+   "url": "https://commodity-board.com/prix-de-la-noix-de-cajou-stables-au-ghana-avec-le-nouveau-prix-plancher-et-le-report-des-exportations"
   }
  ],
  "indicateurs": [
