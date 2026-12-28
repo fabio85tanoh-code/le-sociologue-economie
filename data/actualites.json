@@ -1,6 +1,22 @@
 {
- "maj": "2026-12-27T06:30:00Z",
+ "maj": "2026-12-28T06:45:00Z",
  "items": [
+  {
+   "date": "2026-12-27",
+   "theme": "agriculture",
+   "titre": "Cacao : un premier projet d'adaptation climatique soutenu par la BAD à Soubré et Vavoua",
+   "texte": "Porté par le FIRCA, ce projet est le 1er enregistré au Mécanisme de financement de l'adaptation (ABM) : agroforesterie, arbres d'ombrage, diversification (déc. 2026).",
+   "source": "FAAPA / MAP (27 déc. 2026)",
+   "url": "https://www.faapa.info/blog/cote-divoire-la-bad-soutient-un-projet-de-resilience-climatique-de-la-filiere-cacao/"
+  },
+  {
+   "date": "2026-12-26",
+   "theme": "transport",
+   "titre": "Bouaké : un pôle logistique de plus de 550 hectares prévu entre 2027 et 2030",
+   "texte": "Entrepôts, terminal à conteneurs, douane et zone industrielle sur 550 ha, reliés à l'autoroute du Nord et au rail Abidjan-Ouaga ; travaux prévus de 2027 à 2030.",
+   "source": "FAAPA / MAP (26 déc. 2026)",
+   "url": "https://www.faapa.info/blog/cote-divoire-un-pole-logistique-de-plus-de-550-hectares-en-projet-a-bouake/"
+  },
   {
    "date": "2026-12-25",
    "theme": "transport",
@@ -64,6 +80,14 @@
    "texte": "Séance du 22 déc. 2026 : +2,4 % à New York et 4 789 £/t à Londres (+1,1 %), sur fond de craintes pour les récoltes ivoirienne, ghanéenne et équatorienne.",
    "source": "Business Recorder (Reuters)",
    "url": "https://www.brecorder.com/news/amp/40454887"
+  },
+  {
+   "date": "2026-12-21",
+   "theme": "programmes sociaux",
+   "titre": "Climat : 11,4 milliards FCFA du Fonds pertes et préjudices (FRLD) pour 2027-2030",
+   "texte": "Approuvés le 17 déc. 2026 à Manille, les 11,4 Md FCFA financeront un système national d'aide et de relèvement des communautés touchées, sur 2027-2030.",
+   "source": "Portail officiel du Gouvernement (via APO, 21 déc. 2026)",
+   "url": "https://www.africa-newsroom.com/press/resiliente-face-aux-changements-climatiques--la-cote-divoire-obtient-114-milliards-fcfa-du-fonds-pour-repondre-aux-pertes-et-prejudices?lang=fr"
   },
   {
    "date": "2026-12-21",
@@ -171,35 +195,11 @@
   },
   {
    "date": "2026-12-17",
-   "theme": "agriculture",
-   "titre": "Cacao : le cours remonte vers 5 350 $/t sous l'effet de l'harmattan",
-   "texte": "Le 17 déc. 2026, le cacao à New York est remonté vers 5 350 $/t, plus haut d'une semaine : l'harmattan assèche les zones de production en Côte d'Ivoire et au Ghana.",
-   "source": "Trading Economics",
-   "url": "https://tradingeconomics.com/commodity/cocoa/news/610740"
-  },
-  {
-   "date": "2026-12-17",
    "theme": "finance",
    "titre": "Finances publiques : 4 110,6 milliards FCFA de recettes à fin juin 2026",
    "texte": "À fin juin 2026, les recettes publiques ivoiriennes atteignaient 4 110,6 milliards FCFA, soit 102,4 % de l'objectif de la période (budget 2026 : 17 350,2 milliards).",
    "source": "KOACI",
    "url": "https://www.koaci.com/article/2026/12/17/cote-divoire/economie/cote-divoire-la-gestion-des-finances-publiques-ivoiriennes-compte-parmi-les-modeles-africains-lexpertise-du-ministre-adama-coulibaly-saluee_203779.html"
-  },
-  {
-   "date": "2026-12-16",
-   "theme": "regional",
-   "titre": "UEMOA : excédent commercial de 721 Md FCFA, mais déficit courant à 4,5 % du PIB au T3",
-   "texte": "Au 3e trimestre 2026, l'excédent commercial de l'Union atteint 721 Md FCFA ; le déficit courant (1 887,8 Md) passe de 0,6 % à 4,5 % du PIB, selon la BCEAO.",
-   "source": "Bénin Web TV (bulletin trimestriel BCEAO)",
-   "url": "https://beninwebtv.bj/uemoa-excedent-commercial-deficit-courant-troisieme-trimestre-2026/"
-  },
-  {
-   "date": "2026-12-16",
-   "theme": "regional",
-   "titre": "Ghana : prix plancher du cajou fixé à 12 cedis/kg pour 2026/27",
-   "texte": "La TCDA fixe à GH¢12/kg le prix minimum de la noix de cajou brute pour 2026/27 et reporte de trois mois les exportations en début de saison, au profit des usines locales.",
-   "source": "Commodity Board",
-   "url": "https://commodity-board.com/prix-de-la-noix-de-cajou-stables-au-ghana-avec-le-nouveau-prix-plancher-et-le-report-des-exportations"
   }
  ],
  "indicateurs": [

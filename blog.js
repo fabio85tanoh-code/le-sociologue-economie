@@ -1456,3 +1456,57 @@ AFTER.podcast = (arg) => {
     return t;
   };
 })();
+
+/* ===== Agent Interface 28/12/2026 — ACCUEIL : « La finance qui s'élargit » (inclusion financière) =====
+   Nouvelle visualisation animée tirée de data/observatoire.json (série « inclusion-financiere », Global Findex)
+   et des indicateurs de data/actualites.json (taux de bancarisation strict et taux d'utilisation des services
+   financiers de la BCEAO) : 1) colonnes qui montent à l'apparition, une par vague Findex (2014 → 2024), avec le
+   gain en points ; 2) « Trois mesures, trois définitions » : barres comparées, chacune avec sa source, sa période et
+   un avertissement (champs différents : enquête auprès des adultes vs comptes recensés par la BCEAO) — aucune
+   lecture en entonnoir. Valeurs en texte pour les lecteurs d'écran, animation désactivée si l'utilisateur réduit
+   les animations, couleurs du mode sombre et de l'impression. Sans données, le bloc ne s'affiche pas. */
+(() => {
+  const n1 = v => (Math.round(v * 10) / 10).toFixed(1).replace(".", ",").replace(/,0$/, "");
+  const pts = s => ((s && s.points) || []).filter(p => p && typeof p.annee === "number" && typeof p.valeur === "number").sort((a, b) => a.annee - b.annee);
+  const num = v => { const m = String(v || "").replace(/\s/g, "").match(/(\d+(?:[.,]\d+)?)%/); return m ? parseFloat(m[1].replace(",", ".")) : NaN; };
+  function block() {
+    const S = (((OBS || {}).series) || []).find(s => s.id === "inclusion-financiere");
+    const P = pts(S); if (P.length < 2) return "";
+    const a = P[0], z = P[P.length - 1], gain = z.valeur - a.valeur;
+    const cols = P.map((p, i) => `<li class="fin-c" style="--h:${p.valeur}%;--d:${120 + i * 160}ms"><span class="fin-v">${n1(p.valeur)} %</span><span class="fin-b" aria-hidden="true"></span><span class="fin-y">${p.annee}</span></li>`).join("");
+    const IND = (((ACTU || {}).indicateurs) || []);
+    const pick = re => IND.find(x => re.test(String(x.label || "")) && !isNaN(num(x.valeur)));
+    const bq = pick(/bancarisation/i), us = pick(/usage|utilisation/i);
+    const rows = [];
+    if (bq) rows.push({ lab: "Comptes bancaires (taux strict)", v: num(bq.valeur), per: bq.periode, src: bq.source, url: bq.url, cls: "b", def: "comptes ouverts dans les banques, CCP et caisses d'épargne, rapportés à la population adulte" });
+    rows.push({ lab: "Adultes déclarant un compte", v: z.valeur, per: String(z.annee), src: "Global Findex (Banque mondiale)", url: S.url, cls: "o", def: "enquête auprès d'environ 1 000 adultes : banque, institution financière ou monnaie mobile" });
+    if (us) rows.push({ lab: "Usage des services financiers (élargi)", v: num(us.valeur), per: us.periode, src: us.source, url: us.url, cls: "g", def: "ajoute la microfinance et la monnaie électronique (comptes recensés par la BCEAO)" });
+    const bars = rows.map((r, i) => `<li class="fin-r"><div class="fin-rh"><span>${esc(r.lab)}</span><b class="${r.cls}">${n1(r.v)} %</b></div><span class="fin-rb" aria-hidden="true"><i class="${r.cls}" style="--w:${Math.min(r.v, 100)}%;--d:${150 + i * 140}ms"></i></span><small>${esc(r.per || "")} · <a href="${esc(r.url || "#observatoire")}" target="_blank" rel="noopener">${esc(r.src || "")}</a> — ${esc(r.def)}</small></li>`).join("");
+    const hasFin = (((ACTU || {}).items) || []).some(x => String(x.theme || "").toLowerCase() === "finance");
+    const para = `En ${z.annee}, ${n1(z.valeur)} % des adultes ivoiriens déclarent un compte, contre ${n1(a.valeur)} % en ${a.annee} : +${n1(gain)} points en ${z.annee - a.annee} ans, portés surtout par la monnaie mobile. Mais selon ce que l'on compte, la « bancarisation » ne dit pas la même chose.`;
+    return `<section class="s finc" aria-labelledby="fincH"><div class="wrap"><div class="sh"><div><div class="kicker">Finance et inclusion</div><h2 id="fincH">La finance qui s'élargit</h2><p>${para}</p></div>${hasFin ? `<a href="#actualites-finance">Actualités de la finance →</a>` : `<a href="#actualites">Toutes les actualités →</a>`}</div>
+      <div class="fin-grid">
+        <figure class="cc-chart fin-card"><figcaption><b>${esc(S.titre)}</b> (${esc(S.unite || "%")})</figcaption>
+          <ol class="fin-cols" aria-label="Part des adultes possédant un compte : ${P.map(p => `${n1(p.valeur)} % en ${p.annee}`).join(", ")}.">${cols}</ol>
+          <p class="fin-gain"><b>+${n1(gain)} points</b> entre ${a.annee} et ${z.annee}, soit environ ${n1(gain / (z.annee - a.annee))} point${gain / (z.annee - a.annee) >= 2 ? "s" : ""} par an en moyenne.</p>
+          <p class="cc-src">Source : <a href="${esc(S.url)}" target="_blank" rel="noopener">${esc(S.source)}</a>. Vagues d'enquête espacées de 3 à 4 ans.</p></figure>
+        <figure class="cc-chart fin-card"><figcaption><b>Trois mesures, trois définitions</b> : qui compte-t-on comme « bancarisé » ?</figcaption>
+          <ul class="fin-rows">${bars}</ul>
+          <p class="fin-warn">Ces taux ne s'emboîtent pas : ils reposent sur des sources, des périodes et des champs différents. Leur écart rappelle surtout qu'avoir un compte ne dit rien de son usage réel (épargne, crédit, tontine, transferts).</p>
+          <p class="cc-src"><a href="#observatoire">Méthodologie et séries complètes dans l'observatoire →</a></p></figure>
+      </div></div></section>`;
+  }
+  const acc = ROUTES.accueil;
+  ROUTES.accueil = (arg) => { const h = acc(arg); let b = ""; try { b = block(); } catch (e) { b = ""; } if (!b) return h;
+    for (const re of [/(<section class="s tsf[\s\S]*?<\/section>)/, /(<section class="s popu[\s\S]*?<\/section>)/, /(<section class="s cocoa[\s\S]*?<\/section>)/]) if (re.test(h)) return h.replace(re, "$1" + b);
+    return h + b; };
+  const accA = AFTER.accueil;
+  AFTER.accueil = (x) => { accA(x);
+    const sec = document.querySelector("section.finc"); if (!sec) return;
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const play = () => { if (reduce) { sec.classList.add("in"); return; } requestAnimationFrame(() => requestAnimationFrame(() => sec.classList.add("in"))); };
+    if (reduce || !("IntersectionObserver" in window)) { play(); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { play(); io.disconnect(); } }), { threshold: .2 });
+    io.observe(sec);
+  };
+})();

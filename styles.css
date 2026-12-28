@@ -950,3 +950,34 @@ section.tsf .cc-src a,section.tsf .tsf-rec a{display:inline!important}
 @media (max-width:760px){.tsf-grid{grid-template-columns:1fr}.tsf-w{max-width:100%;gap:3px}.tsf-jh b{font-size:1.4rem}.tsf-gr{grid-template-columns:62px minmax(0,1fr) 50px;gap:8px}}
 @media (prefers-reduced-motion:reduce){.tsf-q,.tsf-jb i,.tsf-gb i{transition:none!important}}
 @media print{.tsf-jb i,.tsf-gb i{transform:none!important}section.tsf .tsf-w .tsf-q.on{background:var(--orange)!important;transform:none!important}.tsf-grid{grid-template-columns:1fr}}
+
+/* ===== Agent Interface 28/12/2026 — ACCUEIL : « La finance qui s'élargit » (inclusion financière, voir blog.js) ===== */
+.fin-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.fin-grid>*{min-width:0}
+.fin-card{margin:0;display:flex;flex-direction:column;gap:12px}
+.fin-cols{list-style:none;margin:0;padding:0 0 0;display:flex;align-items:flex-end;gap:14px;height:220px;border-bottom:1px solid var(--line)}
+.fin-c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0;position:relative}
+.fin-b{display:block;width:100%;max-width:72px;height:var(--h);border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--orange),var(--orange-d));transform-origin:bottom;transform:scaleY(0);transition:transform 1s cubic-bezier(.3,.7,.2,1) var(--d,0ms)}
+.fin-c:last-child .fin-b{background:linear-gradient(180deg,var(--green),var(--green-d))}
+.fin-v{font-weight:700;font-size:.9rem;font-variant-numeric:tabular-nums;margin-bottom:6px;opacity:0;transition:opacity .4s ease calc(var(--d,0ms) + .6s)}
+.fin-y{position:absolute;bottom:-24px;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+section.finc.in .fin-b{transform:scaleY(1)}
+section.finc.in .fin-v{opacity:1}
+.fin-gain{margin:26px 0 0;font-size:.92rem}
+.fin-gain b{color:var(--green-d);font-family:var(--serif);font-size:1.25rem}
+.fin-card .cc-src{margin-top:auto}
+.fin-rows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.fin-rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.92rem}
+.fin-rh b{font-family:var(--serif);font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fin-rh b.b{color:var(--blue-3)}.fin-rh b.o{color:var(--orange-d)}.fin-rh b.g{color:var(--green-d)}
+.fin-rb{display:block;height:14px;border-radius:99px;background:var(--bg-2);border:1px solid var(--line);overflow:hidden}
+.fin-rb i{display:block;height:100%;width:var(--w);border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.3,.7,.2,1) var(--d,0ms)}
+.fin-rb i.b{background:var(--blue-3)}.fin-rb i.o{background:var(--orange)}.fin-rb i.g{background:var(--green)}
+section.finc.in .fin-rb i{transform:scaleX(1)}
+.fin-r small{display:block;margin-top:5px;font-size:.78rem;line-height:1.4;color:var(--muted)}
+.fin-warn{margin:0;font-size:.86rem;line-height:1.45;border-left:3px solid var(--orange);padding-left:10px}
+section.finc .cc-src a,section.finc .fin-r small a{display:inline!important}
+[data-theme="dark"] .fin-rh b.b{color:#8EC5FF}[data-theme="dark"] .fin-rh b.o{color:#FFB25C}[data-theme="dark"] .fin-rh b.g,[data-theme="dark"] .fin-gain b{color:#5FD8A0}
+@media (max-width:760px){.fin-grid{grid-template-columns:1fr}.fin-cols{height:180px;gap:10px}.fin-rh b{font-size:1.3rem}.fin-v{font-size:.82rem}}
+@media (prefers-reduced-motion:reduce){.fin-b,.fin-rb i,.fin-v{transition:none!important}}
+@media print{.fin-b,.fin-rb i{transform:none!important}.fin-v{opacity:1!important}.fin-grid{grid-template-columns:1fr}}
