@@ -93,7 +93,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Voir l'entrée du journal du jour."
+   "resume": "Commit 6c9ad60 poussé sur main (10 fichiers : blog.js, styles.css, actualités, auteur, cours, 2 PowerPoint, promotion, journal, rapport ; index.html inchangé). Contrôle vers 08:10 UTC : accueil 200, /api/debats JSON (1 débat), /api/chat répond (texte non vide), blog.js et rapport du jour servis."
   }
  ],
  "optimisations": [
