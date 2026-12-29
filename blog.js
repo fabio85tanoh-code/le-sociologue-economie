@@ -1510,3 +1510,58 @@ AFTER.podcast = (arg) => {
     io.observe(sec);
   };
 })();
+
+/* ===== Agent Interface 29/12/2026 — ACCUEIL : sommaire « Sur cette page » (lisibilité mobile et navigation interne) =====
+   L'accueil compte une vingtaine de rubriques (≈ 35 000 px de haut sur téléphone). Sous le bandeau d'ouverture, une barre
+   de pastilles « Sur cette page » mène directement à chaque rubrique. Ce sont des boutons (pas des liens #ancre, qui
+   déclencheraient le routeur) : défilement doux, instantané si l'utilisateur réduit les animations, compensé de la hauteur
+   de l'en-tête collant ; le focus va sur le titre de la rubrique pour les lecteurs d'écran et la navigation au clavier.
+   La pastille de la rubrique visible est mise en évidence (aria-current). Chaque rubrique reçoit un id stable (s-…). */
+(function () {
+  const SHORT = [[/^Le pouls/i, "Le pouls"], [/^Tendances longues/i, "Tendances"], [/^L'actualité en thèmes/i, "Actualité"],
+    [/^Inégalités/i, "Inégalités"], [/^Le cacao/i, "Cacao"], [/^Une société/i, "Démographie"], [/^Travailler/i, "Emploi"],
+    [/^La finance/i, "Inclusion financière"], [/^Dernières publications/i, "Publications"], [/^À lire/i, "À lire"],
+    [/^Articles de fond/i, "Articles de fond"], [/en repères/i, "Repères"], [/\?$/, "Question de la semaine"],
+    [/^Les cours/i, "Cours animés"], [/^Fil de la recherche/i, "Fil de la recherche"], [/^Explorer par thème/i, "Thèmes"],
+    [/^La lettre/i, "Lettre"], [/^Écouter/i, "Podcast"]];
+  const slug = s => "s-" + String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+  const reduce = () => window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let io = null;
+  function build() {
+    const main = document.getElementById("main"); if (!main || document.getElementById("ctoc")) return;
+    const hero = main.querySelector("section.hero"); if (!hero) return;
+    const secs = [...main.querySelectorAll("section.s")].filter(s => s.querySelector("h2") && !s.closest(".ctoc"));
+    if (secs.length < 5) return;
+    const used = new Set(), items = [];
+    secs.forEach(s => {
+      const h = s.querySelector("h2"), t = h.textContent.trim();
+      let id = s.id || slug(t); while (used.has(id) || (document.getElementById(id) && document.getElementById(id) !== s)) id += "-2";
+      used.add(id); s.id = id; if (!h.id) h.id = id + "-h"; if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1");
+      const m = SHORT.find(([rx]) => rx.test(t)); items.push({ id, label: m ? m[1] : (t.length > 26 ? t.slice(0, 24) + "…" : t), full: t });
+    });
+    const nav = document.createElement("nav");
+    nav.id = "ctoc"; nav.className = "ctoc"; nav.setAttribute("aria-label", "Sur cette page");
+    nav.innerHTML = `<div class="wrap"><p class="ctoc-t" aria-hidden="true">Sur cette page</p><ul class="ctoc-l">${items.map(i =>
+      `<li><button type="button" class="ctoc-b" data-go="${i.id}" title="Aller à : ${i.full.replace(/"/g, "&quot;")}">${i.label}</button></li>`).join("")}</ul></div>`;
+    hero.insertAdjacentElement("afterend", nav);
+    nav.addEventListener("click", e => {
+      const b = e.target.closest("[data-go]"); if (!b) return;
+      const s = document.getElementById(b.dataset.go); if (!s) return;
+      const top = document.querySelector(".top"), off = top && getComputedStyle(top).position !== "static" ? top.getBoundingClientRect().height : 0;
+      const h = s.querySelector("h2"), k = s.querySelector(".kicker"), tg = (k && h && k.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING) ? k : (h || s);
+      window.scrollTo({ top: Math.max(0, tg.getBoundingClientRect().top + scrollY - off - 18), behavior: reduce() ? "auto" : "smooth" }); if (h) setTimeout(() => { try { h.focus({ preventScroll: true }); } catch { h.focus(); } }, reduce() ? 0 : 450);
+    });
+    if (io) io.disconnect();
+    if ("IntersectionObserver" in window) {
+      const btn = id => nav.querySelector(`[data-go="${id}"]`);
+      io = new IntersectionObserver(es => es.forEach(en => {
+        if (!en.isIntersecting) return;
+        nav.querySelectorAll(".ctoc-b[aria-current]").forEach(x => x.removeAttribute("aria-current"));
+        const b = btn(en.target.id); if (b) b.setAttribute("aria-current", "true");
+      }), { rootMargin: "-35% 0px -60% 0px" });
+      secs.forEach(s => io.observe(s));
+    }
+  }
+  const prev = AFTER.accueil;
+  AFTER.accueil = (a) => { const r = prev ? prev(a) : undefined; try { build(); } catch (e) { console.warn("sommaire accueil", e); } return r; };
+})();

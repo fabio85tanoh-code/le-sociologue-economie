@@ -981,3 +981,26 @@ section.finc .cc-src a,section.finc .fin-r small a{display:inline!important}
 @media (max-width:760px){.fin-grid{grid-template-columns:1fr}.fin-cols{height:180px;gap:10px}.fin-rh b{font-size:1.3rem}.fin-v{font-size:.82rem}}
 @media (prefers-reduced-motion:reduce){.fin-b,.fin-rb i,.fin-v{transition:none!important}}
 @media print{.fin-b,.fin-rb i{transform:none!important}.fin-v{opacity:1!important}.fin-grid{grid-template-columns:1fr}}
+
+/* ===== Agent Interface 29/12/2026 — ACCUEIL : sommaire « Sur cette page » (voir blog.js) ===== */
+.ctoc{border-bottom:1px solid var(--line);background:var(--bg);padding:14px 0}
+.ctoc .wrap{display:flex;align-items:flex-start;gap:14px;min-width:0}
+.ctoc-t{flex:none;margin:0;padding-top:11px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ctoc-l{list-style:none;margin:0;padding:2px;display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.ctoc-b{font:inherit;font-size:.86rem;line-height:1.2;min-height:36px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;white-space:nowrap;transition:border-color .2s,background-color .2s,color .2s}
+.ctoc-b:hover{border-color:var(--orange);color:var(--orange-d)}
+.ctoc-b:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.ctoc-b[aria-current="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+[data-theme="dark"] .ctoc-b:hover{color:#FFB66B}
+[data-theme="dark"] .ctoc-b[aria-current="true"]{background:#1F4E79;border-color:#8EC5FF;color:#fff}
+#main section.s h2[tabindex="-1"]:focus{outline:none}
+#main section.s h2[tabindex="-1"]:focus-visible{outline:3px solid var(--orange);outline-offset:4px;border-radius:4px}
+@media (max-width:760px){
+  .ctoc{padding:10px 0}
+  .ctoc .wrap{flex-direction:column;align-items:stretch;gap:8px}
+  .ctoc-t{padding-top:0}
+  .ctoc-l{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:6px;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .ctoc-l li{scroll-snap-align:start;flex:none}
+  .ctoc-b{min-height:40px}
+}
+@media print{.ctoc{display:none!important}}

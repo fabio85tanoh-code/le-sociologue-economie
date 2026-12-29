@@ -10,6 +10,18 @@
   <itunes:category text="Science"><itunes:category text="Social Sciences"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Migrants en Côte d'Ivoire : des réseaux qui font une place</title>
+    <link>https://le-sociologue-economie.pages.dev/#podcast-ep11-migrations-reseaux</link>
+    <guid isPermaLink="false">ep11-migrations-reseaux</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Comment les migrants trouvent-ils leur place dans l'économie ivoirienne ? À partir de quatre articles en libre accès de la rubrique Migrations du catalogue Recherche (Kokoret Kouakou 2026 sur les réseaux de solidarité des migrants sahéliens ; Krikou 2025 sur les kiosques à café d'Adjamé ; Yao 2026 sur les migrants agricoles de Méagui ; Gouzoua 2026 sur les opinions des Ivoiriens d'après l'Afrobaromètre 2024), de l'article de Bredeloup (2003) et du cours « Théorie du capital humain et social », cet épisode montre comment le capital social ouvre l'accès au logement et à l'emploi, structure des niches de l'économie informelle et relie les territoires.
+
+Sources : Kokoret Kouakou G. C. (2026), Migrations volontaires sahéliennes et dynamiques interculturelles en Côte d'Ivoire : entre intégration, réseaux familiaux et recompositions identitaires, RASS – Pensées Genre. Penser Autrement, 6(3), 132-146, DOI 10.60842/rass-pgpa.10.vol.6.n3.2026 ; Krikou D. (2025), Insertion des immigrés guinéens dans l'économie informelle à Abidjan : le cas des kiosques à café d'Adjamé, Revue Panafricaine de la Jeunesse, 4(3), 185-200, DOI 10.58610/elc.3849605caf46c11d ; Yao K. B. (2026), Migrations agricoles, investissements et recompositions territoriales dans le département de Méagui (Sud-Ouest de la Côte d'Ivoire), Revue Internationale de la Recherche Scientifique (Revue-IRS), 4(4), 7842-7857, DOI 10.5281/zenodo.22228749 ; Gouzoua G. A. (2026), Opinions sur l'impact économique des migrants en Côte d'Ivoire : une analyse quantitative, European Scientific Journal ESJ, 22(19), 159, DOI 10.19044/esj.2026.v22n19p159 ; Bredeloup S. (2003), La Côte d'Ivoire ou l'étrange destin de l'étranger, Revue Européenne des Migrations Internationales, 19(2), 85-113, DOI 10.4000/remi.461 ; Granovetter M. (1973), The Strength of Weak Ties, American Journal of Sociology, 78(6), 1360-1380 ; Cours du blog « Théorie du capital humain et social » (niveau intermédiaire)</description>
+    <enclosure url="https://le-sociologue-economie.pages.dev/media/podcast/ep11-migrations-reseaux.mp3" length="1758607" type="audio/mpeg"/>
+    <itunes:duration>220</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+  </item>
+  <item>
     <title>Au marché, la confiance fait crédit</title>
     <link>https://le-sociologue-economie.pages.dev/#podcast-ep10-marches-confiance</link>
     <guid isPermaLink="false">ep10-marches-confiance</guid>

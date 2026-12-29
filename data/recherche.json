@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-29",
  "methode": "Articles repérés via les API de HAL (filtre openAccess_bool:true, type ART) et du DOAJ (revues en libre accès), puis enrichis et contrôlés via Unpaywall (statut OA, PDF, licence) ; OpenAlex (filtre is_oa:true, type article) est de nouveau interrogé depuis le 2026-11-23. Ne sont retenus que des articles publiés dans une revue identifiée, en libre accès vérifié, portant sur les thèmes de la sociologie économique (priorité à la Côte d'Ivoire et à l'Afrique de l'Ouest) ; doublons et prépublications écartés. Chaque lien a été testé : seuls les PDF renvoyant effectivement un fichier PDF sont conservés, et les landing pages bloquées par un anti-robot sont remplacées par le lien DOI. Les liens PDF sont recontrôlés par rotation (un tiers à chaque passage, date dans « pdf_verifie ») ; pour HAL, protégé par un anti-robot, la présence du fichier est confirmée via l'API HAL.",
  "articles": [
   {
@@ -288,7 +288,7 @@
    "pdf": "https://hal.science/hal-05397647/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/140dw",
@@ -378,7 +378,7 @@
    "pdf": "https://uirtus.net/wp-content/uploads/2025/11/uirtus.2025.2635.pdf",
    "licence": "cc-by",
    "source_verification": "doaj",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1038/s42949-025-00299-5",
@@ -425,7 +425,7 @@
    "pdf": "https://hal.science/hal-04810804/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.48346/IMIST.PRSM/ajlp-gs.v7i3.47909",
@@ -515,7 +515,7 @@
    "pdf": "https://hal.science/hal-04887432/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.57832/ytqz-f895",
@@ -2690,7 +2690,7 @@
    "pdf": "https://ird.hal.science/ird-00275232/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "hal:hal-05078227",
@@ -2714,7 +2714,7 @@
    "pdf": "https://hal.science/hal-05078227/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.19332769",
@@ -2736,7 +2736,7 @@
    "pdf": "https://hal.science/hal-05578415/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.16937953",
@@ -2759,7 +2759,7 @@
    "pdf": "https://hal.science/hal-05297998/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.21827943",
@@ -2781,7 +2781,7 @@
    "pdf": "https://hal.science/hal-05719061/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "hal:hal-05171380",
@@ -2804,7 +2804,7 @@
    "pdf": "https://hal.science/hal-05171380/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/138i8",
@@ -2827,7 +2827,7 @@
    "pdf": "https://hal.science/hal-05828773/document",
    "licence": "cc-by",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/166pf",
@@ -2850,7 +2850,7 @@
    "pdf": "https://hal.science/hal-05743469/document",
    "licence": "cc-by-sa",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "hal:hal-05281093",
@@ -2874,7 +2874,7 @@
    "pdf": "https://hal.science/hal-05281093/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/w89z",
@@ -2896,7 +2896,7 @@
    "pdf": "https://hal.science/hal-05378761/document",
    "licence": "cc-by-nc-nd",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1522/revueot.v33n3.1868",
@@ -3210,7 +3210,7 @@
    "pdf": "https://hal.science/hal-05735436/document",
    "licence": "CC BY-SA 4.0",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/131lj",
@@ -3233,7 +3233,7 @@
    "pdf": "https://shs.hal.science/halshs-04920591/document",
    "licence": "CC BY-NC-ND 4.0",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1016/j.landusepol.2026.108187",
@@ -3260,7 +3260,7 @@
    "pdf": "https://hal.science/hal-05675018/document",
    "licence": "CC BY 4.0",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/11v36",
@@ -3282,7 +3282,7 @@
    "pdf": "https://hal.science/hal-04738122/document",
    "licence": "",
    "source_verification": "hal",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.20690446",
@@ -3305,7 +3305,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1787/1416",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1080/23322039.2026.2740883",
@@ -3350,7 +3350,7 @@
    "pdf": "https://hal.science/hal-04751148/document",
    "licence": "CC BY",
    "source_verification": "openalex+hal-api",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/14ywu",
@@ -3393,7 +3393,7 @@
    "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2026/10/51-Art-Kurukanfuga-Sept-2026-TAP-Yannick-.pdf",
    "licence": "CC BY 4.0",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.22228749",
@@ -3415,7 +3415,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/2170/1514",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.62197/wjqw6244",
@@ -3440,7 +3440,7 @@
    "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2025/10/37-Art-Kurukanfuga-Sept-2025-TAP_-Zie_et_al_Lu.pdf",
    "licence": "CC BY 4.0",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1080/23322039.2026.2738477",
@@ -3486,7 +3486,7 @@
    "pdf": "https://ccsenet.org/journal/index.php/ijbm/article/download/0/0/52639/57344",
    "licence": "CC BY",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1186/s13561-025-00627-6",
@@ -3555,7 +3555,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2466/1889",
    "licence": "CC BY-NC",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.22336421",
@@ -3577,7 +3577,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2165/2030",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.25518/0770-7576.7452",
@@ -3602,7 +3602,7 @@
    "pdf": "https://popups.uliege.be/0770-7576/index.php?id=7452&file=1",
    "licence": "CC BY-NC-ND",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.51185/journals/rhca.2024.060701",
@@ -3786,7 +3786,7 @@
    "pdf": "https://popups.uliege.be/0770-7576/index.php?id=7477&file=1",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+pdf",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.19044/esj.2026.v22n5p77",
@@ -3921,7 +3921,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/11/19-D22v02-12-Djibril-ZIGUI_215-220.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.55595/lakisa.v5i13.308",
@@ -3943,7 +3943,7 @@
    "pdf": "https://www.lakisa.larsced.cg/index.php/lakisa/article/download/308/213",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.3917/mss.039.0172",
@@ -3966,7 +3966,7 @@
    "pdf": "https://hal.univ-lorraine.fr/hal-04981851/document",
    "licence": "HAL (dépôt en libre accès)",
    "source_verification": "openalex+hal (fichier confirmé via l’API HAL)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.18258403",
@@ -3990,7 +3990,7 @@
    "pdf": "https://journal-efm.fr/index.php/JEFM/article/download/342/221",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.23728331",
@@ -4013,7 +4013,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/603/416",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.24280546",
@@ -4035,7 +4035,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/3104/2460",
    "licence": "cc-by-nc",
    "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.36349/easjebm.2024.v07i05.002",
@@ -4057,7 +4057,7 @@
    "pdf": "https://www.easpublisher.com/media/features_articles/EASJEBM_75_166-171.pdf",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF ; licence CC BY-NC 4.0 indiquée dans l’article)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.59384/uirtus.dec2025n9",
@@ -4080,7 +4080,7 @@
    "pdf": "https://uirtus.net/wp-content/uploads/2026/01/9.-Lydie-Regine-G.-Otcho.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF ; licence CC BY 4.0 indiquée dans l’article)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.23116601",
@@ -4105,7 +4105,7 @@
    "pdf": "https://journal-efm.fr/index.php/JEFM/article/download/465/311",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17548088",
@@ -4129,7 +4129,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2464/1966",
    "licence": "cc-by-nc",
    "source_verification": "openalex+ojs (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.34874/prsm.jsic-vol3iss1.7686",
@@ -4197,7 +4197,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/21102/20501",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.58610/elc.3849605caf46c11d",
@@ -4219,7 +4219,7 @@
    "pdf": "https://editionslumumba.com/wp-content/uploads/2026/09/rpj-v4n3-17.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.55595/szxm7448",
@@ -4242,7 +4242,7 @@
    "pdf": "https://flashumng.com/index.php/mazayu/article/download/551/556",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.21494/iste.op.2026.1440",
@@ -4267,7 +4267,7 @@
    "pdf": "https://www.openscience.fr/IMG/pdf/iste_std26v6n1_1.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.60632/ziglobitha.n018.13.vol.5.2026",
@@ -4289,7 +4289,7 @@
    "pdf": "https://www.ziglobitha.org/wp-content/uploads/2026/06/13-Art.-KOUASSI-Mangoua-Akissi-pp.201-214.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.12691/jfnr-13-9-3",
@@ -4317,7 +4317,7 @@
    "pdf": "https://pubs.sciepub.com/jfnr/13/9/3/jfnr-13-9-3.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.47456/geo.v6i42.51448",
@@ -4339,7 +4339,7 @@
    "pdf": "https://periodicos.ufes.br/geografares/article/download/51448/36374",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.22253363",
@@ -4363,7 +4363,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2155/2022",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.18335407",
@@ -4386,7 +4386,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/1569/1451",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17561246",
@@ -4410,7 +4410,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/307/196",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.22285171",
@@ -4433,7 +4433,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/2159/2026",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.21606113",
@@ -4853,7 +4853,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/18713/18490",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/12f0n",
@@ -4898,7 +4898,7 @@
    "pdf": "https://journals.codesria.org/index.php/ad/article/download/5627/5907",
    "licence": "",
    "source_verification": "openalex+unpaywall (gold) (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17547272",
@@ -4922,7 +4922,7 @@
    "pdf": "https://www.revue-isg.com/index.php/home/article/download/2193/1692",
    "licence": "cc-by-nc",
    "source_verification": "openalex+page revue (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17949771",
@@ -4945,7 +4945,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/1324/898",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+page revue (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.20827872",
@@ -4967,7 +4967,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/483/313",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+page revue (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.62197/apwt1673",
@@ -5011,7 +5011,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1599/1296",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+page revue (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.3917/ecru.387.0033",
@@ -5058,7 +5058,7 @@
    "pdf": "https://africanscientificjournal.com/index.php/AfricanScientificJournal/article/download/1542/1423",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4000/152dd",
@@ -5107,7 +5107,7 @@
    "pdf": "https://journals.ue.poznan.pl/rielf/article/download/2021/1038",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17986143",
@@ -5131,7 +5131,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1573/1271",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.60842/rass-pgpa.06.vol.6.n3.2026",
@@ -5364,7 +5364,7 @@
    "pdf": "https://revue-irsi.com/index.php/home/article/download/548/369",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.60632/ziglobitha.n017.13.vol.1.2026",
@@ -5386,7 +5386,7 @@
    "pdf": "https://www.ziglobitha.org/wp-content/uploads/2026/03/13-Art.-ADIA-Adjoba-Marie-Michelle-pp.171-182.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF ; revue en accès ouvert, licence non précisée)",
-   "pdf_verifie": "2026-12-22"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17848093",
@@ -5680,7 +5680,7 @@
    "pdf": "https://www.ijhssi.org/papers/vol14(9)/14098190.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1057/s41287-025-00736-2",
@@ -6214,7 +6214,7 @@
    "pdf": "https://edepot.wur.nl/721618",
    "licence": "cc-by",
    "source_verification": "openalex+crossref (PDF du dépôt de Wageningen vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-19"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.18535/sshj.v9i09.2026",
@@ -7926,7 +7926,7 @@
    "pdf": "https://www.revuechercheur.com/index.php/home/article/download/1933/1556",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.83817/ric.v7i4.1938",
@@ -7948,7 +7948,7 @@
    "pdf": "https://www.revuechercheur.com/index.php/home/article/download/1938/1561",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1057/s41268-025-00367-4",
@@ -8036,7 +8036,7 @@
    "pdf": "https://eprints.bbk.ac.uk/id/eprint/53218/3/53218.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+unpaywall (PDF du dépôt Birkbeck vérifié : signature %PDF ; éditeur derrière anti-robot)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.19044/esj.2026.v22n28p145",
@@ -8060,7 +8060,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/21697/21018",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1177/25148486251342044",
@@ -8110,7 +8110,7 @@
    "pdf": "https://discovery.ucl.ac.uk/id/eprint/10197320/1/Lepine_s00148-024-01054-3.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+unpaywall (PDF du dépôt UCL vérifié : signature %PDF ; dépôt HAL hal-04791105 confirmé via l'API HAL)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1344/rhiihr.44765",
@@ -8132,7 +8132,7 @@
    "pdf": "https://revistes.ub.edu/index.php/HistoriaIndustrial/article/download/44765/42337",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1016/j.socscimed.2025.118327",
@@ -8204,7 +8204,7 @@
    "pdf": "https://hal.science/hal-05097332/document",
    "licence": "accès libre (bronze)",
    "source_verification": "openalex+unpaywall (accès libre sur Cairn ; dépôt HAL hal-05097332 confirmé via l'API HAL)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.11648/j.ajls.20261403.14",
@@ -8229,7 +8229,7 @@
    "pdf": "https://article.sciencepg.com/pdf/j.ajls.20261403.14",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1007/s43621-025-01366-8",
@@ -9078,7 +9078,7 @@
    "pdf": "https://mesrids.org/wp-content/uploads/2026/09/156-15_MES_COMPLET.pdf",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF) ; métadonnées Crossref",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.48734/akofena.n020.vol.2.14.2026",
@@ -9100,7 +9100,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/08/14-S21v02-15-Mitanhantcha-YEO_165-176.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.18087143",
@@ -9122,7 +9122,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/1363/923",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.22872380",
@@ -9145,7 +9145,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/2242/1570",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.55595/lakisa.v4i8.192",
@@ -9168,7 +9168,7 @@
    "pdf": "https://www.lakisa.larsced.cg/index.php/lakisa/article/download/192/129",
    "licence": "cc-by-nc-sa",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF) (fichier du numéro : pages liminaires puis article p. 123-136)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.54800/jnv593",
@@ -9196,7 +9196,7 @@
    "pdf": "https://agronomie.asso.fr/fileadmin/user_upload/revue_aes/aes_vol16_n1_juin2026/articles_pdf/aes_vol16_n1_08_perinelle-et-al.pdf",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF) ; auteurs relevés sur le PDF (prénoms d'après les références)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.83999/rid.v5i2.2025.31",
@@ -9218,7 +9218,7 @@
    "pdf": "https://revuedonni.wordpress.com/wp-content/uploads/2025/12/31-63-koffi-rid10-tap.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF) ; licence non précisée par la revue",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.4236/tel.2026.166066",
@@ -9242,7 +9242,7 @@
    "pdf": "https://www.scirp.net/pdf/tel_1503467.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.61585/pud-asasx-v1n533",
@@ -9264,7 +9264,7 @@
    "pdf": "https://afrosciences-antiquity.com/wp-content/uploads/2025/10/11-SHS.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF) ; licence non précisée par la revue",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1177/00020397241260742",
@@ -9308,7 +9308,7 @@
    "pdf": "https://www.revue-irs.com/index.php/home/article/download/1708/1165",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17547829",
@@ -9330,7 +9330,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/fr/article/download/2456/1958",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.68996/mesrids.3271",
@@ -9352,7 +9352,7 @@
    "pdf": "https://mesrids.org/wp-content/uploads/2026/09/156-V2-21_MES_COMPLET.pdf",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.60632/ziglobitha.n019.02.vol.3.2026",
@@ -9376,7 +9376,7 @@
    "pdf": "https://www.ziglobitha.org/wp-content/uploads/2026/09/02-Art.-ADJE-Effoue-Dominique-pp.19-36.pdf",
    "licence": "",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement : signature %PDF) ; licence non précisée par la revue",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.83999/rid.v5i2.2025.11",
@@ -10455,7 +10455,7 @@
    "pdf": "https://revues.uqac.ca/index.php/revueot/article/download/1718/1495",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.19044/esj.2025.v21n2p58",
@@ -10477,7 +10477,7 @@
    "pdf": "https://eujournal.org/index.php/esj/article/download/19055/18788",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; le PDF porte par erreur le DOI 10.19044/esj.2024.v21n2p58 (non résolu), le DOI retenu est celui enregistré par l'éditeur",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.21474/ijar01/24030",
@@ -10499,7 +10499,7 @@
    "pdf": "https://www.journalijar.com/uploads/2026/08/6a993e7e243cb_IJAR-58876.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; titre publié en anglais, corps de l'article en français ; serveur lent (téléchargement complet vérifié)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.48734/akofena.n021.vol.5.09.2026",
@@ -10523,7 +10523,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/09/09-S21v05-27-Youneloue-Amandine-OUROU-Kouakou-Valentin-KRA-Ngoran-Francois-KOUASSI_101-110.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.21395581",
@@ -10545,7 +10545,7 @@
    "pdf": "https://revuefreg.fr/index.php/home/article/download/2844/2245",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; licence CC BY 4.0 indiquée sur le PDF éditeur",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.48734/akofena.hs17.13.2026",
@@ -10567,7 +10567,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/05/13-HS17-VODOUNNON-TOTIN-Kpinkponsou-Marius_145-156.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.1522/revueot.v35n1.2100",
@@ -10592,7 +10592,7 @@
    "pdf": "https://revues.uqac.ca/index.php/revueot/article/download/2100/1863",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.21474/ijar01/24649",
@@ -10615,7 +10615,7 @@
    "pdf": "https://www.journalijar.com/uploads/2026/11/6b17dc520c199_IJAR-59910.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; titre publié « Accès des femmes rurale à la terre… » (coquille corrigée), résumé en anglais, corps en français",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.68996/mesrids.3377",
@@ -10637,7 +10637,7 @@
    "pdf": "https://mesrids.org/wp-content/uploads/2026/08/159-23_MES_COMPLET.pdf",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; le PDF est un extrait du n°159 (sommaire et article, pp. 178-183)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.48734/akofena.n019.vol.2.10.2026",
@@ -10660,7 +10660,7 @@
    "pdf": "https://www.revueakofena.com/wp-content/uploads/2026/03/10-M19v01-17-Diakaridia-SIDIBE-Yaya-DOGONI_111-124.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; licence CC BY 4.0 indiquée sur le PDF éditeur",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.48374/imist.prsm/ame-v8i1.61178",
@@ -10684,7 +10684,7 @@
    "pdf": "https://revues.imist.ma/index.php/AME/article/download/61178/32131",
    "licence": "cc-by-nc",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; titre de la notice éditeur retenu (le PDF porte le titre « Gouvernance coopérative, développement rural et ancrage territorial dans la région Analamanga à Madagascar »)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.55595/lakisa.v5i13.302",
@@ -10707,7 +10707,7 @@
    "pdf": "https://www.lakisa.larsced.cg/index.php/lakisa/article/download/302/207",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; actes du colloque de Libreville (mars 2025) publiés en hors-série de décembre 2025 ; le PDF est un extrait du numéro",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.55595/hg84me62",
@@ -10729,7 +10729,7 @@
    "pdf": "https://flashumng.com/index.php/class/article/download/450/455",
    "licence": "libre accès (éditeur)",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; PDF image du numéro « Médias sociaux et jeunesse », titre, auteur et résumé contrôlés par OCR ; année 2024 d'après la notice éditeur)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.21474/ijar01/23469",
@@ -10753,7 +10753,7 @@
    "pdf": "https://www.journalijar.com/uploads/2026/05/6a2153d8bcea0_IJAR-57754.pdf",
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur) ; résumé en anglais, corps en français",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.17795208",
@@ -10777,7 +10777,7 @@
    "pdf": "https://revuechercheur.com/index.php/home/article/download/1544/1244",
    "licence": "cc-by-nc-nd",
    "source_verification": "openalex+doi (PDF vérifié par téléchargement le 2026-12-20 : signature %PDF ; titre, auteurs et résumé contrôlés sur le PDF éditeur)",
-   "pdf_verifie": "2026-12-20"
+   "pdf_verifie": "2026-12-29"
   },
   {
    "id": "10.5281/zenodo.23743772",
@@ -11831,6 +11831,352 @@
    "licence": "cc-by",
    "source_verification": "openalex+doi (PDF vérifié le 2026-12-27 par téléchargement (signature %PDF) ; auteur, vol. 5 n°20, pages 103-124 et licence CC BY 4.0 contrôlés sur le PDF, OpenAlex n'indiquant pas l'auteur)",
    "pdf_verifie": "2026-12-27"
+  },
+  {
+   "id": "10.60842/rass-pgpa.6.vol.6.n6.2026",
+   "titre": "Réappropriation et usages sociaux des infrastructures routières à Abidjan : survie, conflits et résilience",
+   "auteurs": [
+    "Youssouf Meite"
+   ],
+   "annee": 2026,
+   "revue": "RASS-PGPA. Pensées Genre. Penser Autrement",
+   "volume": "6",
+   "numero": "6",
+   "pages": "",
+   "doi": "10.60842/rass-pgpa.6.vol.6.n6.2026",
+   "langue": "fr",
+   "theme": "informel",
+   "region": "Côte d'Ivoire (Abidjan)",
+   "resume": "À partir d'observations directes, d'entretiens semi-directifs et de focus groups, l'article montre comment trottoirs, emprises et abords des voies d'Abidjan sont détournés de leur fonction de circulation pour devenir des ressources de survie grâce aux activités économiques qui s'y exercent. Il met au jour les tensions entre autorités de régulation, usagers, riverains et transporteurs, ainsi que les négociations et mécanismes d'adaptation qui structurent ces espaces de mobilité urbaine.",
+   "url": "https://doi.org/10.60842/rass-pgpa.6.vol.6.n6.2026",
+   "pdf": "https://www.rass-pgpa.org/wp-content/uploads/2026/12/RASS-PGPA_V6N6-6.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteur et vol. 6 n°6 contrôlés sur le PDF ; pages absentes du PDF et d'OpenAlex)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.19044/esj.2026.v22n13p170",
+   "titre": "Accès au microcrédit agricole et performances des exploitants agricoles : Evidence d'un paradoxe au sud du Borgou, Bénin",
+   "auteurs": [
+    "Tahirou Koda Adam",
+    "Alexis Hougni",
+    "Jacob Afouda Yabi"
+   ],
+   "annee": 2026,
+   "revue": "European Scientific Journal, ESJ",
+   "volume": "22",
+   "numero": "13",
+   "pages": "170",
+   "doi": "10.19044/esj.2026.v22n13p170",
+   "langue": "fr",
+   "theme": "finance",
+   "region": "Bénin",
+   "resume": "À partir d'une enquête auprès de 372 producteurs de maïs de Tchaourou, Parakou et N'Dali, l'étude analyse la relation entre l'accès au microcrédit et la performance économique des exploitations, en distinguant les types de producteurs. Elle montre un accès limité et inégal au microcrédit (institutions de microfinance à Parakou, tontines à Tchaourou), souvent octroyé en pleine campagne, ce qui en réduit l'efficacité et fait apparaître des producteurs sans crédit plus rentables que les bénéficiaires.",
+   "url": "https://eujournal.org/index.php/esj/article/view/21097",
+   "pdf": "https://eujournal.org/index.php/esj/article/download/21097/20486",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs, vol. 22 n°13, licence CC BY 4.0 contrôlés sur le PDF)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.62197/qtts2373",
+   "titre": "La tontine entre autonomisation économique et renégociation de position des femmes dans la gouvernance : l'exemple de la commune rurale de Pélengana (Ségou)",
+   "auteurs": [
+    "Tieny Coulibaly",
+    "Kawélé Togola"
+   ],
+   "annee": 2026,
+   "revue": "Kurukan Fuga, Revue africaine des lettres, des sciences humaines et sociales",
+   "volume": "5",
+   "numero": "20",
+   "pages": "175-188",
+   "doi": "10.62197/qtts2373",
+   "langue": "fr",
+   "theme": "genre",
+   "region": "Mali",
+   "resume": "À partir d'enquêtes quantitatives et d'entretiens ethnographiques menés à Pélengana, l'article analyse l'évolution des tontines féminines, associations d'épargne rotative qui se substituent de plus en plus aux cadres classiques de formation politique des femmes. Au-delà de leur vocation d'autonomisation économique par l'épargne, ces tontines deviennent des espaces traversés par des dynamiques politiques, où la participation procure aux femmes un capital social mobilisé comme ressource politique.",
+   "url": "https://revue-kurukanfuga.net/13-art-kurukanfuga-dec-2026-togola-kawele/",
+   "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2026/12/13-Art-Kurukanfuga-Dec-2026-TOGOLA-KAWELE-1.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs, vol. 5 n°20, pages et licence CC BY 4.0 relevés sur le PDF, OpenAlex n'indiquant ni auteurs ni pages)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.59147/8ypt6b47",
+   "titre": "Les obstacles financiers à la création d'entreprise chez les femmes au chômage au Bénin",
+   "auteurs": [
+    "Habibou Ouédraogo",
+    "Christia Ariella Cica Bété"
+   ],
+   "annee": 2026,
+   "revue": "Journal of African Population Studies",
+   "volume": "39",
+   "numero": "2",
+   "pages": "5325",
+   "doi": "10.59147/8ypt6b47",
+   "langue": "fr",
+   "theme": "entrepreneuriat",
+   "region": "Bénin",
+   "resume": "À partir des données de l'enquête ERI-ESI de 2018, l'étude analyse les facteurs explicatifs des obstacles financiers à la création d'entreprise chez les femmes de 15 ans et plus au chômage au Bénin, dans un contexte de faible activité féminine et de forte présence des femmes dans l'informel. Une régression logistique binomiale montre que le milieu de résidence, le niveau de vie du ménage, l'âge, la situation matrimoniale et le mode de recherche d'emploi déterminent ces obstacles.",
+   "url": "https://journal.uaps-uepa.org/index.php/japs/article/view/163",
+   "pdf": "https://journal.uaps-uepa.org/index.php/japs/article/download/163/50",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; titre définitif, auteurs et numéro d'article 5325 relevés sur le PDF)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.18559/rielf.2024.1.1631",
+   "titre": "Commerce des services et inégalités des revenus en Afrique",
+   "auteurs": [
+    "Kwami Ossadzifo Wonyra",
+    "Honoré Tenakoua",
+    "Braima Luís Soares Cassama"
+   ],
+   "annee": 2024,
+   "revue": "Revue Internationale des Économistes de Langue Française",
+   "volume": "9",
+   "numero": "1",
+   "pages": "",
+   "doi": "10.18559/rielf.2024.1.1631",
+   "langue": "fr",
+   "theme": "inegalites",
+   "region": "Afrique (46 pays)",
+   "resume": "À partir de données de panel portant sur 46 pays africains, estimées par la méthode LSDVC (Least Square Dummy Variable Corrected), l'article analyse les effets du commerce des services sur les inégalités de revenus en Afrique. Les résultats font apparaître une relation inverse et significative : l'essor du commerce des services s'accompagne d'une réduction des inégalités de revenus.",
+   "url": "https://journals.ue.poznan.pl/rielf/fr/article/view/1631",
+   "pdf": "https://journals.ue.poznan.pl/rielf/article/download/1631/944",
+   "licence": "cc-by-nc-sa",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; le fichier correspond au numéro complet de la revue, article et DOI contrôlés à l'intérieur)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.3917/afco1.277.0237",
+   "titre": "Concurrences et complémentarités entre agriculture et orpaillage en Guinée",
+   "auteurs": [
+    "Robin Petit-Roulet"
+   ],
+   "annee": 2024,
+   "revue": "Afrique contemporaine",
+   "volume": "",
+   "numero": "277",
+   "pages": "237-243",
+   "doi": "10.3917/afco1.277.0237",
+   "langue": "fr",
+   "theme": "agriculture",
+   "region": "Guinée",
+   "resume": "Partant d'un village majoritairement agricole situé loin des sites miniers, l'article examine comment l'essor de l'orpaillage en Guinée, porté par la hausse du cours de l'or et le manque d'emplois, alimente des mobilités de travail qui détournent les jeunes des activités agricoles. Il montre que les élus et habitants jugent pourtant ces mobilités indispensables, car l'argent de l'or finance le village, ce qui fait de l'orpaillage à la fois un concurrent et un complément de l'agriculture.",
+   "url": "https://hal.science/hal-04572385",
+   "pdf": "https://hal.science/hal-04572385/document",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+hal (fichier et libre accès confirmés via l'API HAL, le site HAL étant protégé par un anti-robot ; pages 237-243 et licence CC BY-NC-ND issues de HAL)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.25518/0770-7576.7467",
+   "titre": "Coexistence pacifique des supermarchés importés et des marchés locaux à Douala et Kampala ? Lecture à partir de l'approvisionnement maraîcher",
+   "auteurs": [
+    "Sylvain Racaud",
+    "Thomas Jourda"
+   ],
+   "annee": 2024,
+   "revue": "Bulletin de la Société Géographique de Liège",
+   "volume": "",
+   "numero": "83",
+   "pages": "119-135",
+   "doi": "10.25518/0770-7576.7467",
+   "langue": "fr",
+   "theme": "marches",
+   "region": "Cameroun / Ouganda",
+   "resume": "À partir d'enquêtes de terrain qualitatives, l'article étudie la mise en place des circuits d'approvisionnement maraîcher de la grande distribution importée à Douala et Kampala et leur articulation avec l'économie alimentaire locale. Il montre que ces circuits ne font ni disparaître ni homogénéiser les marchés locaux, mais révèlent la coexistence et les complémentarités de formes d'organisation marchande diverses, à rebours de l'idée d'une transition alimentaire uniforme.",
+   "url": "https://popups.uliege.be/0770-7576/index.php?id=7467",
+   "pdf": "https://popups.uliege.be/0770-7576/index.php?id=7467&file=1",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; titre français, auteurs, n°83 et pages 119-135 contrôlés sur le PDF)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.4000/173l5",
+   "titre": "Le long chemin vers l'abattoir. L'expérience des travailleurs sénégalais dans l'industrie halal brésilienne",
+   "auteurs": [
+    "Luz Espiro",
+    "Régis Minvielle"
+   ],
+   "annee": 2026,
+   "revue": "Revue européenne des migrations internationales",
+   "volume": "42",
+   "numero": "3",
+   "pages": "151-176",
+   "doi": "10.4000/173l5",
+   "langue": "fr",
+   "theme": "migrations",
+   "region": "Sénégal / Brésil",
+   "resume": "À partir des parcours de migrants sénégalais au Brésil, l'article décrit une nouvelle géographie migratoire, incertaine et multipolaire, marquée par l'accumulation des étapes et des activités sous l'effet des politiques sécuritaires du Nord. Fondé sur une socio-anthropologie des modalités d'insertion, il restitue l'expérience des ouvriers des abattoirs de volaille du Rio Grande do Sul, où ces travailleurs musulmans relégués aux marges de l'emploi sont perçus comme une aubaine pour la filière halal.",
+   "url": "https://journals.openedition.org/remi/32631",
+   "pdf": "",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (DOI résolu vers la page OpenEdition, qui répond 200 ; PDF OpenEdition non vérifiable depuis l'environnement (anti-robot), lien PDF laissé vide)"
+  },
+  {
+   "id": "10.57054/cb220245922",
+   "titre": "Ambiguïtés du développement et orpaillage en milieu rural malien : cas du cercle de Kangaba",
+   "auteurs": [
+    "Boubacar Sidiki Fofana",
+    "Hamidou Magassa"
+   ],
+   "annee": 2024,
+   "revue": "CODESRIA Bulletin",
+   "volume": "",
+   "numero": "2",
+   "pages": "17-23",
+   "doi": "10.57054/cb220245922",
+   "langue": "fr",
+   "theme": "developpement",
+   "region": "Mali",
+   "resume": "Issu d'une journée d'étude sur l'artisanat minier et le développement rural, ce texte examine les transformations rapides des villages aurifères du cercle de Kangaba, où l'orpaillage, activité pratiquée depuis l'empire du Mali, s'est intensifié avec la crise multidimensionnelle ouverte en 2012. Il interroge la possibilité de qualifier ces mutations de développement rural, en pesant les effets positifs et négatifs de l'orpaillage sur les localités concernées.",
+   "url": "https://journals.codesria.org/index.php/codesriabulletin/en/article/view/5922",
+   "pdf": "https://journals.codesria.org/index.php/codesriabulletin/article/download/5922/5827",
+   "licence": "",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs, n°2 (2024) et pages 17-23 relevés sur le PDF ; licence non précisée)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.5281/zenodo.21723384",
+   "titre": "Déterminants de l'inclusion financière numérique des exploitants agricoles au sein des coopératives au Togo",
+   "auteurs": [
+    "Essohana Maganawe",
+    "Kwami Ossadzifo Wonyra",
+    "Yao Messah Kounetsron"
+   ],
+   "annee": 2026,
+   "revue": "Revue Internationale de la Recherche Scientifique (Revue-IRS)",
+   "volume": "4",
+   "numero": "4",
+   "pages": "6851-6861",
+   "doi": "10.5281/zenodo.21723384",
+   "langue": "fr",
+   "theme": "numerique",
+   "region": "Togo",
+   "resume": "Fondée sur une démarche qualitative exploratoire combinant revue de littérature, entretiens semi-directifs et analyse documentaire, l'étude examine les déterminants de l'inclusion financière numérique des petits exploitants agricoles togolais. Elle identifie cinq catégories de déterminants (individuels, liés à l'exploitation, organisationnels, technologiques et institutionnels), souligne le rôle des coopératives dans la diffusion des services financiers numériques et propose un cadre conceptuel pour la recherche et les politiques publiques.",
+   "url": "https://www.revue-irs.com/index.php/home/article/view/2075",
+   "pdf": "https://www.revue-irs.com/index.php/home/article/download/2075/1446",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs, vol. 4 n°4 et licence CC BY-NC-ND contrôlés sur le PDF)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.60842/rass-pgpa.8.vol.6.n4.2026",
+   "titre": "L'incidence du niveau d'études et de la formation sur le risque d'accident chez les conducteurs de VTC à Abidjan",
+   "auteurs": [
+    "Mamadou Coulibaly"
+   ],
+   "annee": 2026,
+   "revue": "RASS-PGPA. Pensées Genre. Penser Autrement",
+   "volume": "6",
+   "numero": "4",
+   "pages": "",
+   "doi": "10.60842/rass-pgpa.8.vol.6.n4.2026",
+   "langue": "fr",
+   "theme": "travail",
+   "region": "Côte d'Ivoire (Abidjan)",
+   "resume": "À partir d'une enquête menée en 2018 auprès de 265 conducteurs de VTC, l'étude mesure l'effet du niveau d'études et de la formation, séparément puis conjointement, sur le risque d'accident à Abidjan, à l'aide d'un modèle binomial négatif. La formation des conducteurs et la visite technique réduisent significativement le taux d'accidents (de 43 % et 71 %), la formation combinée à un niveau d'études supérieur le réduisant jusqu'à 99 %.",
+   "url": "https://doi.org/10.60842/rass-pgpa.8.vol.6.n4.2026",
+   "pdf": "https://www.rass-pgpa.org/wp-content/uploads/2026/12/RASS-PGPA_V6N4-8.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteur et vol. 6 n°4 contrôlés sur le PDF ; pages absentes)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.37745/ijsar.15/vol12n11122",
+   "titre": "Quand des caractéristiques socio-démographiques freinent l'affiliation des apprentis artisans de la localité de Korhogo à la Couverture Maladie Universelle (CMU)",
+   "auteurs": [
+    "Gninnatien Sidonie Silué",
+    "Memon Fofana"
+   ],
+   "annee": 2026,
+   "revue": "International Journal of Sociology and Anthropology Research",
+   "volume": "12",
+   "numero": "1",
+   "pages": "11-22",
+   "doi": "10.37745/ijsar.15/vol12n11122",
+   "langue": "fr",
+   "theme": "politiques",
+   "region": "Côte d'Ivoire (Korhogo)",
+   "resume": "L'article interroge la faible affiliation des apprentis artisans de Korhogo à la Couverture Maladie Universelle, autour de 20 %, malgré les mesures et campagnes de sensibilisation menées depuis le lancement de cette politique sociale en 2014. Par une approche combinant méthodes qualitatives et quantitatives, il montre que cette faible adhésion s'explique par des caractéristiques socio-démographiques propres à cette catégorie : ethnie et nationalité, éducation, religion et statut matrimonial.",
+   "url": "https://eajournals.org/ijsar/vol12-issue-1-2026/quand-des-caracteristiques-socio-demographiques-freinent-laffiliation-des-apprentis-artisans-de-la-localite-de-korhogo-a-la-couverture-maladie-universelle-cmu/",
+   "pdf": "https://eajournals.org/ijsar/wp-content/uploads/sites/86/2026/07/Quand-des-caracteristiques.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; second auteur, vol. 12 n°1 et pages 11-22 relevés sur le PDF)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.62197/vpwk7797",
+   "titre": "Les pratiques agroécologiques au Burkina Faso : entre politiques publiques et logiques d'acteurs",
+   "auteurs": [
+    "Tionyélé Fayama",
+    "Abdoul Azise Sodore",
+    "Mafati Léa Hema"
+   ],
+   "annee": 2025,
+   "revue": "Kurukan Fuga, Revue africaine des lettres, des sciences humaines et sociales",
+   "volume": "4",
+   "numero": "15",
+   "pages": "119-132",
+   "doi": "10.62197/vpwk7797",
+   "langue": "fr",
+   "theme": "environnement",
+   "region": "Burkina Faso",
+   "resume": "Face à la dégradation des sols et des ressources naturelles, l'article analyse, par une approche qualitative fondée sur des entretiens, la mise en œuvre des politiques publiques d'agroécologie dans la commune de Léna. Il montre la diversité des acteurs impliqués mais aussi les limites de la territorialisation de ces politiques : méconnaissance des textes, faible financement public, problèmes fonciers et absence de vision commune de l'agroécologie.",
+   "url": "https://revue-kurukanfuga.net/9-art-kurukanfuga-sept-2025-fayama__-tap/",
+   "pdf": "https://revue-kurukanfuga.net/wp-content/uploads/2025/10/9-Art-Kurukanfuga-Sept-2025-FAYAMA__-TAP_-1.docx_revu-et-valide.pdf",
+   "licence": "cc-by",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs, vol. 4 n°15, pages et licence CC BY 4.0 relevés sur le PDF, OpenAlex n'indiquant pas les auteurs)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.1522/revueot.v35n1.2098",
+   "titre": "L'analyse des coûts climatiques et des outils de pilotage stratégique dans les organisations paysannes et les organisations non gouvernementales à Bamako, au Mali",
+   "auteurs": [
+    "Mamadou Lamine Goïta",
+    "Soboua Thera",
+    "Ousmane Ouattara"
+   ],
+   "annee": 2026,
+   "revue": "Revue Organisations & territoires",
+   "volume": "35",
+   "numero": "1",
+   "pages": "63-85",
+   "doi": "10.1522/revueot.v35n1.2098",
+   "langue": "fr",
+   "theme": "organisations",
+   "region": "Mali",
+   "resume": "À partir d'une analyse documentaire et d'entretiens, l'étude examine les réponses des organisations paysannes et des ONG de Bamako aux effets des changements climatiques dans un contexte de ressources limitées. Elle révèle une conscience stratégique croissante mais une faible capacité opérationnelle, l'intégration du climat dans les budgets et la planification restant limitée, et recommande de former aux outils de pilotage climatique et d'en institutionnaliser l'usage.",
+   "url": "https://revues.uqac.ca/index.php/revueot/article/view/2098",
+   "pdf": "https://revues.uqac.ca/index.php/revueot/article/download/2098/1869",
+   "licence": "cc-by-nc",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs et vol. 35 n°1 contrôlés sur le PDF)",
+   "pdf_verifie": "2026-12-29"
+  },
+  {
+   "id": "10.5281/zenodo.21268908",
+   "titre": "L'adaptation entre la formation de licence et le marché de travail : cas de l'Université de Kindia",
+   "auteurs": [
+    "Boubacar Yenika Soumah",
+    "Assaendi Fahad"
+   ],
+   "annee": 2026,
+   "revue": "International Journal of Accounting, Finance, Auditing, Management and Economics (IJAFAME)",
+   "volume": "7",
+   "numero": "8",
+   "pages": "307-324",
+   "doi": "10.5281/zenodo.21268908",
+   "langue": "fr",
+   "theme": "savoir",
+   "region": "Guinée",
+   "resume": "Sur un échantillon de 156 étudiants et diplômés, l'étude mobilise une régression logistique binaire pour identifier les déterminants de l'insertion professionnelle des titulaires d'une licence de l'Université de Kindia, dans un contexte de fort chômage des jeunes diplômés en Guinée (72,4 % des répondants sans emploi). L'âge, le stage et la candidature aux offres d'emploi sont significativement associés à l'emploi : l'absence de stage réduit de 67 % les chances d'insertion, et l'absence de projet professionnel ou de candidature les diminue fortement.",
+   "url": "https://ijafame.org/index.php/ijafame/article/view/2516",
+   "pdf": "https://ijafame.org/index.php/ijafame/article/download/2516/2582",
+   "licence": "cc-by-nc-nd",
+   "source_verification": "openalex+doi (PDF téléchargé, signature %PDF ; auteurs, pages 307-324 et licence contrôlés sur le PDF ; vol. 7 n°8 (2026) selon la page de l'article et le DOI, l'en-tête du PDF indiquant par erreur « Volume 6 (2025) » malgré une réception en 2026)",
+   "pdf_verifie": "2026-12-29"
   }
  ]
 }

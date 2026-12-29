@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-28",
  "titre": "Socio-Éco, le podcast",
  "sous_titre": "La sociologie économique de la Côte d'Ivoire, racontée en quelques minutes",
  "presentation": "Chaque épisode part d'une question simple de la vie économique ivoirienne et la relit avec les outils de la sociologie : données publiques, enquêtes de terrain et travaux de recherche. Les épisodes s'appuient sur les cours, les études de cas et les publications présentés sur le blog, cités à la fin de chaque transcription.",
@@ -1066,6 +1066,126 @@
    "duree_s": 217,
    "audio": "media/podcast/ep10-marches-confiance.mp3",
    "taille": 1737291
+  },
+  {
+   "id": "ep11-migrations-reseaux",
+   "numero": 11,
+   "titre": "Migrants en Côte d'Ivoire : des réseaux qui font une place",
+   "theme": "migrations",
+   "date": "2026-12-28",
+   "resume": "Comment les migrants trouvent-ils leur place dans l'économie ivoirienne ? À partir de quatre articles en libre accès de la rubrique Migrations du catalogue Recherche (Kokoret Kouakou 2026 sur les réseaux de solidarité des migrants sahéliens ; Krikou 2025 sur les kiosques à café d'Adjamé ; Yao 2026 sur les migrants agricoles de Méagui ; Gouzoua 2026 sur les opinions des Ivoiriens d'après l'Afrobaromètre 2024), de l'article de Bredeloup (2003) et du cours « Théorie du capital humain et social », cet épisode montre comment le capital social ouvre l'accès au logement et à l'emploi, structure des niches de l'économie informelle et relie les territoires.",
+   "liens": [
+    {
+     "titre": "Cours : Théorie du capital humain et social (niveau intermédiaire)",
+     "url": "#cours-theorie-du-capital-humain-et-social"
+    },
+    {
+     "titre": "Catalogue Recherche : rubrique Migrations",
+     "url": "#recherche"
+    },
+    {
+     "titre": "Épisode 10 : Au marché, la confiance fait crédit",
+     "url": "#podcast-ep10-marches-confiance"
+    }
+   ],
+   "sources": [
+    "Kokoret Kouakou G. C. (2026), Migrations volontaires sahéliennes et dynamiques interculturelles en Côte d'Ivoire : entre intégration, réseaux familiaux et recompositions identitaires, RASS – Pensées Genre. Penser Autrement, 6(3), 132-146, DOI 10.60842/rass-pgpa.10.vol.6.n3.2026",
+    "Krikou D. (2025), Insertion des immigrés guinéens dans l'économie informelle à Abidjan : le cas des kiosques à café d'Adjamé, Revue Panafricaine de la Jeunesse, 4(3), 185-200, DOI 10.58610/elc.3849605caf46c11d",
+    "Yao K. B. (2026), Migrations agricoles, investissements et recompositions territoriales dans le département de Méagui (Sud-Ouest de la Côte d'Ivoire), Revue Internationale de la Recherche Scientifique (Revue-IRS), 4(4), 7842-7857, DOI 10.5281/zenodo.22228749",
+    "Gouzoua G. A. (2026), Opinions sur l'impact économique des migrants en Côte d'Ivoire : une analyse quantitative, European Scientific Journal ESJ, 22(19), 159, DOI 10.19044/esj.2026.v22n19p159",
+    "Bredeloup S. (2003), La Côte d'Ivoire ou l'étrange destin de l'étranger, Revue Européenne des Migrations Internationales, 19(2), 85-113, DOI 10.4000/remi.461",
+    "Granovetter M. (1973), The Strength of Weak Ties, American Journal of Sociology, 78(6), 1360-1380",
+    "Cours du blog « Théorie du capital humain et social » (niveau intermédiaire)"
+   ],
+   "dialogue": [
+    [
+     "Aïcha",
+     "Bonjour et bienvenue dans Socio-Éco, le podcast du blog Sociologie de l'Économie. Marc, aujourd'hui on parle des migrants dans l'économie ivoirienne. Pas des chiffres de frontière, mais de la façon dont ils trouvent leur place."
+    ],
+    [
+     "Marc",
+     "Sujet ancien et sensible. La Côte d'Ivoire est depuis longtemps un grand pays d'accueil en Afrique de l'Ouest. Et Sylvie Bredeloup, dans un article de 2003, rappelle que cette coexistence ordinaire entre autochtones, allochtones et immigrés a été politisée, jusqu'à devenir un drame social."
+    ],
+    [
+     "Aïcha",
+     "Justement, regardons ce que disent les enquêtes plus récentes, en restant sur le terrain économique. Premier outil : le capital social, présenté dans le cours « Théorie du capital humain et social » du blog."
+    ],
+    [
+     "Marc",
+     "Le cours le définit avec Bourdieu, Coleman, Putnam et Granovetter : ce sont les réseaux et les normes qui donnent accès à des ressources. Granovetter montre par exemple que les liens faibles transmettent plus souvent les offres d'emploi."
+    ],
+    [
+     "Aïcha",
+     "Et c'est exactement le cadre choisi par Guy Charles Kokoret Kouakou en 2026. Son étude qualitative porte sur des migrants burkinabè, maliens et nigériens installés en Côte d'Ivoire."
+    ],
+    [
+     "Marc",
+     "Que montre-t-il ?"
+    ],
+    [
+     "Aïcha",
+     "Que ces migrants s'appuient sur des réseaux de solidarité familiaux, communautaires et associatifs. Ces réseaux facilitent l'accès au logement, à l'emploi et aux sociabilités. La migration devient une réponse aux difficultés socio-économiques, et elle redéfinit aussi les appartenances."
+    ],
+    [
+     "Marc",
+     "Un exemple très concret, maintenant : les kiosques à café d'Adjamé. Tout le monde à Abidjan les connaît."
+    ],
+    [
+     "Aïcha",
+     "Diarra Krikou a mené vingt-sept entretiens en 2024 auprès de gérants et de propriétaires de ces kiosques. Il analyse pourquoi les immigrés guinéens y occupent une place dominante."
+    ],
+    [
+     "Marc",
+     "Et l'explication n'est pas seulement économique."
+    ],
+    [
+     "Aïcha",
+     "Non. Selon l'article, cette domination repose sur des réseaux de parenté, sur des stratégies collectives ou individuelles, sur la transmission du savoir-faire d'une génération à l'autre, et sur des représentations sociales qui rendent leur présence légitime. C'est un bel exemple de niche ethnique dans l'économie informelle."
+    ],
+    [
+     "Marc",
+     "Les migrants ne sont pas seulement en ville. Dans le Sud-Ouest, Koffi Bertrand Yao a enquêté en 2026 auprès de cent migrants agricoles du département de Méagui."
+    ],
+    [
+     "Aïcha",
+     "Avec un résultat qui surprend souvent : soixante-dix pour cent de ces migrants sont des migrants internes, venus d'autres régions ivoiriennes, et trente pour cent sont des migrants internationaux."
+    ],
+    [
+     "Marc",
+     "Et que font-ils de leurs revenus ?"
+    ],
+    [
+     "Aïcha",
+     "La cacaoculture, complétée par l'hévéa, est le principal support de leur accumulation. Les revenus financent notamment la construction de maisons, à Méagui et dans les régions d'origine. Ces migrations relient donc des territoires et les transforment."
+    ],
+    [
+     "Marc",
+     "Reste la question de l'opinion. Comment les Ivoiriens jugent-ils l'apport économique des migrants ?"
+    ],
+    [
+     "Aïcha",
+     "Ganlé Adelaide Gouzoua a exploité l'enquête Afrobaromètre de 2024, auprès de mille deux cents citoyens. L'opinion sur l'impact économique des migrants est majoritairement positive. Mais l'admission des réfugiés et des demandeurs d'emploi étrangers est plutôt rejetée."
+    ],
+    [
+     "Marc",
+     "Un paradoxe intéressant."
+    ],
+    [
+     "Aïcha",
+     "Oui, et l'étude montre que la perception de l'impact économique dépend fortement de ces avis sur l'admission, et non des caractéristiques sociodémographiques des personnes interrogées."
+    ],
+    [
+     "Marc",
+     "Donc, pour résumer : les réseaux ouvrent des portes, structurent des métiers entiers, et relient les régions entre elles. La sociologie économique nous aide à le voir sans caricature."
+    ],
+    [
+     "Aïcha",
+     "Toutes les références sont dans la transcription, et une trentaine d'articles en libre accès vous attendent dans la rubrique Migrations du catalogue Recherche du blog. Merci de nous avoir écoutés, et à lundi prochain !"
+    ]
+   ],
+   "duree_s": 220,
+   "audio": "media/podcast/ep11-migrations-reseaux.mp3",
+   "taille": 1758607
   }
  ],
  "invitations": [

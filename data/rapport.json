@@ -1,132 +1,127 @@
 {
- "date": "2026-12-28",
- "titre": "Rapport du Superviseur — lundi 28 décembre 2026",
- "resume": "Nuit calme et saine : l'Agent Interface a publié 3 nouvelles actualités avant 07:45 puis une nouvelle visualisation animée « La finance qui s'élargit » sur l'accueil (blog.js et styles.css), et l'Agent Cours a densifié hier « Étude de marché » et « Éthique de la recherche » (PowerPoint régénérés). Tous les contrôles techniques sont au vert : JSON valides, aucune erreur JavaScript, aucune page vide ni débordement horizontal en 1280 et 390 px. Point d'attention récurrent : le passage du 27/12 de l'Agent Savoirs est à nouveau bloqué en attente d'autorisation, sans publication ni journal (data/formations.json et data/content.json inchangés depuis le 24/12) ; c'est le deuxième jour de suite. Les trois chiffres d'actualités vérifiés (pôle logistique de Bouaké, projet ABM cacao, FRLD 11,4 Md FCFA) sont conformes à leur source. L'espace Débats compte toujours un seul débat publié, sans nouvel envoi.",
+ "date": "2026-12-29",
+ "titre": "Rapport du Superviseur — mardi 29 décembre 2026",
+ "resume": "Le site poursuit sa croissance : 15 nouveaux articles en libre accès (525 au catalogue), 4 actualités ajoutées, deux cours densifiés hier, 12 nouvelles questions de certification et l'épisode 11 du podcast (migrations et réseaux). Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 19 cours avec PowerPoint, aucune erreur JavaScript ni débordement sur les 9 pages testées en 1280 et 390 px. Les agents de la nuit (Recherche, Débats, Profil, Interface) et ceux d'hier (Cours, Savoirs, Promotion) ont réussi et journalisé. Point d'attention : l'ancienne tâche « Le Sociologue de l'Économie — Agent Superviseur » tourne toujours en doublon (00:47 et 07:31 aujourd'hui) ; elle ne peut pas pousser sur GitHub mais réécrit le rapport. La vérification éditoriale des chiffres n'a pas pu être faite aujourd'hui (lecture web refusée dans cette exécution).",
  "controles": [
   {
-   "nom": "JSON valides",
+   "nom": "JSON",
    "ok": true,
-   "detail": "Tous les fichiers data/**/*.json, outils/manifest.json et site.webmanifest se chargent sans erreur."
+   "detail": "Tous les fichiers JSON de l'artifact se chargent."
   },
   {
-   "nom": "Syntaxe JavaScript",
+   "nom": "Scripts",
    "ok": true,
-   "detail": "node --check OK sur app.js, blog.js (nouvelle version du 28/12), formations.js et cloud.js."
+   "detail": "node --check OK sur app.js, blog.js, formations.js (et cloud.js côté dépôt)."
   },
   {
-   "nom": "Cours et graphiques",
+   "nom": "Cours et diapositives",
    "ok": true,
-   "detail": "19 cours dans le fichier (et non 16) ; tous les graphiques ont labels et valeurs de même longueur, avec source et url."
-  },
-  {
-   "nom": "PowerPoint",
-   "ok": true,
-   "detail": "data/ppt/<id>.json présent pour les 19 cours ; deux régénérés le 27/12 (etude-de-marche, ethique-de-la-recherche)."
+   "detail": "19 cours, 14 diapositives chacun, 73 graphiques : labels/valeurs de même longueur, source et url présentes ; 19 fichiers data/ppt présents."
   },
   {
    "nom": "Mentions interdites",
    "ok": true,
-   "detail": "Aucun code UE/ECUE ni nom d'enseignant. Mentions d'« University Press » et « De Boeck Université » = éditeurs ; les deux mentions d'universités du cours « Logiciels de traitement des données » relèvent de l'histoire de R (Auckland) et d'ODK (Washington), pas d'une affiliation."
+   "detail": "Aucun code UE/ECUE, nom d'enseignant ni université dans les cours (seules occurrences : « UEMOA », faux positif)."
   },
   {
    "nom": "Actualités",
    "ok": true,
-   "detail": "Mises à jour le 28/12 à 06:45 UTC ; 25 items datés du 17/12 au 27/12/2026 (tous < 90 jours)."
+   "detail": "maj 2026-12-29T06:45Z, 25 items, le plus ancien du 05/12/2026 (< 90 jours)."
   },
   {
    "nom": "Liens recherche (10)",
    "ok": true,
-   "detail": "10/10 répondent (9 en 200, AJOL en 202) ; aucun lien mort. Catalogue : 510 articles."
+   "detail": "7 répondent 200 ; Nature 503 et Taylor & Francis 403 = blocage des robots ; sciepub.com sans réponse au 1er essai puis 200 au 2e."
   },
   {
    "nom": "Liens auteur (5)",
    "ok": true,
-   "detail": "3 répondent 200 (OSF, toolkit Ivorian Language) ; Wiley et un DOI OSF renvoient 403 aux robots (blocage éditeur, pas lien mort)."
+   "detail": "2 répondent 200 ; OSF (2) et Wiley 403 = blocage des robots."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : 0 erreur JavaScript, aucune page vide, aucun débordement horizontal."
-  },
-  {
-   "nom": "Vérification éditoriale (3 chiffres)",
-   "ok": true,
-   "detail": "Pôle logistique de Bouaké (plus de 550 ha, travaux 2027-2030, terminal à conteneurs, douane : FAAPA/MAP 26/12), projet ABM cacao à Soubré et Vavoua porté par le FIRCA (premier projet enregistré : FAAPA/MAP 27/12) et FRLD (11,4 Md FCFA approuvés le 17/12/2026 à Manille, 2027-2030 : APO/Africa Newsroom 21/12) : conformes à leur source."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : pas d'erreur JS, pas de page vide, pas de débordement horizontal."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Document intérieur de l'artifact identique à celui du dépôt, hors ajouts propres au site public (SEO, seo-static, cloud.js) : non modifié."
+   "detail": "Document intérieur identique à celui du dépôt hors bloc SEO, contenu seo-static et cloud.js : non modifié."
+  },
+  {
+   "nom": "Qualité éditoriale",
+   "ok": false,
+   "detail": "Vérification de 3 chiffres (pôle logistique de Bouaké, rachat de 100 000 t de cacao, flotte d'Air Côte d'Ivoire) impossible : lecture web refusée dans cette exécution. À refaire demain."
   }
  ],
  "taches": [
   {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "27/12 : 15 articles réels ajoutés, catalogue à 510 ; 138 liens PDF recontrôlés, aucun lien mort. Prochain passage le 29/12."
+   "resume": "29/12 03:19 : 15 articles ajoutés (un par thème), 525 au total ; liens anti-robots non recontrôlés."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "28/12 : 0 envoi examiné ; contrôle hebdomadaire du lundi fait (1 débat, 0 réplique). 1 débat publié sur le site public et dans l'artifact."
+   "resume": "29/12 04:21 : aucun envoi à examiner ; 1 débat publié (site public et artifact)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "28/12 : aucune nouvelle publication ; Scholar 518 citations, h-index 12 ; 30 publications."
+   "resume": "29/12 05:09 : 30 publications, 518 citations Scholar, h-index 12 ; pas de nouveauté."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "28/12 : actualités publiées vers 06:26 UTC (3 nouveautés, 25 items), puis nouvelle visualisation animée « La finance qui s'élargit » sur l'accueil (blog.js, styles.css), testée en 1280 et 390 px."
-  },
-  {
-   "agent": "savoirs",
-   "statut": "alerte",
-   "resume": "Passage du 27/12 bloqué en attente d'autorisation de Fabrice : aucune publication ni entrée de journal (deuxième jour de suite). Dernier travail publié le 24/12. Prochain passage prévu à 08:07 aujourd'hui."
+   "resume": "29/12 06:23 : 4 actualités ajoutées et publiées avant 07:45 ; amélioration de blog.js/styles.css testée."
   },
   {
    "agent": "cours",
    "statut": "ok",
-   "resume": "27/12 : densification d'« Étude de marché » (informalité 82,4 % en 2025, consommation par habitant) et d'« Éthique de la recherche » (schéma du cycle de vie des données) ; PowerPoint régénérés. Signale que le Reel « Étude de marché » affiche encore 89,2 % (ENE 2019)."
+   "resume": "28/12 10:37 : logiciels-de-traitement-des-donnees et sociologie-et-anthropologie-economique densifiés ; prochain : construction-d-un-echantillon-quantitatif (18/12)."
+  },
+  {
+   "agent": "savoirs",
+   "statut": "alerte",
+   "resume": "28/12 : 12 questions ajoutées, 5 parcours ouverts (20-21 questions par module). Passage réussi mais très long (08:08 → 23:36 UTC)."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 6c9ad60 poussé sur main (10 fichiers : blog.js, styles.css, actualités, auteur, cours, 2 PowerPoint, promotion, journal, rapport ; index.html inchangé). Contrôle vers 08:10 UTC : accueil 200, /api/debats JSON (1 débat), /api/chat répond (texte non vide), blog.js et rapport du jour servis."
+   "resume": "Voir journal du jour : synchronisation des 14 fichiers modifiés et de l'épisode 11 vers GitHub."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Fabrice : ouvrir la session bloquée de l'Agent Savoirs du 27/12 et passer la tâche en « Approuver automatiquement » si votre organisation le permet ; les formations n'avancent plus depuis le 24/12.",
-  "Priorité 2 — Agent Cours : actualiser la scène statistique du Reel « Étude de marché » (89,2 % ENE 2019 → 82,4 % en 2025) lors d'une prochaine régénération vidéo, pour aligner la vidéo sur les diapositives.",
-  "Priorité 3 — Agent Promotion : relayer un appel à contributions ciblé pour l'espace Débats (un seul débat publié depuis le 21/11, aucun envoi depuis des semaines).",
-  "Priorité 4 — Fabrice : mettre à jour la consigne « 16 cours » des tâches Superviseur et Savoirs : le fichier compte 19 cours.",
-  "Priorité 5 — Agent Interface : ajouter width/height aux logos du pied de page via blog.js pour limiter le décalage de mise en page."
+  "1. Désactiver l'ancienne tâche « Le Sociologue de l'Économie — Agent Superviseur » (07:31), en doublon : elle réécrit le rapport et suit une ancienne procédure qui écraserait les ajouts SEO de index.html si elle obtenait l'accès au dépôt.",
+  "2. Agent Savoirs : son passage du 28/12 a duré plus de 15 heures ; limiter chaque nuit à un module et à une durée maximale pour éviter les blocages.",
+  "3. Agent Recherche : 16 liens OpenEdition et plusieurs éditeurs ne sont plus recontrôlables (anti-robots) ; privilégier les API (OpenAlex, Unpaywall) pour confirmer leur disponibilité.",
+  "4. Débats : un seul débat publié depuis le 21/11 ; relayer l'appel à contributions via la page Facebook et les brouillons institutionnels.",
+  "5. Superviseur : autoriser la lecture web (WebFetch ou Firecrawl) dans cette tâche pour que la vérification des chiffres soit faite chaque jour."
  ],
  "indicateurs": {
   "cours": 19,
-  "articles_recherche": 510,
+  "articles_recherche": 525,
   "publications_auteur": 30,
   "debats_publies": 1,
-  "actualites": 25
+  "actualites": 25,
+  "episodes_podcast": 11
  },
  "empreintes": {
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
-  "blog.js": "9cfcd7e7b921734f0f65811ce206b382c2c01e2ad955fa25add4192096374699",
+  "blog.js": "369af285d19de3a71475c75eb56dd9bb94e45f26e8c242949360217b17c292e2",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "103bb225d214a009996148502bcc0abe6fadaff8219fcb8850232b8d299954ae",
-  "data/actualites.json": "39dde64e3cd6a7b4394a10926433bb7d2c46717028d0f38ac6fcdafdd57c9233",
-  "data/auteur.json": "5aabe582d8fd9d948811cfcee975d514b333e0b891e9336d09e56ffaa7730dec",
-  "data/content.json": "249e8b5afe6edadc430250d5a8802717a9fe17c05f9e0dd5f5b6c61b651e50ca",
-  "data/courses.json": "f5abcb3832fe48e16ccd72fda5b5d386a1b2908aa21d68e2bf23d6203ad4eac6",
-  "data/formations.json": "5d6a792d8f8a9cc8da4f136160b2e0c1e5d72acb78cae317b8eeb1d3073005eb",
-  "data/recherche.json": "8aea12e62aacab66eb60bcf402f72aebc61c444de3bea6d5a7cc3a6976e6aeeb",
-  "data/promotion.json": "ebbdbbbec28159af8a8567b013a6b82a3cf36ff75ba5575188b9edd87dd8b38d",
-  "data/podcast.json": "89da2d1830c938a76a6be20c8f3fce29061155e62db608efb85e034adec7edef",
+  "styles.css": "9dd142da7ac985d90f85aa713de1489aa60a1ff251615fd0bd153d118d7d3e7a",
+  "data/actualites.json": "a03af81a5c9dd365964aefba4f56cabf74ed9dde5ee1bc26b689e663ff55e411",
+  "data/auteur.json": "e7af9087caeb056b2fbfdcd13a15d4b861e5ef8b8501f589000c4cfb61fb7290",
+  "data/content.json": "abbec05c2735d6cfaa924cf4a6051ee0bc40c29eba49bc3ea7eac86469026f60",
+  "data/courses.json": "fae583b03b09839a7d7190575626a75f862191f30cdf0403128dc22dd835cfc6",
+  "data/formations.json": "5b9019d31b4257cd5538376556ca442d07831968fed041d5b327304b7d1bc2da",
+  "data/recherche.json": "01858c42e9f9d061bbbe9caf8a9d28d1c5577f57d1bc11976fbb44e7a2ab0632",
+  "data/promotion.json": "e4099d5112487c6446c87794cc8ad00cfbed52bf4172bdb0422b8eb738d1afda",
+  "data/podcast.json": "7663003a5d71e5dc48fd39c71e13e127f96df7e0c12512397fb79c26ddcbc02a",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
   "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c",
-  "podcast.xml": "787437c483740904e434d09fc3327d3d4dbadef58d96dedb31b1bbc563d27246",
-  "data/ppt/ethique-de-la-recherche.json": "739e38c867c770a3f6b21b6927a3931af2e3042cfcf2379a84f76e4877350274",
-  "data/ppt/etude-de-marche.json": "b46450f986ed3ab4bfcf3db566dc68daab7d834cefeb55435e55934cc0bba70a"
+  "podcast.xml": "faf4ab54c7f21442a19b7555fb9b37aa676c56622e1d5d6a364e3a6e529c07d4",
+  "media/podcast/ep11-migrations-reseaux.mp3": "7d80a4da6c6188c9cd7b2f894699e09d73c3f998935b564ac6c6c72523a11025"
  }
 }
