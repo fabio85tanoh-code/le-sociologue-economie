@@ -2764,7 +2764,8 @@
     "Tâche de 08:00 : statut des tâches — Débats, Profil, Interface (30/12), Cours, Recherche, Savoirs, Promotion Facebook (29/12), Promotion (28/12) : dernier passage réussi et journalisé.",
     "Contrôles techniques au vert : JSON, scripts, 19 cours / 75 graphiques / 19 PowerPoint, actualités du jour (25 items < 90 jours), 15 liens échantillonnés (aucun mort), Playwright 9 pages × 2 largeurs.",
     "index.html inchangé (seules différences : ajouts propres au site public).",
-    "Rapport data/rapport.json réécrit ; synchronisation du site public : 14 fichiers (blog.js, styles.css, 8 JSON de données, 4 PowerPoint)."
+    "Rapport data/rapport.json réécrit ; synchronisation du site public : 14 fichiers (blog.js, styles.css, 8 JSON de données, 4 PowerPoint).",
+    "Site public contrôlé après déploiement : accueil 200, /api/debats (1 débat, 1 aussi dans l'artifact), /api/chat OK."
    ],
    "problemes": [
     "Ancienne tâche Superviseur toujours active en doublon (07:31).",

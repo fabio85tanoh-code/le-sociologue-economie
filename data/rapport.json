@@ -93,7 +93,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Site public synchronisé (voir détail du commit du jour). Contrôle avant synchronisation : accueil 200, /api/debats 1 débat ; le contrôle après déploiement est noté au journal."
+   "resume": "Commit 8f81324 poussé sur main (14 fichiers : blog.js, styles.css, 8 JSON de données, 4 PowerPoint ; index.html inchangé). Après déploiement : accueil 200, /api/debats renvoie 1 débat, /api/chat répond (définition de l'encastrement), data/rapport.json du jour servi par le site public."
   }
  ],
  "optimisations": [
