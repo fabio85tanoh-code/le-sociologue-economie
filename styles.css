@@ -1004,3 +1004,6 @@ section.finc .cc-src a,section.finc .fin-r small a{display:inline!important}
   .ctoc-b{min-height:40px}
 }
 @media print{.ctoc{display:none!important}}
+
+/* ===== Agent Interface 30/12/2026 — portrait WebP de #auteur : <picture> transparent pour la grille (voir blog.js) ===== */
+.author-hero picture.pic-au{display:contents}.author-hero picture.pic-au>source{display:none}

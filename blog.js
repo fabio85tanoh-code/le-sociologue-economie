@@ -1565,3 +1565,21 @@ AFTER.podcast = (arg) => {
   const prev = AFTER.accueil;
   AFTER.accueil = (a) => { const r = prev ? prev(a) : undefined; try { build(); } catch (e) { console.warn("sommaire accueil", e); } return r; };
 })();
+
+/* ===== Agent Interface 30/12/2026 — performance : portrait de la page du chercheur (#auteur) en WebP =====
+   Le portrait en tête de #auteur est l'image la plus grande affichée à l'ouverture de la page (élément LCP).
+   Il restait en JPEG seul (34 Ko en écran standard ou Retina 2x, 91 Ko sur téléphone 3x). On l'enveloppe dans
+   <picture> avec les WebP déjà présentes (19 Ko et 50 Ko, mêmes cadrages) ; le JPEG reste en repli.
+   Les attributs width/height, fetchpriority="high" et le texte alternatif sont conservés. */
+(function () {
+  const RX = /<img class="author-photo" src="img\/portrait-toge-480\.jpg"([^>]*?)>/;
+  const au = ROUTES.auteur;
+  ROUTES.auteur = (arg) => {
+    const html = au(arg);
+    if (typeof html !== "string" || html.indexOf('class="pic-au"') > -1) return html;
+    return html.replace(RX, (m, rest) => {
+      const sz = (rest.match(/sizes="([^"]*)"/) || [])[1] || "(max-width: 760px) 180px, 240px";
+      return `<picture class="pic-au"><source type="image/webp" srcset="img/thumbs/webp/portrait-toge-480.webp 480w, img/thumbs/webp/portrait-toge-900.webp 840w" sizes="${sz}">${m}</picture>`;
+    });
+  };
+})();

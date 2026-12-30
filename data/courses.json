@@ -1324,7 +1324,7 @@
     "objectifs": [
       "Expliquer les fondements et les hypothèses de la théorie du capital humain",
       "Distinguer les conceptions du capital social chez Bourdieu, Coleman et Putnam",
-      "Interpréter de manière critique l'indice de capital humain et l'IDH de la Côte d'Ivoire",
+      "Interpréter de manière critique l'indice de capital humain (HCI 2020, ICH+ 2025) et l'IDH de la Côte d'Ivoire",
       "Analyser l'articulation entre diplôme, réseaux et accès à l'emploi en contexte ivoirien"
     ],
     "plan": [
@@ -1423,13 +1423,38 @@
         "notes": "L'indice de capital humain 2020 de la Banque mondiale attribue à la Côte d'Ivoire un score de 0,38. Concrètement, un enfant né juste avant la pandémie atteindrait, adulte, 38 % de la productivité qu'il aurait avec une éducation complète et une santé pleine. Regardez surtout l'écart entre 8,1 années de scolarité attendues et 4,8 années ajustées aux apprentissages : plus de trois années sont, en quelque sorte, perdues faute d'apprentissages effectifs. Cela invite à dépasser la seule scolarisation pour s'intéresser à la qualité de l'enseignement. En sociologue, demandez-vous aussi comment cet indice varie selon les régions, le genre et le milieu social. Note de mise à jour : en 2026, la Banque mondiale a publié un nouvel indice, le HCI+, sur une échelle de 0 à 325 (Côte d'Ivoire : 114,6 en 2025) ; il n'est pas comparable à l'indice 2020 présenté ici."
       },
       {
-        "type": "stat",
-        "titre": "Le développement humain progresse",
-        "valeur": "0,590",
-        "label": "IDH de la Côte d'Ivoire, 158e sur 193 (Rapport 2026)",
-        "source": "PNUD, Rapport sur le développement humain 2026, rapporté par l'AIP (4 décembre 2026)",
-        "commentaire": "Niveau le plus élevé depuis 1990, au-dessus de la moyenne subsaharienne (0,578), mais toujours dans le groupe à développement humain moyen.",
-        "notes": "L'indice de développement humain du PNUD combine trois dimensions : santé, mesurée par l'espérance de vie, éducation, et niveau de vie. Selon le Rapport 2026, lancé à Bonn le 4 décembre 2026, la Côte d'Ivoire atteint 0,590, son plus haut niveau depuis 1990, et se classe 158e sur 193 pays, soit sept places gagnées depuis 2020. Elle dépasse la moyenne de l'Afrique subsaharienne, 0,578. Attention : les rangs d'une édition à l'autre ne se comparent pas directement, car le PNUD révise ses séries. Surtout, l'IDH est une moyenne nationale : il ne dit rien des écarts entre Abidjan et le Nord, entre femmes et hommes. Les indices ajustés aux inégalités seront examinés en TD."
+        "type": "graphique",
+        "titre": "ICH+ 2025 : l'éducation, maillon faible",
+        "kind": "bar",
+        "labels": [
+          "Santé",
+          "Éducation",
+          "Emploi"
+        ],
+        "series": [
+          {
+            "nom": "Côte d'Ivoire",
+            "valeurs": [
+              36,
+              47,
+              31
+            ]
+          },
+          {
+            "nom": "Moyenne régionale",
+            "valeurs": [
+              36,
+              61,
+              29
+            ]
+          }
+        ],
+        "unite": "points par pilier (ICH+ total sur 325)",
+        "source": "Banque mondiale, Human Capital Index Plus (HCI+) 2025, fiche pays Côte d'Ivoire, publiée avec le rapport du 12/02/2026, consultée le 29/12/2026",
+        "url": "https://thedocs.worldbank.org/en/doc/39b8ddd467cb399efcfbf067e38f834b-0140012026/original/Cote-dIvoire.pdf",
+        "maj": "2026-12",
+        "lecture": "Score ICH+ de 115 sur 325, sous la moyenne subsaharienne (126) : la santé est au niveau régional, l'emploi un peu au-dessus, mais l'éducation (47 contre 61) concentre le retard. Femmes 106, hommes 124.",
+        "notes": "En février 2026, la Banque mondiale a élargi son indice de capital humain : l'ICH+ suit les personnes de la naissance à la vie active, en ajoutant le supérieur et l'expérience professionnelle. La Côte d'Ivoire obtient 115 points sur 325, contre 126 en moyenne en Afrique subsaharienne et 153 pour les pays à revenu intermédiaire inférieur. Le graphique décompose ce score : santé et emploi sont proches de la moyenne régionale, l'éducation porte l'essentiel de l'écart. Cet indice n'est pas comparable à l'ancien score de 0,38. Lecture sociologique : l'écart de 18 points entre femmes et hommes rappelle que l'accumulation de capital humain passe par des rapports sociaux de genre."
       },
       {
         "type": "stat",
@@ -1523,11 +1548,11 @@
           }
         ],
         "unite": "années (espérance de vie à la naissance)",
-        "source": "Banque mondiale, WDI, indicateur SP.DYN.LE00.IN ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
+        "source": "Banque mondiale, WDI, indicateur SP.DYN.LE00.IN ; revérifiée le 29/12/2026 via l'API Data360 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN;SSF/indicator/SP.DYN.LE00.IN?format=json&per_page=200",
         "maj": "2026-12",
         "lecture": "L'espérance de vie ivoirienne passe de 51,4 ans en 2000 à 62,1 ans en 2024, soit près de onze ans gagnés, mais reste inférieure à celles du Ghana (65,7) et du Sénégal (68,9), proche de la moyenne subsaharienne.",
-        "notes": "Becker et Schultz incluent la santé dans le capital humain : vivre plus longtemps et en meilleure santé allonge la période pendant laquelle les investissements éducatifs rapportent. En Côte d'Ivoire, l'espérance de vie à la naissance gagne près de onze ans entre 2000 et 2024, de 51,4 à 62,1 ans, après une stagnation au début des années 2000, période de crise politico-militaire. L'écart avec le Ghana et le Sénégal demeure toutefois de trois à sept ans. Prudence : ce sont des estimations modélisées de l'ONU, et une moyenne nationale masque les écarts entre milieux sociaux et régions. Question pour la séance : qui, dans la société ivoirienne, peut réellement rentabiliser un long investissement scolaire ?"
+        "notes": "Becker et Schultz incluent la santé dans le capital humain : vivre plus longtemps et en meilleure santé allonge la période pendant laquelle les investissements éducatifs rapportent. En Côte d'Ivoire, l'espérance de vie à la naissance gagne près de onze ans entre 2000 et 2024, de 51,4 à 62,1 ans, après une stagnation au début des années 2000, période de crise politico-militaire. L'écart avec le Ghana et le Sénégal demeure de trois à sept ans ; l'IDH 2026 du PNUD atteint 0,590. Prudence : estimations modélisées de l'ONU, ces moyennes masquent les écarts sociaux et régionaux. Question pour la séance : qui, dans la société ivoirienne, peut réellement rentabiliser un long investissement scolaire ?"
       },
       {
         "type": "graphique",
@@ -1539,38 +1564,41 @@
           "2018",
           "2020",
           "2022",
+          "2023",
           "2024"
         ],
         "series": [
           {
             "nom": "Côte d'Ivoire",
             "valeurs": [
-              40.5,
-              46.2,
-              51.1,
-              55.4,
-              54.1,
-              65.3
+              38.01,
+              43.93,
+              49.25,
+              54.68,
+              53.41,
+              68.09,
+              71.43
             ]
           },
           {
             "nom": "Afrique subsaharienne",
             "valeurs": [
-              42.3,
-              42.5,
-              43.2,
-              44.7,
-              45.4,
-              45.9
+              42.18,
+              42.55,
+              43.29,
+              44.83,
+              45.49,
+              45.82,
+              45.84
             ]
           }
         ],
         "unite": "% (taux brut de scolarisation)",
-        "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
-        "url": "https://api.worldbank.org/v2/country/CIV;SSF/indicator/SE.SEC.ENRR?format=json&per_page=100",
+        "source": "Banque mondiale, WDI, indicateur SE.SEC.ENRR (données UNESCO-ISU) ; série révisée, consultée le 29/12/2026 via l'API Data360 (2025 : 72,9 % pour la Côte d'Ivoire)",
+        "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SE_SEC_ENRR&REF_AREA=CIV",
         "maj": "2026-12",
-        "lecture": "Le taux brut de scolarisation secondaire ivoirien passe de 40,5 % en 2014 à 65,3 % en 2024 et dépasse nettement la moyenne subsaharienne. L'accès progresse ; la qualité et les débouchés restent à interroger.",
-        "notes": "Ce graphique illustre l'investissement en capital humain au sens de Becker : la scolarisation secondaire. En dix ans, la Côte d'Ivoire passe de 40,5 % à 65,3 %, alors que la moyenne subsaharienne stagne autour de 45 %. La politique de scolarisation obligatoire, adoptée en 2015, éclaire une partie de cette progression. Mais attention : un taux brut compte aussi les redoublants et les élèves plus âgés, et il ne dit rien des apprentissages réels. Posez la question du cours : que vaut ce capital humain sur un marché du travail où l'emploi salarié reste rare et où l'accès à un poste passe souvent par les relations ?"
+        "lecture": "Le taux brut de scolarisation secondaire ivoirien passe de 38 % en 2014 à 71,4 % en 2024, loin devant la moyenne subsaharienne (45,8 %). Saut de 2023 à lire avec prudence ; la qualité reste à interroger.",
+        "notes": "Ce graphique illustre l'investissement en capital humain au sens de Becker : la scolarisation secondaire. Dans la série révisée de décembre 2026, la Côte d'Ivoire passe de 38 % en 2014 à 71,4 % en 2024, alors que la moyenne subsaharienne stagne autour de 45 %. La scolarisation obligatoire, adoptée en 2015, éclaire une partie de cette progression. Le bond entre 2022 et 2023 doit être lu avec prudence : il peut refléter un changement de données. Un taux brut compte aussi redoublants et élèves plus âgés, et ne dit rien des apprentissages. Question : que vaut ce capital sur un marché du travail où l'emploi salarié reste rare ?"
       },
       {
         "type": "graphique",
@@ -1588,43 +1616,43 @@
           {
             "nom": "Côte d'Ivoire",
             "valeurs": [
-              8.5,
-              9.5,
-              10.3,
-              10.8,
-              11.6,
-              12.3
+              7.73,
+              8.27,
+              8.84,
+              9.29,
+              10.49,
+              11.36
             ]
           },
           {
             "nom": "Ghana",
             "valeurs": [
-              15.6,
-              16.2,
-              17.4,
+              15.56,
+              16.21,
+              17.36,
               19.2,
               22.1,
-              21.3
+              21.33
             ]
           },
           {
             "nom": "Sénégal",
             "valeurs": [
-              10.8,
-              11.3,
-              12.6,
-              14.7,
-              16.1,
-              15.3
+              10.84,
+              11.35,
+              12.61,
+              14.68,
+              16.07,
+              15.33
             ]
           }
         ],
         "unite": "% (taux brut de scolarisation dans le supérieur)",
-        "source": "Banque mondiale, WDI, indicateur SE.TER.ENRR (données UNESCO-ISU) ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
-        "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/SE.TER.ENRR?format=json&per_page=200",
+        "source": "Banque mondiale, WDI, indicateur SE.TER.ENRR (données UNESCO-ISU) ; série révisée, consultée le 29/12/2026 via l'API Data360 (2025 : 11,8 % pour la Côte d'Ivoire)",
+        "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SE_TER_ENRR&REF_AREA=CIV",
         "maj": "2026-12",
-        "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 8,5 % en 2015 à 12,3 % en 2024, mais reste inférieur à ceux du Ghana (21,3 %) et du Sénégal (15,3 %). Le diplôme supérieur demeure un bien rare et socialement sélectif.",
-        "notes": "Ce graphique complète celui du secondaire. Dans le supérieur, la Côte d'Ivoire progresse aussi, de 8,5 % en 2015 à 12,3 % en 2024, mais elle reste derrière le Ghana, à 21,3 %, et le Sénégal, à 15,3 %. Le taux brut rapporte les inscrits à la population en âge d'étudier, sans tenir compte de la réussite. Pour la théorie du capital humain, c'est un stock d'investissement encore limité. Pour Bourdieu, la rareté rend le diplôme distinctif : qui accède au supérieur ? Les enfants d'Abidjan, de familles diplômées ? Rapprochez ce graphique du chômage des diplômés : rareté du titre et rareté des emplois qualifiés coexistent."
+        "lecture": "Le taux brut de scolarisation dans le supérieur ivoirien passe de 7,7 % en 2015 à 11,4 % en 2024, loin du Ghana (21,3 %) et du Sénégal (15,3 %). Le diplôme supérieur demeure un bien rare et socialement sélectif.",
+        "notes": "Ce graphique complète celui du secondaire. Dans la série révisée, la Côte d'Ivoire passe de 7,7 % en 2015 à 11,4 % en 2024, puis 11,8 % en 2025 ; elle dépasse désormais la moyenne subsaharienne, 9,6 %, mais reste derrière le Ghana, 21,3 %, et le Sénégal, 15,3 %. Le taux brut rapporte les inscrits à la population en âge d'étudier, sans tenir compte de la réussite. Pour la théorie du capital humain, le stock reste limité. Pour Bourdieu, la rareté rend le diplôme distinctif : qui accède au supérieur ? Rapprochez ce graphique du chômage des diplômés : rareté du titre et rareté des emplois qualifiés coexistent."
       },
       {
         "type": "graphique",
@@ -1675,21 +1703,21 @@
           {
             "nom": "Afrique subsaharienne",
             "valeurs": [
+              3.19,
+              3.31,
               3.28,
-              3.33,
-              3.28,
-              3.39,
-              3.4,
-              3.1
+              3.46,
+              3.41,
+              3.24
             ]
           }
         ],
         "unite": "% du PIB (dépenses publiques d'éducation)",
-        "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS, mise à jour du 16/12/2026, consultée le 19/12/2026 via l'API Data360",
+        "source": "Banque mondiale, WDI (données UNESCO-ISU), indicateur SE.XPD.TOTL.GD.ZS ; moyenne subsaharienne révisée, consultée le 29/12/2026 via l'API Data360 (2024 : Côte d'Ivoire 3,59 %)",
         "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SE_XPD_TOTL_GD_ZS&REF_AREA=CIV",
         "maj": "2026-12",
         "lecture": "La Côte d'Ivoire consacre environ 3,5 % de son PIB à l'éducation publique, proche de la moyenne subsaharienne mais loin du Sénégal (5,95 % en 2022). L'effort public reste modeste au regard de l'expansion scolaire.",
-        "notes": "Pour Schultz et Becker, l'éducation est un investissement : qui le finance ? Ce graphique montre la dépense publique d'éducation en pourcentage du PIB. La Côte d'Ivoire oscille autour de 3,5 %, 3,47 % en 2022 et 3,61 % en 2024, au niveau de la moyenne subsaharienne. Le Sénégal investit davantage, près de 6 %, tandis que le Ghana recule nettement depuis 2012. Prudence : un pourcentage du PIB ne dit rien de l'efficacité de la dépense ni de sa répartition entre primaire et supérieur. Lecture sociologique : quand l'État finance peu, les familles complètent par les frais, les cours de répétition et l'école privée, ce qui accentue les inégalités d'accès au capital humain."
+        "notes": "Pour Schultz et Becker, l'éducation est un investissement : qui le finance ? Ce graphique montre la dépense publique d'éducation en pourcentage du PIB. La Côte d'Ivoire oscille autour de 3,5 %, 3,47 % en 2022 et 3,59 % en 2024, au niveau de la moyenne subsaharienne. Le Sénégal investit davantage, près de 6 %, tandis que le Ghana recule nettement depuis 2012. Prudence : un pourcentage du PIB ne dit rien de l'efficacité de la dépense ni de sa répartition entre primaire et supérieur. Lecture sociologique : quand l'État finance peu, les familles complètent par les frais, les cours de répétition et l'école privée, ce qui accentue les inégalités d'accès au capital humain."
       },
       {
         "type": "graphique",
@@ -1731,7 +1759,7 @@
           }
         ],
         "unite": "% de la population active de chaque niveau d'instruction",
-        "source": "Banque mondiale, WDI, indicateur SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS (données OIT, ILOSTAT) ; mise à jour du 16/12/2026, revérifiée le 19/12/2026 via l'API Data360 (valeurs inchangées)",
+        "source": "Banque mondiale, WDI, indicateur SL.UEM.BASC.ZS, SL.UEM.INTM.ZS, SL.UEM.ADVN.ZS (données OIT, ILOSTAT) ; mise à jour du 16/12/2026, revérifiée le 29/12/2026 via l'API Data360 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.UEM.ADVN.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "En Côte d'Ivoire, le chômage au sens strict touche davantage les diplômés du supérieur (10,5 % en 2022) que les actifs peu instruits (2,2 %). Le diplôme ne se convertit pas automatiquement en emploi.",
@@ -1848,7 +1876,7 @@
         },
         {
           "critere": "Lecture des indicateurs",
-          "attendu": "HCI, IDH et rendements cités avec source, année et limites"
+          "attendu": "HCI, ICH+, IDH et rendements cités avec source, année et limites"
         },
         {
           "critere": "Application au terrain ivoirien",
@@ -1965,7 +1993,7 @@
       ]
     },
     "id": "theorie-du-capital-humain-et-social",
-    "maj_densification": "2026-12-19"
+    "maj_densification": "2026-12-29"
   },
   {
     "titre": "Théories de l'économie sociale",
@@ -10818,12 +10846,12 @@
         "droite": {
           "titre": "Échantillonnage non probabiliste",
           "points": [
-            "Les individus sont choisis selon d'autres principes que le hasard",
-            "Possible sans liste, plus rapide et moins coûteux",
+            "Choix selon d'autres principes que le hasard",
+            "Accidentel, quotas, choix raisonné ou boule de neige",
             "Généralisation limitée, risque de biais plus élevé"
           ]
         },
-        "notes": "Voici la grande ligne de partage. Dans un échantillon probabiliste, le hasard décide : chaque personne de la population accessible a une probabilité connue, et non nulle, d'être tirée. Attention au sens du mot hasard : interroger les cent premières personnes qui passent devant la gare de Bassam n'est pas un tirage au hasard, car l'heure et le lieu sélectionnent déjà certains profils. Dans un échantillon non probabiliste, le chercheur choisit selon la disponibilité, des quotas ou son jugement. C'est souvent la seule solution quand il n'existe pas de liste, par exemple pour les vendeurs ambulants. Retenez la conséquence : seul le probabiliste autorise une généralisation statistique avec marge d'erreur."
+        "notes": "Voici la grande ligne de partage. Dans un échantillon probabiliste, le hasard décide : chaque personne a une probabilité connue et non nulle d'être tirée. Interroger les cent premiers passants devant la gare de Bassam n'est pas un tirage au hasard : l'heure et le lieu sélectionnent déjà des profils. Sans liste, par exemple pour les vendeurs ambulants, on recourt au non probabiliste : l'échantillon accidentel prend les personnes disponibles ; les quotas reproduisent des proportions connues, mais l'enquêteur choisit les personnes ; le choix raisonné retient des cas typiques ; la boule de neige passe par les réseaux, utile pour les populations cachées. Seul le probabiliste autorise une généralisation avec marge d'erreur."
       },
       {
         "type": "processus",
@@ -10913,7 +10941,7 @@
           }
         ],
         "unite": "% de la population totale, 2025",
-        "source": "Banque mondiale, WDI, indicateurs SP.POP.0014.TO.ZS, SP.POP.1564.TO.ZS et SP.POP.65UP.TO.ZS (structure par âge, estimations des Nations unies, World Population Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026 ; part des 0-14 ans revérifiée le 18/12/2026 (mise à jour du 16/12/2026, valeur inchangée)",
+        "source": "Banque mondiale, WDI, indicateurs SP.POP.0014.TO.ZS, SP.POP.1564.TO.ZS et SP.POP.65UP.TO.ZS (structure par âge, estimations des Nations unies, World Population Prospects), mise à jour du 11/11/2026, consultée le 07/12/2026 ; part des 0-14 ans revérifiée le 18/12/2026 (mise à jour du 16/12/2026, valeur inchangée) ; structure par âge revérifiée le 29/12/2026 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV;SSF;WLD/indicator/SP.POP.0014.TO.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "En 2025, quatre habitants sur dix ont moins de 15 ans en Côte d'Ivoire et moins de 3 % ont 65 ans ou plus : les quotas d'âge d'une enquête doivent suivre cette structure, non celle des pays vieillissants.",
@@ -10948,27 +10976,62 @@
         "notes": "Voici un vrai plan de sondage ivoirien, celui de l'EHCVM. La population est d'abord stratifiée : chaque strate croise une région et un milieu, urbain ou rural. Dans chaque strate, on tire des zones de dénombrement issues du recensement, avec une probabilité proportionnelle à leur nombre de ménages, puis douze ménages au hasard dans chaque zone : c'est un sondage à deux degrés. Résultat : 13 693 ménages, dont 5 675 urbains et 8 018 ruraux, soit 41 % d'urbains. Or, selon les estimations des Nations unies reprises par la Banque mondiale, 54,5 % des Ivoiriens vivent en ville en 2025. Le rural est donc volontairement surreprésenté : lors de l'analyse, des pondérations redonnent à chaque ménage son poids réel."
       },
       {
-        "type": "processus",
-        "titre": "Quatre méthodes non probabilistes",
-        "etapes": [
+        "type": "graphique",
+        "titre": "Strate urbaine, strate rurale : un équilibre mouvant",
+        "kind": "line",
+        "labels": [
+          "1990",
+          "2000",
+          "2005",
+          "2010",
+          "2015",
+          "2020",
+          "2025"
+        ],
+        "series": [
           {
-            "titre": "Accidentelle",
-            "texte": "On interroge les personnes disponibles, là et quand on se trouve"
+            "nom": "Côte d'Ivoire",
+            "valeurs": [
+              39.68,
+              43.08,
+              45.08,
+              47.24,
+              49.47,
+              51.84,
+              54.55
+            ]
           },
           {
-            "titre": "Par quotas",
-            "texte": "On respecte des proportions connues : sexe, âge, milieu"
+            "nom": "Ghana",
+            "valeurs": [
+              35.74,
+              43.94,
+              47.45,
+              50.73,
+              53.62,
+              56.22,
+              58.92
+            ]
           },
           {
-            "titre": "Intentionnelle",
-            "texte": "On choisit des cas typiques jugés riches en information"
-          },
-          {
-            "titre": "Boule de neige",
-            "texte": "Chaque enquêté recommande d'autres personnes du même profil"
+            "nom": "Afrique subsaharienne",
+            "valeurs": [
+              28.43,
+              32.66,
+              35.13,
+              37.53,
+              39.84,
+              42.17,
+              44.66
+            ]
           }
         ],
-        "notes": "Quand aucune liste n'existe, on recourt aux méthodes non probabilistes. L'échantillon accidentel, ou de convenance, prend les personnes disponibles : par exemple les clients à la sortie d'un supermarché. C'est rapide, mais très biaisé. L'échantillon par quotas reproduit des proportions connues de la population, par exemple 55 % d'urbains, mais l'enquêteur choisit lui-même les personnes dans chaque quota : c'est la différence avec le stratifié. L'échantillon intentionnel, ou par choix raisonné, sélectionne des cas typiques. La boule de neige passe par les réseaux sociaux des enquêtés : elle est précieuse pour les populations cachées. Les deux dernières servent surtout en recherche qualitative."
+        "unite": "% de la population vivant en milieu urbain",
+        "source": "Banque mondiale, WDI, indicateur SP.URB.TOTL.IN.ZS (estimations des Nations unies, World Urbanization Prospects), consultée le 29/12/2026 via l'API Data360",
+        "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SP_URB_TOTL_IN_ZS&REF_AREA=CIV",
+        "maj": "2026-12",
+        "lecture": "La part urbaine ivoirienne passe de 39,7 % en 1990 à 54,6 % en 2025 : la strate urbaine est devenue majoritaire. Un plan de sondage fondé sur des proportions anciennes surreprésenterait le monde rural.",
+        "notes": "Le milieu de résidence est la première variable de stratification des enquêtes nationales. Selon les estimations des Nations unies reprises par la Banque mondiale, la population urbaine ivoirienne passe de 39,7 % en 1990 à 54,6 % en 2025, au-dessus de la moyenne subsaharienne, 44,7 %, mais sous le Ghana, 58,9 %. Conséquence pratique : des quotas ou des pondérations calés sur un recensement ancien déformeraient l'échantillon. Le RGPH 2021 rappelle aussi qu'Abidjan regroupe à elle seule environ 36 % de la population urbaine : la strate urbaine n'est pas homogène. Prudence : la définition de l'urbain varie selon les pays, ce qui limite les comparaisons."
       },
       {
         "type": "concept",
@@ -11004,7 +11067,7 @@
           }
         ],
         "unite": "% de la population",
-        "source": "Banque mondiale, WDI, indicateur IT.NET.USER.ZS (personnes utilisant Internet, données UIT), mise à jour du 16/12/2026, consultée le 18/12/2026",
+        "source": "Banque mondiale, WDI, indicateur IT.NET.USER.ZS (personnes utilisant Internet, données UIT), mise à jour du 16/12/2026, revérifiée le 29/12/2026 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV;SSF;WLD;GHA/indicator/IT.NET.USER.ZS?format=json&per_page=200&date=2010:2025",
         "maj": "2026-12",
         "lecture": "En 2024, environ 41 % des Ivoiriens utilisent Internet : un questionnaire diffusé seulement en ligne laisse de côté près de six personnes sur dix, sans doute plus rurales, plus âgées et moins scolarisées.",
@@ -11240,7 +11303,7 @@
         }
       ]
     },
-    "maj_densification": "2026-12-18"
+    "maj_densification": "2026-12-29"
   },
   {
     "id": "logiciels-de-traitement-des-donnees",

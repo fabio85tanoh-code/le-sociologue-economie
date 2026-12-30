@@ -1,6 +1,14 @@
 {
-  "maj": "2026-12-29T06:45:00Z",
+  "maj": "2026-12-30T06:45:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "theme": "agriculture",
+      "titre": "Cacao : le règlement européen contre la déforestation (RDUE) s'applique dès ce 30 décembre",
+      "texte": "Depuis le 30/12/2026, les grands et moyens opérateurs doivent prouver que le cacao, le café ou l'hévéa vendus dans l'UE sont sans déforestation ; PME : 30/06/2027.",
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/environnement/deforestation-apres-deux-reports-le-reglement-europeen-entrera-en-application-le-30-decembre/"
+    },
     {
       "date": "2026-12-27",
       "theme": "agriculture",
@@ -171,14 +179,6 @@
     },
     {
       "date": "2026-12-16",
-      "theme": "regional",
-      "titre": "UEMOA : excédent commercial de 721 milliards FCFA au troisième trimestre 2026",
-      "texte": "Bulletin BCEAO : excédent commercial de 721 Md FCFA au T3 2026, mais déficit courant de 1 887,8 Md FCFA (4,5 % du PIB).",
-      "source": "Benin Web TV (d'après la BCEAO)",
-      "url": "https://beninwebtv.bj/uemoa-excedent-commercial-deficit-courant-troisieme-trimestre-2026/"
-    },
-    {
-      "date": "2026-12-16",
       "theme": "politiques",
       "titre": "Investissements : le Conseil des ministres dissout le CEPICI",
       "texte": "Un décret adopté en Conseil des ministres le 16 décembre 2026 dissout le CEPICI et réorganise le dispositif d'attraction des investissements.",
@@ -186,20 +186,20 @@
       "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
     },
     {
-      "date": "2026-12-09",
-      "theme": "agriculture",
-      "titre": "Cacao : les arrivages resteraient sous 1 million de t pour la campagne principale",
-      "texte": "Sécheresse liée à El Niño : 215 000 t arrivées en novembre 2026 (414 000 t un an plus tôt) ; 250 000 à 300 000 t attendues en décembre.",
-      "source": "Reuters (via ESM Magazine)",
-      "url": "https://www.esmmagazine.com/supply-chain/ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults-327956"
+      "date": "2026-12-16",
+      "theme": "finance",
+      "titre": "Marché de l'UMOA : la Côte d'Ivoire lève 110 milliards FCFA en obligations à 5 et 7 ans",
+      "texte": "Le 15/12/2026, 187,7 Md FCFA de soumissions pour 100 Md demandés (couverture 187,71 %) ; 110 Md retenus, rendement moyen pondéré de 6,98 %.",
+      "source": "Fraternité Matin (via AllAfrica)",
+      "url": "https://fr.allafrica.com/stories/202612160498.html"
     },
     {
-      "date": "2026-12-05",
-      "theme": "inclusion financière",
-      "titre": "Paiements instantanés : la plateforme PI-SPI traite plus de 13 milliards FCFA par jour",
-      "texte": "Au 2 décembre 2026, PI-SPI traitait environ 250 000 paiements interopérables par jour dans l'UEMOA, avec 175 institutions participantes.",
-      "source": "Benin Web TV (d'après la BCEAO)",
-      "url": "https://beninwebtv.bj/en/pi-spi-over-13-billion-fcfa-in-instant-payments-daily-in-uemoa/"
+      "date": "2026-12-13",
+      "theme": "politiques",
+      "titre": "Budget 2027 : 18 466,1 milliards FCFA adoptés à l'unanimité par le Sénat",
+      "texte": "Le budget 2027 (18 466,1 Md FCFA) progresse de 6,4 % sur 2026 ; il s'inscrit dans le PND 2026-2030, avec une croissance projetée à 6,6 % en 2027.",
+      "source": "Le360 Afrique",
+      "url": "https://afrique.le360.ma/economie/cote-divoire-adoption-dun-budget-de-plus-de-2815-milliards-deuros-pour-2027_JCPABJPPXRCA7DMJVHOLNDZJS4/"
     }
   ],
   "indicateurs": [
