@@ -2183,11 +2183,47 @@
           }
         ],
         "unite": "% de la population cible couverte",
-        "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A : population couverte par au moins une prestation de protection sociale, par risque), données 2022, consultées le 21/11/2026 (pas de mise à jour plus récente) ; valeurs revérifiées le 08/12/2026 (inchangées)",
+        "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A : population couverte par au moins une prestation de protection sociale, par risque), données 2022, consultées le 21/11/2026 (pas de mise à jour plus récente) ; valeurs revérifiées le 30/12/2026 (inchangées)",
         "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0131_SEX_SOC_RT_A&ref_area=CIV&format=.csv",
         "maj": "2026-12",
         "lecture": "En 2022, seuls 12,1 % des Ivoiriens bénéficient d'au moins une prestation de protection sociale ; environ un pauvre sur quinze reçoit une assistance. Ce vide explique la place des mutuelles et solidarités.",
         "notes": "Ces données de l'OIT mesurent la couverture effective de la protection sociale en 2022, risque par risque. Chaque barre se lit par rapport à sa population cible : par exemple, 16,2 % des personnes ayant dépassé l'âge de la retraite touchent une pension, et 6,7 % des personnes pauvres reçoivent une assistance sociale. Aucun chômeur n'est indemnisé. Lecture sociologique : là où l'État et le marché couvrent peu, l'économie sociale et solidaire occupe l'espace, par les mutuelles de santé, les caisses de solidarité et les tontines. La Couverture maladie universelle, montée en charge après 2019, devrait modifier ces chiffres : invitez les étudiants à suivre les prochaines mises à jour."
+      },
+      {
+        "type": "graphique",
+        "titre": "Protection sociale : un retard régional",
+        "kind": "bar",
+        "labels": [
+          "Côte d'Ivoire",
+          "Mali",
+          "Sénégal",
+          "Ghana",
+          "Togo",
+          "Afrique de l'Ouest",
+          "Afrique subsaharienne",
+          "Monde"
+        ],
+        "series": [
+          {
+            "nom": "Au moins une prestation, 2022",
+            "valeurs": [
+              12.1,
+              12.6,
+              19.9,
+              25.2,
+              38.7,
+              15.3,
+              15.1,
+              51.8
+            ]
+          }
+        ],
+        "unite": "% de la population totale",
+        "source": "OIT, ILOSTAT, indicateur ODD 1.3.1 (SDG_0131_SEX_SOC_RT_A, catégorie SOC_CONTIG_TOTAL : population couverte par au moins une prestation de protection sociale), données 2022 (estimations régionales OIT pour l'Afrique de l'Ouest, l'Afrique subsaharienne et le monde), consultées le 30/12/2026",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0131_SEX_SOC_RT_A&format=.csv",
+        "maj": "2026-12",
+        "lecture": "En 2022, 12,1 % des Ivoiriens sont couverts par au moins une prestation sociale, sous la moyenne ouest-africaine (15,3 %) et loin du Togo (38,7 %) ou de la moyenne mondiale (51,8 %).",
+        "notes": "Ce graphique compare la couverture effective de la protection sociale en 2022 : la part de la population qui reçoit au moins une prestation, pension, allocation familiale, indemnité ou assistance. La Côte d'Ivoire, à 12,1 %, se situe au niveau du Mali, sous la moyenne de l'Afrique de l'Ouest (15,3 %) et très loin de la moyenne mondiale (51,8 %). Prudence : les sources nationales diffèrent, les moyennes régionales sont des estimations de l'OIT, et la montée en charge de la CMU n'apparaît pas encore. Lecture sociologique : un tel écart rappelle que l'économie sociale et solidaire ne remplace pas l'État ; elle comble des vides. Demandez aux étudiants ce qui explique le niveau togolais."
       },
       {
         "type": "graphique",
@@ -2248,7 +2284,7 @@
           }
         ],
         "unite": "% des dépenses courantes de santé",
-        "source": "Banque mondiale, WDI (données OMS, Global Health Expenditure Database), indicateur SH.XPD.OOPC.CH.ZS, mise à jour du 16/12/2026, consultée le 19/12/2026 via l'API Data360",
+        "source": "Banque mondiale, WDI (données OMS, Global Health Expenditure Database), indicateur SH.XPD.OOPC.CH.ZS, mise à jour du 16/12/2026, consultée le 30/12/2026 via l'API WDI (valeurs inchangées)",
         "url": "https://data360api.worldbank.org/data360/data?DATABASE_ID=WB_WDI&INDICATOR=WB_WDI_SH_XPD_OOPC_CH_ZS&REF_AREA=CIV",
         "maj": "2026-12",
         "lecture": "La part des dépenses de santé payées directement par les ménages ivoiriens recule de 56,5 % en 2010 à 32,0 % en 2023, proche de la moyenne subsaharienne. Le reste à charge pèse encore lourd sur les familles.",
@@ -2256,7 +2292,7 @@
       },
       {
         "type": "graphique",
-        "titre": "Épargner en tontine : une pratique qui progresse",
+        "titre": "Épargner et emprunter en tontine",
         "kind": "line",
         "labels": [
           "2014",
@@ -2294,48 +2330,11 @@
           }
         ],
         "unite": "% des 15 ans et plus",
-        "source": "Banque mondiale, Global Findex 2025, indicateur fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille) ; revérifié le 19/12/2026 dans la base WB_FINDEX de Data360 (valeurs inchangées)",
+        "source": "Banque mondiale, Global Findex 2025, indicateurs fin17c (a épargné via un groupe d'épargne ou une personne hors de la famille), fin22b et fin22c (a emprunté à des proches, à un groupe d'épargne) ; revérifiés le 30/12/2026 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/fin17c?source=28&format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "En 2024, 26,7 % des Ivoiriens adultes épargnent via une tontine ou une personne hors de la famille, contre 17,3 % en 2021. Le Mobile Money n'a pas fait disparaître l'épargne solidaire.",
-        "notes": "Le Global Findex mesure ici l'épargne confiée à un groupe d'épargne, comme une tontine, ou à une personne extérieure à la famille. En Côte d'Ivoire, la part passe de 17,3 % en 2021 à 26,7 % en 2024 ; elle atteint 31,5 % chez les femmes contre 22,0 % chez les hommes. Le Sénégal monte à 43,5 %. Prudence : l'enquête 2021 a été menée pendant la pandémie, ce qui peut expliquer le creux. Lecture sociologique : les tontines ne reculent pas devant la monnaie électronique ; elles s'y combinent. Elles relèvent de l'économie solidaire : réciprocité, confiance, contrôle mutuel et sociabilité, surtout féminine."
-      },
-      {
-        "type": "graphique",
-        "titre": "Emprunter entre proches et en tontine",
-        "kind": "bar",
-        "labels": [
-          "Côte d'Ivoire",
-          "Sénégal",
-          "Ghana",
-          "Burkina Faso"
-        ],
-        "series": [
-          {
-            "nom": "A emprunté à la famille ou à des amis",
-            "valeurs": [
-              39.0,
-              55.0,
-              50.2,
-              41.6
-            ]
-          },
-          {
-            "nom": "A emprunté à un groupe d'épargne (tontine)",
-            "valeurs": [
-              12.7,
-              20.3,
-              9.5,
-              4.2
-            ]
-          }
-        ],
-        "unite": "% des 15 ans et plus, 2024",
-        "source": "Banque mondiale, Global Findex 2025, indicateurs fin22b (a emprunté à la famille ou à des amis) et fin22c (a emprunté à un groupe d'épargne), série WDI (source 28) consultée le 28/11/2026 ; fin22b revérifié le 19/12/2026 (inchangé)",
-        "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA;BFA/indicator/fin22c?source=28&format=json&per_page=100",
-        "maj": "2026-12",
-        "lecture": "En 2024, 39,0 % des adultes ivoiriens ont emprunté à des proches et 12,7 % à un groupe d'épargne, contre 4,3 % en 2021. Le crédit solidaire reste un pilier de la finance populaire, au côté des banques.",
-        "notes": "Le Global Findex 2025 permet de mesurer le crédit de solidarité. En 2024, 39,0 % des adultes ivoiriens déclarent avoir emprunté à la famille ou à des amis au cours de l'année, et 12,7 % à un groupe d'épargne de type tontine, contre 4,3 % en 2021. Le Sénégal atteint 55,0 % et 20,3 %. Prudence : l'enquête 2021 a eu lieu pendant la pandémie, et un emprunt peut être très modeste. Lecture sociologique : ces prêts reposent sur la réciprocité, la confiance et le contrôle social, chers à Mauss et Polanyi. Ils protègent, mais créent aussi des obligations et des dettes morales, parfois lourdes."
+        "notes": "Le Global Findex mesure ici l'épargne confiée à un groupe d'épargne, comme une tontine, ou à une personne extérieure à la famille. En Côte d'Ivoire, la part passe de 17,3 % en 2021 à 26,7 % en 2024 ; elle atteint 31,5 % chez les femmes contre 22,0 % chez les hommes. Le crédit suit la même pente : en 2024, 39,0 % des adultes ont emprunté à des proches et 12,7 % à un groupe d'épargne, contre 4,3 % en 2021. Prudence : l'enquête 2021 a eu lieu pendant la pandémie. Lecture sociologique : les tontines se combinent au Mobile Money ; réciprocité, confiance et contrôle mutuel protègent, mais créent aussi des dettes morales."
       },
       {
         "type": "schema",
@@ -2597,7 +2596,7 @@
       ]
     },
     "id": "theories-de-l-economie-sociale",
-    "maj_densification": "2026-12-19"
+    "maj_densification": "2026-12-30"
   },
   {
     "titre": "Culture entrepreneuriale et développement personnel",
@@ -2767,7 +2766,7 @@
           }
         ],
         "unite": "nouvelles sociétés enregistrées pour 1 000 personnes de 15-64 ans",
-        "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de création d'entreprises, Entrepreneurship Database), mise à jour du 16/12/2026",
+        "source": "Banque mondiale, WDI, indicateur IC.BUS.NDNS.ZS (densité de création d'entreprises, Entrepreneurship Database), mise à jour du 16/12/2026 ; revérifié le 30/12/2026 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/IC.BUS.NDNS.ZS?format=json&per_page=300&date=2016:2024",
         "maj": "2026-12",
         "lecture": "Les immatriculations de sociétés pour 1 000 adultes passent de 3,1 à 8,3 entre 2016 et 2024, bien au-dessus du Sénégal et du Ghana. Une formalisation en hausse, qui reste toutefois marginale face à l'auto-emploi informel.",
@@ -2871,11 +2870,54 @@
           }
         ],
         "unite": "% de l'emploi de chaque sexe",
-        "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateurs SL.EMP.SELF.FE.ZS et SL.EMP.SELF.MA.ZS (travailleurs indépendants, % de l'emploi féminin et masculin, estimations modélisées OIT)",
+        "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateurs SL.EMP.SELF.FE.ZS et SL.EMP.SELF.MA.ZS (travailleurs indépendants, % de l'emploi féminin et masculin, estimations modélisées OIT) ; revérifié le 30/12/2026 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV/indicator/SL.EMP.SELF.FE.ZS;SL.EMP.SELF.MA.ZS?format=json&per_page=100&source=2",
         "maj": "2026-12",
         "lecture": "En 2025, selon les estimations de l'OIT, 80,9 % des femmes en emploi travaillent à leur compte, contre 63,4 % des hommes. L'indépendance recule lentement mais reste la norme, surtout pour les femmes.",
         "notes": "Ce graphique montre la part des travailleurs indépendants, à leur compte ou aidants familiaux, dans l'emploi de chaque sexe. Cette part baisse depuis 2000 mais reste très élevée : 80,9 % des femmes et 63,4 % des hommes en 2025, selon des estimations modélisées de l'OIT, à lire comme des ordres de grandeur. L'Enquête nationale sur l'emploi de 2019 allait dans le même sens : 94,5 % des femmes en emploi occupaient un emploi informel, contre 85,5 % des hommes. Commerce vivrier, restauration et transformation reposent sur des femmes peu protégées et peu financées. Demandez aux étudiants pourquoi l'image dominante de l'entrepreneur reste masculine, alors que l'entrepreneuriat réel du pays est largement féminin."
+      },
+      {
+        "type": "graphique",
+        "titre": "Indépendants, mais rarement employeurs",
+        "kind": "bar",
+        "labels": [
+          "Côte d'Ivoire",
+          "Sénégal",
+          "Burkina Faso",
+          "Ghana",
+          "Afrique subsaharienne",
+          "Monde"
+        ],
+        "series": [
+          {
+            "nom": "Femmes",
+            "valeurs": [
+              0.78,
+              0.58,
+              1.22,
+              6.84,
+              3.91,
+              2.28
+            ]
+          },
+          {
+            "nom": "Hommes",
+            "valeurs": [
+              2.1,
+              1.77,
+              2.75,
+              8.1,
+              9.07,
+              5.16
+            ]
+          }
+        ],
+        "unite": "% de l'emploi de chaque sexe, 2025",
+        "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateurs SL.EMP.MPYR.FE.ZS et SL.EMP.MPYR.MA.ZS (employeurs, % de l'emploi féminin et masculin, estimations modélisées OIT), consultés le 30/12/2026",
+        "url": "https://api.worldbank.org/v2/country/CIV;SEN;BFA;GHA;SSF;WLD/indicator/SL.EMP.MPYR.FE.ZS?format=json&per_page=100&date=2025",
+        "maj": "2026-12",
+        "lecture": "En 2025, 1,5 % des actifs occupés ivoiriens sont employeurs (0,8 % des femmes, 2,1 % des hommes), contre 6,7 % en Afrique subsaharienne. Beaucoup travaillent à leur compte, très peu embauchent.",
+        "notes": "Ce graphique isole les employeurs, c'est-à-dire les indépendants qui emploient au moins un salarié. En Côte d'Ivoire, ils ne représentent que 1,5 % de l'emploi en 2025 : 0,8 % des femmes et 2,1 % des hommes, alors que la grande majorité des actifs travaillent à leur compte. Le Sénégal est proche, le Ghana nettement au-dessus. Prudence : ce sont des estimations modélisées de l'OIT, et la série ivoirienne a varié entre 1 % et 3 % depuis 2000. Lecture sociologique : l'entrepreneuriat de nécessité crée surtout de l'auto-emploi, rarement des emplois pour d'autres. Demandez aux étudiants ce qui empêche une vendeuse d'Adjamé de recruter."
       },
       {
         "type": "graphique",
@@ -2908,73 +2950,11 @@
           }
         ],
         "unite": "% des entreprises formelles enquêtées",
-        "source": "Banque mondiale, Enterprise Surveys, via WDI (mise à jour du 16/12/2026), indicateurs IC.FRM.FEMO.ZS et IC.FRM.FEMM.ZS, consultés le 20/12/2026",
+        "source": "Banque mondiale, Enterprise Surveys, via WDI (mise à jour du 16/12/2026), indicateurs IC.FRM.FEMO.ZS et IC.FRM.FEMM.ZS, consultés le 20/12/2026 ; revérifié le 30/12/2026 (valeurs inchangées)",
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SEN/indicator/IC.FRM.FEMO.ZS?format=json&per_page=100",
         "maj": "2026-12",
         "lecture": "En 2023, 22,5 % des entreprises formelles ivoiriennes enquêtées comptent une femme parmi leurs propriétaires et 11,6 % sont dirigées par une femme. Majoritaires dans l'auto-emploi, les femmes restent minoritaires dans l'entreprise formelle.",
         "notes": "Ce graphique vient des enquêtes de la Banque mondiale auprès des entreprises formelles, en général de cinq salariés et plus. En Côte d'Ivoire, la part des entreprises comptant une femme parmi les propriétaires passe de 24,4 % en 2016 à 22,5 % en 2023, et celle des entreprises dirigées par une femme de 14,3 % à 11,6 %. Le Ghana fait mieux, le Sénégal est proche. Prudence : il s'agit d'échantillons, les années diffèrent selon les pays et l'écart entre 2016 et 2023 reste faible. Lecture sociologique : les femmes, très présentes dans l'auto-emploi, accèdent peu à l'entreprise formelle. Demandez aux étudiants quels obstacles, crédit, foncier, réseaux ou charges familiales, expliquent ce plafond."
-      },
-      {
-        "type": "graphique",
-        "titre": "Crédit bancaire au privé : un accès étroit",
-        "kind": "line",
-        "labels": [
-          "2005",
-          "2010",
-          "2015",
-          "2020",
-          "2022",
-          "2023",
-          "2024",
-          "2025"
-        ],
-        "series": [
-          {
-            "nom": "Côte d'Ivoire",
-            "valeurs": [
-              8.85,
-              13.09,
-              16.74,
-              20.57,
-              20.85,
-              21.9,
-              22.52,
-              22.68
-            ]
-          },
-          {
-            "nom": "Sénégal",
-            "valeurs": [
-              15.63,
-              21.31,
-              22.77,
-              26.0,
-              29.05,
-              27.5,
-              25.57,
-              26.9
-            ]
-          },
-          {
-            "nom": "Ghana",
-            "valeurs": [
-              15.54,
-              16.66,
-              17.93,
-              13.06,
-              13.29,
-              9.45,
-              8.92,
-              7.91
-            ]
-          }
-        ],
-        "unite": "% du PIB",
-        "source": "Banque mondiale, WDI (mise à jour du 16/12/2026), indicateur FS.AST.PRVT.GD.ZS (crédit intérieur au secteur privé, % du PIB, données FMI)",
-        "url": "https://api.worldbank.org/v2/country/CIV;SEN;GHA/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=300&date=2005:2025",
-        "maj": "2026-12",
-        "lecture": "Le crédit au secteur privé passe de 8,9 % à 22,7 % du PIB ivoirien entre 2005 et 2025, sous le niveau sénégalais (26,9 %). Un financement bancaire rare, qui renvoie les créateurs vers l'épargne, la famille et les tontines.",
-        "notes": "Ce graphique mesure le volume des crédits accordés par les banques et institutions financières aux entreprises et aux ménages, rapporté au PIB. En Côte d'Ivoire, il a plus que doublé en vingt ans, pour atteindre 22,7 % du PIB en 2025, mais reste inférieur au Sénégal (26,9 %, série révisée par la Banque mondiale en décembre 2026), tandis que le Ghana recule fortement depuis sa crise de la dette. C'est un indicateur macroéconomique : il ne dit pas qui obtient ces crédits, qui vont surtout aux grandes entreprises. Lecture prudente : pour la plupart des créateurs, le capital de départ vient d'abord de l'épargne personnelle, des proches et des tontines. Demandez aux étudiants comment ils financeraient leur propre projet."
       },
       {
         "type": "graphique",
@@ -3012,11 +2992,11 @@
           }
         ],
         "unite": "% des personnes de 15 ans et plus",
-        "source": "Banque mondiale, Global Findex 2025 (base mise à jour le 06/10/2025), indicateur fin22e : a emprunté pour créer ou faire fonctionner une entreprise, consulté le 09/12/2026",
+        "source": "Banque mondiale, Global Findex 2025 (base mise à jour le 06/10/2025), indicateur fin22e : a emprunté pour créer ou faire fonctionner une entreprise ; crédit au secteur privé : WDI FS.AST.PRVT.GD.ZS (mise à jour du 16/12/2026) ; revérifiés le 30/12/2026",
         "url": "https://api.worldbank.org/v2/country/CIV;GHA;SSA/indicator/fin22e?source=28&format=json&per_page=300",
         "maj": "2026-12",
         "lecture": "En 2024, 18,8 % des adultes ivoiriens déclarent avoir emprunté pour créer ou faire tourner une activité, contre 6,6 % en 2017, au-dessus du Ghana et de la moyenne régionale. L'emprunt peut venir des proches comme des institutions.",
-        "notes": "Ce graphique complète le précédent : il ne mesure plus le volume du crédit bancaire, mais la part des adultes qui déclarent avoir emprunté pour créer ou faire fonctionner une entreprise, quelle que soit la source du prêt. En Côte d'Ivoire, cette part passe de 6,6 % en 2017 à 18,8 % en 2024, et elle est presque identique pour les femmes (18,7 %) et les hommes (19,0 %). Il s'agit d'une enquête par sondage : les écarts de quelques points restent fragiles. Lecture sociologique prudente : emprunter pour entreprendre se banalise, mais l'indicateur ne dit ni le montant, ni le prêteur, ni l'issue du projet. Demandez aux étudiants auprès de qui ils emprunteraient en premier."
+        "notes": "Ce graphique mesure la part des adultes qui déclarent avoir emprunté pour créer ou faire fonctionner une entreprise, quelle que soit la source du prêt. En Côte d'Ivoire, elle passe de 6,6 % en 2017 à 18,8 % en 2024, presque à égalité entre femmes (18,7 %) et hommes (19,0 %). Le crédit bancaire reste pourtant étroit : 22,7 % du PIB en 2025 pour le crédit au secteur privé, contre 26,9 % au Sénégal, et il va surtout aux grandes entreprises. Prudence : enquête par sondage, sans montant ni prêteur. Lecture sociologique : le capital de départ vient d'abord de l'épargne, des proches et des tontines. Demandez aux étudiants auprès de qui ils emprunteraient en premier."
       },
       {
         "type": "schema",
@@ -3249,7 +3229,7 @@
       ]
     },
     "id": "culture-entrepreneuriale-et-developpement-personnel",
-    "maj_densification": "2026-12-20"
+    "maj_densification": "2026-12-30"
   },
   {
     "titre": "Organisation coopérative et OPA",

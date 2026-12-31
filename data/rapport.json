@@ -1,136 +1,127 @@
 {
- "date": "2026-12-30",
- "titre": "Rapport du Superviseur — 30 décembre 2026 (passage de 08:00)",
- "resume": "Site en bonne santé (vert). Cette nuit, les agents Débats (aucun envoi), Profil (aucune nouvelle publication, 518 citations) et Interface (3 nouvelles actualités, 25 items de moins de 90 jours, puis allègement du portrait de la page du chercheur) sont passés avec succès ; hier, l'Agent Cours a densifié deux cours, l'Agent Recherche a porté le catalogue à 525 articles et l'Agent Savoirs a ajouté 12 questions, une leçon, deux concepts et l'étude de cas ec08 (les 5 parcours sont ouverts). Tous les contrôles techniques sont au vert : JSON valides, scripts sans erreur, 19 cours aux 75 graphiques valides avec leurs 19 PowerPoint, affichage correct des 9 pages en 1280 et 390 px. Le site public a été synchronisé avec l'artifact (14 fichiers dont 4 PowerPoint ; index.html inchangé). Deux points restent ouverts : l'ancienne tâche Superviseur de 07:31 tourne toujours en doublon, et la vérification des chiffres sur leurs sources n'a pas pu être faite aujourd'hui (lecture web refusée dans cette exécution).",
+ "date": "2026-12-31",
+ "titre": "Rapport du Superviseur — 31 décembre 2026",
+ "resume": "Le site poursuit sa croissance : 15 nouveaux articles en libre accès (540 au catalogue), une frise animée « Le rythme de l'actualité » ajoutée par l'Agent Interface, deux cours densifiés hier (économie sociale, culture entrepreneuriale) et une citation de plus pour Dr Tanoh (519, h-index 12). L'état technique est vert : JSON valides, scripts sans erreur, 19 cours aux 75 graphiques cohérents, 19 PowerPoint, affichage correct sur 10 pages en 1280 et 390 px. Trois chiffres vérifiés contre leur source sont conformes (Findex 2025, RDUE, PND 2026-2030). Deux points d'attention : l'Agent Savoirs est bloqué depuis hier en attente d'une autorisation de Fabrice (aucune publication ni journal le 30/12), et l'ancienne tâche Superviseur de 07:31 tourne toujours en doublon.",
  "controles": [
   {
-   "nom": "JSON valides",
+   "nom": "JSON",
    "ok": true,
-   "detail": "Tous les fichiers data/*.json et data/ppt/*.json se chargent (python3 json.load)."
+   "detail": "Tous les fichiers data/*.json, data/ppt/*.json et outils/*.json se chargent."
   },
   {
-   "nom": "JavaScript (node --check)",
+   "nom": "Scripts",
    "ok": true,
-   "detail": "app.js, blog.js, formations.js et cloud.js : syntaxe valide."
+   "detail": "node --check OK sur app.js, blog.js, formations.js (et cloud.js côté site public)."
   },
   {
-   "nom": "Cours et graphiques",
+   "nom": "Cours",
    "ok": true,
-   "detail": "19 cours (et non 16) ; 75 diapositives « graphique », toutes avec labels et valeurs de même longueur, une source et une URL."
-  },
-  {
-   "nom": "PowerPoint data/ppt",
-   "ok": true,
-   "detail": "19 fichiers présents et non vides, un par cours ; 4 régénérés depuis la dernière synchronisation."
-  },
-  {
-   "nom": "Mentions UE/ECUE, enseignants, universités",
-   "ok": true,
-   "detail": "Aucune infraction détectée dans data/courses.json."
+   "detail": "19 cours, 14 diapositives chacun, 75 graphiques : labels et valeurs de même longueur, source et url présentes ; 19 data/ppt/<id>.json présents ; aucune mention de code UE/ECUE, d'enseignant ou d'université."
   },
   {
    "nom": "Actualités",
    "ok": true,
-   "detail": "maj 2026-12-30T06:45Z ; 25 items, tous de moins de 90 jours, tous avec source et URL."
+   "detail": "Mises à jour aujourd'hui (maj 2026-12-31T06:55Z), 25 items, tous de moins de 90 jours (plus récent : 30/12)."
   },
   {
-   "nom": "Liens Recherche (échantillon 10)",
+   "nom": "Liens Recherche (10)",
    "ok": true,
-   "detail": "8 × 200 (ISG, FREG, IJSSRR, HAL ×2, Revue-IRS, AHMR, Revue belge) ; 2 blocages connus de l'environnement de test (OpenEdition 500 anti-robot, Université de Genève injoignable), pas des liens morts."
+   "detail": "10/10 répondent ; 2 PDF (RASS-PGPA, Kurukanfuga) refusent le robot curl par défaut mais répondent 200 avec un navigateur ; 1 DOI EDP Sciences bloqué (403)."
   },
   {
-   "nom": "Liens Profil (échantillon 5)",
+   "nom": "Liens Profil (5)",
    "ok": true,
-   "detail": "1 × 200 (PMC) ; 3 × 403 = blocage des robots (doi.org/OSF ×2, Sage) ; SPIE injoignable depuis l'environnement de test. Aucun lien mort avéré."
+   "detail": "3 répondent 200 ; 2 DOI (Wiley, Oxford UP) en 403 = blocage anti-robot de l'éditeur, pas lien mort."
   },
   {
    "nom": "Affichage Playwright",
    "ok": true,
-   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations en 1280 et 390 px : aucune erreur JS, aucune page vide, aucun débordement horizontal."
+   "detail": "#accueil, #auteur, #publications, #cours, #cours-economie-du-savoir, #recherche, #debats, #observatoire, #formations, #actualites en 1280 et 390 px : aucune erreur JavaScript, aucune page vide, aucun débordement horizontal."
+  },
+  {
+   "nom": "Qualité éditoriale",
+   "ok": true,
+   "detail": "Findex 2025 (épargne en tontine, Côte d'Ivoire : 22,9 / 20,7 / 17,3 / 26,7 % en 2014-2024) conforme à l'API Banque mondiale ; RDUE applicable le 30/12/2026 et PME au 30/06/2027 conforme à Toute l'Europe ; PND 2026-2030 (114 838 Mds FCFA, session du 17/12) conforme à KOACI."
   },
   {
    "nom": "index.html",
    "ok": true,
-   "detail": "Document intérieur identique au index.html du dépôt hors ajouts propres au site public (bloc SEO, contenu statique, cloud.js) : non modifié."
-  },
-  {
-   "nom": "Vérification de 3 chiffres",
-   "ok": false,
-   "detail": "Non faite : la lecture des pages sources (RDUE au 30/12/2026, projet FIRCA/BAD Soubré-Vavoua, pôle logistique de 550 ha à Bouaké) a été refusée dans cette exécution. Rappel du passage de 07:31 : la croissance 2027 de 6,6 % de l'actualité « Budget 2027 » ne figure pas dans la source citée (Le360)."
+   "detail": "Document intérieur identique au index.html du site public hors ajouts propres (bloc SEO, seo-static, cloud.js) : non modifié."
   }
  ],
  "taches": [
   {
-   "agent": "cours",
-   "statut": "ok",
-   "resume": "29/12 10:37 réussi : densification de construction-d-un-echantillon-quantitatif et theorie-du-capital-humain-et-social, 2 nouveaux graphiques, PowerPoint régénérés (API Banque mondiale v2 en panne, Data360 utilisée). Prochain passage aujourd'hui à 10:37."
-  },
-  {
    "agent": "recherche",
    "statut": "ok",
-   "resume": "29/12 03:19 réussi : 15 articles ajoutés, catalogue à 525 articles (35 par thème), 143 liens contrôlés, aucun lien mort. Pas de passage prévu le mercredi."
+   "resume": "31/12 : 15 articles ajoutés (un par thème), 540 au catalogue ; liens d'éditeurs anti-robots non recontrôlés."
   },
   {
    "agent": "debats",
    "statut": "ok",
-   "resume": "30/12 04:21 réussi : aucun envoi à examiner, aucun cas « à revoir »."
+   "resume": "31/12 : 0 envoi à examiner ; 1 débat publié (artifact et site public)."
   },
   {
    "agent": "profil",
    "statut": "ok",
-   "resume": "30/12 05:09 réussi : aucune nouvelle publication ; 518 citations, h-index 12 conservé."
+   "resume": "31/12 : aucune nouvelle publication ; citations 518 → 519 (h-index 12)."
   },
   {
    "agent": "interface",
    "statut": "ok",
-   "resume": "30/12 06:23 réussi : 3 actualités ajoutées avant 07:45 (RDUE, levée UMOA, budget 2027), puis optimisation du poids du portrait de #auteur, tests Playwright OK."
+   "resume": "31/12 : 2 actualités ajoutées, 25 items ; nouvelle frise animée « Le rythme de l'actualité » (blog.js, styles.css)."
+  },
+  {
+   "agent": "cours",
+   "statut": "ok",
+   "resume": "30/12 : économie sociale et culture entrepreneuriale densifiées, PowerPoint régénérés ; 2 diapositives retirées pour tenir le plafond de 14 (chiffres repris dans les notes)."
   },
   {
    "agent": "savoirs",
    "statut": "alerte",
-   "resume": "29/12 : travail journalisé (12 questions, leçon p05 m1, 2 concepts, étude de cas ec08 ; 5 parcours ouverts), mais le passage a duré exactement 3 h (interruption probable en fin de session). Passage du jour en cours depuis 08:08."
+   "resume": "Passage du 30/12 bloqué en attente d'une autorisation de Fabrice : aucune publication ni entrée de journal. Prochain passage à 08:07."
   },
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "Commit 8f81324 poussé sur main (14 fichiers : blog.js, styles.css, 8 JSON de données, 4 PowerPoint ; index.html inchangé). Après déploiement : accueil 200, /api/debats renvoie 1 débat, /api/chat répond (définition de l'encastrement), data/rapport.json du jour servi par le site public."
+   "resume": "À compléter après la synchronisation."
   }
  ],
  "optimisations": [
-  "Priorité 1 — Désactiver l'ancienne tâche « Le Sociologue de l'Économie — Agent Superviseur » (07:31) : elle refait chaque jour les mêmes contrôles sans pouvoir synchroniser et double la consommation (décision de Fabrice).",
-  "Priorité 2 — Agent Interface : vérifier chaque chiffre d'actualité dans la page source avant publication (cas de la croissance 2027 de 6,6 % absente de la source Le360) et corriger cet item.",
-  "Priorité 3 — Agent Savoirs : découper son passage (une seule tâche lourde par jour) pour qu'il finisse bien avant la limite de 3 h.",
-  "Priorité 4 — Agent Cours : mettre à jour le texte de mission dans outils/SCHEMA.md et data/agents.json pour indiquer 19 cours (le contrôle du Superviseur en attend encore 16).",
-  "Priorité 5 — Agent Recherche : marquer les éditeurs qui bloquent les robots (OpenEdition, Wiley, Sage) pour les sortir de la rotation de contrôle automatique et éviter les faux signalements."
+  "Priorité 1 — Désactiver l'ancienne tâche « Le Sociologue de l'Économie — Agent Superviseur » de 07:31 : elle double celle de 08:00, sans pouvoir synchroniser le site.",
+  "Priorité 2 — Répondre (ou annuler) la demande d'autorisation en attente de l'Agent Savoirs du 30/12, pour éviter un double passage avec celui de 08:07.",
+  "Priorité 3 — Agent Recherche : tester les PDF avec un en-tête de navigateur (User-Agent) pour éviter de faux liens morts sur les revues WordPress (RASS-PGPA, Kurukanfuga).",
+  "Priorité 4 — Agent Cours : rétablir en annexe les deux diapositives retirées le 30/12 (tontine, crédit bancaire) si Fabrice tient à leur visibilité.",
+  "Priorité 5 — Mettre à jour les consignes des agents pour 19 cours (plusieurs tâches en attendent encore 16)."
  ],
  "indicateurs": {
   "cours": 19,
-  "articles_recherche": 525,
+  "articles_recherche": 540,
   "publications_auteur": 30,
   "debats_publies": 1,
   "actualites": 25
  },
  "empreintes": {
   "app.js": "798782c5058131c88c1f48a9eba35524ee4fc14669d23bb69ad227298c932efe",
-  "blog.js": "36d8433b51a41183cb14c949784d75f2467dd386cb689503acae84df695aa625",
+  "blog.js": "e596740d37133f285a9bc0a432b295da97b0bfb81a9f4f1cdb69e3954aee2606",
   "formations.js": "09aa0cdda4ad448d8da1f2a8bed3082d783be711da79600ce6126b02258b412e",
-  "styles.css": "6dd2c5f51e68d7161a9e25ebf04ab590e6cffbb3c4d79e149585416f0b68f8b7",
+  "styles.css": "4442b91626a73998607cc5ef40d5421180af8c8b115c2db7da1f9253cb79bb0a",
   "podcast.xml": "faf4ab54c7f21442a19b7555fb9b37aa676c56622e1d5d6a364e3a6e529c07d4",
-  "data/actualites.json": "07bfe8bbbb70235a7edd81edce9dca57c6a81a5890cccfa310d4ce7e32316e79",
+  "data/actualites.json": "438a5929dd94da631355ef8b921eb6a12d4cf4f96d5f734f8a934fb2d6b0daa8",
   "data/agents.json": "de63eef521035b0d0b5c3d284f4f0c802befcb269476d33b3f69ed734e47b29c",
-  "data/auteur.json": "8883577350110a504a73d99860a41924a493e41ef809e7bfbe9d2fbd8d9f1df4",
+  "data/auteur.json": "4ba1a74a4d2a8c0c97c6fcbf77a7fdc9799a51a9eaee32259d984308a2ded51c",
   "data/bibliotheque.json": "3e8a90cee07504cd4f1dead23044c22db8e698531a38effab0442ed85e0757ce",
   "data/carte_ci.json": "fa99e66ed95731c94db50b3cfdd6526a01204f48bc6303699b6eda8938ac2e93",
   "data/content.json": "12d7549091bf9b41ccdadbcfdbe58a375899b03eb2198b7281e9e8f40343223c",
-  "data/courses.json": "59de17b0adf5114b6a344488d4713fa6a4685d436e8d641bcc2a0970c22de739",
+  "data/courses.json": "6e227cc6220f94674744fd099b6b212f554cdcbf64a2c0cd8d354cb689138699",
   "data/formations.json": "293db7c54da7957b874755c64e7eb27f87108cc5692a6bab3730607306d6b54d",
+  "data/journal.json": "98b386b117badde659624afd177c817f5469e7ae30372cee84a096bd7d7568df",
   "data/observatoire.json": "c833a1dd6fd3292e3732a37e4da468aaafb7760cf38d83f513b5cac7196052ac",
   "data/podcast.json": "7663003a5d71e5dc48fd39c71e13e127f96df7e0c12512397fb79c26ddcbc02a",
-  "data/promotion.json": "d221872d90900d31cf7c399729486f172d762ed8875cf07ab84fe64e332888de",
-  "data/recherche.json": "01858c42e9f9d061bbbe9caf8a9d28d1c5577f57d1bc11976fbb44e7a2ab0632",
+  "data/promotion.json": "d9130c5412c2acca988bfe63d1521797c26f28c61e7d8d1dedb9306078e638bd",
+  "data/recherche.json": "2b9c240048076ed9f85a84a5c0e9080d99e2bb9371cd81c2ee728b61ddfc2bf1",
   "data/ppt/approche-socioeconomique-du-monde-rural.json": "5bb3ea235e38035baf60c31b0dde43c448cffb13b7141802e394d6b7064b53b3",
   "data/ppt/construction-d-un-echantillon-quantitatif.json": "ebdcb3fd62efbc41cfcb970c0869195bbea01c6684878fd243f95dbae792b075",
-  "data/ppt/culture-entrepreneuriale-et-developpement-personnel.json": "6c430b1d23aa1a87fc686cbd11b126c1619ee6721e4f1884ddd06035b7010f3a",
+  "data/ppt/culture-entrepreneuriale-et-developpement-personnel.json": "9b3806db92be31028b883489529d4be60999565cd6f0e96747ebdef74fa2859e",
   "data/ppt/defis-globaux-en-agroeconomie.json": "1300f55e08c00e038a7ad1d87aa6d6a62d968c870dce48ccbb65bd6d733b6902",
   "data/ppt/economie-de-l-environnement.json": "2fb8cf8cf7034a21f43c75d2dc3a34e895d3e12e5cf2fddc008a3c2749e18a23",
   "data/ppt/economie-du-savoir.json": "edb85dc36a771a96e9a283c376032e1208af6d46e4dd4c3636bbdb7436110874",
@@ -146,6 +137,6 @@
   "data/ppt/sociologie-du-travail.json": "5d4981f9ae0c5847a55ca4d65aa3b6d31da64855a3071d6cfb52647e0cbc2d72",
   "data/ppt/sociologie-et-anthropologie-economique.json": "274996c090766948b61fe61997149aeebfefe705babf5a70a20918c75ef0df73",
   "data/ppt/theorie-du-capital-humain-et-social.json": "b9ed770ddae9d8d5d406e574444840e7ab95e1d3c51858cb82f216de0ebbe73f",
-  "data/ppt/theories-de-l-economie-sociale.json": "4ff0ebdaa1db5bb16fa2e6ec221e7582dbad002525d2c79fee73f9a1bc1a902e"
+  "data/ppt/theories-de-l-economie-sociale.json": "38117e85e3f6b1cfc2dab8784052391c1e335a8076046553c4838cae19aa1d82"
  }
 }

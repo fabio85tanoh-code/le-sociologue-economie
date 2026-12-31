@@ -1583,3 +1583,46 @@ AFTER.podcast = (arg) => {
     });
   };
 })();
+
+/* ===== Agent Interface 31/12/2026 — page Actualités : « Le rythme de l'actualité » (frise animée des brèves par jour) =====
+   Au-dessus de la recherche, une frise compte les brèves publiées chaque jour, du plus ancien au plus récent
+   (jours sans brève compris). Chaque colonne non vide est un bouton qui fait défiler jusqu'au jour concerné.
+   Les colonnes poussent à l'apparition (désactivé si l'utilisateur réduit les animations) ; chaque bouton porte
+   un libellé complet (date et nombre de brèves) pour les lecteurs d'écran ; tirée de data/actualites.json. */
+(function () {
+  const MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  const MOISL = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  const JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
+  const D = s => new Date(s + "T12:00:00Z");
+  const iso = d => d.toISOString().slice(0, 10);
+  const longD = d => `${JOURS[d.getUTCDay()]} ${d.getUTCDate() === 1 ? "1er" : d.getUTCDate()} ${MOISL[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+  const prev = AFTER.actualites;
+  AFTER.actualites = (a) => { if (prev) prev(a);
+    try {
+      const L = ((ACTU || {}).items || []).map(i => String(i.date || "").slice(0, 10)).filter(s => /^\d{4}-\d{2}-\d{2}$/.test(s));
+      const anchor = $(".ac-q") || $(".ac-f"); if (!L.length || !anchor || $(".ac-rt")) return;
+      const N = {}; L.forEach(s => { N[s] = (N[s] || 0) + 1; });
+      const ks = Object.keys(N).sort(); let d = D(ks[0]); const end = D(ks[ks.length - 1]); const days = [];
+      while (d <= end && days.length < 120) { days.push(iso(d)); d = new Date(d.getTime() + 864e5); }
+      const max = Math.max(...Object.values(N));
+      $$(".ac-day").forEach(g => { const t = g.querySelector("time"); if (t) g.id = "acd-" + t.getAttribute("datetime"); });
+      const busiest = ks.slice().sort((x, y) => N[y] - N[x] || y.localeCompare(x))[0];
+      const box = document.createElement("figure"); box.className = "ac-rt"; box.setAttribute("aria-labelledby", "acRtH");
+      box.innerHTML = `<figcaption><b id="acRtH">Le rythme de l'actualité</b> <span>${L.length} brèves sur ${days.length} jours · journée la plus dense : ${esc(longD(D(busiest)))} (${N[busiest]})</span></figcaption>
+        <ol class="ac-rt-c" style="--n:${days.length}">${days.map((s, i) => { const n = N[s] || 0, x = D(s); const lbl = `${longD(x)} : ${n ? n + " brève" + (n > 1 ? "s" : "") : "aucune brève"}`;
+          const tick = (i === 0 || i === days.length - 1 || x.getUTCDate() === 1 || (days.length > 10 && i % 7 === 0)) ? `<i class="ac-rt-t" aria-hidden="true">${x.getUTCDate()} ${MOIS[x.getUTCMonth()]}</i>` : "";
+          return `<li style="--h:${n ? Math.max(12, Math.round(n * 100 / max)) : 3}%;--d:${i * 25}ms">${n ? `<button type="button" data-d="${s}" aria-label="${esc(lbl)}" title="${esc(lbl)}"><span class="ac-rt-b"></span><span class="ac-rt-n" aria-hidden="true">${n}</span></button>` : `<span class="ac-rt-b ac-rt-0" role="img" aria-label="${esc(lbl)}"></span>`}${tick}</li>`; }).join("")}</ol>
+        <small>Touchez une colonne pour aller aux brèves du jour. Un trait gris signale un jour sans brève retenue.</small>`;
+      anchor.before(box);
+      box.querySelectorAll("button[data-d]").forEach(b => b.addEventListener("click", () => {
+        const g = document.getElementById("acd-" + b.dataset.d); if (!g) return;
+        if (g.hidden) { const all = $(".ac-b[data-t='']"); if (all) all.click(); const q = $("#acQ"); if (q && q.value) { q.value = ""; q.dispatchEvent(new Event("input")); } }
+        const h = g.querySelector("h3"); if (h) { h.tabIndex = -1; h.scrollIntoView({ behavior: "smooth", block: "start" }); setTimeout(() => h.focus({ preventScroll: true }), 350); }
+      }));
+      const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce || !("IntersectionObserver" in window)) { box.classList.add("in"); return; }
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { box.classList.add("in"); io.disconnect(); } }), { threshold: .2 });
+      io.observe(box);
+    } catch (e) {}
+  };
+})();

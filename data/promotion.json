@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-28",
+  "maj": "2026-12-30",
   "lien_public": "https://le-sociologue-economie.pages.dev",
   "principes": [
     "Aucun envoi automatique : l'agent prépare des brouillons, Dr Fabrice TANOH relit et envoie lui-même.",
@@ -1063,9 +1063,57 @@
       "statut": "contact introuvable",
       "date": "2026-12-28",
       "note": "L'adresse direction.migrinter@univ-poitiers.fr figure dans la fiche du Répertoire national des structures de recherche (ministère), pas sur le site du laboratoire lui-même : non retenue, à confirmer par Fabrice sur le site de MIGRINTER avant tout brouillon."
+    },
+    {
+      "nom": "ISSER (Institute of Statistical, Social and Economic Research), University of Ghana",
+      "type": "institut de recherche en sciences sociales et économiques",
+      "pays": "Ghana",
+      "public": "chercheurs et doctorants en économie et sciences sociales",
+      "angle": "Catalogue Recherche en libre accès (525 articles, dont une quinzaine sur le Ghana)",
+      "url_contact": "https://isser.ug.edu.gh/node/402",
+      "email_public": "isser@ug.edu.gh",
+      "statut": "brouillon prêt",
+      "date": "2026-12-30",
+      "note": "Adresse institutionnelle officielle indiquée sur la page « Contact ISSER » du site de l'institut. Brouillon en français avec résumé en anglais."
+    },
+    {
+      "nom": "NISER (Nigerian Institute of Social and Economic Research), Ibadan",
+      "type": "institut public de recherche en politiques économiques et sociales",
+      "pays": "Nigeria",
+      "public": "chercheurs en politiques publiques",
+      "angle": "Catalogue Recherche, rubrique Politiques publiques (35 articles), et travaux sur le Nigeria",
+      "url_contact": "https://niser.gov.ng/v2",
+      "email_public": "dg@niser.gov.ng",
+      "statut": "brouillon prêt",
+      "date": "2026-12-30",
+      "note": "Seule adresse publiée sur le site officiel : celle du bureau du directeur général (adresse de fonction, non nominative). Brouillon en français avec résumé en anglais."
+    },
+    {
+      "nom": "Department of Sociology, University of Ghana (Legon)",
+      "type": "département universitaire de sociologie",
+      "pays": "Ghana",
+      "public": "étudiants et enseignants en sociologie",
+      "angle": "Catalogue Recherche (articles anglophones sur le Ghana)",
+      "url_contact": "https://www.ug.edu.gh/sociology/",
+      "email_public": "",
+      "statut": "contact introuvable",
+      "date": "2026-12-30",
+      "note": "Le site du département ne publie qu'une adresse nominative (chef de département) : non retenue."
     }
   ],
   "publications_reseaux": [
+    {
+      "date": "2026-12-30",
+      "reseau": "Facebook / groupes d'étudiants / WhatsApp",
+      "statut": "à publier par Fabrice",
+      "texte": "Pourquoi la commerçante d'Adjamé fait-elle crédit à certains clients et pas à d'autres ? C'est la question d'ouverture du cours « Sociologie et anthropologie économique » (niveau débutant) du « Blog de Sociologie de l'économie - Dr Fabrice TANOH ». De Weber et Mauss à Polanyi et Granovetter, le cours montre que l'économie est toujours encastrée dans des relations sociales, et applique ces outils aux marchés, au don, à l'informel et à la finance mobile en Côte d'Ivoire. Quatre parties, une vidéo, un quiz et des références, en accès libre : https://le-sociologue-economie.pages.dev/cours/sociologie-et-anthropologie-economique/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #Encastrement #CôteDIvoire #Étudiants"
+    },
+    {
+      "date": "2026-12-30",
+      "reseau": "LinkedIn / Facebook / X",
+      "statut": "à publier par Fabrice",
+      "texte": "Au Ghana, l'écart de qualité du logement entre villes et campagnes est massif. À partir des microdonnées du recensement de 2021, Bismark Aha et ses co-auteurs (Habitat International, 2026) construisent un indice multidimensionnel : 73,1 en milieu urbain contre 45,3 en milieu rural, et 56,5 % des ménages en situation de pauvreté résidentielle, une privation liée à la richesse, à l'éducation et au lieu de résidence. Un article en libre accès, recensé avec 34 autres dans la rubrique Inégalités du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #Inégalités #Logement #AfriqueDeLOuest #SociologieÉconomique"
+    },
     {
       "date": "2026-12-28",
       "reseau": "Facebook / groupes d'étudiants / WhatsApp / X",
@@ -1233,18 +1281,6 @@
       "reseau": "Facebook / groupes d'étudiants / WhatsApp",
       "statut": "à publier par Fabrice",
       "texte": "Mémoire en préparation ? Comment construire une question de recherche, enquêter sur l'argent et le crédit sans brusquer les enquêtés, lire une statistique et restituer ses résultats ? La formation en ligne « Méthodes d'enquête de terrain » du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » est libre et gratuite : 4 modules d'environ 2 heures chacun (8 heures au total), un quiz par module et un examen final. Avec 80 % de bonnes réponses, vous obtenez le badge « Enquêteur de terrain » et une attestation de suivi et de réussite vérifiable en ligne (ce n'est ni un diplôme ni des crédits universitaires). Pour les étudiants de licence, master et doctorat, les chargés d'études et les ONG.\n\n👉 https://le-sociologue-economie.pages.dev/formations/\n\n#SociologieÉconomique #CôteDIvoire #MéthodesDEnquête #Étudiants"
-    },
-    {
-      "date": "2026-12-07",
-      "reseau": "Facebook / LinkedIn / WhatsApp",
-      "statut": "publié sur Facebook le 2026-12-08",
-      "texte": "Nouvel épisode du podcast Socio-Éco ! L'orpaillage clandestin dans le nord de la Côte d'Ivoire n'est-il qu'un désordre ? Trois articles en libre accès montrent l'inverse : à Kalamon, Gôgô et Zanikahan, l'accès à la terre, le partage de la production et la gestion des sites obéissent à des règles, en marge des normes officielles (Konan, EchoGéo, 2022). Mais la répression peine à contrôler l'activité (Ouattara et Kambire, 2023) et les dégâts sociaux et environnementaux persistent (Badou et Atse, 2025). Épisode 8, environ 4 minutes, avec transcription et sources, sur le « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/podcast/ Suivez aussi la page Facebook du blog. #SociologieÉconomique #Orpaillage #CôteDIvoire #Podcast"
-    },
-    {
-      "date": "2026-12-07",
-      "reseau": "LinkedIn / Facebook",
-      "statut": "à publier par Fabrice",
-      "texte": "Pourquoi tant de kiosques à café d'Adjamé sont-ils tenus par des immigrés guinéens ? À partir de 27 entretiens semi-directifs menés en 2024 auprès de gérants et de propriétaires, Diarra Krikou (Revue Panafricaine de la Jeunesse, 2025, vol. 4, n° 3) montre que cette présence repose sur des réseaux de parentèle, des stratégies collectives ou individuelles, la transmission du savoir-faire et des représentations sociales qui la légitiment. Un article en libre accès, récemment ajouté à la rubrique Migrations du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH », avec d'autres travaux sur les migrations et l'économie en Côte d'Ivoire : https://le-sociologue-economie.pages.dev/recherche/migrations/ #SociologieÉconomique #Migrations #ÉconomieInformelle #CôteDIvoire"
     }
   ],
   "brouillons_email": [
@@ -1602,11 +1638,21 @@
       "date": "2026-12-28",
       "cible": "African Human Mobility Review (SIHMA – UWC)",
       "objet": "À l'attention de la rédaction d'AHMR : un catalogue francophone en libre accès sur les migrations ouest-africaines"
+    },
+    {
+      "date": "2026-12-30",
+      "cible": "ISSER (University of Ghana)",
+      "objet": "À l'attention de l'ISSER : 525 articles de sciences sociales en libre accès sur les économies ouest-africaines, dont 15 sur le Ghana"
+    },
+    {
+      "date": "2026-12-30",
+      "cible": "NISER (Ibadan)",
+      "objet": "À l'attention du NISER : un catalogue francophone en libre accès sur les politiques économiques et sociales en Afrique de l'Ouest"
     }
   ],
   "indicateurs": {
-    "cibles": 89,
-    "brouillons_prets": 71,
+    "cibles": 92,
+    "brouillons_prets": 73,
     "contacts_envoyes": 0,
     "episodes_podcast": 11
   },
