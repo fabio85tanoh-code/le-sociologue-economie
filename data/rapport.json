@@ -47,6 +47,11 @@
    "nom": "index.html",
    "ok": true,
    "detail": "Document intérieur identique au index.html du site public hors ajouts propres (bloc SEO, seo-static, cloud.js) : non modifié."
+  },
+  {
+   "nom": "Site public",
+   "ok": true,
+   "detail": "Après déploiement : accueil 200, /api/debats 1 débat, /api/chat répond ; blog.js et rapport du jour bien servis."
   }
  ],
  "taches": [
@@ -83,7 +88,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "À compléter après la synchronisation."
+   "resume": "Site public synchronisé (commit d93c0cf) : 11 fichiers (blog.js, styles.css, 7 JSON de données, 2 PowerPoint) ; index.html inchangé. Contrôle après déploiement : accueil 200, /api/debats renvoie 1 débat (1 aussi dans l'artifact), /api/chat répond (texte non vide)."
   }
  ],
  "optimisations": [
