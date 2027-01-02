@@ -83,7 +83,7 @@
   {
    "agent": "synchronisation",
    "statut": "ok",
-   "resume": "À compléter après la poussée GitHub du jour."
+   "resume": "Commit 3bfff4f poussé sur main (10 fichiers : blog.js, styles.css, actualités, auteur, cours, journal, promotion, rapport, 2 PowerPoint) ; index.html inchangé. Contrôle à 08:15 UTC : accueil 200, /api/debats {items:[1]}, /api/chat répond (texte non vide), actualités du jour servies."
   }
  ],
  "optimisations": [
