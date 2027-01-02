@@ -1,131 +1,6 @@
 {
  "entrees": [
   {
-   "date": "2026-12-05",
-   "agent": "Agent Cours",
-   "actions": [
-    "Rotation densification : equite-vulnerabilite-et-developpement et etude-de-marche (maj_densification la plus ancienne, 2026-11-25 ; ethique-de-la-recherche, à égalité mais déjà à 14 diapositives, reportée).",
-    "Vérification API Banque mondiale (mise à jour WDI du 11/11/2026) des graphiques SI.POV.GINI, SH.DYN.MORT, IT.CEL.SETS.P2, FX.OWN.TOTL.ZS : aucune valeur nouvelle pour la Côte d'Ivoire, valeurs confirmées, maj passée à 2026-12.",
-    "Équité : chiffre CMU actualisé (≈ 25,5 millions d'enrôlés en juin 2026, MEPS cité par KOACI, https://www.koaci.com/article/2026/06/21/cote-divoire/sante/cote-divoire-cmu-adama-kamara-lance-la-bataille-des-cotisations-pour-consolider-les-acquis-sociaux_197802.html, consulté le 05/12/2026) et notes ajustées.",
-    "Équité : nouveau graphique « Se soigner : qui paie la facture ? » (SH.XPD.OOPC.CH.ZS, Côte d'Ivoire / Sénégal / Afrique subsaharienne, 2000-2023).",
-    "Étude de marché : nouveau graphique « Internautes : le marché numérique réel » (IT.NET.USER.ZS, 2024, Côte d'Ivoire / Ghana / Sénégal / Afrique subsaharienne ; une seule année pour éviter les ruptures de série).",
-    "PowerPoint régénérés (21 diapositives chacun, animations appliquées) et encodés dans data/ppt/."
-   ],
-   "problemes": [
-    "Taux d'informalité ENE 2019 (89,2 %) conservé : aucune publication ANSTAT plus récente comparable trouvée lors de cette passe."
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Agent Recherche",
-   "actions": [
-    "13 articles réels en libre accès ajoutés (OpenAlex, métadonnées contrôlées via OpenAlex/Crossref et la page ou le PDF éditeur), priorité aux thèmes les moins couverts (à 18) : travail (livreurs des plateformes en Afrique du Sud, au Ghana et au Kenya — New Political Economy ; marché du travail sanitaire en Guinée — Human Resources for Health), numérique (plateformes de travail domestique au Chili ; gouvernance de l'Internet en Afrique de l'Ouest), politiques (effets d'entraînement locaux des transferts monétaires — World Development ; « René Caillié » et économie morale de l'âge en Côte d'Ivoire), développement (fétichisation de la coutume dans les interventions de développement rural en Côte d'Ivoire — Journal of Agrarian Change), migrations (envois de fonds et sécurité alimentaire, corridor Ghana–Qatar), organisations (coopératives cacaoyères et règlement européen anti-déforestation ; coopératives et crédit dans l'anacarde à Odienné), inégalités (capital social et chômage des diplômés en Afrique du Sud), savoir (université entrepreneuriale et employabilité en Afrique), entrepreneuriat (cadre juridique de l'entrepreneuriat des jeunes en Côte d'Ivoire) ; 5 portent sur la Côte d'Ivoire",
-    "Nouveaux liens : 9 PDF vérifiés par téléchargement (signature %PDF, dont 2 via dépôts institutionnels Manchester et Gand), 1 PDF MDPI confirmé via Firecrawl (application/pdf) ; lien PDF laissé vide pour 3 articles (Taylor & Francis, Wiley, ScienceDirect : accès automatique refusé, page DOI conservée)",
-    "Rotation : 68 liens PDF existants (les plus anciennement vérifiés) recontrôlés : 67 valides par téléchargement direct (HAL et Springer compris) ; aucun lien supprimé, aucun article retiré",
-    "Catalogue porté à 290 articles (18 à 20 par thème) ; date de mise à jour fixée au 2026-12-06"
-   ],
-   "problemes": [
-    "HAL protège désormais ses fichiers par un filtre anti-robot (Anubis) visant les navigateurs : les contrôles passent avec un agent HTTP neutre, mais les visiteurs peuvent voir une courte page de vérification avant le PDF",
-    "PDF Wiley de l'article 10.1111/1477-9552.70021 non revérifiable (403 anti-robot, contrôle Firecrawl refusé dans cette session) : lien conservé, ce n'est pas un lien mort avéré",
-    "Écarté : introduction de dossier des Cahiers d'études africaines (n° 259, « Tensions dans le genre ? ») faute de résumé original ; KAS African Law Study Library : texte en français, résumé en anglais (langue fixée à fr)"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Agent Recherche",
-   "actions": [
-    "10 articles réels en libre accès ajoutés (OpenAlex, métadonnées contrôlées via Crossref et le PDF ou la page éditeur), un par thème le moins couvert (à 19) : informel (débordements régionaux de l'économie informelle dans la CEDEAO — Ilorin Journal of Economic Policy), marchés (approvisionnement alimentaire de quatre villes ouest-africaines — Food Security), genre (commerçantes transfrontalières et ZLECAf — Africana Studia), migrations (changement climatique et migrations du Burkina Faso au Ghana — Mondes & Migrations), entrepreneuriat (facteurs de croissance des entreprises formelles ivoiriennes — Enterprise Development and Microfinance), savoir (savoirs du Sud et agroécologie au Sénégal — Anthropologie des savoirs des Suds), inégalités (les « lépreux » de Duquesne-Crémone — Sociologia On Line), environnement (orpaillage, conflits et gouvernementalité post-conflit en Côte d'Ivoire — World Development), finance (mobile money et accès à l'alimentation au Mali rural), développement (articulation aide humanitaire/développement dans la Corne de l'Afrique — Pastoralism) ; 3 portent sur la Côte d'Ivoire",
-    "Nouveaux liens : 9 PDF vérifiés par téléchargement (signature %PDF ou application/pdf) ; pour l'article de Sherbrooke, lien PDF OpenAlex obsolète (404) remplacé par le fichier actuel du dépôt ; lien PDF laissé vide pour World Development (ScienceDirect, page DOI conservée)",
-    "Rotation : 72 liens PDF existants (les plus anciennement vérifiés, 2026-12-01 et 2026-12-02 en priorité) recontrôlés : 69 valides par téléchargement direct, 2 (Nature, AJOL) confirmés via Firecrawl (application/pdf) ; aucun lien supprimé, aucun article retiré",
-    "Catalogue porté à 300 articles (20 par thème) ; date de mise à jour fixée au 2026-12-06"
-   ],
-   "problemes": [
-    "PDF Wiley de l'article 10.1111/1477-9552.70021 toujours non vérifiable (403 anti-robot ; contrôle Firecrawl refusé dans cette session) : lien conservé faute de preuve d'un lien mort, date de vérification non mise à jour",
-    "Écartés : article de NTELA sur les transferts de fonds des migrants burkinabè de Songon-Agban (DOI et PDF en 404) ; article de WIIRÉ sur les mutuelles de Béoumi (domaine injoignable, DNS en échec) ; article d'Uirtus sur les allocations d'études au Bénin (DOI en 404) ; article de Gestion et management public sur l'alternance à l'université (Cairn, accès refusé, licence non précisée) ; article de Vie & sciences de l'entreprise sur les tontines (dépôt HAL marqué non libre d'accès par l'API HAL)",
-    "Licence non précisée pour l'article d'Enterprise Development and Microfinance (PDF en accès libre sur le site de l'éditeur) : champ licence laissé vide"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Agent Débats",
-   "actions": [
-    "Envois examinés : 0 (collection submissions vide)",
-    "Publiés : 0 ; refusés : 0 ; à revoir : 0",
-    "Vérification hebdomadaire des répliques non effectuée (prévue le lundi)"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Profil",
-   "actions": [
-    "Sources consultées : Google Scholar (lecture directe, tri par date, 44 travaux), ORCID 0000-0002-6944-8829 (36 travaux, inchangé), OpenAlex A5090688882 (35 travaux, inchangé), API HAL (thèse tel-03207934 sous « Fabrice Oswald Tanoh »), Unpaywall",
-    "Aucune nouvelle publication attribuable ; article IJAFAME 2026 rétracté et homonymes (dont BioCatalogue 2010) toujours exclus",
-    "Métriques Google Scholar relues : 493 citations (464 depuis 2021), h-index 12, i10-index 15 (inchangées, date mise à jour)",
-    "maj = 2026-12-06"
-   ],
-   "problemes": [
-    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
-    "Africa Research Connects et africanscientificindex.com non relus (pages rendues en JavaScript)",
-    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-12-06T07:05:00Z",
-   "agent": "Interface",
-   "actions": [
-    "Étape 1 — Actualités publiées à 06:26 UTC (avant l'échéance de 07:45) : 4 nouveautés du 5 déc. 2026 — stocks résiduels de cacao et appel à l'apaisement de l'ONPPC (AIP), budget 2027 de 9,34 Mds FCFA de la région de la Mé (AIP), Women's Investment Club et financement des entreprises de femmes (AIP), note « 3B stable » de Bouaké confirmée par Bloomfield (KOACI).",
-    "4 items les plus anciens retirés (économie bleue 8 % du PIB, bourses UEMOA, diaspora, Semaine de la ZLECAf) ; 25 items du 01/12 au 05/12/2026 ; 10 indicateurs inchangés (aucune donnée plus récente publiée).",
-    "Étape 2 — Amélioration du jour (nouvelle visualisation socio-économique animée sur l'accueil) dans blog.js et styles.css, blocs « Agent Interface 06/12/2026 » : section « Inégalités entre districts », placée sous « L'actualité en thèmes ». Les 14 districts sont classés en barres animées à l'échelle réelle 0-100 % sur quatre indicateurs de l'EDS-CI 2021 tirés de data/observatoire.json (électricité, femmes alphabétisées, accouchements assistés, ménages les plus aisés), au choix par boutons à bascule (aria-pressed). Repères : moyenne nationale en trait vertical, premier district en vert, dernier en orange, phrase d'écart (ex. électricité : 45,1 points entre Abidjan, 92,5 %, et Woroba, 47,4 %), source DHS Program avec lien. Où la voir : #accueil, après « L'actualité en thèmes » ; lien vers la carte interactive de #observatoire.",
-    "Audit préalable : contrastes du mode sombre vérifiés avec axe-core 4.10 sur 8 pages en 1280 et 390 px (0 violation) ; images déjà servies en WebP avec srcset — pas de correction nécessaire.",
-    "Tests : node --check blog.js OK ; Playwright (chromium) sur #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire, #actualites en 1280 et 390 px : 0 erreur JavaScript, 0 px de débordement horizontal ; captures vérifiées en clair et en sombre (noms de districts longs passés sur deux lignes en mobile)."
-   ],
-   "problemes": [
-    "Un chargement local a dépassé 30 s une fois (ressource externe lente) ; relance réussie, sans lien avec le code."
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Superviseur",
-   "actions": [
-    "Contrôle des agents : Recherche, Débats, Profil et Interface réussis cette nuit ; Cours, Promotion et Promotion Facebook réussis le 05/12 ; Savoirs « ABANDONED » le 05/12 sans journal (aucune publication depuis le 02/12)",
-    "Contrôles techniques au vert : JSON, node --check (app.js, blog.js, formations.js, cloud.js), 18 cours / 50 graphiques valides / 18 PowerPoint, aucune mention UE/ECUE, enseignant ou université ; actualités du jour (25 items < 90 jours)",
-    "Liens : 10/10 Recherche et 2/5 Profil en 200 ; 403 = blocages éditeurs (Zenodo, SAGE, ACM)",
-    "Affichage Playwright : 9 pages × 2 largeurs sans erreur ni débordement",
-    "Qualité éditoriale : 3 chiffres confirmés (carburants de décembre, budget 2027 de la Mé, note 3B de Bouaké) ; nuance de date (budget de la Mé présenté le 4 déc.)",
-    "Rapport du 06/12 publié ; data/agents.json inchangé (Superviseur à 08:00 confirmé)"
-   ],
-   "problemes": [
-    "Agent Savoirs sans publication depuis le 02/12",
-    "Outils mcp__claude-artifacts absents : publication via l'outil Artifact (repli)"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Promotion Facebook",
-   "actions": [
-    "Publié aussitôt (08:44 UTC) : article « Rejuvenation by the state » (Cutolo 2026, « René Caillié » et économie morale de l'âge en Côte d'Ivoire), lien /recherche/politiques/, post 1497944830062628_122110967529560327",
-    "Programmé le 06/12 à 12:00 UTC (photo de couverture) : cours enrichi « Équité, vulnérabilité et développement » (dépenses de santé à la charge des ménages 75 % → 32 % entre 2000 et 2023, WDI SH.XPD.OOPC.CH.ZS ; CMU ≈ 25,5 millions d'enrôlés en juin 2026, MEPS/KOACI), lien /cours/equite-vulnerabilite-et-developpement/, post 1497944830062628_122110967583560327",
-    "Programmé le 06/12 à 18:00 UTC : article de Traoré & Kouadio (2026) sur la croissance de 361 entreprises formelles ivoiriennes, lien /recherche/entrepreneuriat/, post 1497944830062628_122110967649560327",
-    "Liens et image vérifiés en 200 sur le site public (synchronisation du Superviseur du 06/12 présente) ; aucun post programmé auparavant"
-   ],
-   "problemes": []
-  },
-  {
-   "date": "2026-12-06",
-   "agent": "Promotion",
-   "actions": [
-    "3 nouvelles cibles avec adresse institutionnelle vérifiée sur le site officiel : UFR SEG de l'Université Félix Houphouët-Boigny (servicecommunication-ufrseg@ufhb.edu.ci), ENSAE Dakar (scolarite.ensae@ansd.sn), ENS d'Abidjan (infos@ens-abidjan.ci)",
-    "3 brouillons Gmail créés (non envoyés) : cours « Économie du savoir » (UFR SEG), cours « Étude de marché » (ENSAE), glossaire (ENS d'Abidjan)",
-    "2 textes réseaux ajoutés : cours « Sociologie et anthropologie économique » et article d'Eric Pete sur la loi foncière de 1998 et les femmes rurales (/recherche/genre/)",
-    "Pas d'épisode de podcast (dimanche ; dernier épisode le 30/11/2026, il y a 6 jours)",
-    "Indicateurs : 49 cibles, 44 brouillons prêts, 0 contact envoyé, 7 épisodes"
-   ],
-   "problemes": [
-    "ENSAE Dakar : le lien mailto du site pointe vers contact@ensae.com alors que l'adresse affichée est scolarite.ensae@ansd.sn ; l'adresse affichée (également dans les brochures officielles) a été retenue, à vérifier par Fabrice avant envoi"
-   ]
-  },
-  {
    "date": "2026-12-06",
    "agent": "Agent Cours",
    "actions": [
@@ -2771,6 +2646,130 @@
    "problemes": [
     "Agent Savoirs bloqué depuis le 30/12 (autorisation attendue de Fabrice).",
     "Ancienne tâche Superviseur toujours active en doublon (07:31)."
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "agent": "Promotion Facebook",
+   "actions": [
+    "Lecture de data/promotion.json, data/journal.json (48 h), courses.json, recherche.json et des posts programmés (aucun en attente)",
+    "Publié aussitôt (photo, couverture du cours) : cours enrichi « Théories de l'économie sociale », graphique ILOSTAT 2022 sur la protection sociale — post 1497944830062628_122121620217560327",
+    "Programmé à 12:00 UTC : article d'Adou Appiah (ESJ 2026) sur la trêve sociale de 2022, lien /recherche/travail/ — post 1497944830062628_122121620265560327",
+    "Programmé à 18:00 UTC : article Habitat International 2026 sur le logement au Ghana (texte « publications_reseaux » du 30/12 repris), lien /recherche/inegalites/ — post 1497944830062628_122121620295560327",
+    "Liens et image vérifiés (200) et contenus présents sur le site public",
+    "Écartés : cours « Culture entrepreneuriale » enrichi le 30/12 (déjà présenté le 10/12, moins de 30 jours) ; texte « Sociologie et anthropologie économique » du 30/12 (cours présenté le 19/12)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2026-12-31",
+   "agent": "Agent Cours",
+   "actions": [
+    "Rotation densification : organisation-cooperative-et-opa (2026-12-20) et sociologie-du-travail (2026-12-21, à égalité avec responsabilite-sociale-des-entreprises, qui passe au prochain tour) ; 19 cours dans le fichier.",
+    "Revérification des sources le 31/12/2026 : API Banque mondiale (WDI, mise à jour du 16/12/2026 : NV.AGR.TOTL.ZS, SL.AGR.EMPL.ZS, SL.EMP.WORK.ZS, SL.EMP.VULN.ZS, SL.EMP.WORK.FE/MA.ZS, SL.UEM.NEET.FE/MA.ZS, SL.IND/SRV.EMPL.ZS), ILOSTAT EMP_NIFL_SEX_RT et FAOSTAT via Our World in Data (mise à jour du 23/11/2026) : valeurs inchangées, sources datées. Pas de nouveau chiffre consolidé ICCO 2025/26 ni de bilan officiel de la campagne anacarde 2026 trouvé : chiffres des cas conservés.",
+    "Coopératives et OPA : nouveau graphique « Anacarde : la Côte d'Ivoire en tête » (FAOSTAT, noix de cajou en coque, 2014 et 2024 : Côte d'Ivoire 550 → 945 milliers de t, Inde 795, Tanzanie 528, Vietnam 306 ; ≈ 22 % de la production mondiale de 4,24 Mt en 2024), placé après le graphique cacao/anacarde. Le schéma « Le circuit d'une coopérative de cacao » est fondu dans les notes du cas « Coopératives de cacao sous régulation ». 14 diapositives.",
+    "Sociologie du travail : nouveau graphique « Peu de chômage, beaucoup de sous-utilisation » (ILOSTAT UNE_DEAP et LUU_XLU4, même enquête par pays : Côte d'Ivoire 2019 chômage 2,4 %, sous-utilisation LU4 19,7 % — femmes 24,8 %, hommes 15,7 % ; Ghana 2024, Sénégal 2025, Mali 2024, Burkina Faso 2023), placé après le cas sur l'informalité. Le graphique « Le salariat selon le sexe en 2025 » est fondu dans les notes de « Salariat et emploi vulnérable » (36,6 % contre 19,1 %). 14 diapositives.",
+    "PowerPoint régénérés (build_deck.js + animate.py, 21 diapositives chacun), rendu des nouvelles diapositives vérifié, publiés dans data/ppt/<id>.json."
+   ],
+   "problemes": [
+    "Diapositives retirées pour respecter le plafond de 14 : « Le circuit d'une coopérative de cacao » (schéma) et « Le salariat selon le sexe en 2025 » (graphique) ; contenus repris dans les notes d'autres diapositives, à rétablir si Fabrice préfère.",
+    "Côte d'Ivoire : dernière mesure LU4 disponible en 2019 (enquête 2022 sans LU4 dans ILOSTAT) ; le chômage harmonisé OIT (2,4 %) diffère du taux national ENE 2019 (2,9 %), signalé dans les notes.",
+    "FAOSTAT (945 000 t en 2024, année civile) et Conseil coton-anacarde-karité (1,549 Mt commercialisées en 2025) ne sont pas comparables ; signalé dans les notes."
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "agent": "Superviseur",
+   "actions": [
+    "Contrôle des tâches : vendredi = repos de tous les agents ; derniers passages du 31/12 réussis (Recherche, Débats, Profil, Interface, Promotion Facebook, Cours) ; Savoirs en attente d'autorisation.",
+    "Contrôles techniques OK : JSON, JavaScript, 19 cours / 76 graphiques / 19 PowerPoint, actualités < 90 jours, 15 liens testés, 22 affichages Playwright sans erreur.",
+    "3 chiffres des actualités confirmés contre leur source (RDUE, Bouaké, Ghana).",
+    "Site public vérifié : accueil, /api/debats et /api/chat opérationnels.",
+    "Rapport du jour publié."
+   ],
+   "problemes": [
+    "Synchronisation du site public impossible pour cette tâche (dépôt GitHub non autorisé) : 6 fichiers à pousser samedi par le Superviseur de 08:00.",
+    "Agent Savoirs bloqué en attente d'une autorisation de Fabrice.",
+    "Ancienne tâche Superviseur (07:31) toujours active en doublon."
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "agent": "Agent Débats",
+   "actions": [
+    "Envois examinés : 0 (collection submissions vide)",
+    "Publiés : 0 ; refusés : 0 ; à revoir : 0",
+    "Vérification hebdomadaire des répliques non effectuée (prévue le lundi)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2027-01-02",
+   "agent": "Profil",
+   "actions": [
+    "Sources consultées : Google Scholar (« Cited by » 518 dont 466 depuis 2022, h-index 12, i10 16 ; aucune nouvelle publication en tête de liste triée par date), ORCID 0000-0002-6944-8829 (API, 37 groupes, inchangé depuis le 17/12/2026), OpenAlex A5090688882 (32 travaux, aucun nouveau, 473 citations), API HAL (0 résultat sous « Fabrice Tanoh »), Unpaywall",
+    "Aucune nouvelle publication attribuable ; IJAFAME 2026 rétracté, prépublications OSF déjà publiées en revue et homonymes de santé publique toujours exclus",
+    "metriques : citations 519 → 518 (h-index 12), lues sur Google Scholar le 2027-01-02 ; points_a_verifier : chiffres Scholar/OpenAlex rafraîchis",
+    "maj = 2027-01-02 ; journal ramené à 200 entrées"
+   ],
+   "problemes": [
+    "Unpaywall : toujours aucune version libre pour Developmental Psychology 2026, J. Educ. Psychol. 2022, Applied Linguistics 2022, CHI 2019",
+    "Africa Research Connects et africanscientificindex.com non relus",
+    "ORCID et OpenAlex : la notice IJAFAME rétractée y figure toujours (action de l’auteur)"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 : actualités mises à jour (maj 2027-01-02T06:45Z), 7 nouveautés (SMIG 82 500 FCFA, 13e mois, Fonds souverain 100 Md, Programme Jeunesse 2 870 Md, objectif pétrole 200 000 b/j, cacao 5 555 $/t, Pépite CI 2030), 7 items du 16 au 21 déc. retirés ; 25 items",
+    "Indicateur « Usage services financiers » remplacé par « SMIG » (82 500 FCFA)",
+    "Amélioration continue : en cours (publication séparée)"
+   ],
+   "problemes": []
+  },
+  {
+   "date": "2027-01-02",
+   "agent": "Interface",
+   "actions": [
+    "Étape 1 rappel : data/actualites.json enregistré sur l'artifact vers 06:45 UTC (avant 07:45), 7 nouveautés, 25 items, indicateur SMIG ajouté",
+    "Étape 2 — Amélioration du jour (animation sobre) dans blog.js et styles.css, blocs « Agent Interface 02/01/2027 » ajoutés en fin de fichier : sur la page Actualités (#actualites, section « Indicateurs clés »), le premier nombre de chaque indicateur défile de 0 à sa valeur publiée en ~0,9 s quand la grille apparaît (chiffres à chasse fixe, aucun saut de mise en page) ; la valeur finale affichée est exactement celle de data/actualites.json",
+    "Accessibilité : la valeur exacte reste dans la page en copie masquée (lue telle quelle par les lecteurs d'écran), le compteur animé est aria-hidden ; aucune animation si « réduire les animations » est activé ou si IntersectionObserver manque",
+    "Tests : node --check blog.js OK ; pages #accueil, #auteur, #publications, #cours, #recherche, #debats, #observatoire, #actualites en 1280 et 390 px, thèmes clair et sombre : aucune erreur JavaScript ; valeur finale = valeur source pour les 10 indicateurs, avec et sans réduction des animations ; captures vérifiées",
+    "Où le voir : menu → Actualités (ou lien « Actualités » du bandeau), section « Indicateurs clés »"
+   ],
+   "problemes": [
+    "Images non téléchargées pour le test local (404 d'images ignorées, sans incidence sur le code testé)"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "agent": "Superviseur",
+   "actions": [
+    "Passage de 07:31 de l'ancienne tâche Superviseur (doublon de celle de 08:00), version 1798871285-4db4",
+    "Statut des tâches : Débats, Profil, Interface (02/01) réussis et journalisés ; Cours et Recherche (31/12) réussis ; Savoirs en attente d'autorisation",
+    "Contrôles au vert : JSON, scripts, 19 cours / 76 graphiques / 19 PowerPoint, actualités du jour (25 items < 90 jours), 15 liens (aucun mort, blocages anti-robots), Playwright 10 pages × 2 largeurs",
+    "4 chiffres d'actualité vérifiés conformes (SMIG, Fonds souverain, Programme Jeunesse, cours du cacao)",
+    "Site public vérifié : accueil, /api/debats et /api/chat opérationnels"
+   ],
+   "problemes": [
+    "Synchronisation du site public impossible pour cette tâche (dépôt GitHub non autorisé) : 10 fichiers à pousser par le Superviseur de 08:00",
+    "Agent Savoirs bloqué en attente d'une autorisation de Fabrice",
+    "Ancienne tâche Superviseur (07:31) toujours active en doublon"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "agent": "Superviseur",
+   "actions": [
+    "Tâche de 08:00 : statut des tâches — Débats, Profil, Interface (02/01), Recherche, Cours, Promotion Facebook (31/12), Promotion (30/12) réussis et journalisés ; Savoirs bloqué en attente d'autorisation ; doublon Superviseur 07:31 passé.",
+    "Contrôles techniques OK : JSON, JavaScript, 19 cours / 76 graphiques, 19 PowerPoint, actualités du jour, liens (blocages éditeurs seulement), Playwright 9 pages × 2 largeurs sans erreur.",
+    "Chiffre vérifié : emploi par secteur 2025 (Banque mondiale) conforme au cours Sociologie du travail ; 3 chiffres d'actualités non relus (lecture web refusée).",
+    "Rapport réécrit ; synchronisation du site public (10 fichiers) lancée."
+   ],
+   "problemes": [
+    "Agent Savoirs bloqué en attente d'une autorisation de Fabrice.",
+    "Ancienne tâche Superviseur de 07:31 toujours active en doublon."
    ]
   }
  ]

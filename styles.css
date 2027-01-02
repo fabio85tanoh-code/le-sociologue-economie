@@ -1030,3 +1030,6 @@ section.finc .cc-src a,section.finc .fin-r small a{display:inline!important}
 [data-theme="dark"] .ac-rt-c button:focus-visible,[data-theme="dark"] .ac-day h3:focus-visible{outline-color:#8EC5FF}
 @media (max-width:640px){.ac-rt{padding:14px 12px 10px}.ac-rt-c{height:110px;gap:2px}.ac-rt-n{font-size:.64rem;top:-16px}}
 @media (prefers-reduced-motion:reduce){.ac-rt-b,.ac-rt-n{transition:none}.ac-rt-b{transform:none}.ac-rt-n{opacity:1}}
+
+/* ===== Agent Interface 02/01/2027 — compteurs animés des « Indicateurs clés » (#actualites, voir blog.js) ===== */
+.ac-cu-n{font-variant-numeric:tabular-nums}

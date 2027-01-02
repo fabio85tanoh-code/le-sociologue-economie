@@ -1,6 +1,54 @@
 {
- "maj": "2026-12-31T06:55:00Z",
+ "maj": "2027-01-02T06:45:00Z",
  "items": [
+  {
+   "date": "2026-12-31",
+   "theme": "emploi",
+   "titre": "Salaires : le SMIG passe de 75 000 à 82 500 FCFA par mois",
+   "texte": "Message à la Nation du 31 déc. 2026 : le salaire minimum augmente de 10 % (75 000 → 82 500 FCFA) ; un programme social est attendu d'ici fin mars 2027.",
+   "source": "Portail officiel du Gouvernement (31 déc. 2026)",
+   "url": "https://www.gouv.ci/actualite/message-a-la-nation-pour-la-paix-le-president-alassane-ouattara-appelle-ses-compatriotes-au-respect-des-valeurs-republicaines-3100"
+  },
+  {
+   "date": "2026-12-31",
+   "theme": "emploi",
+   "titre": "Fonction publique : la prime spéciale devient un treizième mois dès janvier 2027",
+   "texte": "La prime spéciale (2/3 du salaire) est transformée en 13e mois versé en janvier, à compter de 2027, aux agents de l'État et aux retraités (annonce du 31 déc. 2026).",
+   "source": "Agence Ivoirienne de Presse (AIP, 31 déc. 2026)",
+   "url": "https://aip.ci/cote-divoire-aip-discours-de-nouvel-an-2027-le-president-alassane-ouattara-transforme-la-prime-speciale-en-treizieme-mois"
+  },
+  {
+   "date": "2026-12-31",
+   "theme": "finance",
+   "titre": "Le Fonds souverain stratégique démarre en 2027 avec 100 milliards FCFA",
+   "texte": "Capital initial de 100 Md FCFA en 2027, avec un objectif de 2 500 Md FCFA d'ici 2035, pour financer des investissements structurants (annonce du 31 déc. 2026).",
+   "source": "RTI Info (31 déc. 2026)",
+   "url": "https://rti.info/adresse-a-la-nation-alassane-ouattara-annonce-un-treizieme-mois-pour-les-fonctionnaires-et-retraites-et-revalorise-le-smig-a-82-500-fcfa/"
+  },
+  {
+   "date": "2026-12-31",
+   "theme": "emploi",
+   "titre": "Jeunesse : près de 2 870 milliards FCFA prévus sur 2026-2030",
+   "texte": "Le Programme Jeunesse du gouvernement 2026-2030 est doté de près de 2 870 Md FCFA et doit bénéficier à plus de 5,3 millions de jeunes (message du 31 déc. 2026).",
+   "source": "Fraternité Matin (31 déc. 2026)",
+   "url": "https://www.fratmat.info/article/2647582/politique/message-a-la-nation-2027-ouattara-annonce-le-treizieme-mois-pour-les-fonctionnaires-et-les-retraites"
+  },
+  {
+   "date": "2026-12-31",
+   "theme": "énergie",
+   "titre": "Pétrole : une production de plus de 200 000 barils/jour visée en 2030",
+   "texte": "Objectif rappelé le 31 déc. 2026 : dépasser 200 000 barils de brut par jour à l'horizon 2030, avec l'essor des gisements offshore ivoiriens.",
+   "source": "KOACI (31 déc. 2026)",
+   "url": "https://www.koaci.com/index.php/article/2026/12/31/cote-divoire/politique/cote-divoire-ouattara-annonce-le-13e-mois-pour-les-fonctionnaires-et-les-retraites-et-devoile-ses-grandes-ambitions-pour-2027_204333.html"
+  },
+  {
+   "date": "2026-12-30",
+   "theme": "agriculture",
+   "titre": "Cacao : New York recule de 1,5 % à 5 555 $/t, Londres de 3,3 %",
+   "texte": "Le 29 déc. 2026, le cacao cède 1,5 % à New York (5 555 $/t) et 3,3 % à Londres (4 669 £/t), les arrivées aux ports ivoiriens s'étant améliorées.",
+   "source": "Business Recorder (Reuters, 30 déc. 2026)",
+   "url": "https://www.brecorder.com/news/amp/40455901"
+  },
   {
    "date": "2026-12-30",
    "theme": "agriculture",
@@ -8,6 +56,14 @@
    "texte": "Depuis le 30/12/2026, les grands et moyens opérateurs doivent prouver que le cacao, le café ou l'hévéa vendus dans l'UE sont sans déforestation ; PME : 30/06/2027.",
    "source": "Toute l'Europe",
    "url": "https://www.touteleurope.eu/environnement/deforestation-apres-deux-reports-le-reglement-europeen-entrera-en-application-le-30-decembre/"
+  },
+  {
+   "date": "2026-12-29",
+   "theme": "entrepreneuriat",
+   "titre": "Pépite Côte d'Ivoire 2030 : 27 entreprises et plus de 108 milliards FCFA",
+   "texte": "Signature des accords-cadres le 29 déc. 2026 : la première cohorte de 27 « champions nationaux » bénéficie de plus de 108 Md FCFA d'appui.",
+   "source": "KOACI (29 déc. 2026)",
+   "url": "https://www.koaci.com/article/2026/12/29/cote-divoire/economie/cote-divoire-champions-nationaux-letat-injecte-plus-de-108-milliards-pour-propulser-27-entreprises_204231.html"
   },
   {
    "date": "2026-12-27",
@@ -123,14 +179,6 @@
   },
   {
    "date": "2026-12-21",
-   "theme": "agriculture",
-   "titre": "Cacao : des coopératives créent un comité de crise sur les 100 000 t de stocks résiduels",
-   "texte": "Réunis le 18 déc. 2026, OPA et coopératives réclament un audit de l'opération de rachat des stocks 2025-2026, financée à 291 Md FCFA par l'État.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/21/cote-divoire/economie/cote-divoire-un-comite-de-crise-de-la-filiere-cafe-cacao-mis-en-place-pour-cinq-missions-principales_203881.html"
-  },
-  {
-   "date": "2026-12-21",
    "theme": "regional",
    "titre": "ECO : la CEDEAO dément un désaccord Abidjan-Accra, billets physiques envisagés vers 2030",
    "texte": "Communiqué du 17 déc. 2026 : lancement progressif de la monnaie unique à partir de 2027, émission de billets et pièces seulement vers 2030.",
@@ -152,54 +200,6 @@
    "texte": "FOPCC et SYNAVICI réclament le paiement d'environ 28 000 t de cacao 2025-2026 (≈ 44,8 Md FCFA) et une revue des quotas de l'OIA ; leur ultimatum a expiré le 21/12.",
    "source": "Afrique sur 7",
    "url": "https://afrique-sur7.fr/stocks-residuels-de-cacao-ultimatum-21-decembre"
-  },
-  {
-   "date": "2026-12-19",
-   "theme": "agriculture",
-   "titre": "Cacao : les exportateurs nationaux suspendent leur participation à l'OIA",
-   "texte": "Le GNI et la C.UCOOPEXCI dénoncent la gestion du stock résiduel 2025-2026 : environ 28 000 t restent bloquées, soit près de 44,8 Mds FCFA de reçus impayés.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/19/cote-divoire/economie/cote-divoire-crise-de-gouvernance-dans-la-filiere-cacao-les-exportateurs-nationaux-suspendent-leur-participation-aux-activites-de-loia_203841.html"
-  },
-  {
-   "date": "2026-12-19",
-   "theme": "programmes sociaux",
-   "titre": "Accidents de la route : le FGA veut étendre la prise en charge gratuite",
-   "texte": "Le Fonds de garantie automobile, passé de 2 à 22 bureaux régionaux depuis 2014, en vise 30 en 2027 ; soigner un traumatisme crânien peut coûter jusqu'à 3 M FCFA.",
-   "source": "AIP",
-   "url": "https://www.aip.ci/cote-divoire-aip-le-fga-veut-etendre-la-prise-en-charge-gratuite-des-accidentes-de-la-route-a-davantage-de-centres-de-sante/"
-  },
-  {
-   "date": "2026-12-18",
-   "theme": "finance",
-   "titre": "La BRVM fête ses 30 ans avec 48 sociétés cotées",
-   "texte": "Au 4 décembre 2026, le marché des actions pesait 19 157 Mds FCFA (836 Mds en 1998) et le compartiment obligataire 211 lignes pour 13 442 Mds FCFA.",
-   "source": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/a-30-ans-la-brvm-veut-faire-de-lepargne-ouest-africaine-un-capital-de-long-terme_66460"
-  },
-  {
-   "date": "2026-12-18",
-   "theme": "politiques",
-   "titre": "PND 2026-2030 : première session du Conseil présidentiel de suivi",
-   "texte": "Réuni le 17 décembre à Abidjan sous la présidence du vice-président, le Conseil suit un programme d'investissement estimé à environ 114 838 Mds FCFA sur 2026-2030.",
-   "source": "KOACI",
-   "url": "https://www.koaci.com/article/2026/12/18/cote-divoire/economie/cote-divoire-pnd-2026-2030-tiemoko-meyliet-kone-a-preside-la-1ere-session-du-conseil-presidentiel-dorientation-et-de-suivi_203800.html"
-  },
-  {
-   "date": "2026-12-17",
-   "theme": "regional",
-   "titre": "UEMOA : le déficit budgétaire atteint 4 839,8 Md FCFA sur neuf mois en 2026",
-   "texte": "+17 % sur un an à fin septembre 2026 ; rapporté au PIB, le déficit (base engagements, dons compris) passe de 3,7 % à 4 %, selon le rapport de la BCEAO.",
-   "source": "Bénin Web TV (BCEAO)",
-   "url": "https://beninwebtv.bj/uemoa-deficit-budgetaire-neuf-mois-septembre-2026-bceao/"
-  },
-  {
-   "date": "2026-12-16",
-   "theme": "politiques",
-   "titre": "Investissements : le Conseil des ministres dissout le CEPICI",
-   "texte": "Un décret adopté en Conseil des ministres le 16 décembre 2026 dissout le CEPICI et réorganise le dispositif d'attraction des investissements.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/16/cote-divoire-alassane-ouattara-dissout-le-cepici-et-reconfigure-le-dispositif-dattraction-des-investissements/"
   }
  ],
  "indicateurs": [
@@ -246,11 +246,11 @@
    "url": "https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf"
   },
   {
-   "label": "Usage services financiers (corrigé)",
-   "valeur": "88,7 %",
-   "periode": "Fin 2025",
-   "source": "BCEAO",
-   "url": "https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20suivi%20des%20indicateurs%20d%27inclusion%20financi%C3%A8re%20dans%20l%27UEMOA%20%C3%A0%20fin%20d%C3%A9c%202025.pdf"
+   "label": "SMIG (salaire minimum mensuel)",
+   "valeur": "82 500 FCFA",
+   "periode": "Annoncé le 31 déc. 2026",
+   "source": "Portail officiel du Gouvernement",
+   "url": "https://www.gouv.ci/actualite/message-a-la-nation-pour-la-paix-le-president-alassane-ouattara-appelle-ses-compatriotes-au-respect-des-valeurs-republicaines-3100"
   },
   {
    "label": "Récolte de cacao",

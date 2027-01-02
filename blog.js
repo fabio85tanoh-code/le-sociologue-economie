@@ -1626,3 +1626,47 @@ AFTER.podcast = (arg) => {
     } catch (e) {}
   };
 })();
+
+/* ===== Agent Interface 02/01/2027 — page Actualités : compteurs animés des « Indicateurs clés » (#actualites) =====
+   Animation sobre : à l'apparition de la grille, le premier nombre de chaque indicateur (6,2 %, 82 500 FCFA, 37,09 %…)
+   défile de 0 à sa valeur publiée en ~0,9 s (chiffres à chasse fixe, sans saut de mise en page). La valeur exacte reste
+   dans la page, lue telle quelle par les lecteurs d'écran (copie masquée), et s'affiche d'emblée si l'utilisateur
+   réduit les animations ou si IntersectionObserver manque. Aucun fichier de données modifié. */
+(function () {
+  const RE = /\d{1,3}(?:[\s\u00a0\u202f]\d{3})+(?:,\d+)?|\d+(?:,\d+)?/;
+  function prep(el) {
+    if (el.dataset.cu) return null; el.dataset.cu = "1";
+    const txt = el.textContent, m = txt.match(RE); if (!m) return null;
+    const raw = m[0], dec = (raw.split(",")[1] || "").length, grp = /[\s\u00a0\u202f]/.test(raw);
+    const val = parseFloat(raw.replace(/[\s\u00a0\u202f]/g, "").replace(",", ".")); if (!isFinite(val) || val === 0) return null;
+    const pre = txt.slice(0, m.index), post = txt.slice(m.index + raw.length);
+    el.textContent = "";
+    const sr = document.createElement("span"); sr.className = "sr-live"; sr.textContent = txt;
+    const vis = document.createElement("span"); vis.className = "ac-cu"; vis.setAttribute("aria-hidden", "true");
+    const num = document.createElement("span"); num.className = "ac-cu-n";
+    vis.append(document.createTextNode(pre), num, document.createTextNode(post));
+    el.append(sr, vis);
+    const fmt = v => { let s = v.toFixed(dec).replace(".", ","); if (grp) { const [i, d] = s.split(","); s = i.replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + (d ? "," + d : ""); } return s; };
+    num.textContent = raw;
+    return { num, val, raw, fmt };
+  }
+  function play(list) {
+    const t0 = performance.now(), D = 900;
+    list.forEach(o => { o.num.textContent = o.fmt(0); });
+    const step = now => { const k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      list.forEach(o => { o.num.textContent = k < 1 ? o.fmt(o.val * e) : o.raw; });
+      if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }
+  const prev = AFTER.actualites;
+  AFTER.actualites = (a) => { if (prev) prev(a);
+    try {
+      const g = document.querySelector(".ac-ig"); if (!g) return;
+      const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce || !("IntersectionObserver" in window) || !window.requestAnimationFrame) return;
+      const list = [...g.querySelectorAll(".ac-v")].map(prep).filter(Boolean); if (!list.length) return;
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.disconnect(); play(list); } }), { threshold: .25 });
+      io.observe(g);
+    } catch (e) {}
+  };
+})();

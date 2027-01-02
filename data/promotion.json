@@ -1111,7 +1111,7 @@
     {
       "date": "2026-12-30",
       "reseau": "LinkedIn / Facebook / X",
-      "statut": "à publier par Fabrice",
+      "statut": "programmé sur Facebook le 2026-12-31 (18:00 UTC)",
       "texte": "Au Ghana, l'écart de qualité du logement entre villes et campagnes est massif. À partir des microdonnées du recensement de 2021, Bismark Aha et ses co-auteurs (Habitat International, 2026) construisent un indice multidimensionnel : 73,1 en milieu urbain contre 45,3 en milieu rural, et 56,5 % des ménages en situation de pauvreté résidentielle, une privation liée à la richesse, à l'éducation et au lieu de résidence. Un article en libre accès, recensé avec 34 autres dans la rubrique Inégalités du catalogue de recherche du « Blog de Sociologie de l'économie - Dr Fabrice TANOH » : https://le-sociologue-economie.pages.dev/recherche/inegalites/ #Inégalités #Logement #AfriqueDeLOuest #SociologieÉconomique"
     },
     {
@@ -2249,6 +2249,27 @@
         "sujet": "Article : migrations agricoles et investissements dans le département de Méagui, 100 migrants, 70 % internes (Yao, Revue-IRS 2026) — texte « publications_reseaux » du 28/12 repris",
         "post_id": "1497944830062628_122121057135560327",
         "programme_pour": "2026-12-29T18:00:00Z"
+      },
+      {
+        "date": "2026-12-31",
+        "cle": "theories-de-l-economie-sociale@2026-12-30",
+        "sujet": "Cours enrichi « Théories de l'économie sociale » (graphique « Protection sociale : un retard régional », ILOSTAT ODD 1.3.1, 2022 : CI 12,1 %, Mali 12,6 %, Afrique de l'Ouest 15,3 %, Togo 38,7 %, monde 51,8 %), avec la couverture du cours",
+        "post_id": "1497944830062628_122121620217560327",
+        "programme_pour": "publié le 2026-12-31T08:40Z"
+      },
+      {
+        "date": "2026-12-31",
+        "cle": "10.19044/esj.2026.v22n19p138",
+        "sujet": "Article : effets de la trêve sociale de 2022 sur les conditions de vie des enseignants et du personnel de santé, 101 enquêtés (Adou Appiah, ESJ 2026)",
+        "post_id": "1497944830062628_122121620265560327",
+        "programme_pour": "2026-12-31T12:00:00Z"
+      },
+      {
+        "date": "2026-12-31",
+        "cle": "10.1016/j.habitatint.2026.103934",
+        "sujet": "Article : qualité du logement et inégalités socio-spatiales au Ghana, recensement 2021 (indice 73,1 urbain / 45,3 rural ; 56,5 % en pauvreté résidentielle) (Aha et al., Habitat International 2026) — texte « publications_reseaux » du 30/12 repris et adapté",
+        "post_id": "1497944830062628_122121620295560327",
+        "programme_pour": "2026-12-31T18:00:00Z"
       }
     ],
     "note": "Entrées du 23/11 reconstituées d'après le journal (post_id non conservés)."
